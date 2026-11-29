@@ -1,23 +1,9 @@
 # Developer Events in France
 
-270 upcoming events. [Back to the full directory](../README.md)
+268 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Les Fondamentaux du Théâtre de Présence Sociale (SPT) | 2026-11-28 | Paris, FR | [↗](https://lu.ma/7gcstcq9) |
-| Launch Day Hackathon | 2026-11-28 | Paris, FR | [↗](https://lu.ma/fg1lny5k) |
-| Book Club | 2026-11-28 | Paris, FR | [↗](https://lu.ma/z3y23in1) |
-| 🎄 Spécial XMAS \| Offline Crafts Club : Advent Calendar ✂️ | 2026-11-28 | Paris, FR | [↗](https://lu.ma/behe06i7) |
-| 🎂 1 an d'Avalon | 2026-11-28 | Paris, FR | [↗](https://lu.ma/avalon-65sm) |
-| Conscious Touch Masterclass | 2026-11-28 | Paris, FR | [↗](https://lu.ma/ltb84e03) |
-| Reframe Apéro | 2026-11-28 | Paris, FR | [↗](https://lu.ma/ilxa3nqi) |
-| Humains et IA : étude comparative | 2026-11-28 | Paris, FR | [↗](https://lu.ma/t5w3gjht) |
-| Pop Up Latinas x Paris | 2026-11-28 | Paris, FR | [↗](https://lu.ma/o2w7n6cq) |
-| Alan x Qovery x AWS: AI Health Hack 2 | 2026-11-28 | Paris, FR | [↗](https://lu.ma/o1eopuwy) |
-| HACKATHON: Build AI on KASPA | 2026-11-28 | Paris, France | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-epita-paris-france-presents-hackathon-build-ai-on-kaspa/) |
-| Deezer Hackathon | 2026-11-28 | Paris, FR | [↗](https://lu.ma/0dfd8jau) |
-| Une visite de l'expo de Laurent Bécot Ruiz | 2026-11-28 | Paris, FR | [↗](https://lu.ma/p9fjj449) |
-| Move Into Your Next Chapter | 2026-11-28 | Paris, FR | [↗](https://lu.ma/jjcslz55) |
 | RUN CLUB 29/11 @La Montgolfière 10ème | 2026-11-29 | Paris, FR | [↗](https://lu.ma/enccfurq) |
 | Longevity Café #08 ⏰ Le Sommeil: À la recherche du temps rendu | 2026-11-29 | Paris, FR | [↗](https://lu.ma/adz17xzf) |
 | La Magicienne D'Ose est de retour @La Climate House Silent Disco expérience | 2026-11-29 | Paris, FR | [↗](https://lu.ma/frhp7le2) |
@@ -27,6 +13,7 @@
 | Lost Faces, New Pages | 2026-11-29 | Paris, FR | [↗](https://lu.ma/9i7cj3av) |
 | AI Video Jam: Be Your Own Hero | 2026-11-29 | Paris, FR | [↗](https://lu.ma/5lqput7t) |
 | CLMX 29.11.2026 @La Montgolfière 18ème (place non-membre) | 2026-11-29 | Paris, FR | [↗](https://lu.ma/i0nm4rwf) |
+| A breathwork journey to reset your nervous system | 2026-11-29 | Paris, FR | [↗](https://lu.ma/vuabehr7) |
 | Tech.Rocks Summit | 2026-11-30 to 2026-12-01 | Paris | [↗](https://dev.events/conferences/tech-rocks-summit-aaxn2xuq) |
 | apidays Paris | 2026-11-30 to 2026-12-03 | Paris | [↗](https://dev.events/conferences/apidays-paris-7xk3zi-c) |
 | Tech For Retail 2026 | 2026-11-30 | Paris, France | [↗](https://www.techforretail.com/) |
@@ -133,6 +120,8 @@
 | Founder Happy Hour (English) | 2026-12-03 | Paris, FR | [↗](https://lu.ma/er7jr100) |
 | Jean-Gabriel Ganascia \| Mythologies de l’IA — Book Launch at STATION F | 2026-12-03 | Paris, FR | [↗](https://lu.ma/8h0bemuq) |
 | Christmas After Hours #1 | 2026-12-03 | Paris, FR | [↗](https://lu.ma/uhn9i2vo) |
+| HER Christmas Dinner🎄 | 2026-12-03 | Paris, FR | [↗](https://lu.ma/9ndf8b8h) |
+| Exedora \| Cocktails & Conversations - Paris | 2026-12-03 | Paris, FR | [↗](https://lu.ma/q1zaoq6u) |
 | DevFest Lyon 2026 | 2026-12-04 | Lyon (France) | [↗](https://devfest.gdglyon.com/) |
 | DevFest Dijon 2026 | 2026-12-04 | Dijon (France) | [↗](https://devfest.developers-group-dijon.fr/) |
 | Agile Rennes | 2026-12-04 | Rennes (France) | [↗](https://www.billetweb.fr/open-forum-agile-rennes-2026) |
@@ -164,11 +153,13 @@
 | Sketch Club - December | 2026-12-06 | Paris, FR | [↗](https://lu.ma/0ud0kyb0) |
 | Atelier Prop28 : Notaire et Fiscalité | 2026-12-06 | Paris, FR | [↗](https://lu.ma/a40w7w3n) |
 | Demo Night · Generathon #4 · Make The Gift Viral | 2026-12-06 | Paris, FR | [↗](https://lu.ma/c9pqew7k) |
+| Builder Coffee | 2026-12-06 | Paris, FR | [↗](https://lu.ma/1cyitfn1) |
 | Projection & conférence participative Epop& - France, il était une fois demain avec Michaël Pitiot | 2026-12-07 | Paris, FR | [↗](https://lu.ma/thru0lkq) |
 | spektr x NEA supper club: paris | 2026-12-07 | Paris, FR | [↗](https://lu.ma/spektr-supper-club-paris) |
 | Le ciel au sol - Vernissage de l'exposition de Samir Ouriaghli | 2026-12-07 | Paris, FR | [↗](https://lu.ma/ghudhbq5) |
 | Avant-première de GIRLS \| Invitation du Grand Palais | 2026-12-07 | Paris, FR | [↗](https://lu.ma/i6lfopsz) |
 | Albert Founders Club x Thomas Minassian (.wave) | 2026-12-07 | Paris, FR | [↗](https://lu.ma/9j04ptfz) |
+| VISITE : Tribunal judiciaire de Paris (Porte de Clichy) - Jean Moulin (94) | 2026-12-07 | Paris, FR | [↗](https://lu.ma/bz8u8dk1) |
 | GDG Aix DevFest 2026 : Une nouvelle édition provençale ! | 2026-12-08 | Aix-en-Provence, France | [↗](https://gdg.community.dev/events/details/google-gdg-aix-en-provence-presents-gdg-aix-devfest-2026-une-nouvelle-edition-provencale/) |
 | Les Rencontres Zadig #2 | 2026-12-08 | Paris, FR | [↗](https://lu.ma/so9it5hn) |
 | Atelier Quantis \| Adaptation & Impact Business | 2026-12-08 | Paris, FR | [↗](https://lu.ma/kvqv8iz0) |
@@ -241,6 +232,12 @@
 | Girls’ Christmas Dinner | 2026-12-12 | Paris, FR | [↗](https://lu.ma/u8z3jkq3) |
 | RUN CLUB SPECIAL - LAST OF THE YEAR 13/12 @La Montgolfière 10ème | 2026-12-13 | Paris, FR | [↗](https://lu.ma/43q2aw6t) |
 | Sunday Morning Read-in | 2026-12-13 | Paris, FR | [↗](https://lu.ma/nblw9wf4) |
+| Longevity Café #09 🦠 Le microbiote, notre ami pour la vie, c'est lui. | 2026-12-13 | Paris, FR | [↗](https://lu.ma/lwrcc1pw) |
+| FAXION NIGHT | 2026-12-13 | Paris, FR | [↗](https://lu.ma/713dntta) |
+| Ciné-conférence : Partage des invisibles | 2026-12-14 | Paris, FR | [↗](https://lu.ma/8vpn288r) |
+| HerPOWERHOUSE Paris \| A Curated Dinner for Women Building Businesses | 2026-12-14 | Paris, FR | [↗](https://lu.ma/7p6jjdsa) |
+| Raclette Night 🧀🔥 라클렛 나이트 | 2026-12-14 | Paris, FR | [↗](https://lu.ma/kore-4qub) |
+| ✨ Voyage sonore aux bols de cristal x Spark Club ✨ | 2026-12-14 | Paris, FR | [↗](https://lu.ma/7brhj20o) |
 | Season Finale Hackathon · aivancity Tech Club × GDG on Campus aivancity | 2026-12-19 | Villejuif, France | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-aivancity-villejuif-france-presents-season-finale-hackathon-aivancity-tech-club-x-gdg-on-campus-aivancity/) |
 | SnowCamp 2027 | 2027-01-14 to 2027-01-16 | Grenoble (France) | [↗](https://snowcamp.io/) |
 | Hubvisory Run Club - 10K Montmartre | 2027-01-24 | Paris, FR | [↗](https://lu.ma/gazlk18w) |
@@ -264,6 +261,7 @@
 | Devfest Strasbourg 2027 | 2027-03-23 | Strasbourg, France | [↗](https://gdg.community.dev/events/details/google-gdg-strasbourg-presents-devfest-strasbourg-2027/) |
 | Printemps Agile 2027 | 2027-03-23 | Caen (France) | [↗](https://www.club-agile-normandie.fr/) |
 | SymfonyLive Paris 2027 | 2027-03-25 to 2027-03-26 | Paris | [↗](https://dev.events/conferences/symfony-live-paris-2027-rfcbtpkn) |
+| Food Hotel Tech 2027 | 2027-03-31 | Paris, France | [↗](https://www.foodhoteltech.com/en/badge/) |
 | Devoxx France 2027 | 2027-04-07 to 2027-04-09 | Paris (France) | [↗](https://www.devoxx.fr/) |
 | MODERN ENDPOINT MANAGEMENT EMEA SUMMIT 2027 | 2027-04-14 to 2027-04-16 | Paris (France) | [↗](https://www.endpointsummit.com) |
 | Mobile Makers 2027 | 2027-04-30 | Paris | [↗](https://dev.events/conferences/mobile-makers-2027-ymqomp-u) |

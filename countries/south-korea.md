@@ -1,13 +1,9 @@
 # Developer Events in South Korea
 
-13 upcoming events. [Back to the full directory](../README.md)
+9 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| FOSS for All Conference 2026 | 2026-11-28 | Seoul | [↗](https://dev.events/conferences/foss-for-all-conference-2026-ujqr94pp) |
-| OWASP Korea Day 2026 | 2026-11-28 | Seoul | [↗](https://dev.events/conferences/owasp-korea-day-2026-csmt7hwk) |
-| DevFest 2026 GDG Daejeon | 2026-11-28 | Daejeon, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-daejeon-presents-devfest-2026-gdg-daejeon/) |
-| DevFest Cloud x Pangyo 2026 | 2026-11-28 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-korea-presents-devfest-cloud-x-pangyo-2026/) |
 | 2026 Devfest: AFK - Away From Keyboard | 2026-12-05 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-campus-korea-presents-2026-devfest-afk-away-from-keyboard/) |
 | DevFest Android in Korea 2026 - AI 디톡스 | 2026-12-05 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-korea-android-presents-devfest-android-in-korea-2026-ai-ditogseu/) |
 | Devfest 2026 Seoul | 2026-12-06 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-seoul-presents-devfest-2026-seoul/) |

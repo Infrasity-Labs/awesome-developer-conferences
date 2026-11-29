@@ -6,107 +6,6 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Front in Floripa 2026 | 2026-11-28 | Florianopolis | [↗](https://dev.events/conferences/front-in-floripa-2026-0gxxujvh) |
-| GambiConf 2026 | 2026-11-28 to 2026-11-29 | Sao Paulo | [↗](https://dev.events/conferences/gambi-conf-2026-knyqphfg) |
-| GDG Maseru DevFest 2026 Kickoff | 2026-11-28 | Maseru, Lesotho | [↗](https://gdg.community.dev/events/details/google-gdg-maseru-presents-gdg-maseru-devfest-2026-kickoff/) |
-| DevFest Yamoussoukro 2026 | 2026-11-28 | Yamoussoukro, Côte d'Ivoire | [↗](https://gdg.community.dev/events/details/google-gdg-yamoussoukro-presents-devfest-yamoussoukro-2026/) |
-| DEVFEST CLOUD ABIDJAN 2026 | 2026-11-28 | Abidjan, Côte d'Ivoire | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-abidjan-presents-devfest-cloud-abidjan-2026/) |
-| GDG Kayseri DevFest'26 | 2026-11-28 | Kayseri, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-kayseri-presents-gdg-kayseri-devfest26/) |
-| BSides Newcastle 2026 | 2026-11-28 | Newcastle upon Tyne | [↗](https://dev.events/conferences/b-sides-newcastle-2026-i6up6g5d) |
-| Posadev 2026 | 2026-11-28 | Guadalajara | [↗](https://dev.events/conferences/posadev-2026-irgqhhxb) |
-| SH3 Connects Networking Meetup: Australia Sydney Edition- AusCon2026 | 2026-11-28 | Darling Harbour, AU | [↗](https://lu.ma/8ggh2t7u) |
-| DevFest : L'épicentre mondial de l'innovation tech et communautaire | 2026-11-28 | Abidjan, Côte d'Ivoire | [↗](https://gdg.community.dev/events/details/google-gdg-cocody-presents-devfest-lepicentre-mondial-de-linnovation-tech-et-communautaire/) |
-| DevFest Côte d'Ivoire 2026 (Yamoussoukro) | 2026-11-28 | Yamoussoukro, Côte d'Ivoire | [↗](https://gdg.community.dev/events/details/google-gdg-yamoussoukro-presents-devfest-cote-divoire-2026-yamoussoukro/) |
-| DevFest Córdoba 2026 | 2026-11-28 to 2026-11-29 | Cordoba | [↗](https://dev.events/conferences/dev-fest-cordoba-2026-ykklu-h) |
-| Devfest Bogotá 2026 | 2026-11-28 | Chia | [↗](https://dev.events/conferences/devfest-bogota-2026-sjaio8wl) |
-| DevFest Dakar 2026 | 2026-11-28 | Dakar | [↗](https://dev.events/conferences/dev-fest-dakar-2026-gueeyqzr) |
-| DevFest St. John's 2026 | 2026-11-28 | St. John's | [↗](https://dev.events/conferences/dev-fest-st-john-s-2026-4dpswbxc) |
-| DevFest Chiatura 2026 | 2026-11-28 | Chiatura, Georgia | [↗](https://gdg.community.dev/events/details/google-gdg-chiatura-presents-devfest-chiatura-2026/) |
-| DevFest Pwani 2026 | 2026-11-28 | Mombasa | [↗](https://dev.events/conferences/dev-fest-pwani-2026-9179yv-6) |
-| DevFest Amman 2026 | 2026-11-28 | Amman | [↗](https://dev.events/conferences/dev-fest-amman-2026-6e9ruinq) |
-| Devfest Alps 2026 | 2026-11-28 | Turin | [↗](https://dev.events/conferences/devfest-alps-2026-2qavm2zj) |
-| GDG Benha DevFest 2026 | 2026-11-28 | Benha | [↗](https://dev.events/conferences/gdg-benha-dev-fest-2026-ihuuvmbs) |
-| DevFest Hatay 2026 | 2026-11-28 | Antioquía, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-hatay-presents-devfest-hatay-2026/) |
-| Otford to Figure 8 Pools | 2026-11-28 | Otford, AU | [↗](https://lu.ma/wyx7at5h) |
-| Agents & APIs Istanbul Developer Meetup | 2026-11-28 | Kartal, TÃ¼rkiye | [↗](https://luma.com/nov-postman-meetup-istanbul) |
-| Sydney Kids Book Club: The Day the Crayons Quit \| Little Readers Group (Ages 5-7) | 2026-11-28 | Casula, AU | [↗](https://lu.ma/ihw5w1wo) |
-| Sydney Kids Book Club: James and the Giant Peach \| Young Readers Group (Ages 8-10) | 2026-11-28 | Casula, AU | [↗](https://lu.ma/xrnbf2o4) |
-| DevFest Beirut 2026 | 2026-11-28 | Beirut | [↗](https://dev.events/conferences/dev-fest-beirut-2026-rzhnhouv) |
-| CLUB NAÈDI | 2026-11-28 | Pemulwuy, AU | [↗](https://lu.ma/sqjpvdbj) |
-| Post-DevFest Kashkadarya 2026 | 2026-11-28 | Qarshi, Uzbekistan | [↗](https://gdg.community.dev/events/details/google-gdg-qarshi-presents-post-devfest-kashkadarya-2026/) |
-| DevFest Khujand 2026 | 2026-11-28 | Khujand, Tajikistan | [↗](https://gdg.community.dev/events/details/google-gdg-khujand-presents-devfest-khujand-2026/) |
-| Fear Club 01 · What scares you in the surf? | 2026-11-28 | Bondi Beach, AU | [↗](https://lu.ma/8vvtvkn7) |
-| 11/28 9:00〜 📍御苑Morning \| Easy Run + Coffee Rave | 2026-11-28 | Shinjuku City, JP | [↗](https://lu.ma/0kareuv4) |
-| RUN × JOURNALING — Move to Feel, Feel to Connect.(先着70名) | 2026-11-28 | Fujisawa, JP | [↗](https://lu.ma/djdi9y9b) |
-| Bee Kind 🐝 | 2026-11-28 | Minato City, JP | [↗](https://lu.ma/6djbesvw) |
-| Open Soccer Practice | 2026-11-28 | Setagaya City, JP | [↗](https://lu.ma/y3fav1db) |
-| Noko-Univ BBQ Party | 2026-11-28 | Fuchu, JP | [↗](https://lu.ma/4d71telw) |
-| 八女茶を楽しむ一日 \| A Taste of Yame 🍵 | 2026-11-28 | Taito City, JP | [↗](https://lu.ma/n86dkxz5) |
-| kuramae walking tour & texture hunt | 2026-11-28 | Taito City, JP | [↗](https://lu.ma/zuwx9yve) |
-| Notion Yokohama Offline Meetup Vol.9 | 2026-11-28 | Yokohama, JP | [↗](https://lu.ma/io7amd0i) |
-| Cocktails & Vinyl Vol.2 by Doosta | 2026-11-28 | Setagaya City, JP | [↗](https://lu.ma/xf94275s) |
-| SmallWOD世界开放麦丨共识之外，AI and More | 2026-11-28 | Koto City, JP | [↗](https://lu.ma/d7b0z6hb) |
-| RESONANZ DAYLIGHT | 2026-11-28 | Setagaya City, JP | [↗](https://lu.ma/resonanzdaylight_vol1) |
-| AIキャラクター開発のディープな話 #2 | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/2b9ce99a) |
-| SILENT × LIVE サイレント映画と5人の音楽家 / SILENT × LIVE | 2026-11-28 | Uenohara, JP | [↗](https://lu.ma/cineyama-tg1q) |
-| HYROX@西麻布 with KOHEI&RYOMA | 2026-11-28 | Minato City, JP | [↗](https://lu.ma/v6ewxxoe) |
-| Network & Beats \| Nakameguro Cold Nights, Warm Connections | 2026-11-28 | Meguro City, JP | [↗](https://lu.ma/1j43j1hk) |
-| 🌃 Saturday Night Pickleball ✨ | 2026-11-28 | Koto City, JP | [↗](https://lu.ma/ysqvmze9) |
-| 11/29(Sun)8:00 Yoyogi Park Run／代々木公園ラン | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/1l28sx2h) |
-| Se rencontrer à la Ferme de l'Envol, entre citoyen(ne)s 🌱 Evènement de campagne | 2026-11-28 | Brétigny-sur-Orge, FR | [↗](https://lu.ma/wpxy7r04) |
-| AI for Developers: Productivity, Building, and Dev Setup | 2026-11-28 | Virtual/Online | [↗](https://www.meetup.com/the-ubuntu-techhive-north-america/events/316847250/) |
-| Scrum Master product Owner Webinar! Unique interview questions | 2026-11-28 | Virtual/Online | [↗](https://www.meetup.com/the-exceptional-scrum-scrum-practitioners-meetup-group/events/316255671/) |
-| AYLA TOKYO×ONEUL4km EASY RUN & Lunch Break | 2026-11-28 | Minato City, JP | [↗](https://lu.ma/1affa77o) |
-| Tokyo Reading Room #5 | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/4t0x92ku) |
-| 【BeMates】ビューティーポップアップツアーin 原宿&渋谷💎 | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/iu732h9f) |
-| TIC: Playdate In The Park | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/dkc5f450) |
-| Getting Started with Game Development in Rust and Bevy | 2026-11-28 | Virtual/Online | [↗](https://www.meetup.com/charlottesville-rust-meetup/events/317399210/) |
-| DMA Envision: Marketing & AI Hackathon | 2026-11-28 | Hamilton, CA | [↗](https://lu.ma/9hezg32g) |
-| Loudoun Code & Showcase 014 | 2026-11-28 | Cascades, us | [↗](https://www.meetup.com/loudoun-dev-group/events/317317735/) |
-| ♣️品川区ウォーキングクラブ♣️ | 2026-11-28 | Shinagawa City, JP | [↗](https://lu.ma/t54f5azb) |
-| 秋の夜長に、ビットコイン関連の”何か”を作っている人たちのお月見🌕座談会（T₿Bにて） | 2026-11-28 | Shinjuku City, JP | [↗](https://lu.ma/d67mvqbg) |
-| Lessons from Muslim women in leadership. \| Pillars Network x ISNA Canada x NISA Foundation | 2026-11-28 | Mississauga, CA | [↗](https://lu.ma/s2ytb1q0) |
-| Qaydaları bilməyən AI agentlər: Training data-da olmayan domenlər üzrə agentic development | 2026-11-28 | Baku, Azerbaijan | [↗](https://gdg.community.dev/events/details/google-gdg-baku-presents-qaydalari-bilmyn-ai-agentlr-training-data-da-olmayan-domenlr-uzr-agentic-development/) |
-| The Overscore | 2026-11-28 | Berkeley, US | [↗](https://lu.ma/fhlqinsp) |
-| Sauna. Living Lab | 2026-11-28 | Königs Wusterhausen, DE | [↗](https://lu.ma/mr77589m) |
-| HACKATHON: Build AI on KASPA | 2026-11-28 | Le Kremlin-Bicêtre, FR | [↗](https://lu.ma/8dl5fglx) |
-| AI from zero: your first hour with AI (no coding, no jargon) | 2026-11-28 | Virtual/Online | [↗](https://www.meetup.com/aumos-washington-dc-ai-builders-open-source/events/317491422/) |
-| DOYOHKAI - #EasyRun #5 | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/4zs8a76j) |
-| 中小企業のAI導入が進まない理由と最初の一業務 | 2026-11-28 | Saitama, JP | [↗](https://lu.ma/rt1m2c6i) |
-| 入門・初級HYROX @代々木公園 | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/x3njwgfp) |
-| HYROX training @Yoyogi park | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/z6cibxvr) |
-| BURN OFF THAT TURKEY! | 2026-11-28 | Sleepy Hollow, US | [↗](https://lu.ma/ukb6vu08) |
-| Families Who Walk: Santa Walk | 2026-11-28 | Springfield, US | [↗](https://lu.ma/rzhoigp5) |
-| THE BROOKLYN SESSION | 2026-11-28 | Brooklyn, US | [↗](https://lu.ma/g5t3yspj) |
-| A Second Life Mercato | 2026-11-28 | Brooklyn, US | [↗](https://lu.ma/k8s8hd3w) |
-| friendsgiving potluck 🦃 | 2026-11-28 | Bronx, US | [↗](https://lu.ma/friendsgivingpotluck2611) |
-| Pickleball Tournament \| AfterHours Central & South | 2026-11-28 | Aberdeen Township, US | [↗](https://lu.ma/zt5ziccp) |
-| Golf Invitational by Le Golf Au Feminin & Lois Lau | 2026-11-28 | Janvry, FR | [↗](https://lu.ma/tbpjatri) |
-| KIN Sensory Play Workshop | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/rzu9qf5v) |
-| 《MORNING RUN》 ZERO MILE × hale’aina HOA Shibuya | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/kauadnv8) |
-| 【延期】走りがもっと軽くなる！ピラティスで変わるランニングフォーム体感レッスン🏃🧘‍♀️💨 ~フルマラソン2時間39分・鈴木 莉紗さんによる特別レッスン~ | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/nu0dk2t8) |
-| Pre-DevFest Kivu 2026 – Préparons-nous pour le DevFest ! | 2026-11-28 | Bukavu, Congo (the Democratic Republic of the) | [↗](https://gdg.community.dev/events/details/google-gdg-bukavu-presents-pre-devfest-kivu-2026-preparons-nous-pour-le-devfest/) |
-| Cybersecurity Workshops & Hands-On In-Person Training | 2026-11-28 | Lusaka, Zambia | [↗](https://gdg.community.dev/events/details/google-gdg-lusaka-presents-cybersecurity-workshops-amp-hands-on-in-person-training/) |
-| Breaking Models 🚨 AI Security | 2026-11-28 | Santa Clara, US | [↗](https://lu.ma/qc9eu90a) |
-| Deep Tech Café @ AU-QUASAR \| Open Source Contribution & Harness Engineering | 2026-11-28 | Konappana Agrahara, IN | [↗](https://lu.ma/49vp9sof) |
-| 東京🌈手ぶらでOK！ドーナツ屋さんでお仕事体験！Kids program🍩 | 2026-11-28 | Chofu | [↗](https://lu.ma/e50wwtsa) |
-| Hike in Marin: Connect and Reflect [Climatebase Fellowship] | 2026-11-28 | Mill Valley, US | [↗](https://lu.ma/cb-d65w) |
-| Donation Yoga Class | 2026-11-28 | Berkeley, US | [↗](https://lu.ma/98tyz4d8) |
-| Shibuya Sake Pong Night | 2026-11-28 | Meguro City, JP | [↗](https://lu.ma/ntez1m6a) |
-| Sunday Yoga & Coffee \| For Sydney's Unemployed & In-Betweeners | 2026-11-28 | Five Dock, AU | [↗](https://lu.ma/do6mlhpe) |
-| AI Talks'26 | 2026-11-28 | İzmir, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-yasar-university-izmir-turkiye-presents-ai-talks26/) |
-| bay area tea friends: dancong | 2026-11-28 | Berkeley, US | [↗](https://lu.ma/5nmzxdfo) |
-| Hike with CONSCIOUS | 2026-11-28 | Coulsdon, GB | [↗](https://lu.ma/4q1ej1hf) |
-| 12:00pm Session - Sat 28th November | 2026-11-28 | Pinner, GB | [↗](https://lu.ma/pmkqzf4s) |
-| Free Intro To Padel | 2026-11-28 | Luton, GB | [↗](https://lu.ma/2t4p80k8) |
-| 13:30pm Session - Sat 28th November | 2026-11-28 | Pinner, GB | [↗](https://lu.ma/62qkwdg0) |
-| Oto furari vol 19 - R&B night | 2026-11-28 | Setagaya City, JP | [↗](https://lu.ma/eg8pym87) |
-| Concord Ruby Early Birds | 2026-11-28 | Concord, US | [↗](https://lu.ma/k8tyh1ky) |
-| Network Lab: Tokyo 3rd Edition | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/cv2hf3jy) |
-| Online: SD Python Saturday Study Group | 2026-11-28 | Virtual/Online | [↗](https://www.meetup.com/pythonsd/events/316721990/) |
-| Build with AI: Product & Crisis Hackathon | 2026-11-28 | Ankara, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-tobb-university-of-economics-technology-ankara-turkiye-presents-build-with-ai-product-amp-crisis-hackathon/) |
-| Ice Cream Bouquet 🍦💐 | 2026-11-28 | Queens, US | [↗](https://lu.ma/0qte2qp2) |
-| Health Information Systems انظمة معلومات المستشفيات | 2026-11-28 | Basrah, Iraq | [↗](https://gdg.community.dev/events/details/google-gdg-basra-presents-health-information-systems-nzm-mlwmt-lmstshfyt/) |
 | Reversim Summit 2026 | 2026-11-29 to 2026-11-30 | Unknown | [↗](https://summit2026.reversim.com) |
 | DevFest Eskişehir 2026 | 2026-11-29 | Eskisehir, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-eskisehir-presents-devfest-eskisehir-2026-1/) |
 | The BFF Bootcamp™ 💜 Girls & Mum \| The Shire 🌊 Ages 8-13 | 2026-11-29 | Gymea Bay, AU | [↗](https://lu.ma/bfftheshire) |
@@ -185,6 +84,11 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Bay Area Social Meetup Gary私享群湾区见面会 | 2026-11-29 | Milpitas, US | [↗](https://lu.ma/664p8d0v) |
 | Breathwork Experience | 2026-11-29 | Brooklyn, US | [↗](https://lu.ma/8swkdl28) |
 | 【振替開催!!】11/29 9:00〜 📍御苑Morning \| Easy Run + Coffee Rave | 2026-11-29 | Shinjuku City, JP | [↗](https://lu.ma/luqbdmxj) |
+| الروبوتات الطبية (Medical Robots) | 2026-11-29 | Basrah, Iraq | [↗](https://gdg.community.dev/events/details/google-gdg-basra-presents-lrwbwtt-ltby-medical-robots/) |
+| Dev Dialogue - Episode 2: A Conversation on Games, Art & Code | 2026-11-29 | Addis Ababa, Ethiopia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-addis-ababa-science-and-technology-university-addis-ababa-ethiopia-presents-dev-dialogue-episode-2-a-conversation-on-games-art-amp-code/) |
+| Spark Up | 2026-11-29 | Oran, Algeria, Algeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universite-des-sciences-et-de-la-technologie-doran-mohamed-boudiaf-ustomb-oran-algeria-presents-spark-up/) |
+| Secondhand Holiday Pop-up + (re)Gift Swap | 2026-11-29 | Brooklyn, US | [↗](https://lu.ma/zwopo8sz) |
+| INNER ETHER Sound Ceremony | 2026-11-29 | Kings County, US | [↗](https://lu.ma/80p6shsn) |
 | APIConf | 2026-11-30 | Online | [↗](https://apiconf.io) |
 | DevOpsCon Munich | 2026-11-30 | Online | [↗](https://devopscon.io/muenchen) |
 | IT Security Summit Munich | 2026-11-30 | Online | [↗](https://it-security-summit.com/munich) |
@@ -232,6 +136,7 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Side Hustle Series | 2026-11-30 | Luton, GB | [↗](https://lu.ma/8mr7phdm) |
 | Pickleball Night🗼 @Tokyo Tower (OASIS PICKLE) - 11/30 (Mon) 18:00 | 2026-11-30 | Minato City, JP | [↗](https://lu.ma/twzp40mn) |
 | The AI Overhang: Build Your First AI Bot Team | 2026-11-30 | Hamilton, CA | [↗](https://lu.ma/ylj7r5ti) |
+| Shop Talk | 2026-11-30 | Virtual/Online | [↗](https://www.meetup.com/tripass/events/317600599/) |
 | JakartaOne Livestream 2026 | 2026-12-01 | Online | [↗](https://jakartaone.jakarta.ee/jakartaone-livestream-2026/) |
 | DevOpsDays Recife 2026 | 2026-12-01 | Recife | [↗](https://devopsdays.org/events/2026-recife) |
 | Agile Leadership Conference 2026 | 2026-12-01 to 2026-12-02 | Online | [↗](https://dev.events/conferences/agile-leadership-conference-2026-8gpr2rev) |
@@ -301,6 +206,9 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | The Warehouse: Winter Edition | 2026-12-01 | Brooklyn, US | [↗](https://lu.ma/c54iihd7) |
 | enmile TOYOSU NIGHT RUN | 2026-12-01 | 江東区, JP | [↗](https://lu.ma/tho5umpm) |
 | Piailleries #3: Timelines | 2026-12-01 | Gif-sur-Yvette, FR | [↗](https://lu.ma/70xlcr7k) |
+| GAME NIGHT! at A.MANO Brooklyn | 2026-12-01 | Brooklyn, US | [↗](https://lu.ma/fk2v55y3) |
+| ⏱2時間ピックル！Pickleball Night🗼 @Tokyo Tower (OASIS PICKLE) - 12/1 (Tue) 19:00 | 2026-12-01 | Minato City, JP | [↗](https://lu.ma/g8v0hi2f) |
+| 12/1(火) FHS 皇居ランニングVol.1 | 2026-12-01 | Chiyoda City, JP | [↗](https://lu.ma/yv1lfydm) |
 | DevDay 2026 – Alchemy | 2026-12-02 | Mons, Hainaut | [↗](https://www.devday.be) |
 | Tech Leader Summit | 2026-12-02 | Clearwater, FL, U.S.A. | [↗](https://techleadersummit.io) |
 | TechLeader Summit | 2026-12-02 to 2026-12-04 | Clearwater | [↗](https://dev.events/conferences/tech-leader-summit-9fx9u6fr) |
@@ -392,6 +300,12 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Taiwanese Mahjong Learning Table One | 2026-12-02 | Pinner, GB | [↗](https://lu.ma/pf59lawa) |
 | Weekly Snack & Connect | 2026-12-02 | Shibuya, JP | [↗](https://lu.ma/xuewbn2z) |
 | Social Backgammon Meet and Play Online | 2026-12-02 | Virtual/Online | [↗](https://www.meetup.com/backgammon/events/317390346/) |
+| Build Your First AI Agent - A Hands-On, No-Code Introduction | 2026-12-02 | Virtual/Online | [↗](https://www.meetup.com/ac-rdu/events/317610291/) |
+| Unicorn Battle in Silicon Valley | 2026-12-02 | Menlo Park, US | [↗](https://lu.ma/8wd7rfm5) |
+| December 2 Guided Play @cafeweekend | 2026-12-02 | Cresskill, US | [↗](https://lu.ma/4cvsrcy4) |
+| 🎾 Pickleball @ Rooftop Sansan 🎾 Games, Vibes & New Connections 🎾 | 2026-12-02 | Toshima City, JP | [↗](https://lu.ma/d1qmv8va) |
+| A Wild and Fermented Dinner: Boar, Badger, and DIY Ferments | 2026-12-02 | Meguro City, JP | [↗](https://lu.ma/0cbjko3t) |
+| RCCランニングVol.4｜12月2日（水） | 2026-12-02 | Shibuya, JP | [↗](https://lu.ma/tr83g0e4) |
 | Conf42: Chaos Engineering 2026 | 2026-12-03 | Online | [↗](https://www.conf42.com/ce2026) |
 | The Principal Dev – Masterclass for Tech Leads | 2026-12-03 to 2026-12-04 | Online | [↗](https://dev.events/conferences/principal-developer-online-5-2022) |
 | NG-BE 2026 | 2026-12-03 to 2026-12-04 | Ghent | [↗](https://dev.events/conferences/ng-be-2026-0vdb4izc) |
@@ -466,6 +380,11 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Epic on Tour Stockholm - Git Glogg Event | 2026-12-03 | Unknown | [↗](https://page.gitlab.com/event-december3-epicontourstockholm-emea.html) |
 | AI/ML Training 2026 | 2026-12-03 | Çankaya Ankara, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-middle-east-technical-university-ankara-turkiye-presents-aiml-training-2026-2026-12-03/) |
 | The Legacy Table | 2026-12-03 | Mississauga, CA | [↗](https://lu.ma/kiixtflu) |
+| Stoneleap AI - No-code Game Jam | 2026-12-03 | Berkeley, US | [↗](https://lu.ma/3jxaq4vt) |
+| Reading Rhythms Bushwick: December 2nd | 2026-12-03 | Brooklyn, US | [↗](https://lu.ma/reading-49ws) |
+| BLIND & VI FOOTBALL FESTIVAL 2026 | 2026-12-03 | Enfield, GB | [↗](https://lu.ma/4qmsu14o) |
+| Energy Flow with Andreina | 2026-12-03 | Royal Tunbridge Wells, GB | [↗](https://lu.ma/bnjx2a23) |
+| HYROX training @Yoyogi park | 2026-12-03 | Shibuya, JP | [↗](https://lu.ma/bt8iz52i) |
 | React Day Berlin | 2026-12-04 | Online | [↗](https://reactday.berlin) |
 | PAX Unplugged | 2026-12-04 to 2026-12-06 | Philadelphia | [↗](https://dev.events/conferences/pax-unplugged-z-vqbtq6) |
 | ISPCS 2026 | 2026-12-04 to 2026-12-06 | Sanya | [↗](https://dev.events/conferences/ispcs-2026-stkjoyxt) |
@@ -549,6 +468,7 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Pilates + Pottery Morning | 2026-12-04 | Kirribilli, AU | [↗](https://lu.ma/81uw0a1i) |
 | She Pilates 9am x YHA Sydney Harbour | 2026-12-04 | The Rocks, AU | [↗](https://lu.ma/df1uybbj) |
 | PNW CoffeeOps | 2026-12-04 | Virtual/Online | [↗](https://www.meetup.com/seattle-coffeeops/events/317429718/) |
+| 12/5 ROUGH RUN vol.12 | 2026-12-04 | Shibuya, JP | [↗](https://lu.ma/ia63iogf) |
 | open source con India | 2026-12-05 | Kolkata | [↗](https://dev.events/conferences/open-source-con-india-cyqletzg) |
 | Build, Secure, Scale: Developers and Builders in the Agentic Era (DevFest Kivu 2026) | 2026-12-05 | Ibanda, Congo (the Democratic Republic of the) | [↗](https://gdg.community.dev/events/details/google-gdg-kivu-presents-build-secure-scale-developers-and-builders-in-the-agentic-era-devfest-kivu-2026/) |
 | DevFest'26 Elazığ | 2026-12-05 | Elazig, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-elazig-presents-devfest26-elazig/) |
@@ -627,6 +547,8 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Marunouchi Morning Code | 2026-12-05 | 千代田区, JP | [↗](https://lu.ma/oagzyvwt) |
 | MedTech After Hours | 2026-12-05 | Barangaroo, AU | [↗](https://lu.ma/sno3s9bv) |
 | Friends With Benny Pilates - Whole Foods Mississauga | 2026-12-05 | Mississauga, CA | [↗](https://lu.ma/2si72j7b) |
+| KOMAZAWA CAFE & RUN − 走って、整えて、つながる朝。− | 2026-12-05 | Setagaya City, JP | [↗](https://lu.ma/ghbfpkox) |
+| 東京🌈手ぶらでOK！ドーナツ屋さんでお仕事体験！Kids program🍩 | 2026-12-05 | Chofu | [↗](https://lu.ma/i4hoq9x8) |
 | Open Source Summit Japan + Automotive Linux Summit + Embedded Linux Conference Asia 2026 | 2026-12-06 to 2026-12-08 | Unknown | [↗](https://events.linuxfoundation.org/open-source-summit-japan) |
 | DevFest Fresno 2026 | 2026-12-06 | Fresno | [↗](https://dev.events/conferences/dev-fest-fresno-2026-nnf0lrny) |
 | Practical AI Workshop to Level Up and Get Paid | 2026-12-06 | Reston, us | [↗](https://www.meetup.com/weve_got_now/events/317263389/) |
@@ -651,6 +573,9 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | 【RRC × PickleBall Tokyo ピックルボールイベント @豊洲】 | 2026-12-06 | Koto City, JP | [↗](https://lu.ma/4xsns1lp) |
 | Holiday Snail Mail Swap Extravaganza | 2026-12-06 | Markham, CA | [↗](https://lu.ma/jst1rvoa) |
 | Friends With Benny Spin - Whole Foods Oakville | 2026-12-06 | Oakville, CA | [↗](https://lu.ma/h4u2l9oi) |
+| SC Potsdam - Grün-Weiß Eimsbüttel | 2026-12-06 | Potsdam, DE | [↗](https://lu.ma/unludaab) |
+| 12/6(日) NRC Run & 忘年会🍻at 浅草 | 2026-12-06 | Sumida City, JP | [↗](https://lu.ma/b1grjb5y) |
+| 🍺🌙iiyon!! Night Beer Run🏃🏻‍♀️‍➡️🍻 | 2026-12-06 | Chuo City, JP | [↗](https://lu.ma/iiyon-xd73) |
 | ArchConf | 2026-12-07 | Clearwater, FL, U.S.A. | [↗](https://archconf.com) |
 | GSA Run Club + Breakfast | 2026-12-07 | Darling Harbour, AU | [↗](https://lu.ma/wqzadgwl) |
 | Founder Match Run: Sydney | 2026-12-07 | The Rocks, AU | [↗](https://lu.ma/kyqld8vi) |
@@ -670,6 +595,7 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Transpose Founders Day トランスポーズ・ファウンダーズ・デー | 2026-12-07 | Chiyoda City, JP | [↗](https://lu.ma/tptokyo2026_foundersday) |
 | croissant & cowork day @ Impact HUB Tokyo | 2026-12-07 | Meguro City, JP | [↗](https://lu.ma/kr9jgkb3) |
 | qBraid: Quantum Developer Day | 2026-12-07 | Virtual/Online | [↗](https://www.meetup.com/seattle-quantum-computing-meetup/events/317547057/) |
+| 【定期】12/7 WRC NightRun⭐️ | 2026-12-07 | Chiyoda City, JP | [↗](https://lu.ma/cz21lkhl) |
 | Dynamics Summit 08.-09. Dezember 2026 | 2026-12-08 to 2026-12-09 | Online | [↗](https://events.m365-summits.de/DynamicsSummit0809Dezember2026#/) |
 | Dynamics Summit  2026 | 2026-12-08 to 2026-12-09 | Online | [↗](https://dev.events/conferences/dynamics-summit-2026-3nshqcta) |
 | APE 2026 | 2026-12-08 | Apenheul | [↗](https://dev.events/conferences/ape-2026-my5airyj) |
@@ -708,6 +634,8 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | AIは部下か、メンバーか〜AI時代のプロジェクトマネジメントを現場から語る〜 | 2026-12-08 | Minato City, JP | [↗](https://lu.ma/gy51b0o5) |
 | CORE Works. Thanks Day 2026 | 2026-12-08 | Shibuya, JP | [↗](https://lu.ma/4j4zip0z) |
 | DevFest 2026 - Extended: Agent-Ready Websites: WebMCP in Chrome with Gemini | 2026-12-08 | Virtual/Online | [↗](https://www.meetup.com/google-developer-groups-surrey/events/317176948/) |
+| Introducing the SQL MCP Server | 2026-12-08 | Virtual/Online | [↗](https://www.meetup.com/tripass/events/317603982/) |
+| AI for Sales - Put AI to Work in Your Everyday Selling | 2026-12-08 | Virtual/Online | [↗](https://www.meetup.com/ac-rdu/events/317611483/) |
 | Great International AI Native Summit (GAINS) | 2026-12-09 to 2026-12-10 | Karnataka | [↗](https://ainativesummit.com) |
 | AI Context Series Paris | 2026-12-09 | Puteaux, FR | [↗](https://lu.ma/rikjfvfm) |
 | BlackHat | 2026-12-09 | Unknown | [↗](https://blackhatmea.com/tickets-2026) |
@@ -796,6 +724,7 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | VC・CVC 年末感謝交流会（VC交流会 Vol.10） | 2026-12-10 | Shibuya, JP | [↗](https://lu.ma/49c1pbij) |
 | 【第3回 BLUE FORCE - MEETUP】 | 2026-12-10 | Shibuya, JP | [↗](https://lu.ma/qv7s3m5a) |
 | 12/10(Thu)19:30 Imperial Palace Run／皇居ラン | 2026-12-10 | Chiyoda City, JP | [↗](https://lu.ma/in0m0ah3) |
+| Notion Yokohama｜Notion×AI活用 情報交換＆作業会 | 2026-12-10 | Yokohama, JP | [↗](https://lu.ma/notion-b334) |
 | Christmas Power Data Platform 2026 | 2026-12-11 to 2026-12-12 | VIRTUAL | [↗](https://christmaspowerdataplatform.com) |
 | DevFest Kinshasa 2026 | 2026-12-11 to 2026-12-12 | Kinshasa | [↗](https://dev.events/conferences/dev-fest-kinshasa-2026-m7kcqzal) |
 | DevFest Adana 2026 | 2026-12-11 | Adana, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-adana-presents-devfest-adana-2026/) |
@@ -813,6 +742,18 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | The Bay Run Pilates & Walk 🌅🧘‍♀️ | 2026-12-11 | Rozelle, AU | [↗](https://lu.ma/0e95b1k9) |
 | AI Security Morning ｜ 攻める側・守る側のリアルを、朝の3時間で | 2026-12-11 | Bunkyo City, JP | [↗](https://lu.ma/bzhtmlku) |
 | AI @Work: Community Builders in Action | 2026-12-11 | Virtual/Online | [↗](https://www.meetup.com/microsoft-reactor-redmond/events/317106265/) |
+| PICKLEBALL Biz lunch | 2026-12-11 | Koto City, JP | [↗](https://lu.ma/hj9cj98f) |
+| Dronecode Community Meetup @ Tokyo, Japan | 2026-12-11 | Kodaira, JP | [↗](https://lu.ma/tojill48) |
+| Why We Build - 日本の明るい未来を語る夜 | 2026-12-11 | Minato City, JP | [↗](https://lu.ma/hdn8ktzn) |
+| 【年末特別企画／豪華ゲスト複数登壇！】ナレッジサークル#11「スタートアップエコシステムの今と次なる主戦場」 | 2026-12-11 | Minato City, JP | [↗](https://lu.ma/8cmh6dam) |
+| Let's Matcha | 2026-12-11 | Chiyoda City, JP | [↗](https://lu.ma/eomsq8fy) |
+| Read Between The Pints. | 2026-12-11 | Shibuya, JP | [↗](https://lu.ma/1pw4yahe) |
+| Robotics in the age of AI#6｜AI時代のロボティクス | 2026-12-11 | Minato City, JP | [↗](https://lu.ma/pcp8k6tf) |
+| 12/11【WakaWaka 勉強会・経営参謀コラボ会】AIが社員になる時代、経営者は何をすべきか。日本のトップ技術者が明かす、AI開発の最前線と会社の未来 | 2026-12-11 | Shinjuku City, JP | [↗](https://lu.ma/7l08cork) |
+| 12/11 NightRun by ONE WELLNESS CLUB | 2026-12-11 | Chuo City, JP | [↗](https://lu.ma/wnef76kb) |
+| 12/11 ROUGH NIGHT RUN vol.3 | 2026-12-11 | Minato City, JP | [↗](https://lu.ma/wof6h1e0) |
+| KRC \|12/12 8:00 RUN GAME | 2026-12-11 | Koshigaya, JP | [↗](https://lu.ma/bz3n6vsa) |
+| Asian Thought Club: Go Place Retreat (feat. Crying in Hmart) | 2026-12-11 | Markham, CA | [↗](https://lu.ma/5xhffw7q) |
 | GHI CON | 2026-12-12 | Online | [↗](https://gingerhacker.org/) |
 | Lancement du Grand DevFest Kinshasa 2026 | 2026-12-12 | Kinshasa, Congo (the Democratic Republic of the) | [↗](https://gdg.community.dev/events/details/google-gdg-kinshasa-presents-lancement-du-grand-devfest-kinshasa-2026/) |
 | DevFest Goma 2026 \| Build, Secure, Scale : Les développeurs à l'ère des agents intelligents | 2026-12-12 | Goma, Congo (the Democratic Republic of the) | [↗](https://gdg.community.dev/events/details/google-gdg-goma-presents-devfest-goma-2026-build-secure-scale-les-developpeurs-a-lere-des-agents-intelligents/) |
@@ -851,6 +792,22 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Chaabi Bank Padel Series · Rise | 2026-12-12 | Boulogne-Billancourt, FR | [↗](https://lu.ma/ppmparis-rise) |
 | AI in AZ with Julia McCoy | 2026-12-12 | Scottsdale, us | [↗](https://www.meetup.com/ai-arizona/events/316780795/) |
 | DevFest Denizli'26 | 2026-12-12 | Denizli, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-denizli-presents-devfest-denizli26/) |
+| 🔥iiyon!! plus Run Vol.3｜Komazawa Salad Run🥗 | 2026-12-12 | Setagaya City, JP | [↗](https://lu.ma/iiyon-n920) |
+| Applied AI Hackathon Tokyo – アプライドAIハッカソン | 2026-12-12 | Shinjuku City, JP | [↗](https://lu.ma/zw9ciuhc) |
+| NextGen Hackacase Hackathon | 2026-12-12 | Chiyoda City, JP | [↗](https://lu.ma/rtydnu54) |
+| Deeptech Career Fair 2026 | 2026-12-12 | Minato City, JP | [↗](https://lu.ma/8rwjgvik) |
+| サウナ交流会 | 2026-12-12 | Suginami City, JP | [↗](https://lu.ma/z6b33azi) |
+| AI で作る、プラットフォームで守る、ウェブサイトの新時代。 | 2026-12-12 | Shinjuku City, JP | [↗](https://lu.ma/1uwvic22) |
+| Beyond Books: Stories & Connections📚 | 2026-12-12 | Shibuya, JP | [↗](https://lu.ma/519woj68) |
+| 🔥💪iiyon!! MACHINE TRAINING in Shibuya with AMBiQUE🏋️ | 2026-12-12 | Shibuya, JP | [↗](https://lu.ma/iiyon-nyic) |
+| Too Hot to Be Cool: Open Mic Vol.2 \| Rock for Climate | 2026-12-12 | Suginami City, JP | [↗](https://lu.ma/thtbc11) |
+| Podcast「マヂカル.fm」公開収録 vol.2 | 2026-12-12 | Shinjuku City, JP | [↗](https://lu.ma/qp28w1ih) |
+| Chaabi Bank Padel Series · Bronze (P25) | 2026-12-12 | Boulogne-Billancourt, FR | [↗](https://lu.ma/ppmparis-bronze) |
+| Breath + Sound Ceremony | 2026-12-12 | Milton, CA | [↗](https://lu.ma/zom38w51) |
+| Durham Dads Club \| Holiday Trivia Night | 2026-12-12 | Whitby, CA | [↗](https://lu.ma/id9xirw2) |
+| Invite Only Bollywood Party | 2026-12-12 | Vaughan, CA | [↗](https://lu.ma/zae8z8i9) |
+| Dance with Selva - Location:Mississauga - Yearend Special | 2026-12-12 | Mississauga, CA | [↗](https://lu.ma/qwe93ca2) |
+| Matcha & Manifest 🍵✨ | 2026-12-12 | Oakville, CA | [↗](https://lu.ma/9g3thodp) |
 | DevFest 2026 Ahlen | 2026-12-13 | Ahlen | [↗](https://dev.events/conferences/dev-fest-2026-ahlen-iroa3a2e) |
 | DevFest Shenzhen 2026 | 2026-12-13 | Shenzhen | [↗](https://dev.events/conferences/dev-fest-shenzhen-2026-ywczj5hi) |
 | Friendmas Candle Painting Party | 2026-12-13 | Surry Hills, AU | [↗](https://lu.ma/tjj9vv9o) |
@@ -858,8 +815,10 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Make an agent safer to operate: permissions, tests and traces | 2026-12-13 | Virtual/Online | [↗](https://www.meetup.com/aumos-washington-dc-ai-builders-open-source/events/317480898/) |
 | Back to School: The Sex, Love & ENM Edition | 2026-12-13 | Newtown, AU | [↗](https://lu.ma/theopen-rk4r) |
 | Christmas Jam | 2026-12-13 | Mersin, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-mersin-presents-christmas-jam/) |
+| What Women Want For Christmas | 2026-12-13 | Oakville, CA | [↗](https://lu.ma/7z368oio) |
 | Softwarearchitektur für KI-Systeme | 2026-12-14 to 2026-12-16 | Online | [↗](https://dev.events/conferences/softwarearchitektur-fuer-ki-systeme-fyyq7wfu) |
 | GPU, CUDA, and PyTorch Performance Optimizations | 2026-12-14 | Virtual/Online | [↗](https://www.meetup.com/ai-performance-engineering-meetup-arlington-va/events/317561948/) |
+| BotC (Holiday Game) - In Person | 2026-12-14 | Hamilton, CA | [↗](https://lu.ma/om2ofc81) |
 | "12 Reasons Why" with Tech Experts  - Season 2 | 2026-12-15 to 2026-12-25 | Online | [↗](https://12reasons.theazway.com) |
 | QCon AI New York 2026 | 2026-12-15 to 2026-12-16 | Jersey City | [↗](https://dev.events/conferences/q-con-ai-new-york-2026-wjtc-fei) |
 | Trends in Testing 2026 | 2026-12-15 to 2026-12-31 | Online | [↗](https://dev.events/conferences/trends-in-testing-2026-pcxhiwxr) |
@@ -872,10 +831,13 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Tacos+Tech | 2026-12-15 | Tempe, us | [↗](https://www.meetup.com/codephx/events/317462034/) |
 | QCon AI New York | 2026-12-15 | Unknown | [↗](https://newyork.qcon.ai/?utm_source=qconferences&utm_medium=referral&utm_campaign=upnext_qainy26) |
 | AI-Assisted Linux Operations on Azure: Deploy, Observe, Troubleshoot | 2026-12-15 | Virtual/Online | [↗](https://www.meetup.com/microsoft-reactor-redmond/events/316899454/) |
+| Ship the Shape, Not the Data | 2026-12-15 | Virtual/Online | [↗](https://www.meetup.com/tripass/events/317604029/) |
+| DevFest Chiatura 2026 | 2026-12-15 | Chiatura, Georgia | [↗](https://gdg.community.dev/events/details/google-gdg-chiatura-presents-devfest-chiatura-2026/) |
 | The Meter Is Always Running: FinOps in the Age of AI | 2026-12-16 | Unknown | [↗](https://www.meetup.com/dc-cto-club/events/317196293/) |
 | Platform engineering in 2026: What changed, AI agents, and what comes next | 2026-12-16 | Online | [↗](https://platformengineering.org/events/platform-engineering-in-2026-what-changed-ai-agents-and-what-comes-next-2026-12-16) |
 | In Good Company: Coffee Club | 2026-12-16 | Caringbah, AU | [↗](https://lu.ma/cpmmy3d9) |
 | Build a Better AI Homelab with Flyte | 2026-12-16 | Virtual/Online | [↗](https://www.meetup.com/ai-builders-and-learners-seattle/events/317318597/) |
+| Agentic AI Multimodal MonthlyMixer - Where Agents Minds Meet | 2026-12-16 | Virtual/Online | [↗](https://www.meetup.com/ac-rdu/events/317599097/) |
 | AI for Developers | 2026-12-17 to 2026-12-18 | Online | [↗](https://aiconference.dev/) |
 | BizTech Conf Online 2026 | 2026-12-17 to 2026-12-18 | Online | [↗](https://www.biztechconf.africa/) |
 | Blackbird Foundation EOY Party (SURRY HILLS) 🪩 | 2026-12-17 | Surry Hills, AU | [↗](https://lu.ma/nesxyc2m) |
@@ -886,6 +848,7 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | DevFest Yenagoa 2026 | 2026-12-18 | Yenagoa | [↗](https://dev.events/conferences/dev-fest-yenagoa-2026-erejkunc) |
 | Bhoomi Farms Visit | 2026-12-18 | Denkanikottai, IN | [↗](https://lu.ma/pg7xq2wz) |
 | The Future of Connected Work: Exploring how Notion and Google are shaping modern productivity | 2026-12-18 | San Nicolas, Aruba | [↗](https://gdg.community.dev/events/details/google-gdg-san-nicolas-presents-the-future-of-connected-work-exploring-how-notion-and-google-are-shaping-modern-productivity/) |
+| Asia Pasifc International Co- Operation Summit 2026 | 2026-12-18 | Gelang Patah, MY | [↗](https://lu.ma/n2ombn0o) |
 | DevFest Cairo 2026 | 2026-12-19 | Abdeen | [↗](https://dev.events/conferences/dev-fest-cairo-2026-hh9fpa0s) |
 | DevFest Bursa 2026 | 2026-12-19 | Bursa, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-bursa-presents-devfest-bursa-2026/) |
 | DevFest Libreville 2026 - Créer, sécuriser, faire évoluer : les développeurs et les créateurs à l'ère agentique. | 2026-12-19 | Libreville, Gabon | [↗](https://gdg.community.dev/events/details/google-gdg-libreville-presents-devfest-libreville-2026-creer-securiser-faire-evoluer-les-developpeurs-et-les-createurs-a-lere-agentique/) |
@@ -1251,6 +1214,104 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Chaos Engineering 2027 | 2027-12-16 | Online | [↗](https://dev.events/conferences/chaos-engineering-2027-m6np64oy) |
 | Conf42 Chaos Engineering 2027 | 2027-12-16 | VIRTUAL | [↗](https://www.conf42.com/ce2027) |
 | StrictlyVC 2027 Events | 2027-12-31 | Unknown | [↗](https://techcrunch.com/events/strictlyvc-2027-events/) |
+| Front in Floripa 2026 | 2026-11-28 | Florianopolis | [↗](https://dev.events/conferences/front-in-floripa-2026-0gxxujvh) |
+| GambiConf 2026 | 2026-11-28 to 2026-11-29 | Sao Paulo | [↗](https://dev.events/conferences/gambi-conf-2026-knyqphfg) |
+| GDG Maseru DevFest 2026 Kickoff | 2026-11-28 | Maseru, Lesotho | [↗](https://gdg.community.dev/events/details/google-gdg-maseru-presents-gdg-maseru-devfest-2026-kickoff/) |
+| DevFest Yamoussoukro 2026 | 2026-11-28 | Yamoussoukro, Côte d'Ivoire | [↗](https://gdg.community.dev/events/details/google-gdg-yamoussoukro-presents-devfest-yamoussoukro-2026/) |
+| DEVFEST CLOUD ABIDJAN 2026 | 2026-11-28 | Abidjan, Côte d'Ivoire | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-abidjan-presents-devfest-cloud-abidjan-2026/) |
+| GDG Kayseri DevFest'26 | 2026-11-28 | Kayseri, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-kayseri-presents-gdg-kayseri-devfest26/) |
+| BSides Newcastle 2026 | 2026-11-28 | Newcastle upon Tyne | [↗](https://dev.events/conferences/b-sides-newcastle-2026-i6up6g5d) |
+| Posadev 2026 | 2026-11-28 | Guadalajara | [↗](https://dev.events/conferences/posadev-2026-irgqhhxb) |
+| SH3 Connects Networking Meetup: Australia Sydney Edition- AusCon2026 | 2026-11-28 | Darling Harbour, AU | [↗](https://lu.ma/8ggh2t7u) |
+| DevFest : L'épicentre mondial de l'innovation tech et communautaire | 2026-11-28 | Abidjan, Côte d'Ivoire | [↗](https://gdg.community.dev/events/details/google-gdg-cocody-presents-devfest-lepicentre-mondial-de-linnovation-tech-et-communautaire/) |
+| DevFest Côte d'Ivoire 2026 (Yamoussoukro) | 2026-11-28 | Yamoussoukro, Côte d'Ivoire | [↗](https://gdg.community.dev/events/details/google-gdg-yamoussoukro-presents-devfest-cote-divoire-2026-yamoussoukro/) |
+| DevFest Córdoba 2026 | 2026-11-28 to 2026-11-29 | Cordoba | [↗](https://dev.events/conferences/dev-fest-cordoba-2026-ykklu-h) |
+| Devfest Bogotá 2026 | 2026-11-28 | Chia | [↗](https://dev.events/conferences/devfest-bogota-2026-sjaio8wl) |
+| DevFest Dakar 2026 | 2026-11-28 | Dakar | [↗](https://dev.events/conferences/dev-fest-dakar-2026-gueeyqzr) |
+| DevFest St. John's 2026 | 2026-11-28 | St. John's | [↗](https://dev.events/conferences/dev-fest-st-john-s-2026-4dpswbxc) |
+| DevFest Pwani 2026 | 2026-11-28 | Mombasa | [↗](https://dev.events/conferences/dev-fest-pwani-2026-9179yv-6) |
+| DevFest Amman 2026 | 2026-11-28 | Amman | [↗](https://dev.events/conferences/dev-fest-amman-2026-6e9ruinq) |
+| Devfest Alps 2026 | 2026-11-28 | Turin | [↗](https://dev.events/conferences/devfest-alps-2026-2qavm2zj) |
+| GDG Benha DevFest 2026 | 2026-11-28 | Benha | [↗](https://dev.events/conferences/gdg-benha-dev-fest-2026-ihuuvmbs) |
+| DevFest Hatay 2026 | 2026-11-28 | Antioquía, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-hatay-presents-devfest-hatay-2026/) |
+| Otford to Figure 8 Pools | 2026-11-28 | Otford, AU | [↗](https://lu.ma/wyx7at5h) |
+| Agents & APIs Istanbul Developer Meetup | 2026-11-28 | Kartal, TÃ¼rkiye | [↗](https://luma.com/nov-postman-meetup-istanbul) |
+| Sydney Kids Book Club: The Day the Crayons Quit \| Little Readers Group (Ages 5-7) | 2026-11-28 | Casula, AU | [↗](https://lu.ma/ihw5w1wo) |
+| Sydney Kids Book Club: James and the Giant Peach \| Young Readers Group (Ages 8-10) | 2026-11-28 | Casula, AU | [↗](https://lu.ma/xrnbf2o4) |
+| DevFest Beirut 2026 | 2026-11-28 | Beirut | [↗](https://dev.events/conferences/dev-fest-beirut-2026-rzhnhouv) |
+| CLUB NAÈDI | 2026-11-28 | Pemulwuy, AU | [↗](https://lu.ma/sqjpvdbj) |
+| Post-DevFest Kashkadarya 2026 | 2026-11-28 | Qarshi, Uzbekistan | [↗](https://gdg.community.dev/events/details/google-gdg-qarshi-presents-post-devfest-kashkadarya-2026/) |
+| DevFest Khujand 2026 | 2026-11-28 | Khujand, Tajikistan | [↗](https://gdg.community.dev/events/details/google-gdg-khujand-presents-devfest-khujand-2026/) |
+| Fear Club 01 · What scares you in the surf? | 2026-11-28 | Bondi Beach, AU | [↗](https://lu.ma/8vvtvkn7) |
+| 11/28 9:00〜 📍御苑Morning \| Easy Run + Coffee Rave | 2026-11-28 | Shinjuku City, JP | [↗](https://lu.ma/0kareuv4) |
+| RUN × JOURNALING — Move to Feel, Feel to Connect.(先着70名) | 2026-11-28 | Fujisawa, JP | [↗](https://lu.ma/djdi9y9b) |
+| Bee Kind 🐝 | 2026-11-28 | Minato City, JP | [↗](https://lu.ma/6djbesvw) |
+| Open Soccer Practice | 2026-11-28 | Setagaya City, JP | [↗](https://lu.ma/y3fav1db) |
+| Noko-Univ BBQ Party | 2026-11-28 | Fuchu, JP | [↗](https://lu.ma/4d71telw) |
+| 八女茶を楽しむ一日 \| A Taste of Yame 🍵 | 2026-11-28 | Taito City, JP | [↗](https://lu.ma/n86dkxz5) |
+| kuramae walking tour & texture hunt | 2026-11-28 | Taito City, JP | [↗](https://lu.ma/zuwx9yve) |
+| Notion Yokohama Offline Meetup Vol.9 | 2026-11-28 | Yokohama, JP | [↗](https://lu.ma/io7amd0i) |
+| Cocktails & Vinyl Vol.2 by Doosta | 2026-11-28 | Setagaya City, JP | [↗](https://lu.ma/xf94275s) |
+| SmallWOD世界开放麦丨共识之外，AI and More | 2026-11-28 | Koto City, JP | [↗](https://lu.ma/d7b0z6hb) |
+| RESONANZ DAYLIGHT | 2026-11-28 | Setagaya City, JP | [↗](https://lu.ma/resonanzdaylight_vol1) |
+| AIキャラクター開発のディープな話 #2 | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/2b9ce99a) |
+| SILENT × LIVE サイレント映画と5人の音楽家 / SILENT × LIVE | 2026-11-28 | Uenohara, JP | [↗](https://lu.ma/cineyama-tg1q) |
+| HYROX@西麻布 with KOHEI&RYOMA | 2026-11-28 | Minato City, JP | [↗](https://lu.ma/v6ewxxoe) |
+| Network & Beats \| Nakameguro Cold Nights, Warm Connections | 2026-11-28 | Meguro City, JP | [↗](https://lu.ma/1j43j1hk) |
+| 🌃 Saturday Night Pickleball ✨ | 2026-11-28 | Koto City, JP | [↗](https://lu.ma/ysqvmze9) |
+| 11/29(Sun)8:00 Yoyogi Park Run／代々木公園ラン | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/1l28sx2h) |
+| Se rencontrer à la Ferme de l'Envol, entre citoyen(ne)s 🌱 Evènement de campagne | 2026-11-28 | Brétigny-sur-Orge, FR | [↗](https://lu.ma/wpxy7r04) |
+| AI for Developers: Productivity, Building, and Dev Setup | 2026-11-28 | Virtual/Online | [↗](https://www.meetup.com/the-ubuntu-techhive-north-america/events/316847250/) |
+| Scrum Master product Owner Webinar! Unique interview questions | 2026-11-28 | Virtual/Online | [↗](https://www.meetup.com/the-exceptional-scrum-scrum-practitioners-meetup-group/events/316255671/) |
+| AYLA TOKYO×ONEUL4km EASY RUN & Lunch Break | 2026-11-28 | Minato City, JP | [↗](https://lu.ma/1affa77o) |
+| Tokyo Reading Room #5 | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/4t0x92ku) |
+| 【BeMates】ビューティーポップアップツアーin 原宿&渋谷💎 | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/iu732h9f) |
+| TIC: Playdate In The Park | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/dkc5f450) |
+| Getting Started with Game Development in Rust and Bevy | 2026-11-28 | Virtual/Online | [↗](https://www.meetup.com/charlottesville-rust-meetup/events/317399210/) |
+| DMA Envision: Marketing & AI Hackathon | 2026-11-28 | Hamilton, CA | [↗](https://lu.ma/9hezg32g) |
+| Loudoun Code & Showcase 014 | 2026-11-28 | Cascades, us | [↗](https://www.meetup.com/loudoun-dev-group/events/317317735/) |
+| ♣️品川区ウォーキングクラブ♣️ | 2026-11-28 | Shinagawa City, JP | [↗](https://lu.ma/t54f5azb) |
+| 秋の夜長に、ビットコイン関連の”何か”を作っている人たちのお月見🌕座談会（T₿Bにて） | 2026-11-28 | Shinjuku City, JP | [↗](https://lu.ma/d67mvqbg) |
+| Lessons from Muslim women in leadership. \| Pillars Network x ISNA Canada x NISA Foundation | 2026-11-28 | Mississauga, CA | [↗](https://lu.ma/s2ytb1q0) |
+| Qaydaları bilməyən AI agentlər: Training data-da olmayan domenlər üzrə agentic development | 2026-11-28 | Baku, Azerbaijan | [↗](https://gdg.community.dev/events/details/google-gdg-baku-presents-qaydalari-bilmyn-ai-agentlr-training-data-da-olmayan-domenlr-uzr-agentic-development/) |
+| The Overscore | 2026-11-28 | Berkeley, US | [↗](https://lu.ma/fhlqinsp) |
+| Sauna. Living Lab | 2026-11-28 | Königs Wusterhausen, DE | [↗](https://lu.ma/mr77589m) |
+| HACKATHON: Build AI on KASPA | 2026-11-28 | Le Kremlin-Bicêtre, FR | [↗](https://lu.ma/8dl5fglx) |
+| AI from zero: your first hour with AI (no coding, no jargon) | 2026-11-28 | Virtual/Online | [↗](https://www.meetup.com/aumos-washington-dc-ai-builders-open-source/events/317491422/) |
+| DOYOHKAI - #EasyRun #5 | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/4zs8a76j) |
+| 中小企業のAI導入が進まない理由と最初の一業務 | 2026-11-28 | Saitama, JP | [↗](https://lu.ma/rt1m2c6i) |
+| 入門・初級HYROX @代々木公園 | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/x3njwgfp) |
+| BURN OFF THAT TURKEY! | 2026-11-28 | Sleepy Hollow, US | [↗](https://lu.ma/ukb6vu08) |
+| Families Who Walk: Santa Walk | 2026-11-28 | Springfield, US | [↗](https://lu.ma/rzhoigp5) |
+| THE BROOKLYN SESSION | 2026-11-28 | Brooklyn, US | [↗](https://lu.ma/g5t3yspj) |
+| A Second Life Mercato | 2026-11-28 | Brooklyn, US | [↗](https://lu.ma/k8s8hd3w) |
+| friendsgiving potluck 🦃 | 2026-11-28 | Bronx, US | [↗](https://lu.ma/friendsgivingpotluck2611) |
+| Pickleball Tournament \| AfterHours Central & South | 2026-11-28 | Aberdeen Township, US | [↗](https://lu.ma/zt5ziccp) |
+| Golf Invitational by Le Golf Au Feminin & Lois Lau | 2026-11-28 | Janvry, FR | [↗](https://lu.ma/tbpjatri) |
+| KIN Sensory Play Workshop | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/rzu9qf5v) |
+| 《MORNING RUN》 ZERO MILE × hale’aina HOA Shibuya | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/kauadnv8) |
+| 【延期】走りがもっと軽くなる！ピラティスで変わるランニングフォーム体感レッスン🏃🧘‍♀️💨 ~フルマラソン2時間39分・鈴木 莉紗さんによる特別レッスン~ | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/nu0dk2t8) |
+| Pre-DevFest Kivu 2026 – Préparons-nous pour le DevFest ! | 2026-11-28 | Bukavu, Congo (the Democratic Republic of the) | [↗](https://gdg.community.dev/events/details/google-gdg-bukavu-presents-pre-devfest-kivu-2026-preparons-nous-pour-le-devfest/) |
+| Cybersecurity Workshops & Hands-On In-Person Training | 2026-11-28 | Lusaka, Zambia | [↗](https://gdg.community.dev/events/details/google-gdg-lusaka-presents-cybersecurity-workshops-amp-hands-on-in-person-training/) |
+| Breaking Models 🚨 AI Security | 2026-11-28 | Santa Clara, US | [↗](https://lu.ma/qc9eu90a) |
+| Deep Tech Café @ AU-QUASAR \| Open Source Contribution & Harness Engineering | 2026-11-28 | Konappana Agrahara, IN | [↗](https://lu.ma/49vp9sof) |
+| Hike in Marin: Connect and Reflect [Climatebase Fellowship] | 2026-11-28 | Mill Valley, US | [↗](https://lu.ma/cb-d65w) |
+| Donation Yoga Class | 2026-11-28 | Berkeley, US | [↗](https://lu.ma/98tyz4d8) |
+| Shibuya Sake Pong Night | 2026-11-28 | Meguro City, JP | [↗](https://lu.ma/ntez1m6a) |
+| Sunday Yoga & Coffee \| For Sydney's Unemployed & In-Betweeners | 2026-11-28 | Five Dock, AU | [↗](https://lu.ma/do6mlhpe) |
+| AI Talks'26 | 2026-11-28 | İzmir, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-yasar-university-izmir-turkiye-presents-ai-talks26/) |
+| bay area tea friends: dancong | 2026-11-28 | Berkeley, US | [↗](https://lu.ma/5nmzxdfo) |
+| Hike with CONSCIOUS | 2026-11-28 | Coulsdon, GB | [↗](https://lu.ma/4q1ej1hf) |
+| 12:00pm Session - Sat 28th November | 2026-11-28 | Pinner, GB | [↗](https://lu.ma/pmkqzf4s) |
+| Free Intro To Padel | 2026-11-28 | Luton, GB | [↗](https://lu.ma/2t4p80k8) |
+| 13:30pm Session - Sat 28th November | 2026-11-28 | Pinner, GB | [↗](https://lu.ma/62qkwdg0) |
+| Oto furari vol 19 - R&B night | 2026-11-28 | Setagaya City, JP | [↗](https://lu.ma/eg8pym87) |
+| Concord Ruby Early Birds | 2026-11-28 | Concord, US | [↗](https://lu.ma/k8tyh1ky) |
+| Network Lab: Tokyo 3rd Edition | 2026-11-28 | Shibuya, JP | [↗](https://lu.ma/cv2hf3jy) |
+| Online: SD Python Saturday Study Group | 2026-11-28 | Virtual/Online | [↗](https://www.meetup.com/pythonsd/events/316721990/) |
+| Build with AI: Product & Crisis Hackathon | 2026-11-28 | Ankara, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-tobb-university-of-economics-technology-ankara-turkiye-presents-build-with-ai-product-amp-crisis-hackathon/) |
+| Ice Cream Bouquet 🍦💐 | 2026-11-28 | Queens, US | [↗](https://lu.ma/0qte2qp2) |
+| Health Information Systems انظمة معلومات المستشفيات | 2026-11-28 | Basrah, Iraq | [↗](https://gdg.community.dev/events/details/google-gdg-basra-presents-health-information-systems-nzm-mlwmt-lmstshfyt/) |
 | DevFest Belgium | 2026-11-27 | Mons | [↗](https://dev.events/conferences/dev-fest-belgium-ow1iwfu) |
 | DevFest Paris 2026 | 2026-11-27 | Nanterre | [↗](https://dev.events/conferences/dev-fest-paris-2026-qko0tfdl) |
 | PyCon Senegambia Dakar 2026 | 2026-11-27 to 2026-11-28 | Dakar | [↗](https://dev.events/conferences/py-con-senegambia-dakar-2026-aci0vgxb) |
@@ -1307,7 +1368,6 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | After Hours Gay(m) Night | 2026-11-27 | Oakland, US | [↗](https://lu.ma/hfu1pdux) |
 | front porch threads community quilt circle | 2026-11-27 | Brooklyn, US | [↗](https://lu.ma/otm7lipl) |
 | 【香川・観音寺 × 参謀BAR】TURNS NIGHT｜食と人でつながる、瀬戸内の夜。 | 2026-11-27 | Minato City, JP | [↗](https://lu.ma/hmrtkyys) |
-| 🎾 Pickleball @ Rooftop Sansan 🎾 Games, Vibes & New Connections 🎾 | 2026-11-27 | Toshima City, JP | [↗](https://lu.ma/6ibr9r4g) |
 | 禁断のPDFミートアップ | 2026-11-27 | Shinjuku City, JP | [↗](https://lu.ma/ops581jm) |
 | 🐙粉もんNight🐙 | 2026-11-27 | Minato City, JP | [↗](https://lu.ma/3a66ed1m) |
 | 代々木公園朝ラン | 2026-11-27 | Shibuya, JP | [↗](https://lu.ma/jjgjb6al) |
@@ -1618,7 +1678,6 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | ウラサキミキオ「まどはひらかれとじられるpart2」 | 2026-11-22 | Chuo City, JP | [↗](https://lu.ma/sieyuj3j) |
 | Deep Dance: You're A Gem ~ Sober ~ Women-Only | 2026-11-22 | Hamilton, CA | [↗](https://lu.ma/l5a4qsgz) |
 | F45 × ENGI HYROX vol.3 | 2026-11-22 | Minato City, JP | [↗](https://lu.ma/0gp1xh8i) |
-| 🍺🌙iiyon!! Night Beer Run🏃🏻‍♀️‍➡️🍻 | 2026-11-22 | Chuo City, JP | [↗](https://lu.ma/iiyon-jinl) |
 | 11/22 18:00〜 PPP!!🍕 \| 親睦会@TOKYO Night | 2026-11-22 | Shinjuku City, JP | [↗](https://lu.ma/93o5plur) |
 | 🐻Sunday Night Pickle 〜週末の締めくくりにゆるっとピックルボール〜 | 2026-11-22 | Toshima City, JP | [↗](https://lu.ma/ywmzzhm7) |
 | 学生向けHYROX体験会@BOND GYM | 2026-11-22 | Minato City, JP | [↗](https://lu.ma/5jxq26yr) |
@@ -1704,194 +1763,10 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Dancegiving | 2026-11-22 | Bronx, US | [↗](https://lu.ma/gqhzabcr) |
 | ✨ Drinks, Chats & Connections @ W Toranomon🍸 | 2026-11-22 | Minato City, JP | [↗](https://lu.ma/nozmyz39) |
 | Latina Social Walk | 2026-11-22 | Whitby, CA | [↗](https://lu.ma/wu61dexd) |
-| AppSec Days India 2026 Virtual Conference | 2026-11-21 | Online | [↗](https://india.appsecdays.org/) |
-| OWASP AppSec Days India 2026 | 2026-11-21 | Online | [↗](https://dev.events/conferences/owasp-app-sec-days-india-2026-9-7at3-s) |
-| NIDC 2026: 10th Anniversary Edition! | 2026-11-21 | Belfast | [↗](https://dev.events/conferences/nidc-2026-10th-anniversary-edition-fd3j0fqb) |
-| DDD Adelaide 2026 | 2026-11-21 | Adelaide | [↗](https://dev.events/conferences/ddd-adelaide-2026-44-p-yzl) |
-| Devfest Ouaga 2026 | 2026-11-21 | Ouagadougou, Burkina Faso | [↗](https://gdg.community.dev/events/details/google-gdg-ouaga-presents-devfest-ouaga-2026/) |
-| DevFest Kumasi 2026 | 2026-11-21 | Kumasi | [↗](https://dev.events/conferences/dev-fest-kumasi-2026-gxwkcvhv) |
-| DevFest Armenia 2026 | 2026-11-21 | Yerevan, Armenia | [↗](https://gdg.community.dev/events/details/google-gdg-yerevan-presents-devfest-armenia-2026/) |
-| DevFest Lafia 2026 | 2026-11-21 | Lafia | [↗](https://dev.events/conferences/dev-fest-lafia-2026-gchhepvk) |
 | DevFest Guadalajara 2026 | 2026-11-21 to 2026-11-22 | Guadalajara | [↗](https://dev.events/conferences/dev-fest-guadalajara-2026-wqt-iild) |
-| Devfest Antananarivo 2026 | 2026-11-21 | Antananarivo, Madagascar | [↗](https://gdg.community.dev/events/details/google-gdg-antananarivo-presents-devfest-antananarivo-2026/) |
-| Devfest Konya'26 | 2026-11-21 | Konya, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-konya-presents-devfest-konya26/) |
-| DevFest Albania 2026 | 2026-11-21 | Tiranë, Albania | [↗](https://gdg.community.dev/events/details/google-gdg-tirana-presents-devfest-albania-2026/) |
 | DevFest Yaoundé 2026 | 2026-11-21 to 2026-11-22 | Yaounde | [↗](https://dev.events/conferences/dev-fest-yaounde-2026-wbpiwunk) |
-| DevFest Umuahia 2026 | 2026-11-21 | Umuahia | [↗](https://dev.events/conferences/dev-fest-umuahia-2026-a0ua87na) |
-| DevFest Stuttgart 2026 | 2026-11-21 | Stuttgart | [↗](https://dev.events/conferences/dev-fest-stuttgart-2026-stfsqcf3) |
-| DevFest Jaén 2026 | 2026-11-21 | Jaen | [↗](https://dev.events/conferences/dev-fest-jaen-2026-ulhdtjjs) |
-| PyCon Ireland 2026 | 2026-11-21 | Unknown | [↗](https://www.python.org/events/python-events/2206/) |
-| DevFest Kisumu 2026 | 2026-11-21 | Kisumu | [↗](https://dev.events/conferences/dev-fest-kisumu-2026-fz-o9dhm) |
-| DevFest Girona 2026 | 2026-11-21 | Girona | [↗](https://dev.events/conferences/dev-fest-girona-2026-bdtqzcm) |
-| DevFest Uyo 2026 | 2026-11-21 | Uyo | [↗](https://dev.events/conferences/dev-fest-uyo-2026-mdipitcq) |
-| Présentiel - Formation Animateur Citoyen® — Fresque de l'Engagement Durable | 2026-11-21 | Bagnolet, FR | [↗](https://lu.ma/oc4iwle4) |
-| Damanhour DevFest 2026 | 2026-11-21 | Damanhour | [↗](https://dev.events/conferences/damanhour-dev-fest-2026-4fhxvdrv) |
-| GDG DevFest 2026 Warsaw | 2026-11-21 | Warszawa | [↗](https://dev.events/conferences/gdg-dev-fest-2026-warsaw-yyfbqakx) |
-| DevFest Jerez de la Frontera | 2026-11-21 | Jerez de la Frontera | [↗](https://dev.events/conferences/dev-fest-jerez-de-la-frontera-m-chqecy) |
-| DevFest Ibadan 2026 | 2026-11-21 | Ibadan | [↗](https://dev.events/conferences/dev-fest-ibadan-2026-k5gqnpst) |
-| DevFest Münster 2026 | 2026-11-21 | Munster | [↗](https://dev.events/conferences/dev-fest-muenster-2026-ivoqsoxh) |
-| Design Table EOY Catchup | 2026-11-21 | The Rocks, AU | [↗](https://lu.ma/r9jhob2k) |
-| Sendai RubyKaigi 03 | 2026-11-21 | Sendai | [↗](https://dev.events/conferences/sendai-ruby-kaigi-03-pl-qlxx8) |
-| AI fwdays’26 | 2026-11-21 | Online | [↗](https://dev.events/conferences/ai-fwdays-26-rdfvmlj8) |
-| 5KM COFFEE ENEGRY RUN | 2026-11-21 | Chuo City, JP | [↗](https://lu.ma/aduwgcjb) |
-| N＿RUN Session15 ＠代々木公園 【Coffee Run】〜Design Festa Cafe&Barコラボ〜 ☕️🍳 | 2026-11-21 | Shibuya, JP | [↗](https://lu.ma/5w1l77du) |
-| AI Students Hack 11.21 | 2026-11-21 | Chiyoda City, JP | [↗](https://lu.ma/hfdifq3f) |
-| Decode Frens - Coffee Rave ( • ̫ - )⊃☕️ | 2026-11-21 | Shibuya, JP | [↗](https://lu.ma/h0enq921) |
-| CHAMPLOO HOUSE｜ピックルボールイベント 🏓 | 2026-11-21 | Shibuya, JP | [↗](https://lu.ma/9644o31x) |
-| The Time Will Pass Anyway: An Evening of Live Music at Space Orbit | 2026-11-21 | Setagaya City, JP | [↗](https://lu.ma/7gm6afvh) |
-| #2 🏃‍♂️First step ナイトラン🌙✨ | 2026-11-21 | Shibuya, JP | [↗](https://lu.ma/ole964i4) |
-| 11/22(Sun)8:00 Yoyogi Park Run／代々木公園ラン | 2026-11-21 | Shibuya, JP | [↗](https://lu.ma/m6rmbeqi) |
-| Tokyo Morning Beats. -Harajuku | 2026-11-21 | Shibuya, JP | [↗](https://lu.ma/u90mgwuq) |
-| Book Club Tokyo | 2026-11-21 | Chiyoda City, JP | [↗](https://lu.ma/q3y0rfuq) |
-| L'IA et nous : quelle place dans le quotidien des Malagasy ? | 2026-11-21 | Antsirabe, Madagascar | [↗](https://gdg.community.dev/events/details/google-gdg-antsirabe-presents-lia-et-nous-quelle-place-dans-le-quotidien-des-malagasy/) |
-| OPENMIC in Mo4ca | 2026-11-21 | Shinjuku City, JP | [↗](https://lu.ma/kbiga7bs) |
-| We all Fit | 2026-11-21 | Centennial Park, AU | [↗](https://lu.ma/mmo7kxhf) |
-| 【LIFE DESIGN CLUB Vol. 04】2027年に向けて動き出す「ビジョンボード・ワークショップ」✍🏼❤️‍🔥｜11月21日(土)14:30 - 16:30 | 2026-11-21 | Minato City, JP | [↗](https://lu.ma/7mox2a25) |
-| YOGA🌿 | 2026-11-21 | Chiyoda City, JP | [↗](https://lu.ma/0s7g9jrv) |
-| TREX HYROX SESSION @ANIM MOVEMENT CLUB | 2026-11-21 | Setagaya City, JP | [↗](https://lu.ma/f5veees4) |
-| 2027 Startup Outlook: From Trends to Action｜Masterclass #01 | 2026-11-21 | Surry Hills, AU | [↗](https://lu.ma/km7ks6b6) |
-| Pilates and Postcards | 2026-11-21 | Mississauga, CA | [↗](https://lu.ma/7dkcbi2q) |
-| Sip & Paint with Herenamics 🎨🌝 | 2026-11-21 | Yokohama, JP | [↗](https://lu.ma/eavhdqq8) |
-| LOKALRUNDE im Oranienwerk – vier Bands, ein Abend, Eintritt frei | 2026-11-21 | Oranienburg, DE | [↗](https://lu.ma/1y3gf11d) |
-| Build your first AI Agent : Claude Code | 2026-11-21 | Virtual/Online | [↗](https://www.meetup.com/stackle-your-career-lab/events/317310635/) |
-| SC Potsdam - SV Preußen Berlin | 2026-11-21 | Potsdam, DE | [↗](https://lu.ma/uvx28mcv) |
-| Pickleball Night🗼 @Tokyo Tower (OASIS PICKLE) - 11/21 (Sat) 18:00 | 2026-11-21 | Minato City, JP | [↗](https://lu.ma/pk800sp8) |
-| 11/21 Timeleft Run Club（8km Easy Run + Izakaya Lunch） | 2026-11-21 | Chiyoda City, JP | [↗](https://lu.ma/uaj7hbiw) |
-| Silent Reading Morning | 2026-11-21 | Yokohama, JP | [↗](https://lu.ma/noqzje7u) |
-| Understanding Cloud Computing: Africa's Strategic Position | 2026-11-21 | Bamako, Mali | [↗](https://gdg.community.dev/events/details/google-gdg-bamako-presents-understanding-cloud-computing-africas-strategic-position/) |
-| MIG Welding for Beginners ($36 with promo code in description) | 2026-11-21 | Atlanta, us | [↗](https://www.meetup.com/freeside-atlanta/events/316787116/) |
-| Agentic Info \| AAIF x Infosys \| 3rd Edition | 2026-11-21 | Konappana Agrahara, IN | [↗](https://lu.ma/8ie7u3c8) |
-| le bun - soft opening | 2026-11-21 | Johor Bahru, MY | [↗](https://lu.ma/pyrlaep2) |
-| Japan Health/Bio Coffee Club | 2026-11-21 | Shibuya, JP | [↗](https://lu.ma/mdvs939a) |
-| Summer Series 1.1 | 2026-11-21 | Waverton, AU | [↗](https://lu.ma/kq8wte2c) |
-| 22/11 - Find Your SPF BFF She Walk x Avène | 2026-11-21 | Milsons Point, AU | [↗](https://lu.ma/sheruns-xqav) |
-| BACHATA VIBES | 2026-11-21 | Lagny-sur-Marne, FR | [↗](https://lu.ma/2dgrn052) |
-| ZePause Créatives · Initiez-vous à l’aquarelle 🎨 | 2026-11-21 | Versailles, FR | [↗](https://lu.ma/khtbx12b) |
-| OFF SEASON: Fēn Foundations 01 | 2026-11-21 | Markham, CA | [↗](https://lu.ma/70zpi44e) |
-| AERURUN🏃(代々木公園ラン) | 2026-11-21 | Shibuya, JP | [↗](https://lu.ma/271yxlhn) |
-| 🍶 UNPLAN Shinjuku x Sake Pong Night 🍶 | 2026-11-21 | Shinjuku City, JP | [↗](https://lu.ma/xwa0opka) |
-| FMC MORNING RUN at New Balance Run Hub ☀️👟 | 2026-11-21 | Shibuya, JP | [↗](https://lu.ma/89jpqxag) |
-| Women in Design | 2026-11-21 | The Rocks, AU | [↗](https://lu.ma/31j6x6t1) |
-| Open Payments Campus Lab UCB - Officiel Launch | 2026-11-21 | Bukavu, Congo (the Democratic Republic of the) | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universite-catholique-de-bukavu-bukavu-democratic-republic-of-the-congo-presents-open-payments-campus-lab-ucb-officiel-launch/) |
-| Costa Rica Trip - 8 Days With Smileys | 2026-11-21 | Sterling, us | [↗](https://www.meetup.com/smiley-social/events/315462899/) |
-| Friendsgiving \| Baird Augustine | 2026-11-21 | Hillsborough, US | [↗](https://lu.ma/focus-82x0) |
-| Gemini Meetup | 2026-11-21 | Mountain View, US | [↗](https://lu.ma/geminimeetup) |
-| Unboxed @ Silicon Valley \| Vol. 01: Robots Up Close | 2026-11-21 | Mountain View, US | [↗](https://lu.ma/19it1m8b) |
-| Pungs + Pumpkins: A FriendsGiving Mahjong Event | 2026-11-21 | Danville, US | [↗](https://lu.ma/226vs721) |
-| Signal & Spark: Connecting Hearts | 2026-11-21 | Burlingame, US | [↗](https://lu.ma/qxcabyax) |
-| South Bay Renaissance \| Poker Night ♠️ | 2026-11-21 | Sunnyvale, US | [↗](https://lu.ma/xshwh9lo) |
-| Sweet 16: Divine Radiance Fundraiser | 2026-11-21 | Oakland, US | [↗](https://lu.ma/rutl15bp) |
-| Barbareek: The Story of Becoming Khatu Shyam \| Movie Screening & Snacks | 2026-11-21 | Fremont, US | [↗](https://lu.ma/kq6slffg) |
-| Free Advanced Physical AI Workshop: Build & Publish a Robot Skill | 2026-11-21 | Sunnyvale, US | [↗](https://lu.ma/rut8pff2) |
-| Open House / Open Build / Open Repair Projects Workshop | 2026-11-21 | Oakland, US | [↗](https://lu.ma/jmkadsfh) |
-| STARTUPS MIX & PITCH | 2026-11-21 | Santa Clara, US | [↗](https://lu.ma/ojli0knm) |
-| The Dollmaker - An Immersive Musical (Final Show) | 2026-11-21 | Berkeley, US | [↗](https://lu.ma/76uijzi0) |
-| Around The World Food Tour (Special Friendsgiving Edition) Ep.5: The Americas | 2026-11-21 | Stanford, US | [↗](https://lu.ma/mj8ic2e1) |
-| MMHI x MSA Sisters Climbing | 2026-11-21 | Berkeley, US | [↗](https://lu.ma/jiqmkek2) |
-| Turn Fear Into Power | 2026-11-21 | Cupertino, US | [↗](https://lu.ma/cs2ck6dl) |
-| Acalanes Data Fest hosted by BRIDGEGOOD ( $10000+ in Prizes ) | 2026-11-21 | Oakland, US | [↗](https://lu.ma/npjpgzhy) |
-| Future of Family Forum 2026 | 2026-11-21 | Stanford, US | [↗](https://lu.ma/eoh3rhgl) |
-| Lake Elizabeth "Walk & Talk" Saturday Nov 21 | 2026-11-21 | Fremont, US | [↗](https://lu.ma/9eq6ms9z) |
-| Operator's Act III: Live Screening | 2026-11-21 | Palo Alto, US | [↗](https://lu.ma/node-bozl) |
-| Junbi Mountain View Matcha Omakase Experience | 2026-11-21 | Mountain View, US | [↗](https://lu.ma/8q3etp5h) |
-| Slow Runners - Social Drinkers | 2026-11-21 | Pleasanton, US | [↗](https://lu.ma/cj6kzu35) |
-| Best Buddies Movie Night: Champions! | 2026-11-21 | Oakland, US | [↗](https://lu.ma/yenbfrda) |
-| Big Game Social | 2026-11-21 | Berkeley, US | [↗](https://lu.ma/calmsa-v9im) |
-| K-Tech Pioneers Showcase@SF | 2026-11-21 | Menlo Park, US | [↗](https://lu.ma/r9kp1i74) |
-| The More, The Merrier Holiday Show Sale Preview | 2026-11-21 | Richmond, US | [↗](https://lu.ma/1eds235z) |
-| 湾区哪有局 · 周末 Hotfix 茶话会｜Where's the Party, Bay Area? · Weekend Hotfix 🍵 | 2026-11-21 | Santa Clara, US | [↗](https://lu.ma/1tto0ua0) |
-| Peter Mcdonald Book Event - The Impossible Reversal | 2026-11-21 | Oakland, US | [↗](https://lu.ma/cm3xbmxx) |
-| Autumnal Pot Pourri Making | 2026-11-21 | Oakland, US | [↗](https://lu.ma/v5be4nr7) |
-| Fall Wine Release Party | 2026-11-21 | Berkeley, US | [↗](https://lu.ma/d1yow35s) |
-| 【年底前必看】硅谷高收入家庭年末税务规划指南 | 2026-11-21 | Burlingame, US | [↗](https://lu.ma/y9hbdgbp) |
-| Founder Pitch Day #5 — Robotics & Physical AI | 2026-11-21 | Stanford, US | [↗](https://lu.ma/ipg-v8z4) |
-| La Conexion Social- Sabores De Nuestra Cultura | 2026-11-21 | Irvington, US | [↗](https://lu.ma/x5tl1o0a) |
-| NBA x AI Research: Brooklyn Nets vs. Orlando Magic Luxury Suite | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/prolific-3uay) |
-| Rusty Supper Club x PTMY Friendsgiving (A City Harvest Fundraiser) | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/pleasedto-ham7) |
-| Side by Side: A Community Singing Gathering | 2026-11-21 | Queens, US | [↗](https://lu.ma/3fjdzfwu) |
-| The Welcome Table: Film Screening & Reception with Megan Boone | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/climate-qbyo) |
-| the wine down | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/4yrewl34) |
-| 11:00am Session - Sat 21st November | 2026-11-21 | Pinner, GB | [↗](https://lu.ma/x05h1h99) |
-| Keynote Speaker: Career Networking | 2026-11-21 | Bushey, GB | [↗](https://lu.ma/r5kg499p) |
-| 12:00pm Session - Sat 21st November | 2026-11-21 | Pinner, GB | [↗](https://lu.ma/z5wap9pk) |
-| 13:30pm Session - Sat 21st November | 2026-11-21 | Pinner, GB | [↗](https://lu.ma/r5kdq0jl) |
-| cherry on top! a sweet surprise awaits 🍒 | 2026-11-21 | Surry Hills, AU | [↗](https://lu.ma/phbiwncf) |
-| Tech & AI Open Meetup: No Pressure, Just Good Conversation | 2026-11-21 | Strathfield, AU | [↗](https://lu.ma/n2kaf3sm) |
-| Creators Trove: Picnic | 2026-11-21 | Newtown, AU | [↗](https://lu.ma/e39dlv7g) |
-| 🔥Disco Vinferno!🔥Winter Wine + Food Tasting | 2026-11-21 | Markham, CA | [↗](https://lu.ma/cvbvl9nd) |
-| Git&GitHub Eğitimi | 2026-11-21 | Düzce, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-duzce-university-duzce-turkiye-presents-gitampgithub-egitimi-1/) |
-| Backend & Systems Guild: Designing Data-Intensive Applications [Ch. 2] | 2026-11-21 | Virtual/Online | [↗](https://www.meetup.com/pdx-women-coders/events/317302402/) |
-| Bay Area AI Artists November Show, Critique & Promote Night | 2026-11-21 | Mountain View, US | [↗](https://lu.ma/ec34l8b0) |
-| Makers & Mocktails: Felt Embroidered Picture Frame | 2026-11-21 | Oakland, US | [↗](https://lu.ma/cvec9sns) |
-| TRIPLE THREAT by YR/ZRO | 2026-11-21 | San Jose, US | [↗](https://lu.ma/gplg6x6x) |
-| Satt Yoga at Stanford | 2026-11-21 | Stanford, US | [↗](https://lu.ma/cjywe7j6) |
-| Chardi Kala | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/ph7zxubr) |
-| Henna Night-Themed Ladies’ Night at The Meltique | 2026-11-21 | Morristown, US | [↗](https://lu.ma/yjidmzto) |
-| Sabeel - Sisters Volleyball | 2026-11-21 | South Plainfield, US | [↗](https://lu.ma/jrmavhoy) |
-| THE JAM VOL. XI | 2026-11-21 | Kings County | [↗](https://lu.ma/jamxi) |
-| La Rumba Social: Rodeo Night 🔥🪩🎶 | 2026-11-21 | Queens, US | [↗](https://lu.ma/ldzv0iv6) |
-| Hip-Hop, RNB & Caribbean Night | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/ofv9nedp) |
-| QVC 1 YEAR ANNIVERSARY | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/1jfw6oxl) |
-| Send Me: The Road To Utuado | 2026-11-21 | Queens, US | [↗](https://lu.ma/llpcit3a) |
-| Anime Field Trip | 2026-11-21 | Queens, US | [↗](https://lu.ma/s3p48dlf) |
-| All City AI Training Tour | 2026-11-21 | Bronx, US | [↗](https://lu.ma/0fx5xl0u) |
-| Code For Culture: A Hackathon To Preserve Lower East Side Heritage | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/fhv0vg95) |
-| Little Hands, Big Connections: Family Art & Sip /Manitas Pequeñas, Grandes Conexiones: Arte y Brindis en Familia | 2026-11-21 | Bronx, US | [↗](https://lu.ma/k9c53qna) |
-| Guided Open Play for Intro and New Players Only | 2026-11-21 | Kings County, US | [↗](https://lu.ma/auy2lvw9) |
-| CASTGNY 以书 · 会友｜走进 NAVAC，对谈企业家卢林涛博士 | 2026-11-21 | Lyndhurst, US | [↗](https://lu.ma/godgsdq3) |
-| Civic Coffee Hour: Norwalk Tree Alliance & Waste Management | 2026-11-21 | Norwalk, US | [↗](https://lu.ma/ejib2ckn) |
-| From Classroom to Career: Professional Presence Workshop (Pilot) | 2026-11-21 | Piscataway, US | [↗](https://lu.ma/4wpvrqqc) |
-| My Kpop Universe Game Festival | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/wisj62uw) |
-| PAWS IN DRIGGS | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/9xd9gr87) |
-| Ready To Play: Beg- Intermediate level (No Intro Court) | 2026-11-21 | Kings County, US | [↗](https://lu.ma/fea6l6ym) |
-| Work Like a Girl Next Gen Summit | 2026-11-21 | Holmdel, US | [↗](https://lu.ma/0ozitdd3) |
-| YAYA x Afrikana: A Day of Community Care | 2026-11-21 | Bronx, US | [↗](https://lu.ma/ba40uroa) |
-| 2026 Outdoor Season Finale | 2026-11-21 | Jersey City, US | [↗](https://lu.ma/heb7nnmu) |
-| Fall Community Cleanup | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/ngtgmsmk) |
-| Help Seaweed City Prep for Next Season! | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/eunkwdyk) |
-| TechWalk \| Brooklyn, 11/21 w/ A11y NYC | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/techwalk-jqek) |
-| The Haveli: A Mewar Table | 2026-11-21 | Queens, US | [↗](https://lu.ma/1mi696x4) |
-| Thoughtful Games & Puzzles \| Ponder Club’s Analog Hour | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/jpwe5qhk) |
-| A–L–T–R–D | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/a-ltrd) |
-| get lost (& paint) | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/isqoo7vi) |
-| Bracelets & Besties | 2026-11-21 | Greenwich, US | [↗](https://lu.ma/yfjirxco) |
-| Junk Journaling & Scrapbooking Hangout in LIC Queens | 2026-11-21 | Queens, US | [↗](https://lu.ma/1ghlt3ns) |
-| Consistency Circle: Newark Edition | 2026-11-21 | Newark, US | [↗](https://lu.ma/v9k8g7fx) |
-| Glow, Shop & Give The Heir Holiday Experience | 2026-11-21 | Ridgewood, US | [↗](https://lu.ma/2y7vf3n8) |
-| Intro to Soldering & Electronics: Make a Mini Piano | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/n0m3kwmi) |
-| Phonosynthesis: a soundbath with Elly Kace | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/fz7c5vuu) |
-| Pop Tarte Vol. 1 | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/ouc1bqtn) |
-| Print Club: Linocut Stamps | 2026-11-21 | Kings County, US | [↗](https://lu.ma/k49pxhds) |
-| Rememory Studio Visit: Madjeen Isaac | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/1ix230tc) |
-| Who Owns the Future? AI, Money & the New Rules with Reggie Middleton aka The Father of DeFi | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/nbnsla68) |
-| Dick n' Bowls | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/77k4zj14) |
-| Climate Cafe + Ribbon Upcycling Workshop | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/climate-tquk) |
-| FREE CLOSET + OPEN MIC | 2026-11-21 | Bronx, US | [↗](https://lu.ma/vgl4bo5r) |
-| sip & shop & shoes | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/uma9jv88) |
-| Holiday Craft Club ✨ | 2026-11-21 | Cranford, US | [↗](https://lu.ma/jonk7v03) |
-| afterword: taste, cultural memory & the art of the archive | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/k9wskuw8) |
-| Open Tones Sound Meditation & Healing Journey | 2026-11-21 | Brooklyn, US | [↗](https://lu.ma/htw5au0y) |
-| Weekly Volleyball games and training | 2026-11-21 | Tharahunise, IN | [↗](https://lu.ma/l54gn012) |
-| Atelier: Fondamentaux des Réseaux Informatiques | 2026-11-21 | Abidjan, Côte d'Ivoire | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-agitel-formation-abidjan-cote-divoire-presents-atelier-fondamentaux-des-reseaux-informatiques/) |
-| Open Payments Campus Lab UCB - Officiel Launch & Haki Code | 2026-11-21 | Bukavu, Congo (the Democratic Republic of the) | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universite-catholique-de-bukavu-bukavu-democratic-republic-of-the-congo-presents-open-payments-campus-lab-ucb-officiel-launch-amp-haki-code/) |
-| Athletic Preparation: Coordination & Power Development for Movement [weekly class] | 2026-11-21 | Berkeley, US | [↗](https://lu.ma/qzlqm29n) |
-| 2026 年终税务规划 | 2026-11-21 | Milpitas, US | [↗](https://lu.ma/hvyzopcc) |
-| Muslim Mums Run Club | 2026-11-21 | Ilford, GB | [↗](https://lu.ma/snqr7cyb) |
-| RUNOVA NIGHT RUN | 2026-11-21 | Setagaya City, JP | [↗](https://lu.ma/opzh4uas) |
-| 🌇 Designer Bar @ The Grill Toranomon ✨ | 2026-11-21 | Minato City, JP | [↗](https://lu.ma/lzkg8l3i) |
-| Info Session | 2026-11-21 | Edirne, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-trakya-university-edirne-turkiye-presents-info-session-1/) |
-| Introduction to Cybersecurity: Red Team Strategies | 2026-11-21 | Sanaa, Yemen | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-university-sanaa-sanaa-yemen-presents-introduction-to-cybersecurity-red-team-strategies/) |
-| PWNORDIE 2026 | 2026-11-20 to 2026-11-21 | Quito | [↗](https://dev.events/conferences/pwnordie-2026-wzdvooqc) |
-| BoyaConf 2026 | 2026-11-20 to 2026-11-21 | Tunja | [↗](https://dev.events/conferences/boya-conf-2026-jif6zoxg) |
-| PyCon Wroclaw 2026 | 2026-11-20 to 2026-11-21 | Wroclaw | [↗](https://dev.events/conferences/py-con-wroclaw-2026-xztkmj8u) |
 | Voxxed Days Thessaloniki | 2026-11-20 to 2026-11-22 | Thessaloniki | [↗](https://dev.events/conferences/voxxed-days-thessaloniki-kuyehxi4) |
-| DevFest Zaragoza 2026 | 2026-11-20 to 2026-11-21 | Zaragoza | [↗](https://dev.events/conferences/dev-fest-zaragoza-2026-fyufqqzy) |
 | DevFest Tacna 2026 | 2026-11-20 to 2026-11-23 | Tacna | [↗](https://dev.events/conferences/dev-fest-tacna-2026-2c-n6msj) |
-| DevFest Lokoja 2026 | 2026-11-20 to 2026-11-21 | Lokoja | [↗](https://dev.events/conferences/dev-fest-lokoja-2026-d4mcwjig) |
-| DevFest Bamenda 2026 | 2026-11-20 to 2026-11-21 | Bamenda | [↗](https://dev.events/conferences/dev-fest-bamenda-2026-r8qsjmcg) |
-| DevFest Valencia 2026 | 2026-11-20 to 2026-11-21 | Valencia | [↗](https://dev.events/conferences/dev-fest-valencia-2026-zbqr41yu) |
-| X-Ops Conference Madrid 2026 | 2026-11-18 to 2026-11-21 | Mostoles | [↗](https://dev.events/conferences/x-ops-conference-madrid-2026-jkmbncnk) |
-| PgConf.Nepal 2026 | 2026-11-18 to 2026-11-21 | Kathmandu | [↗](https://dev.events/conferences/pg-conf-nepal-2026-3-3tcr11) |
 | Crash Course: People Management: AI era | 2026-11-17 to 2026-11-26 | Online | [↗](https://dev.events/conferences/crash-course-people-management-ai-era-q1i29b9) |
 | Cloud Native Mumbai [Online & In-person] | 2026-11-14 to 2026-11-28 | VIRTUAL | [↗](https://ocgroups.dev/cncf/group/cncfmumbai) |
 | Coffee with AI:

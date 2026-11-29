@@ -1,47 +1,9 @@
 # Developer Events in Canada
 
-267 upcoming events. [Back to the full directory](../README.md)
+257 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| DevFest Sudbury 2026: Build, Secure, Scale – Developers and Builders in the Agentic Era | 2026-11-28 | Sudbury, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-sudbury-presents-devfest-sudbury-2026-build-secure-scale-developers-and-builders-in-the-agentic-era/) |
-| DevFest St. John's 2026 | 2026-11-28 | St. John's, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-st-johns-presents-devfest-st-johns-2026/) |
-| Gen AI and Agentic AI - Full day Hands on Workshop with Certificate | 2026-11-28 | Toronto, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-toronto-presents-gen-ai-and-agentic-ai-full-day-hands-on-workshop-with-certificate/) |
-| Seeds of Change - Documentary Screening | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/cvc5rj7z) |
-| POLCA The Healing Cirlce | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/7kueu5w5) |
-| TNH X Daily Bread Foodbank Presents: Connect for a Cause 🤝 💙 | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/tvtioq2r) |
-| Toronto Nature Journaling and Sketching - Allan Gardens | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/irgq39qv) |
-| Monthly Book Club Meetup | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/6chbsrje) |
-| FIRE Demo Day 🔥 | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/uqh8zijz) |
-| Asian Thought Club: Interior Chinatown | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/mfemq8se) |
-| Barre, Brunch, & Brain Dump | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/lsnvouk1) |
-| 2 Day Workshop: Process Making | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/bnskevbl) |
-| ankura’s inaugural embroidery workshop | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/5by13jmx) |
-| Afternoon session: All-Day Mahjong Party | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/myhvnhtg) |
-| Book Launch: Online Group Trauma Therapy: An Accessible, Skills-Based Approach | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/dw04e32k) |
-| Dance with Selva - Location:Toronto | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/17f5of48) |
-| Potential to Opportunity Meetup | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/tiy0ctc6) |
-| ✨ ЖІНКА ЖІНЦІ — СИЛА | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/j9wy0jsm) |
-| Evening session: All-Day Mahjong Party | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/yollgi9c) |
-| LIKE THE VERY FIRST TIME: An Immersive Couples Experience | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/u0dhyujx) |
-| lucky tile club - november 2026 edition | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/74o2qaw7) |
-| Black Friday Rewired: How Can We Buy, Sell & Consume Better? | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/g9vb1yxk) |
-| Audit World Tour - TOR | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/hch7pl9e) |
-| The Portrait Social: Winter Edition | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/1fvmkklh) |
-| Hot dogs with Lauren and Kale | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/r4m29fxz) |
-| Secret Sauna x BANG Personal Training | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/5tvf1ph4) |
-| Rerun of Sewing Workshop #1: Fundamentals | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/gr2p76h9) |
-| A Living Archive: Photographs, Places, and Practices | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/sf3oq92w) |
-| The Chip Chat \| AI Infra Dinner | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/4kulw8e2) |
-| Home, hopes and the heart ~ a reading club series. | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/l81snnun) |
-| anima sounds: amaka. | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/lxyuyt1x) |
-| Social Sketch & Script Saturday | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/hlex9eyy) |
-| the mindful miles #126 - we're back in High Park | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/udsaktqe) |
-| Walkie-Talkie Toronto #3: Doors of Toronto | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/idw4lbye) |
-| The Venture Walk - Board Game Night | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/bg6xrxgy) |
-| Next Stop: Books! Toronto Public Library Tour – Part 3: East York | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/4s978zrz) |
-| The Venture Walk #034 | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/b9jonb7a) |
-| Mob Programming | 2026-11-28 | Toronto, CA | [↗](https://lu.ma/957haqx1) |
 | Solra Disco Social | 2026-11-29 | Toronto, CA | [↗](https://lu.ma/6qrwx03e) |
 | A LITTLE MORE LIGHT | 2026-11-29 | Toronto, CA | [↗](https://lu.ma/5289er70) |
 | CANNABIS SOUND CEREMONY | 2026-11-29 | Toronto, CA | [↗](https://lu.ma/x3zi5qdc) |
@@ -64,6 +26,7 @@
 | A Cultural Listening Lounge presented by BABL | 2026-11-29 | Toronto, CA | [↗](https://lu.ma/4jn2d3yq) |
 | Moving as Thinking - Abstracting Image | 2026-11-29 | Toronto, CA | [↗](https://lu.ma/p1gz4tkj) |
 | Prompt to Prototype: Build Your Idea with Google AI | 2026-11-29 | Hamilton, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-hamilton-presents-prompt-to-prototype-build-your-idea-with-google-ai/) |
+| New Release x Romantasy Club: A Court of Splintered Harmony (ACOTAR 6) by SJM | 2026-11-29 | Toronto, CA | [↗](https://lu.ma/nc3y52bd) |
 | Toronto Comic Jam | 2026-11-30 | Toronto, CA | [↗](https://lu.ma/33dkzde6) |
 | Your Blueprint: A Student’s Guide to Buying a Business | 2026-11-30 | Toronto, CA | [↗](https://lu.ma/lnj0bxb5) |
 | Grok Bot Hackathon Toronto - November | 2026-11-30 | Toronto, CA | [↗](https://lu.ma/og0rsa52) |
@@ -177,6 +140,7 @@
 | Antler x Medina: Harness Hackathon & Recruiting Event | 2026-12-05 | Toronto, CA | [↗](https://lu.ma/o8vtmi41) |
 | Books and Lattes: A Book Lovers' Social | 2026-12-05 | Toronto, CA | [↗](https://lu.ma/rjkwxibj) |
 | TFYP Secret Sessions: Shania Bhopa | 2026-12-05 | Toronto, CA | [↗](https://lu.ma/1h7raih6) |
+| Founders Running Club :: Toronto | 2026-12-05 | Toronto, CA | [↗](https://lu.ma/bjlepomp) |
 | Floorplay: Drip n Dip [The Hottest Party in Toronto] | 2026-12-06 | Toronto, CA | [↗](https://lu.ma/fp-drip-n-dip) |
 | Stillwater State \| Conscious Connected Breathwork | 2026-12-06 | Toronto, CA | [↗](https://lu.ma/e36vxhch) |
 | the seventh sunday stroll through the PATH | 2026-12-06 | Toronto, CA | [↗](https://lu.ma/6svw18zy) |
@@ -189,6 +153,7 @@
 | INNOVATIVE MOVE. PHOTO WALK 005: CHRISTMAS EDITION | 2026-12-06 | Toronto, CA | [↗](https://lu.ma/5bthpn9l) |
 | Karaoke & Gelato #1 | 2026-12-06 | Toronto, CA | [↗](https://lu.ma/4s91srjm) |
 | DevFest Mississauga 2026 (Virtual) | 2026-12-06 | Mississauga, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-mississauga-presents-devfest-mississauga-2026-virtual/) |
+| Canadian Finance 101 — TFSA, RESP & Building Wealth for the Next 20–30 Years | 2026-12-06 | Toronto, CA | [↗](https://lu.ma/5bmbipqg) |
 | GDG Cloud Sherbrooke – Celebration 2026 🎉 | 2026-12-07 | Sherbrooke, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-sherbrooke-presents-gdg-cloud-sherbrooke-celebration-2026/) |
 | End of Year Bash: Annual Recap & Hangout / Fête de fin d'année : Récap annual & Rencontres | 2026-12-07 | Montreal, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-montreal-presents-end-of-year-bash-annual-recap-amp-hangout-fete-de-fin-dannee-recap-annuel-amp-rencontres/) |
 | AI 2036: Are You Ready for What's Coming? | 2026-12-07 | Ajax, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-ajax-presents-ai-2036-are-you-ready-for-whats-coming/) |
@@ -200,6 +165,7 @@
 | Money and the Metacrisis | 2026-12-07 | Toronto, CA | [↗](https://lu.ma/fdj73fvi) |
 | eCommerce North Cohort 11 Graduation & Social | 2026-12-07 | Toronto, CA | [↗](https://lu.ma/92p4u95n) |
 | Dec 7 - ChatGPT Work for Climate x AI | 2026-12-07 | Toronto, CA | [↗](https://lu.ma/3ttbirxi) |
+| Meetup for Cybersecurity Warriors - Cyber Hive YXU December 2026 | 2026-12-08 | London, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-london-presents-meetup-for-cybersecurity-warriors-cyber-hive-yxu-december-2026/) |
 | Agent-Ready Websites: WebMCP in Chrome with Gemini | 2026-12-08 | Surrey, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-surrey-presents-agent-ready-websites-webmcp-in-chrome-with-gemini/) |
 | DevFest 2026 - Extended: Agent-Ready Websites: WebMCP in Chrome with Gemini | 2026-12-08 | Surrey, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-surrey-presents-devfest-2026-extended-agent-ready-websites-webmcp-in-chrome-with-gemini/) |
 | So... You Want to Work at Google? | 2026-12-08 | Toronto, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-toronto-presents-so-you-want-to-work-at-google/) |
@@ -212,6 +178,7 @@
 | Social Reading Night #38 | 2026-12-08 | Toronto, CA | [↗](https://lu.ma/ftsse3ub) |
 | Spring Winter Social \| Toronto | 2026-12-08 | Toronto, CA | [↗](https://lu.ma/5d67qrei) |
 | SEEDofSOUND: Strings + Candlelight | 2026-12-08 | Toronto, CA | [↗](https://lu.ma/dfv0pcq3) |
+| Mat Pilates with Brittany | 2026-12-08 | Toronto, CA | [↗](https://lu.ma/ra4nlv43) |
 | Author Event: Orlando Da Silva on seeing through depression's lies | 2026-12-09 | Toronto, CA | [↗](https://lu.ma/sk2lyihy) |
 | Startup Pitch Events Toronto: 5 Founders on Stage | 2026-12-09 | Toronto, CA | [↗](https://lu.ma/zv437w09) |
 | PUB CHESS LIBERTY \| TUESDAY TOURNAMENT & CASUAL CHESS | 2026-12-09 | Toronto, CA | [↗](https://lu.ma/wsvjwoul) |
@@ -222,6 +189,8 @@
 | Holiday PaRty! | 2026-12-09 | Toronto, CA | [↗](https://lu.ma/bjuy6x7i) |
 | Dec 9th: w(h)ine & wreaths | 2026-12-09 | Toronto, CA | [↗](https://lu.ma/t4pgqi4l) |
 | Spicy Romance: Merry Inkmas | 2026-12-09 | Toronto, CA | [↗](https://lu.ma/imbgjqee) |
+| Gary Taxali Artist Book Launch: FLAGGED (Art in Response to US Politics) | 2026-12-09 | Toronto, CA | [↗](https://lu.ma/mz9epda2) |
+| ALL Build Lab 2026 Demo Day \| Real Problems, Working AI | 2026-12-09 | Toronto, CA | [↗](https://lu.ma/azkxeuzn) |
 | Virtual "Show & Tell" - The Agentic Data Team: Building  with AI | 2026-12-10 | Halifax, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-halifax-presents-virtual-show-amp-tell-the-agentic-data-team-building-with-ai/) |
 | Dev Day - OpenSpec Day 3 | 2026-12-10 | Victoria, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-victoria-presents-dev-day-openspec-day-3/) |
 | GDG Cloud Edmonton: Holiday Lightning & Social | 2026-12-10 | Edmonton, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-edmonton-presents-gdg-cloud-edmonton-holiday-lightning-amp-social/) |
@@ -245,12 +214,32 @@
 | PredictT.O. Holiday Party | 2026-12-11 | Toronto, CA | [↗](https://lu.ma/bgqoy2zd) |
 | Startup Pitch & Networking in Toronto | 2026-12-11 | Toronto, CA | [↗](https://lu.ma/ldcns10c) |
 | The Merge Social: Where Networking Meets Dancing | 2026-12-11 | Toronto, CA | [↗](https://lu.ma/gpzuizbw) |
+| Open Ended: A Storytelling Night | 2026-12-11 | Toronto, CA | [↗](https://lu.ma/bsswf4gd) |
+| Persian Execs and Entrepreneurs Dinner | 2026-12-11 | Toronto, CA | [↗](https://lu.ma/sqakmfa5) |
+| Co-Working: Celebrating Our 2026 Wins | 2026-12-11 | Toronto, CA | [↗](https://lu.ma/9hixuj7g) |
+| Founders After Five: Queen West Toronto Tech, AI & Ecom Mixer | 2026-12-11 | Toronto, CA | [↗](https://lu.ma/eetoronto-39tl) |
+| Social Dance Games - End of Year Edition | 2026-12-11 | Toronto, CA | [↗](https://lu.ma/m6soq856) |
+| Year-End Holiday Mixer & Celebration | 2026-12-11 | Toronto, CA | [↗](https://lu.ma/oadlanwn) |
 | Breaking Into Tech: How to Actually Get the Interview | 2026-12-12 | Burnaby, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-burnaby-presents-breaking-into-tech-how-to-actually-get-the-interview/) |
 | DevFest Extended | 2026-12-12 | Sudbury, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-sudbury-presents-devfest-extended/) |
+| little miss sidequest: badminton | 2026-12-12 | Toronto, CA | [↗](https://lu.ma/hniwmfz4) |
+| Wreath Making For Charity! | 2026-12-12 | Toronto, CA | [↗](https://lu.ma/k4nx15h0) |
+| The Art of Letting Go: Creative Art & Reiki Infused Sound Bath ~ Part 2 | 2026-12-12 | Toronto, CA | [↗](https://lu.ma/48z4ijsx) |
+| The Holiday Book Swap Social | 2026-12-12 | Toronto, CA | [↗](https://lu.ma/uwa1hl93) |
+| VFC Alumni Mixer - Toronto | 2026-12-12 | Toronto, CA | [↗](https://lu.ma/1z9g1evx) |
+| Pilates & Movie Night: Holiday Edition ❄️ | 2026-12-12 | Toronto, CA | [↗](https://lu.ma/y65x83c3) |
+| Awards Gala Night 2026 | 2026-12-12 | Toronto, CA | [↗](https://lu.ma/pwizhjuf) |
+| Ceramic Paint Night | 2026-12-12 | Toronto, CA | [↗](https://lu.ma/4f2rdyur) |
+| A Festive Soirée 🥂✨ - for women who demand more from life. | 2026-12-13 | Toronto, CA | [↗](https://lu.ma/6co9wa8p) |
+| Snakecharmer X: Second Skin (1 Year Anniversary) | 2026-12-13 | Toronto, CA | [↗](https://lu.ma/oljvd6m2) |
+| Balm | 2026-12-13 | Toronto, CA | [↗](https://lu.ma/hk7c4v7l) |
+| Rotary Club of Toronto’s 94th Annual Children’s Holiday Party! | 2026-12-13 | Toronto, CA | [↗](https://lu.ma/e6qd4txi) |
+| Frequency & Flow \| R&B Yoga | 2026-12-13 | Toronto, CA | [↗](https://lu.ma/6ocnnmpw) |
+| You love books? I love books! #5 | 2026-12-13 | Toronto, CA | [↗](https://lu.ma/qgi5rnam) |
 | From Data to Decisions with Agentic AI: A Hands-On Workshop for Project Leaders | 2026-12-14 | Ajax, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-ajax-presents-from-data-to-decisions-with-agentic-ai-a-hands-on-workshop-for-project-leaders/) |
+| Red Hour - 5 to 9 Society Year-End Reception | 2026-12-14 | Toronto, CA | [↗](https://lu.ma/cn6bk0yd) |
 | Code & Cocoa: 2026 Tech Retrospective | 2026-12-17 | Halifax, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-halifax-presents-code-amp-cocoa-2026-tech-retrospective-2026-12-17/) |
 | Dev Day - OpenSpec Day 4 | 2026-12-17 | Victoria, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-victoria-presents-dev-day-openspec-day-4/) |
-| The Year-End Social | 2026-12-18 | Surrey, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-surrey-presents-the-year-end-social/) |
 | 🎄 GDG Saskatoon Holiday Social 2026 | 2026-12-18 | Saskatoon, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-saskatoon-presents-gdg-saskatoon-holiday-social-2026/) |
 | ❄️ The Year-End Social · GDG Surrey | 2026-12-18 | Surrey, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-surrey-presents-the-year-end-social-gdg-surrey/) |
 | Build with AI: A Project Management Agent with Vertex AI and LangGraph | 2026-12-19 | Ajax, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-ajax-presents-build-with-ai-a-project-management-agent-with-vertex-ai-and-langgraph/) |
@@ -260,6 +249,7 @@
 | Which AI job will you have in 2027? | 2027-01-16 | Surrey, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-surrey-presents-which-ai-job-will-you-have-in-2027/) |
 | Code & Cocoa: Monthly Demos & Tech Talks | 2027-01-21 | Halifax, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-halifax-presents-code-amp-cocoa-monthly-demos-amp-tech-talks-2027-01-21/) |
 | Get Into Gear: Hackville 2027 - Ontario's First Product Hackathon | 2027-01-23 | Oakville, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sheridan-college-trafalgar-road-campus-oakville-canada-presents-get-into-gear-hackville-2027-ontarios-first-product-hackathon/) |
+| DevFest St. John's 2026 | 2027-01-30 | St. John's, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-st-johns-presents-devfest-st-johns-2026/) |
 | Agentic AI Summit 2027 | 2027-02-17 to 2027-02-18 | Vancouver | [↗](https://dev.events/conferences/agentic-ai-summit-2027-pafpimdg) |
 | ConFoo 2027 | 2027-02-24 to 2027-02-26 | Montreal | [↗](https://dev.events/conferences/con-foo-2027-tenwqwam) |
 | ConFoo Montreal | 2027-02-24 to 2027-02-26 | Montreal, Canada | [↗](https://confoo.ca/en/2027) |

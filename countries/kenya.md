@@ -1,19 +1,17 @@
 # Developer Events in Kenya
 
-19 upcoming events. [Back to the full directory](../README.md)
+17 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Women In Tech Summit Kenya 2026 | 2026-11-27 to 2026-11-28 | Nairobi (Kenya) | [↗](https://www.summit.womenintechblog.dev/) |
-| DevFest Pwani 2026 | 2026-11-28 | Mombasa, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-pwani-presents-devfest-pwani-2026/) |
-| Understanding Data Analysis: From Raw Data to useful insights | 2026-11-28 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-understanding-data-analysis-from-raw-data-to-useful-insights/) |
-| GitHub 2.0: Branches, Pull Requests and Your First Open-Source Contribution | 2026-11-28 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-nairobi-nairobi-kenya-presents-github-20-branches-pull-requests-and-your-first-open-source-contribution/) |
-| Practical Phishing Analysis and Modern threat detection Workshop | 2026-11-28 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-technical-university-of-kenya-nairobi-kenya-presents-practical-phishing-analysis-and-modern-threat-detection-workshop/) |
 | Builder’s Jam: Playable Web Games & Conversational AI Analytics | 2026-11-29 | Eldoret, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-moi-university-eldoret-kenya-presents-builders-jam-playable-web-games-amp-conversational-ai-analytics/) |
+| Launch Your Portfolio Website with AI | 2026-11-30 | Eldoret, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-eldoret-eldoret-kenya-presents-launch-your-portfolio-website-with-ai/) |
 | AI in Action: Conversational Analytics Workshop | 2026-12-01 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-ai-in-action-conversational-analytics-workshop/) |
+| Builder’s Jam: AI-Powered Web & Mobile Prototyping | 2026-12-01 | Eldoret, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-moi-university-eldoret-kenya-presents-builders-jam-ai-powered-web-amp-mobile-prototyping/) |
 | The Liftoff: Deploying a Live Web App on Google Cloud Compute Engine. | 2026-12-03 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-the-liftoff-deploying-a-live-web-app-on-google-cloud-compute-engine/) |
 | Decoding The Lead: AI/ML Kickoff | 2026-12-04 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-decoding-the-lead-aiml-kickoff/) |
 | JKUAT AI BUILD HACKDAY | 2026-12-05 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-jkuat-ai-build-hackday/) |
+| Capture The Flag (CTF) Cybersecurity Challenge | 2026-12-05 | Chuka, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chuka-university-chuka-kenya-presents-capture-the-flag-ctf-cybersecurity-challenge/) |
 | Launch Your Web-Based Video Game with AI | 2026-12-08 | Baraton, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-eastern-africa-baraton-eldoret-kenya-presents-launch-your-web-based-video-game-with-ai/) |
 | Africa Tech Summit Nairobi 2027 | 2027-02-10 to 2027-02-11 | Nairobi | [↗](https://dev.events/conferences/africa-tech-summit-nairobi-2027-d-hbcxtg) |
 | STARTUP GRIND NAIROBI TECH WEEK - DAY 1: "DEV(SEC)OPS & INFRASTRUCTURE" | 2027-06-28 | Nairobi, Kenya | [↗](https://www.startupgrind.com/events/details/startup-grind-nairobi-presents-startup-grind-nairobi-tech-week-day-1-devsecops-amp-infrastructure/) |
