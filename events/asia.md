@@ -71,7 +71,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Manus Fellow Event \| Build with Manus AI @ Quad Bangalore | 2026-11-28 | Bengaluru, IN | [↗](https://lu.ma/0d2dgzm6) |
 | Fireside chat & Networking I Discussing the Fractional CFO Opportunity | 2026-11-28 | Bengaluru, IN | [↗](https://lu.ma/smzsfhjk) |
 | Future of Data - Bangalore | 2026-11-28 | Bengaluru, IN | [↗](https://lu.ma/puppyg-rz8o) |
-| How to Raise Your First Startup Funding Round: A VC's Playbook | 2026-11-28 | Bengaluru, IN | [↗](https://lu.ma/ijtz55fy) |
 | Gillman Forest & Southern Ridge Discovery Walk | 2026-11-28 | Singapore, SG | [↗](https://lu.ma/58csc3uo) |
 | Happy Girl Walk: Geylang River | 2026-11-28 | Singapore, SG | [↗](https://lu.ma/qzkp8t3r) |
 | New Life Book Launch: The Mysterious Orangutan | 2026-11-28 | Singapore, SG | [↗](https://lu.ma/njzwip1q) |
@@ -102,7 +101,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | NCR Startup Afterhours – Founders & Builders Mixer | 2026-11-28 | New Delhi, DL, IN | [↗](https://allevents.in/new-delhi/ncr-startup-afterhours-founders-and-builders-mixer/4700031093280609) |
 | Design School S7: Beyond the Conversion Metric | 2026-11-28 | Bengaluru, IN | [↗](https://lu.ma/m2z6u3ya) |
 | Road to DevFest Karachi 2026 - Buildathon 02: Designers | 2026-11-28 | Karachi, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-kolachi-presents-road-to-devfest-karachi-2026-buildathon-02-designers/) |
-| On Boarding Member GDGOC UNESA | 2026-11-28 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-surabaya-surabaya-indonesia-presents-on-boarding-member-gdgoc-unesa/) |
 | Spatial Talks and Network #23 | 2026-11-28 | Bengaluru, IN | [↗](https://lu.ma/fq5m73ps) |
 | The Founder’s Room - Making Sense of AI, GTM and Enterprise Scale | 2026-11-28 | Bengaluru, IN | [↗](https://lu.ma/ek6vwhw4) |
 | Conversation Circle | 2026-11-28 | Bengaluru, IN | [↗](https://lu.ma/1vczpt83) |
@@ -561,7 +559,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | DevFest Pune 2026: Agentic AI, Tokenization & Quantum — Start, Build & Grow | 2026-12-13 | Pune, India | [↗](https://gdg.community.dev/events/details/google-gdg-pune-presents-devfest-pune-2026-agentic-ai-tokenization-amp-quantum-start-build-amp-grow/) |
 | DevFest Pune 2026: Build, Secure, Scale — Agentic AI, Tokenization & Quantum | 2026-12-13 | Pune, India | [↗](https://gdg.community.dev/events/details/google-gdg-pune-presents-devfest-pune-2026-build-secure-scale-agentic-ai-tokenization-amp-quantum/) |
 | DevFest Cloud Da Nang 2026 | 2026-12-13 | Da Nang, Vietnam | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-da-nang-presents-devfest-cloud-da-nang-2026/) |
-| GDG DevFest Surat 2026 | 2026-12-13 | Surat, India | [↗](https://gdg.community.dev/events/details/google-gdg-surat-presents-gdg-devfest-surat-2026/) |
 | DevFest Peshawar 2026: Agents of Change | 2026-12-13 | Peshawar, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-peshawar-presents-devfest-peshawar-2026-agents-of-change/) |
 | DevFest Ho Chi Minh 2026: Unlock the Agentic Era | 2026-12-13 | Ho Chi Minh City, Vietnam | [↗](https://gdg.community.dev/events/details/google-gdg-ho-chi-minh-city-presents-devfest-ho-chi-minh-2026-unlock-the-agentic-era/) |
 | Dreaming in Blue - A Christmas Cyanotype Experience | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/it5smpnu) |
@@ -636,7 +633,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | No Decks, No Pitches - Boxing Day BBQ at East Coast | 2026-12-26 | Singapore, SG | [↗](https://lu.ma/kdjndd7c) |
 | AWS Community Day Lahore 2026 | 2026-12-26 | Lahore (Pakistan) | [↗](https://awscommunity.pk/lahore) |
 | DEVFEST GWALIOR 2026 | 2026-12-26 | Gwalior, India | [↗](https://gdg.community.dev/events/details/google-gdg-gwalior-presents-devfest-gwalior-2026/) |
-| Ready to Build Your Career in DevOps & Multi Cloud Engineering? | 2026-12-26 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/ready-to-build-your-career-in-devops-and-multi-cloud-engineering/100002004879094341) |
 | GDG DevFest Chh. Sambhajinagar 2026 | 2026-12-26 | Aurangabad, India | [↗](https://gdg.community.dev/events/details/google-gdg-aurangabad-presents-gdg-devfest-chh-sambhajinagar-2026-1/) |
 | Devfest Jodhpur 2026 | 2026-12-27 | Jodhpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-jodhpur-presents-devfest-jodhpur-2026/) |
 | ABON Christmas Party 2026 \| ACS Christmas Feast | 2026-12-28 | Singapore, SG | [↗](https://lu.ma/v4p9e6zj) |
