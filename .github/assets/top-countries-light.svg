@@ -1,34 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="620" height="460" viewBox="0 0 620 460" role="img" aria-label="Where events happen">
 <rect x="0.5" y="0.5" width="619" height="459" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/>
 <text x="28" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#1f2328" font-weight="650">Where events happen</text>
-<text x="28" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e">Upcoming in-person events, top 10 of 65 countries</text>
+<text x="28" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e">Upcoming in-person events, top 10 of 66 countries</text>
 <text x="28" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">United States</text>
 <rect x="190" y="97" width="360" height="16" rx="4" fill="#6a5af0"/>
-<text x="558" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">677</text>
+<text x="558" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">690</text>
 <text x="28" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">Germany</text>
-<rect x="190" y="131" width="168" height="16" rx="4" fill="#6a5af0"/>
-<text x="366" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">315</text>
+<rect x="190" y="131" width="167" height="16" rx="4" fill="#6a5af0"/>
+<text x="365" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">321</text>
 <text x="28" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">United Kingdom</text>
-<rect x="190" y="165" width="151" height="16" rx="4" fill="#6a5af0"/>
-<text x="349" y="178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">284</text>
+<rect x="190" y="165" width="149" height="16" rx="4" fill="#6a5af0"/>
+<text x="347" y="178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">285</text>
 <text x="28" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">France</text>
-<rect x="190" y="199" width="143" height="16" rx="4" fill="#6a5af0"/>
-<text x="341" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">268</text>
+<rect x="190" y="199" width="141" height="16" rx="4" fill="#6a5af0"/>
+<text x="339" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">271</text>
 <text x="28" y="245" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">Canada</text>
-<rect x="190" y="233" width="137" height="16" rx="4" fill="#6a5af0"/>
-<text x="335" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">257</text>
+<rect x="190" y="233" width="135" height="16" rx="4" fill="#6a5af0"/>
+<text x="333" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">259</text>
 <text x="28" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">Singapore</text>
-<rect x="190" y="267" width="123" height="16" rx="4" fill="#6a5af0"/>
-<text x="321" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">231</text>
+<rect x="190" y="267" width="119" height="16" rx="4" fill="#6a5af0"/>
+<text x="317" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">229</text>
 <text x="28" y="313" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">India</text>
-<rect x="190" y="301" width="117" height="16" rx="4" fill="#6a5af0"/>
-<text x="315" y="314" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">220</text>
+<rect x="190" y="301" width="116" height="16" rx="4" fill="#6a5af0"/>
+<text x="314" y="314" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">223</text>
 <text x="28" y="347" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">Australia</text>
-<rect x="190" y="335" width="62" height="16" rx="4" fill="#6a5af0"/>
-<text x="260" y="348" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">117</text>
+<rect x="190" y="335" width="64" height="16" rx="4" fill="#6a5af0"/>
+<text x="262" y="348" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">122</text>
 <text x="28" y="381" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">Spain</text>
-<rect x="190" y="369" width="31" height="16" rx="4" fill="#6a5af0"/>
-<text x="229" y="382" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">58</text>
+<rect x="190" y="369" width="30" height="16" rx="4" fill="#6a5af0"/>
+<text x="228" y="382" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">57</text>
 <text x="28" y="415" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">Netherlands</text>
 <rect x="190" y="403" width="20" height="16" rx="4" fill="#6a5af0"/>
 <text x="218" y="416" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#59636e" font-weight="600" style="font-variant-numeric:tabular-nums">38</text>

@@ -1,40 +1,10 @@
 # Developer Events in Germany
 
-315 upcoming events. [Back to the full directory](../README.md)
+321 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | DevOpsCon Munich 2026 | 2026-11-20 to 2026-12-04 | Munich (Germany) | [↗](https://devopscon.io/muenchen/) |
-| [Free women only hike]: Wannsee/Düppeler Forst/Glienicker Park 🌲 (easy/moderate) | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/xj0gdm7u) |
-| Silent Tea Ceremony | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/m3dc1anp) |
-| Tech & Tennis Winter Mixer 26/04 | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/nwybsexw) |
-| VIVKO ⁕ Advent Wreath Workshop | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/c3w2o2rh) |
-| Christmas Embroidery Bookmarks | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/6uflquyw) |
-| Oneliness: A 2026 End-of-Year Gathering | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/gwos7r9u) |
-| ADVENT FAMILY WALK - STEADY CONNECT | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/tsj2aedj) |
-| Become a Marketing Detective for an Afternoon | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/6zwiz1it) |
-| Queer Well-being and Crafting：恐惧之后，我们做些什么？ | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/xn8no8wn) |
-| Treehouze presents: The Social Open | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/r8hv8iz3) |
-| Lets Pitch 2026 | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/kefxmt5g) |
-| Padel Tournament | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/6mww6h9c) |
-| SheConnects: SheLeads Community Event - Create&Chat x Art Café (Berlin) | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/33vqhkc7) |
-| Clärchens Ballhaus: Baumloben | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/jbqrz337) |
-| Queer Volleyball Club | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/bgb6vr1b) |
-| SUNDAY LONGRUN at CIC | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/evyt1cpy) |
-| The Missing Archives \| Translingual Writing Workshop | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/nzio99nr) |
-| Christmas Wreath Workshop | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/christmasworkshop) |
-| Advent Run Series #01 \| HOPE | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/gzi4wfiu) |
-| Sunday Silent Reading @ W66 Café | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/viai6lgy) |
-| Chanukka Stand | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/0qtupypt) |
-| BUILD TO RUN Ep. 2 | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/9zwba1kd) |
-| City Hike [8.5km] Ahrensfelde - Wuhletal | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/gt6j0rvm) |
-| [10 km] Hike from Griebnitzsee to Bohemian Xmas market 🎄 | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/wojytbst) |
-| The Bare Minimum Walk | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/r6mjrxrs) |
-| Nordic Xmas Market 🎄 — Around the World in Berlin Plates #22 | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/z8lgiakd) |
-| Из шкатулки в жизнь | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/kh9z30v6) |
-| Collage as a way of knowing yourself | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/7dhl2t8l) |
-| Coco Cengo Running Club By Pelin | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/72ukzz4r) |
-| Beruang Lari | 2026-11-29 | Berlin, DE | [↗](https://lu.ma/0ruv52f7) |
 | IT Security Summit Munich 2026 | 2026-11-30 to 2026-12-04 | Munich (Germany) | [↗](https://it-security-summit.com/munich/) |
 | Enterprise DevSecOps 2026 | 2026-11-30 to 2026-12-01 | Berlin | [↗](https://dev.events/conferences/enterprise-dev-sec-ops-2026-086xzhi1) |
 | Enterprise DevOps Summit 2026 | 2026-11-30 to 2026-12-01 | Berlin | [↗](https://dev.events/conferences/enterprise-dev-ops-summit-2026-onseyujt) |
@@ -55,6 +25,7 @@
 | AGI Strategy Self-Study Week | 2026-11-30 | Berlin, DE | [↗](https://lu.ma/jv1s3hge) |
 | 5v5 casual football (Indoor) [U Schlesisches Tor] | 2026-11-30 | Berlin, DE | [↗](https://lu.ma/n72lsnal) |
 | Free Yoga at a Prenzlauer Berg Studio | 2026-11-30 | Berlin, DE | [↗](https://lu.ma/2ezlnao9) |
+| Musikkurs für 4-6 jährige Kinder bei ENNA 16:50 | 2026-11-30 | Berlin, DE | [↗](https://lu.ma/h6g8oh0x) |
 | Cloudy Book Club: Becoming SRE - Chapter 11 to 18 (Part 3/3) 📕☁️ | 2026-12-01 | Munich, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-munich-presents-cloudy-book-club-becoming-sre-chapter-11-to-18-part-33/) |
 | Momentum AI Frankfurt 2026 | 2026-12-01 | Frankfurt am Main, Germany | [↗](https://myconnectivity.lu/en/event/momentum-ai-frankfurt-2026/) |
 | SHE/THEY Berlin – Xmas FLINTA* Coworking @The Delta Campus | 2026-12-01 | Berlin, DE | [↗](https://lu.ma/5f7t4h3u) |
@@ -76,6 +47,7 @@
 | Studio Hours – gemeinsam an deinen KI-Projekten weiterbauen | 2026-12-01 | Berlin, DE | [↗](https://lu.ma/h6g5j2fa) |
 | An AI Wishlist For The EU in 2027 | 2026-12-01 | Berlin, DE | [↗](https://lu.ma/3la06kog) |
 | Poly Crafting | 2026-12-01 | Berlin, DE | [↗](https://lu.ma/xupk0ufo) |
+| The Last Pause ✨ | 2026-12-01 | Berlin, DE | [↗](https://lu.ma/2mlo8kji) |
 | The JetBrains Tech Quiz 2026 | 2026-12-02 | Munich, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-technical-university-of-munich-munich-germany-presents-the-jetbrains-tech-quiz-2026/) |
 | FinWell Summit 2026 | 2026-12-02 | Berlin, DE | [↗](https://lu.ma/FinWell-Summit-2026) |
 | Hacker House 36 hours | 2026-12-02 | Berlin, DE | [↗](https://lu.ma/48f5c33r) |
@@ -104,6 +76,8 @@
 | The Table. Midlife health for women | 2026-12-02 | Berlin, DE | [↗](https://lu.ma/c38j4dgk) |
 | Next.js Night Berlin | 2026-12-02 | Berlin, DE | [↗](https://lu.ma/nextberlin) |
 | WEDNESDAY INTERVALS | 2026-12-02 | Berlin, DE | [↗](https://lu.ma/xlh9bjb1) |
+| RUN & SAUNA @ FUTURA HOUSE | 2026-12-02 | Berlin, DE | [↗](https://lu.ma/3ikfmhtu) |
+| Futura House Xmas Night 🎄 | 2026-12-02 | Berlin, DE | [↗](https://lu.ma/futura-ucva) |
 | GDG Nuremberg - 10th anniversary | 2026-12-03 | Nürnberg, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-nuremberg-presents-gdg-nuremberg-10th-anniversary/) |
 | Building AI-Native Backends in Go: Spec-Compliant MCP Servers with mcp-go | 2026-12-03 | Munich, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-munich-gophers-presents-building-ai-native-backends-in-go-spec-compliant-mcp-servers-with-mcp-go/) |
 | Kickoff Meetup: The Future of Tech | 2026-12-03 | Hanover, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-hannover-presents-kickoff-meetup-the-future-of-tech/) |
@@ -206,6 +180,8 @@
 | Lo que quería decir | 2026-12-05 | Berlin, DE | [↗](https://lu.ma/6kidl694) |
 | UG Christmas party | 2026-12-05 | Berlin, DE | [↗](https://lu.ma/kz8a5wxe) |
 | XDesign.Club Afterparty | 2026-12-05 | Berlin, DE | [↗](https://lu.ma/hxkw0wfq) |
+| ✨ FoodMato Creator Connect — Berlin | 2026-12-05 | Berlin, DE | [↗](https://lu.ma/0b4005b1) |
+| Robot Arm Meetup: SO-101 builders | 2026-12-05 | Berlin, DE | [↗](https://lu.ma/eqnnn6w0) |
 | Small Group Strength Training #1: Lower Body, Beginner | 2026-12-06 | Berlin, DE | [↗](https://lu.ma/2tlkwvmg) |
 | Advent Run Series #02 \| PEACE | 2026-12-06 | Berlin, DE | [↗](https://lu.ma/9nvhbcqr) |
 | Dramaless Reading Group in Friedrichshain | 2026-12-06 | Berlin, DE | [↗](https://lu.ma/j4pp9w3u) |
@@ -221,6 +197,9 @@
 | Tardeo de Hispanos - BERLÍN | 2026-12-06 | Berlin, DE | [↗](https://lu.ma/syo8s5w0) |
 | Filmmakers & Movie Nerds Meetup | 2026-12-06 | Berlin, DE | [↗](https://lu.ma/1n6n5oob) |
 | The Grief Sanctuary | 2026-12-06 | Berlin, DE | [↗](https://lu.ma/dcjmgkic) |
+| SUNDAY LONGRUN at CIC | 2026-12-06 | Berlin, DE | [↗](https://lu.ma/cpbpszs0) |
+| contemp//movement | 2026-12-06 | Berlin, DE | [↗](https://lu.ma/amimmsyj) |
+| Flowers & Objects ✿ Vivko Studio × Abnormal Objects | 2026-12-06 | Berlin, DE | [↗](https://lu.ma/scrhfdmb) |
 | IT-Tage | 2026-12-07 | Frankfurt am Main, Germany | [↗](https://www.it-tage.org) |
 | IT-Tage 2026 | 2026-12-07 to 2026-12-10 | Frankfurt | [↗](https://dev.events/conferences/it-tage-2026-6azb9oo) |
 | Gemeinsam Weihnachtsbriefe gestalten x ArtNight x Markthalle Neun x Nora Blum | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/nzlvtuqp) |
@@ -248,6 +227,33 @@
 | Idea to PCB in your hand | 2026-12-08 | Berlin, DE | [↗](https://lu.ma/1rc04yji) |
 | Local Hub Berlin: Holiday Extravaganza ✨ | 2026-12-08 | Berlin, DE | [↗](https://lu.ma/41c4r923) |
 | Späti Stories x Yorck Kino: VICTORIA (OmeU) + Q&A | 2026-12-08 | Berlin, DE | [↗](https://lu.ma/vmm3sx6r) |
+| Collective Singing - Room to Resonate | 2026-12-08 | Berlin, DE | [↗](https://lu.ma/dy6tre7s) |
+| EBS Alumni Weihnachtszauber am Gendarmenmarkt | 2026-12-08 | Berlin, DE | [↗](https://lu.ma/mcpl9doa) |
+| Go-to-Dinner | 2026-12-08 | Berlin, DE | [↗](https://lu.ma/8947efm4) |
+| Karla Christmas Dinner | 2026-12-08 | Berlin, DE | [↗](https://lu.ma/c7d5tkxb) |
+| Men's Embodiment Group Berlin | 2026-12-08 | Berlin, DE | [↗](https://lu.ma/24mukyww) |
+| Coffee & Code #10 | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/coffee-and-code-10) |
+| SKILLY AI-HUB #4 – KI trifft KI | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/aiq9xf6v) |
+| ZukunftsCafé - Nachhaltiges Investieren - Gast: Facing Finance | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/tx8qmavt) |
+| Big Ambitions. Good Company. 🥂 — NXTLX × Avant Now — The Year-End Gathering | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/qbib49jz) |
+| Schreibatelier: Entlernen. Erinnern. Schreiben. | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/dltpuayb) |
+| Klangreise & Jahresreflexion zum Neumond | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/ausm9sqt) |
+| Berlin. Pitch Demo Night | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/acmqr33o) |
+| JFE Berlin: Chanukah Pitch Night | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/6toq3k33) |
+| Microsoft Data & AI Berlin | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/9fcg0me5) |
+| Mobile & AI meet-up | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/qsev3dz9) |
+| Moritz Holländer - Gründerszene x The Delta | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/13th) |
+| Snowflake Berlin Pre-Holiday Meetup 🎄✨🍺 | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/4pmtygle) |
+| Abnormal Paper Lamp Workshop! <3 | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/fa7o5ilo) |
+| 🇩🇪 Berlin CPTO Drinks and AI Talks \| Coding Partners | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/jq82k1i4) |
+| Chemsex Support & Change Group #5 | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/r0bgsndu) |
+| Fintech Ladies x Banxware: Deep Dive in Berlin | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/c2o71m05) |
+| Young VC Drinks Christmas Ed. 🎄 | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/10eures9) |
+| Her Sound: Volume 9 – The Celebration Edition 🎈 | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/y8czh9z7) |
+| One Last Prompt #4 (by episcope) - Xmas edition | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/juzwrqk3) |
+| SUPPER CLUB: Nature as a Teacher | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/jyt4uqnh) |
+| Lucid dreaming for personal and spiritual development | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/fmm3qy49) |
+| B-Movie Night: Skyscraper (1996) | 2026-12-09 | Berlin, DE | [↗](https://lu.ma/jpwkg26c) |
 | DevFest 2026 Ahlen | 2026-12-12 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-devfest-2026-ahlen/) |
 | DevFest Ahlen 2026 \| The AI Agentic Era 🚀 | 2026-12-12 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-devfest-ahlen-2026-the-ai-agentic-era/) |
 | Christmas Market Get-Together | 2026-12-16 | Frankfurt, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-frankfurt-school-of-finance-management-frankfurt-germany-presents-christmas-market-get-together/) |

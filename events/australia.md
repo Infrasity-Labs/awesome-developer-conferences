@@ -19,6 +19,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Forza End of Year Drinks - Sydney | 2026-12-03 | Sydney, AU | [↗](https://lu.ma/d2oivciv) |
 | Startup Coffee Social #39 | 2026-12-03 | Sydney, AU | [↗](https://lu.ma/arv9qegy) |
 | AFC Sydney EOY Christmas Drinks | 2026-12-03 | Sydney, AU | [↗](https://lu.ma/aussie-15bt) |
+| Using AI Responsibly in Research Panel (In Collabration with Uni of QLD) | 2026-12-03 | Brisbane, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-brisbane-presents-using-ai-responsibly-in-research-panel-in-collabration-with-uni-of-qld/) |
 | Founders Outside: Sydney Harbour Walk and Drinks | 2026-12-04 | Sydney, AU | [↗](https://lu.ma/frd4znr5) |
 | DDD Brisbane 2026 | 2026-12-05 | Brisbane | [↗](https://dev.events/conferences/ddd-brisbane-2026-mdv-6-a) |
 | DevFest 2026: Nova Scotia | 2026-12-05 | Sydney, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-sydney-presents-devfest-2026-nova-scotia/) |
@@ -27,6 +28,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | 5km a day @ NeurIPS Sydney | 2026-12-06 | Sydney, AU | [↗](https://lu.ma/m08mjsfm) |
 | Meet with Modal at NeurIPS Sydney '26 | 2026-12-06 | Sydney, AU | [↗](https://lu.ma/modal_neurips_sydney) |
 | Prior Open: Rooftop Breakfast at NeurIPS Sydney | 2026-12-06 | Sydney, AU | [↗](https://lu.ma/ukrmazgm) |
+| PauseAI Social Catch up @ NeurIPS Sydney | 2026-12-06 | Sydney, AU | [↗](https://lu.ma/6ridtv1g) |
 | YOW! Brisbane 2026 | 2026-12-07 to 2026-12-09 | Brisbane | [↗](https://dev.events/conferences/yow-brisbane-2026-wwf7hor1) |
 | The State of Frontier AI Evaluation and Red Teaming | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/h88d5x3l) |
 | Whispers: An Interactive Screening | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/a1lzm56r) |
@@ -74,6 +76,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Benchmark NeurIPS Researchers Lunch | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/ccv8zply) |
 | NeurIPS After Hours: Sydney Harbour Cruise with Handshake AI | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/anh8h92p) |
 | SGLang × Ricursive Meetup at NeurIPS 2026 | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/sglang-v7q4) |
+| Together Table: NeurIPS Sydney edition | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/TogetherTable-NeurIPS) |
 | Difinity Conference - Melbourne - 2026 | 2026-12-10 to 2026-12-11 | Melbourne (Australia) | [↗](https://difinitymelbourne.com/) |
 | End of Year Celebration! | 2026-12-10 | Melbourne, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-melbourne-presents-end-of-year-celebration/) |
 | AI Safety Networking Night - Sydney Conference Week | 2026-12-10 | Sydney, AU | [↗](https://lu.ma/qw32xqfa) |
@@ -84,11 +87,13 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Celebrate 2026 with EtA Central | 2026-12-10 | Sydney, AU | [↗](https://lu.ma/31gpp8ql) |
 | Rocketlane Engage- Sydney | 2026-12-10 | Sydney, AU | [↗](https://lu.ma/sydney-26) |
 | Unfiltered AI by AWS Community | 2026-12-10 | Sydney, AU | [↗](https://lu.ma/i4qhi3gw) |
+| Open-Source AI Soirée | 2026-12-10 | Sydney, AU | [↗](https://lu.ma/aikqtx79) |
 | Fabric Friday Melbourne | 2026-12-11 | Melbourne | [↗](https://dev.events/conferences/fabric-friday-melbourne-5wbxivr6) |
 | Full-Duplex Voice Al Meetup @ NeurIPS 2026 | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/ey5bxuwx) |
 | Devfest 2026: Build It, Guard It, Ship It: Building Secure AI Apps (Workshop) | 2026-12-11 | Darwin, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-darwin-presents-devfest-2026-build-it-guard-it-ship-it-building-secure-ai-apps-workshop/) |
 | Startup Pitch Events Sydney: 5 Founders on Stage | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/y7zwsise) |
 | AI & Tech Networking Event in Sydney by Ascent Valley | 2026-12-11 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-and-tech-networking-event-in-sydney-by-ascent-valley/100002004670033033) |
+| Advancing AI-based Global Weather Forecasting | 2026-12-11 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-advancing-ai-based-global-weather-forecasting/) |
 | Harness²: Recursive Agent Harnessing for an Open World | 2026-12-15 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-harness2-recursive-agent-harnessing-for-an-open-world/) |
 | Launch Walk | 2026-12-15 | Sydney, AU | [↗](https://lu.ma/2v0x3bnp) |
 | Christmas Networking Drinks | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/9judywon) |
