@@ -1,11 +1,9 @@
 # Developer Events in Egypt
 
-24 upcoming events. [Back to the full directory](../README.md)
+22 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Session 4 : Network Mastery: Mapping Your Digital World | 2026-11-30 | Cairo, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-future-academy-cairo-egypt-presents-session-4-network-mastery-mapping-your-digital-world-2026-11-30/) |
-| session 3(Core Team): Supervised Learning Workshop | 2026-11-30 | Zagazig, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-zagazig-university-zagazig-egypt-presents-session-3core-team-supervised-learning-workshop/) |
 | Session 7 - Introduction to UX Research (UX) | 2026-12-01 | Zagazig, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-zagazig-university-zagazig-egypt-presents-session-7-introduction-to-ux-research-ux/) |
 | AI Session 4 : Python Essentials: Mastering Data Structures and Functions | 2026-12-01 | Cairo, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-future-academy-cairo-egypt-presents-ai-session-4-python-essentials-mastering-data-structures-and-functions-2026-12-01/) |
 | Data Analysis Session 5 : Mastering Data Metrics: Aggregate Functions Workshop | 2026-12-02 | Cairo, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-future-academy-cairo-egypt-presents-data-analysis-session-5-mastering-data-metrics-aggregate-functions-workshop-2026-12-02/) |

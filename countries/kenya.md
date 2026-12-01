@@ -1,19 +1,20 @@
 # Developer Events in Kenya
 
-22 upcoming events. [Back to the full directory](../README.md)
+23 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Launch Your Portfolio Website with AI | 2026-11-30 | Eldoret, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-eldoret-eldoret-kenya-presents-launch-your-portfolio-website-with-ai/) |
-| ARP Part 1: Our Toolkit | 2026-11-30 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-arp-part-1-our-toolkit/) |
-| Hackathon Navigator: How to find the right one for you | 2026-11-30 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-hackathon-navigator-how-to-find-the-right-one-for-you/) |
 | AI in Action: Conversational Analytics Workshop | 2026-12-01 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-ai-in-action-conversational-analytics-workshop/) |
 | Builder’s Jam: AI-Powered Web & Mobile Prototyping | 2026-12-01 | Eldoret, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-moi-university-eldoret-kenya-presents-builders-jam-ai-powered-web-amp-mobile-prototyping/) |
 | Gemini & AI-Powered To-Do App Workshop | 2026-12-01 | Eldoret, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-eldoret-eldoret-kenya-presents-gemini-amp-ai-powered-to-do-app-workshop/) |
 | Android App Development with AI Studio Kickoff | 2026-12-01 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-technical-university-of-kenya-nairobi-kenya-presents-android-app-development-with-ai-studio-kickoff/) |
+| Build and Publish Your First Android App with AI Studio | 2026-12-01 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-technical-university-of-kenya-nairobi-kenya-presents-build-and-publish-your-first-android-app-with-ai-studio/) |
 | Builders Jam Series \| Session 2: Full-Stack AI Web Apps & Cloud Games | 2026-12-02 | Chuka, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chuka-university-chuka-kenya-presents-builders-jam-series-session-2-full-stack-ai-web-apps-amp-cloud-games/) |
+| Cybersecurity Bootcamp: Master Linux & Penetration Testing. | 2026-12-02 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-cybersecurity-bootcamp-master-linux-amp-penetration-testing/) |
 | The Liftoff: Deploying a Live Web App on Google Cloud Compute Engine. | 2026-12-03 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-the-liftoff-deploying-a-live-web-app-on-google-cloud-compute-engine/) |
 | Builders Jam Series \| Session 3: Android AI Apps & Location Intelligence Agents | 2026-12-03 | Chuka, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chuka-university-chuka-kenya-presents-builders-jam-series-session-3-android-ai-apps-amp-location-intelligence-agents/) |
+| Builder’s Jam: Intelligent Data Agents & Secure Mobile Apps | 2026-12-03 | Eldoret, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-moi-university-eldoret-kenya-presents-builders-jam-intelligent-data-agents-amp-secure-mobile-apps/) |
+| Linear Regression with Scikit-Learn | 2026-12-03 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-linear-regression-with-scikit-learn/) |
 | Decoding The Lead: AI/ML Kickoff | 2026-12-04 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-decoding-the-lead-aiml-kickoff/) |
 | JKUAT AI BUILD HACKDAY | 2026-12-05 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-jkuat-ai-build-hackday/) |
 | Capture The Flag (CTF) Cybersecurity Challenge | 2026-12-05 | Chuka, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chuka-university-chuka-kenya-presents-capture-the-flag-ctf-cybersecurity-challenge/) |

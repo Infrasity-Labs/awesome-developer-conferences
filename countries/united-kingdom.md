@@ -1,36 +1,9 @@
 # Developer Events in United Kingdom
 
-285 upcoming events. [Back to the full directory](../README.md)
+320 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| AI & Tech Startups, Investors, Professionals Networking Event | 2026-11-30 | London, EN, GB | [↗](https://allevents.in/london/ai-and-tech-startups-investors-professionals-networking-event/100002003772372105) |
-| Global Open Source AI Summit | 2026-11-30 | London, EN, GB | [↗](https://allevents.in/london/global-open-source-ai-summit/100002003504489862) |
-| 1 & 7 Breakfasts | 2026-11-30 | London, GB | [↗](https://lu.ma/y5zp3suy) |
-| Builders Breakfast Hack - Replit x Corgi | 2026-11-30 | London, GB | [↗](https://lu.ma/888tll3e) |
-| TfL Insight Day \| Opportunities Series with Motivez | 2026-11-30 | London, GB | [↗](https://lu.ma/hp9e8b98) |
-| Asia House Chair Dominic Barton In Conversation With Palliser’s James Smith: Japan’s Economic Future – Investment, Reform, Competitiveness | 2026-11-30 | London, GB | [↗](https://lu.ma/s7kvdam1) |
-| Understanding Funding and VC in MedTech with Dr Meenakshi Jhala | 2026-11-30 | London, GB | [↗](https://lu.ma/a8eb0jwu) |
-| Geovation Ideathon | 2026-11-30 | London, GB | [↗](https://lu.ma/x706m7de) |
-| Become AI Native - Ft. HelloPM | 2026-11-30 | London, GB | [↗](https://lu.ma/9cxdm5j5) |
-| CAD & Cure: 3D Design & Silicone Molding Workshop | 2026-11-30 | London, GB | [↗](https://lu.ma/6im7wujt) |
-| Tech Leaders London - November 2026 | 2026-11-30 | London, GB | [↗](https://lu.ma/6wwbfdqo) |
-| Attention Is All You Need | 2026-11-30 | London, GB | [↗](https://lu.ma/ayo4uist) |
-| Black British Music (Underrepresented Genres) | 2026-11-30 | London, GB | [↗](https://lu.ma/ydp2tg3h) |
-| Christians In Startups London, Christmas Party | 2026-11-30 | London, GB | [↗](https://lu.ma/puo8ijo2) |
-| Don’t Dilute to Build: Financing Hardware Growth | 2026-11-30 | London, GB | [↗](https://lu.ma/zx42d0t4) |
-| From University to a $13.7B IPO: Founder of Unity | 2026-11-30 | London, GB | [↗](https://lu.ma/p3vxufg9) |
-| Net.thatworks Launch | 2026-11-30 | London, GB | [↗](https://lu.ma/w7jpfpur) |
-| VC Pitch Night \| Impact Startups | 2026-11-30 | London, GB | [↗](https://lu.ma/novabook-5dbk) |
-| CRO Summit Panellist Dinner | 2026-11-30 | London, GB | [↗](https://lu.ma/xo5my45y) |
-| Games Night 2.0 | 2026-11-30 | London, GB | [↗](https://lu.ma/1pp73g8p) |
-| How To Get Into: Laidlaw Scholars | 2026-11-30 | London, GB | [↗](https://lu.ma/wdwcm2ee) |
-| Offline Reading Party 📚 \| The Law of the Sublime 📖 Robert Greene \| TOC x Profile Books \| The Hearth, Queen's Park | 2026-11-30 | London, GB | [↗](https://lu.ma/4xt1f7jp) |
-| Artists Anonymous | 2026-11-30 | London, GB | [↗](https://lu.ma/twtybtxt) |
-| Campaign Lab Autumn Hack Night! | 2026-11-30 | London, GB | [↗](https://lu.ma/pn8du6nq) |
-| Kinetic Collective: Golf Social | 2026-11-30 | London, GB | [↗](https://lu.ma/mfb1upkx) |
-| Speed D(eb)ating | 2026-11-30 | London, GB | [↗](https://lu.ma/x47aaueo) |
-| Let's Talk LinkedIn | 2026-11-30 | London, GB | [↗](https://lu.ma/pugsiq28) |
 | Chief AI Officer Summit London | 2026-12-01 | London | [↗](https://dev.events/conferences/chief-ai-officer-summit-london-ol9qeuex) |
 | ivee x Corgi: Sales & Commercial Hiring Morning | 2026-12-01 | London, GB | [↗](https://lu.ma/1xq3tg46) |
 | AI Breakfast Club | 2026-12-01 | London, GB | [↗](https://lu.ma/4wzc30o7) |
@@ -93,6 +66,8 @@
 | Tuesdays @ Casa Tumbao 01.12.2026 | 2026-12-01 | London, GB | [↗](https://lu.ma/6eloyrwm) |
 | capital run #73 | 2026-12-01 | London, GB | [↗](https://lu.ma/skjmxr56) |
 | Finance Bootcamp Session 2 | 2026-12-01 | London, GB | [↗](https://lu.ma/itcdhapv) |
+| The Voice of Tech - London Java User Group meetup | 2026-12-01 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-voice-of-tech-london-java-user-group-meetup-tickets-2004182529898) |
+| Brazilian Fitdance Class in London \| DANCEWORKS | 2026-12-01 | London, GB | [↗](https://lu.ma/xp5uojmv) |
 | Product-Led Summit London | 2026-12-02 to 2026-12-03 | London | [↗](https://dev.events/conferences/product-led-summit-london-ffmjdiyx) |
 | SG London - AI Demo Night 2026 | 2026-12-02 | London, United Kingdom | [↗](https://www.startupgrind.com/events/details/startup-grind-london-presents-sg-london-ai-demo-night-2026/) |
 | AI Builders London - Dec 2 | 2026-12-02 | London, EN, GB | [↗](https://allevents.in/london/ai-builders-london-dec-2/100002004954381527) |
@@ -181,6 +156,10 @@
 | Crafts Workshop | 2026-12-02 | London, GB | [↗](https://lu.ma/zs4nshu6) |
 | Founding, VC and taking a UK startup to the US - Fireside chat with Soma Pirityi (Forbes 30 under 30) | 2026-12-02 | London, GB | [↗](https://lu.ma/k3w7qdzg) |
 | FA Social Dinner | 2026-12-02 | London, GB | [↗](https://lu.ma/e7k0nuc8) |
+| SO-101 Humanoid Arm Workshop (Part 1) | 2026-12-02 | London, GB | [↗](https://lu.ma/93i8f7le) |
+| ATLAS x TRN - Christmas Social in London | 2026-12-02 | London, GB | [↗](https://lu.ma/hilo3b1d) |
+| FANTASTIC PLASTIC(ITY) 🧠 | 2026-12-02 | London, GB | [↗](https://lu.ma/sogp6dxg) |
+| Pakistani Cinema Vinyl Listening Session | 2026-12-02 | London, GB | [↗](https://lu.ma/pcaghbeu) |
 | Finance Transformation Deep-Dive | 2026-12-03 | London, GB | [↗](https://lu.ma/uwedtwts) |
 | ABM AGENTS IN THE WILD | 2026-12-03 | London, GB | [↗](https://lu.ma/t6tnxu53) |
 | BrandFlakes - The Breakfast of Marketing Champions | 2026-12-03 | London, GB | [↗](https://lu.ma/cv00ikvx) |
@@ -237,16 +216,68 @@
 | Voice AI in HealthTech: The Future of Ambient Intelligence | 2026-12-03 | London, GB | [↗](https://lu.ma/fimimqjw) |
 | Flirt With The Universe: Private View | 2026-12-03 | London, GB | [↗](https://lu.ma/4biht6zd) |
 | 🌹 Sisters Nasheed Night | 2026-12-03 | London, GB | [↗](https://lu.ma/rj731han) |
+| AI and Tech Professionals Networking Event | 2026-12-03 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/ai-and-tech-professionals-networking-event-tickets-2004472146148) |
+| Morning Run Club @ Encode X Laylight | 2026-12-03 | London, GB | [↗](https://lu.ma/v8buokr5) |
+| AI Operator Breakfast - Shoreditch | 2026-12-03 | London, GB | [↗](https://lu.ma/4t1u1lrh) |
+| Caligra open house | 2026-12-03 | London, GB | [↗](https://lu.ma/1hai2s84) |
+| AI with Python, Week 4: Make Predictions with AI | 2026-12-03 | London, GB | [↗](https://lu.ma/ycybwgv7) |
+| EYMC New Joiners' Social | 2026-12-03 | London | [↗](https://lu.ma/151381gb) |
+| A Toast to 2026 (London) | 2026-12-03 | London, GB | [↗](https://lu.ma/focnqjps) |
+| Christmas Party 2026 🎄 | 2026-12-03 | London, GB | [↗](https://lu.ma/uwr64y4l) |
+| Christmas party- Curl & Connect | 2026-12-03 | London, GB | [↗](https://lu.ma/flagright-london-christmas-party) |
+| Health Foundry turns 10 | 2026-12-03 | London, GB | [↗](https://lu.ma/fp4naovw) |
+| Incomplete Ideas | 2026-12-03 | London, GB | [↗](https://lu.ma/9cqk1272) |
+| Inward Bound Industry Panel | 2026-12-03 | London, GB | [↗](https://lu.ma/sj3bdm34) |
+| London Fintech and Agentic Commerce Drinks #2 | 2026-12-03 | London, GB | [↗](https://lu.ma/2ifnn4la) |
+| London Orbit - Space Socials | 2026-12-03 | London, GB | [↗](https://lu.ma/i7w4fh0y) |
+| Showcase: Artlist x Wonder | 2026-12-03 | London, GB | [↗](https://lu.ma/wonder-817j) |
+| Social Media Creators & Influencers Meetup London #26 | 2026-12-03 | London, GB | [↗](https://lu.ma/h21fmgsj) |
+| South LDN Women’s Only 🏀 | 2026-12-03 | London, GB | [↗](https://lu.ma/92ol894k) |
+| Supper Club in London featuring Rox Holohan | 2026-12-03 | London, GB | [↗](https://lu.ma/cshl1ttm) |
+| The 12 Agents of Christmas | 2026-12-03 | London, GB | [↗](https://lu.ma/ae4shfwl) |
+| THE ART OF AGEING WELL, PANEL TALKS AND DISCUSSION | 2026-12-03 | London, GB | [↗](https://lu.ma/ic8lb581) |
+| The Equity Estate Book Launch | 2026-12-03 | London, GB | [↗](https://lu.ma/dvoz9l54) |
+| Wine & Words | 2026-12-03 | London, GB | [↗](https://lu.ma/8o6704ou) |
+| Winter Wellness - UNTIL x W-Wellness | 2026-12-03 | London, GB | [↗](https://lu.ma/g6tsrsg1) |
+| Che3kz: CHE3KEH Link Up LONDON | 2026-12-03 | London, GB | [↗](https://lu.ma/y2eil0tv) |
+| Circle of Kurds: The Exit Code | 2026-12-03 | London, GB | [↗](https://lu.ma/6k9yfu3x) |
+| Hardo & Co - Closing Night | 2026-12-03 | London, GB | [↗](https://lu.ma/vd4m4qb6) |
+| Jack & Jill x Odin Poker night | 2026-12-03 | London, GB | [↗](https://lu.ma/c0930nft) |
+| ✨ Jingle & Mingle ✨ with Seapoint, Aether and Shuttle | 2026-12-03 | London, GB | [↗](https://lu.ma/tzp3nmju) |
+| LEV London — Second Edition | 2026-12-03 | London, GB | [↗](https://lu.ma/5v5ldswl) |
+| Moving Parts: A Night of Comedy & Clowning - GUCU Fundraiser | 2026-12-03 | London, GB | [↗](https://lu.ma/t0xr1p3p) |
+| Scores Over London: A Christmas Experience at Choisez Studio | 2026-12-03 | London, GB | [↗](https://lu.ma/ynrt0rdc) |
+| Sketch & Sip - Life Drawing at The Snooty Fox with Izy Dixon | 2026-12-03 | London, GB | [↗](https://lu.ma/lti79vsg) |
+| The Inner Circle: London edition | 2026-12-03 | London, GB | [↗](https://lu.ma/665on935) |
+| Vietnamese Appreciation Group: Monthly Dinner Dec-26 | 2026-12-03 | London, GB | [↗](https://lu.ma/i0z35k2f) |
+| Hardware Scale-up Night | 2026-12-03 | London, GB | [↗](https://lu.ma/fdh4jkyr) |
 | TPU Learning Club: High-Performance AI — Build, Optimize & Scale | 2026-12-05 | Romford, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-essex-presents-tpu-learning-club-high-performance-ai-build-optimize-amp-scale/) |
 | Oxford DevFest 2026 | 2026-12-05 | Oxford, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-oxford-presents-oxford-devfest-2026/) |
+| Hellenic Tech Network Christmas Party | 2026-12-05 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/hellenic-tech-network-christmas-party-tickets-2005423788536) |
+| Rooftop Networking Night \| Founders, Finance, Tech & Business Professionals | 2026-12-08 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/rooftop-networking-night-founders-finance-tech-business-professionals-tickets-2004359094006) |
+| Tech Networking Event by Startup Valley in London | 2026-12-08 | London, England, GB | [↗](https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-in-london-tickets-2002217441265) |
+| Tech & Business Networking in London | 2026-12-08 | London, England, GB | [↗](https://www.eventbrite.com/e/tech-business-networking-in-london-tickets-2002217392118) |
 | droidcon London | 2026-12-09 | London, U.K. | [↗](https://london.droidcon.com) |
+| AI TECH Startup Pitch & Investor Networking I London | 2026-12-09 | London, England, GB | [↗](https://www.eventbrite.com/e/ai-tech-startup-pitch-investor-networking-i-london-tickets-2004865255950) |
+| AI Tech & Startup Night — London | 2026-12-09 | London, England, GB | [↗](https://www.eventbrite.com/e/ai-tech-startup-night-london-tickets-2004860104542) |
+| Tech and Business Networking \| Elevating Your Potential - London | 2026-12-09 | London, England, GB | [↗](https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-london-tickets-2004901925630) |
+| London FinTechs Network City Xmas "Tech Toast" Make FinTech Connections | 2026-12-10 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-fintechs-network-city-xmas-tech-toast-make-fintech-connections-tickets-1998867325980) |
+| Xmas 2026 Fintech & Tech Startup Networking Breakfast In The City | 2026-12-10 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/xmas-2026-fintech-tech-startup-networking-breakfast-in-the-city-tickets-1998867239722) |
 | BSides London 2026 | 2026-12-12 | London (UK) | [↗](http://bsides.london/) |
+| Tech, AI, FinTech & Start-ups Business Networking Event London | 2026-12-18 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/tech-ai-fintech-start-ups-business-networking-event-london-tickets-2005136684801) |
+| AI, SaaS, Software, Cybersecurity & Tech Founders Networking Event London | 2026-12-18 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/ai-saas-software-cybersecurity-tech-founders-networking-event-london-tickets-2005136826224) |
+| London Tech Night for Startups, Funding, Investors & Innovation | 2026-12-23 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-tech-night-for-startups-funding-investors-innovation-tickets-2005076548933) |
+| London AI Networking Event \| Fintech, Digital & Tech Innovation Meetup | 2026-12-23 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-ai-networking-event-fintech-digital-tech-innovation-meetup-tickets-2004074144715) |
+| Elite Networking for Tech Entrepreneurs, Directors & Business Leaders | 2026-12-23 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/elite-networking-for-tech-entrepreneurs-directors-business-leaders-tickets-2005083613062) |
+| The London Network Event , Startup Founders, Tech Entrepreneurs, Investors | 2027-01-13 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-london-network-event-startup-founders-tech-entrepreneurs-investors-tickets-2001549917684) |
 | Bett Show UK 2027 | 2027-01-20 to 2027-01-22 | London | [↗](https://dev.events/conferences/bett-show-uk-2027-m4hosu6m) |
 | Founders & AI: How to Build an AI Startup That Big Tech Can’t K*ll | 2027-01-21 | London, EN, GB | [↗](https://allevents.in/london/founders-and-ai-how-to-build-an-ai-startup-that-big-tech-cant-kll/100002004722810893) |
 | DevFest London 2026 | 2027-01-23 | London | [↗](https://dev.events/conferences/dev-fest-london-2026-zqmywqov) |
 | NDC London | 2027-01-25 | London, United Kingdom | [↗](https://ndclondon.com/) |
+| Trends in Defence Tech | 2027-01-27 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/trends-in-defence-tech-tickets-2005087200793) |
 | DevOps Dreamin’ London 2027 | 2027-01-28 | London | [↗](https://dev.events/conferences/dev-ops-dreamin-london-2027-rfja0u-o) |
 | Agentic AI with Google Cloud - Part 1 | 2027-01-28 | Manchester, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-manchester-presents-agentic-ai-with-google-cloud-part-1/) |
+| Southern Manufacturing & Electronics 2027 | 2027-02-02 to 2027-02-04 | Farnborough, United Kingdom | [↗](https://register.visitcloud.com/survey/2y3s6tjt5qxzf) |
 | TechEx Global 2027 | 2027-02-03 to 2027-02-04 | London | [↗](https://dev.events/conferences/tech-ex-global-2027-vtxklttj) |
 | AI & Big Data Expo Global 2027 | 2027-02-03 to 2027-02-04 | London, United Kingdom | [↗](https://www.ai-expo.net/global/) |
 | Cisco Live 2027 London | 2027-02-08 to 2027-02-12 | London | [↗](https://dev.events/conferences/cisco-live-2027-london-tcpd8-v) |
@@ -265,11 +296,15 @@
 | European Chatbot and Conversational AI Summit 2027 | 2027-03-17 to 2027-03-18 | Edinburgh, United Kingdom | [↗](https://theeuropeanchatbot.com/) |
 | Underwater Innovations: Elementz × GDG on Campus Aberdeen Hackathon \| £1,000 in Prizes | 2027-04-10 | Aberdeen, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-aberdeen-aberdeen-scotland-presents-underwater-innovations-elementz-x-gdg-on-campus-aberdeen-hackathon-ps1000-in-prizes/) |
 | QCon London 2027 | 2027-04-13 to 2027-04-16 | London | [↗](https://dev.events/conferences/q-con-london-2027-n0biwqkj) |
+| Tech.eu Summit London 2027 | 2027-04-20 to 2027-04-21 | London, United Kingdom | [↗](https://www.sesamers.com/event/tech-eu-summit-london-2027/) |
 | AiX Conference | 2027-04-21 | Newcastle upon Tyne (UK) | [↗](https://aixconf.co.uk) |
 | CityAI by CityJS Conference | 2027-04-21 to 2027-04-23 | London, U.K. | [↗](https://london.cityaiconf.org) |
 | AI & DevOps Summit 2027 | 2027-04-27 | London | [↗](https://dev.events/conferences/ai-and-dev-ops-summit-2027-p-io1ctp) |
 | Re:Build | 2027-05-05 to 2027-05-06 | London | [↗](https://dev.events/conferences/re-build-iqq-usj5) |
+| Gartner Data & Analytics Summit London 2027 | 2027-05-10 to 2027-05-12 | London, United Kingdom | [↗](https://www.gartner.com/en/conferences/emea/data-analytics-uk) |
+| Women in Tech London Summit 2027 | 2027-05-14 | London, England, GB | [↗](https://www.eventbrite.com/e/women-in-tech-london-summit-2027-tickets-1998880912618) |
 | Experts Live UK 2027 in London | 2027-05-18 to 2027-05-20 | London | [↗](https://dev.events/conferences/experts-live-uk-2027-in-london-nym-0yug) |
+| AI Growth Summit Europe 2027 | 2027-05-24 to 2027-05-26 | London, United Kingdom | [↗](https://luma.com/eu27) |
 | London Tech Week 2026 | 2027-06-07 to 2027-06-11 | London | [↗](https://dev.events/conferences/london-tech-week-2026-nbak6noo) |
 | International JavaScript Conference London 2027 | 2027-06-07 to 2027-06-11 | London | [↗](https://dev.events/conferences/international-java-script-conference-london-2027-pi2r1pxb) |
 | MLcon London 2027 | 2027-06-07 to 2027-06-11 | London | [↗](https://dev.events/conferences/m-lcon-london-2027-t1hsdjll) |
