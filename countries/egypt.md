@@ -1,15 +1,20 @@
 # Developer Events in Egypt
 
-22 upcoming events. [Back to the full directory](../README.md)
+27 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Session 7 - Introduction to UX Research (UX) | 2026-12-01 | Zagazig, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-zagazig-university-zagazig-egypt-presents-session-7-introduction-to-ux-research-ux/) |
-| AI Session 4 : Python Essentials: Mastering Data Structures and Functions | 2026-12-01 | Cairo, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-future-academy-cairo-egypt-presents-ai-session-4-python-essentials-mastering-data-structures-and-functions-2026-12-01/) |
 | Data Analysis Session 5 : Mastering Data Metrics: Aggregate Functions Workshop | 2026-12-02 | Cairo, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-future-academy-cairo-egypt-presents-data-analysis-session-5-mastering-data-metrics-aggregate-functions-workshop-2026-12-02/) |
+| Network Security Essentials: Mastering Network protocols | 2026-12-02 | 6Th Of October, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-misr-university-for-science-technology-6th-of-october-egypt-presents-network-security-essentials-mastering-network-protocols/) |
+| Mastering Advanced Dart: OOP Essentials | 2026-12-02 | Zagazig, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-zagazig-university-zagazig-egypt-presents-mastering-advanced-dart-oop-essentials/) |
+| Cybersecurity Deep Dive: Linux Essentials 2 (session 4) | 2026-12-02 | Zagazig, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-zagazig-university-zagazig-egypt-presents-cybersecurity-deep-dive-linux-essentials-2-session-4/) |
+| Session:6-CSS Mastery Workshop-Part-3 | 2026-12-02 | Zagazig, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-zagazig-university-zagazig-egypt-presents-session6-css-mastery-workshop-part-3/) |
+| Design Thinking: Unlocking Visual Creativity | 2026-12-02 | 6Th Of October, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-misr-university-for-science-technology-6th-of-october-egypt-presents-design-thinking-unlocking-visual-creativity/) |
+| Soldering | 2026-12-02 | Zagazig, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-zagazig-university-zagazig-egypt-presents-soldering/) |
 | Session4: Application, Presentation, Session & Transport Layers | 2026-12-03 | Zagazig, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-zagazig-university-zagazig-egypt-presents-session4-application-presentation-session-amp-transport-layers/) |
 | Session 8 -  UI/UX Workshop | 2026-12-03 | Zagazig, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-zagazig-university-zagazig-egypt-presents-session-8-uiux-workshop/) |
 | Frontend Session 5 : Mastering CSS3: Grid & Responsive Design | 2026-12-03 | Cairo, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-future-academy-cairo-egypt-presents-frontend-session-5-mastering-css3-grid-amp-responsive-design-2026-12-03/) |
+| CV Building Workshop: Optimize for ATS | 2026-12-03 | Cairo, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-canadian-international-college-cairo-egypt-presents-cv-building-workshop-optimize-for-ats/) |
 | Architecture, Publishing & Demo | 2026-12-04 | Giza, Egypt, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-october-6-university-giza-egypt-presents-architecture-publishing-amp-demo/) |
 | DevFest Online Evening: Multimodal RAG with Gemini API | 2026-12-04 | Cairo, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/) |
 | AI Automtion Session 4 : JSON Unlocked: Mastering the Basics | 2026-12-04 | Cairo, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-future-academy-cairo-egypt-presents-ai-automtion-session-4-json-unlocked-mastering-the-basics-2026-12-04/) |

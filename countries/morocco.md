@@ -1,10 +1,9 @@
 # Developer Events in Morocco
 
-12 upcoming events. [Back to the full directory](../README.md)
+11 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| AI & APIs: Hands-On Workshop | 2026-12-01 | Kenitra, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-school-of-applied-sciences-kenitra-morocco-presents-ai-amp-apis-hands-on-workshop/) |
 | Level Up: Intro to Game Development & Shooting Mechanics | 2026-12-03 | Kenitra, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-school-of-applied-sciences-kenitra-morocco-presents-level-up-intro-to-game-development-amp-shooting-mechanics/) |
 | AI WEEK - First Day | 2026-12-04 | Berrechid, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-hassan-1-national-school-of-applied-sciences-berrechid-morocco-presents-ai-week-first-day/) |
 | Coding Challenge: Solve Real-World Problems | 2026-12-05 | Fes, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-school-of-applied-sciences-of-fes-fes-morocco-presents-coding-challenge-solve-real-world-problems/) |
