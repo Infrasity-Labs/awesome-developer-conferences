@@ -1,6 +1,6 @@
 # Developer Events in Nigeria
 
-31 upcoming events. [Back to the full directory](../README.md)
+33 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -13,6 +13,8 @@
 | DevFest Asaba 2026 | 2026-12-05 | Asaba, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-asaba-presents-devfest-asaba-2026/) |
 | Devfest Kano 2026 | 2026-12-05 | Kano, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-kano-presents-devfest-kano-2026/) |
 | 404: Screen Not Found, Let's Touch Grass | 2026-12-05 | Ife, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-obafemi-awolowo-university-ife-nigeria-presents-404-screen-not-found-lets-touch-grass/) |
+| Launch Your Web-Based Video Game with AI | 2026-12-05 | Bauchi, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-abubakar-tafawa-balewa-university-bauchi-nigeria-presents-launch-your-web-based-video-game-with-ai/) |
+| Get Google Certified (ACE): Week 4 - Storage and data | 2026-12-05 | Awka, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-nnamdi-azikiwe-university-awka-nigeria-presents-get-google-certified-ace-week-4-storage-and-data/) |
 | Detect the unusual. Protect the system | 2026-12-06 | Ife, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-obafemi-awolowo-university-ife-nigeria-presents-detect-the-unusual-protect-the-system/) |
 | Empowering University Staff Through AI | 2026-12-07 | Wudil, Nigeria, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-aliko-dangote-university-of-science-and-technology-wudil-nigeria-presents-empowering-university-staff-through-ai/) |
 | Builders Jam - Launch Your Portfolio Website with AI | 2026-12-08 | Umudike, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-michael-okpara-university-of-agriculture-umudike-nigeria-presents-builders-jam-launch-your-portfolio-website-with-ai/) |

@@ -4,9 +4,9 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Power Conference 2026 | 2026-12-02 to 2026-12-03 | Prague (Czechia) | [↗](https://www.powerconference.cz/) |
 | AMPER 2027 | 2027-03-16 to 2027-03-18 | Brno, Czechia | [↗](https://www.amper.cz/) |
 | BSides Prague | 2027-04-07 to 2027-04-08 | Prague, Czech Republic | [↗](https://bsidesprg.cz) |
+| PyCon CZ 2027 | 2027-04-16 to 2027-04-18 | Pilsen (Czechia) | [↗](https://cz.pycon.org/2027/) |
 | ELC Conference | 2027-04-17 | Prague | [↗](https://dev.events/conferences/elc-conference-4v0nbak5) |
 | Machine Learning Prague 2027 | 2027-05-03 to 2027-05-05 | Prague, Czechia | [↗](https://www.mlprague.com/) |
 | QuBit Conference Prague 2027 | 2027-05-17 to 2027-05-19 | Prague, Czechia | [↗](https://www.qubitconference.com/) |

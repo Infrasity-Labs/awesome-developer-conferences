@@ -34,13 +34,13 @@ Every event sits in one list per region, soonest first. Events drop off a week a
 
 | Region | Upcoming | New | |
 |:--|--:|--:|:--|
-| [Africa](events/africa.md) | **110** | +11 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/africa-dark.svg">   <img alt="110 events" src="./.github/assets/bars/africa-light.svg"> </picture> |
-| [Asia](events/asia.md) | **717** | +50 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/asia-dark.svg">   <img alt="717 events" src="./.github/assets/bars/asia-light.svg"> </picture> |
-| [Australia](events/australia.md) | **155** | +16 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/australia-dark.svg">   <img alt="155 events" src="./.github/assets/bars/australia-light.svg"> </picture> |
-| [Europe](events/europe.md) | **1,333** | +202 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/europe-dark.svg">   <img alt="1333 events" src="./.github/assets/bars/europe-light.svg"> </picture> |
-| [North America](events/north-america.md) | **1,025** | +141 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/north-america-dark.svg">   <img alt="1025 events" src="./.github/assets/bars/north-america-light.svg"> </picture> |
-| [South America](events/south-america.md) | **41** | +3 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/south-america-dark.svg">   <img alt="41 events" src="./.github/assets/bars/south-america-light.svg"> </picture> |
-| [Virtual/Online](events/virtual-online.md) | **1,302** | +134 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/virtual-online-dark.svg">   <img alt="1302 events" src="./.github/assets/bars/virtual-online-light.svg"> </picture> |
+| [Africa](events/africa.md) | **95** | +7 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/africa-dark.svg">   <img alt="95 events" src="./.github/assets/bars/africa-light.svg"> </picture> |
+| [Asia](events/asia.md) | **672** | +46 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/asia-dark.svg">   <img alt="672 events" src="./.github/assets/bars/asia-light.svg"> </picture> |
+| [Australia](events/australia.md) | **158** | +12 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/australia-dark.svg">   <img alt="158 events" src="./.github/assets/bars/australia-light.svg"> </picture> |
+| [Europe](events/europe.md) | **1,188** | +209 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/europe-dark.svg">   <img alt="1188 events" src="./.github/assets/bars/europe-light.svg"> </picture> |
+| [North America](events/north-america.md) | **822** | +178 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/north-america-dark.svg">   <img alt="822 events" src="./.github/assets/bars/north-america-light.svg"> </picture> |
+| [South America](events/south-america.md) | **41** | +4 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/south-america-dark.svg">   <img alt="41 events" src="./.github/assets/bars/south-america-light.svg"> </picture> |
+| [Virtual/Online](events/virtual-online.md) | **1,192** | +161 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/virtual-online-dark.svg">   <img alt="1192 events" src="./.github/assets/bars/virtual-online-light.svg"> </picture> |
 
 <sub>Bars share one scale. The darker part of each bar is events added in the last run.</sub>
 
@@ -50,16 +50,16 @@ The next in-person conferences by start date. Community meetups from Meetup, Lum
 
 | Conference | Date | Location | |
 |:--|:--|:--|:-:|
-| **AVAR 2026** | 2026-12-02 to 2026-12-04 | Hyderabad | [Register ↗](https://dev.events/conferences/avar-2026-g-tzmus3) |
-| **Build Stuff** | 2026-12-02 | Vilnius, Lithuania | [Register ↗](https://buildstuff.events/) |
-| **Build Stuff 2026 Lithuania** | 2026-12-02 to 2026-12-04 | Vilnius | [Register ↗](https://dev.events/conferences/build-stuff-2026-lithuania-01s1u92y) |
-| **Cloud Native AI Summit Europe** | 2026-12-02 to 2026-12-03 | Paris (France) | [Register ↗](https://www.cloudnative.ai/events/paris) |
-| **Data Summit Luxembourg** | 2026-12-02 | European Convention Center Luxembourg | [Register ↗](https://myconnectivity.lu/en/event/data-summit-luxembourg-2-2/) |
-| **French Tech Connect - December Edition** | 2026-12-02 | Singapore, SG | [Register ↗](https://www.eventbrite.sg/e/french-tech-connect-december-edition-tickets-2005063462792) |
-| **KSUG.AI Australia #73 – Melbourne Meetup – 2 Dec 2026** | 2026-12-02 | Melbourne | [Register ↗](https://au.ksug.ai) |
-| **ODSC AI NYC 2026: AI for Work Summit** | 2026-12-02 to 2026-12-03 | New York, NY (USA) | [Register ↗](https://summit.ai/) |
-| **Oh My Hack 2026** | 2026-12-02 | Warsaw | [Register ↗](https://dev.events/conferences/oh-my-hack-2026-xigqjzxk) |
-| **Power Conference 2026** | 2026-12-02 to 2026-12-03 | Prague (Czechia) | [Register ↗](https://www.powerconference.cz/) |
+| **.NET Conference 2026** | 2026-12-04 | Milan | [Register ↗](https://dev.events/conferences/net-conference-2026-efypsved) |
+| **18+ \/ ONTARIO TECH END OF SEMESTER PARTY @ FICTION \/ FRIDAY DEC 4** | 2026-12-04 to 2026-12-05 | Toronto, ON, CA | [Register ↗](https://www.eventbrite.ca/e/18-ontario-tech-end-of-semester-party-fiction-friday-dec-4-tickets-2005607964411) |
+| **AI Coding Summit - Berlin Edition** | 2026-12-04 to 2026-12-07 | Berlin | [Register ↗](https://dev.events/conferences/ai-coding-summit-berlin-edition-hqjzolfj) |
+| **Agile Rennes** | 2026-12-04 | Rennes (France) | [Register ↗](https://www.billetweb.fr/open-forum-agile-rennes-2026) |
+| **Day of Data and AI - Houston** | 2026-12-04 to 2026-12-05 | Houston, TX (USA) | [Register ↗](https://dayofdata.org/2026-12-05-dayofdata1162/) |
+| **DevFest Dijon 2026** | 2026-12-04 | Dijon (France) | [Register ↗](https://devfest.developers-group-dijon.fr/) |
+| **DevFest Lyon 2026** | 2026-12-04 | Lyon (France) | [Register ↗](https://devfest.gdglyon.com/) |
+| **Open House at AvePoint Singapore \/ Explore Careers in Tech & AI** | 2026-12-04 | Singapore, SG | [Register ↗](https://www.eventbrite.sg/e/open-house-at-avepoint-singapore-explore-careers-in-tech-ai-tickets-2005248209374) |
+| **PyConf** | 2026-12-04 to 2026-12-06 | San Francisco, CA, U.S.A. | [Register ↗](https://pyconf.org) |
+| **React Day Berlin** | 2026-12-04 to 2026-12-07 | Berlin (Germany) | [Register ↗](https://reactday.berlin) |
 
 ## Events at a glance
 
@@ -80,77 +80,77 @@ Jump straight to upcoming in-person events in a country. Each page is rebuilt ni
 
 | Country | Upcoming |
 |:--|--:|
-| [United States](countries/united-states.md) | 786 |
-| [United Kingdom](countries/united-kingdom.md) | 367 |
-| [Germany](countries/germany.md) | 351 |
-| [France](countries/france.md) | 292 |
-| [Canada](countries/canada.md) | 273 |
-| [Singapore](countries/singapore.md) | 268 |
+| [United States](countries/united-states.md) | 600 |
+| [Germany](countries/germany.md) | 320 |
+| [United Kingdom](countries/united-kingdom.md) | 290 |
+| [France](countries/france.md) | 263 |
 | [India](countries/india.md) | 262 |
-| [Australia](countries/australia.md) | 152 |
-| [Spain](countries/spain.md) | 59 |
+| [Canada](countries/canada.md) | 249 |
+| [Singapore](countries/singapore.md) | 236 |
+| [Australia](countries/australia.md) | 156 |
+| [Spain](countries/spain.md) | 58 |
 | [Netherlands](countries/netherlands.md) | 37 |
-| [Japan](countries/japan.md) | 31 |
-| [Nigeria](countries/nigeria.md) | 31 |
+| [Nigeria](countries/nigeria.md) | 33 |
+| [Japan](countries/japan.md) | 30 |
 
 <details>
 <summary><b>Show 54 more countries</b></summary>
 
 | Country | Upcoming |
 |:--|--:|
-| [Italy](countries/italy.md) | 28 |
 | [Brazil](countries/brazil.md) | 27 |
-| [Egypt](countries/egypt.md) | 27 |
-| [Kenya](countries/kenya.md) | 20 |
-| [Poland](countries/poland.md) | 18 |
+| [Italy](countries/italy.md) | 27 |
+| [Egypt](countries/egypt.md) | 18 |
+| [Poland](countries/poland.md) | 17 |
 | [Indonesia](countries/indonesia.md) | 16 |
-| [Taiwan](countries/taiwan.md) | 16 |
+| [Kenya](countries/kenya.md) | 16 |
 | [Switzerland](countries/switzerland.md) | 14 |
 | [United Arab Emirates](countries/united-arab-emirates.md) | 14 |
-| [Sweden](countries/sweden.md) | 11 |
+| [Taiwan](countries/taiwan.md) | 13 |
 | [South Korea](countries/south-korea.md) | 10 |
-| [Türkiye](countries/t-rkiye.md) | 10 |
+| [Sweden](countries/sweden.md) | 10 |
+| [China](countries/china.md) | 9 |
 | [Portugal](countries/portugal.md) | 9 |
-| [China](countries/china.md) | 8 |
-| [Mexico](countries/mexico.md) | 7 |
+| [Türkiye](countries/t-rkiye.md) | 9 |
+| [Mexico](countries/mexico.md) | 8 |
 | [South Africa](countries/south-africa.md) | 7 |
 | [Israel](countries/israel.md) | 5 |
-| [Philippines](countries/philippines.md) | 4 |
+| [Philippines](countries/philippines.md) | 5 |
 | [Argentina](countries/argentina.md) | 1 |
 | [Colombia](countries/colombia.md) | 1 |
-| [Pakistan](countries/pakistan.md) | 18 |
-| [Belgium](countries/belgium.md) | 14 |
+| [Belgium](countries/belgium.md) | 12 |
 | [Czechia](countries/czechia.md) | 11 |
-| [Morocco](countries/morocco.md) | 11 |
+| [Pakistan](countries/pakistan.md) | 11 |
 | [Finland](countries/finland.md) | 10 |
+| [Morocco](countries/morocco.md) | 10 |
+| [Austria](countries/austria.md) | 9 |
 | [Denmark](countries/denmark.md) | 9 |
 | [Greece](countries/greece.md) | 9 |
-| [Austria](countries/austria.md) | 8 |
 | [Norway](countries/norway.md) | 8 |
 | [Vietnam](countries/vietnam.md) | 8 |
 | [Malaysia](countries/malaysia.md) | 7 |
 | [Bulgaria](countries/bulgaria.md) | 6 |
 | [Latvia](countries/latvia.md) | 6 |
-| [Lithuania](countries/lithuania.md) | 5 |
+| [Jordan](countries/jordan.md) | 5 |
+| [Saudi Arabia](countries/saudi-arabia.md) | 5 |
 | [Estonia](countries/estonia.md) | 4 |
 | [Hungary](countries/hungary.md) | 4 |
-| [Jordan](countries/jordan.md) | 4 |
+| [Lithuania](countries/lithuania.md) | 4 |
 | [Nepal](countries/nepal.md) | 4 |
-| [Saudi Arabia](countries/saudi-arabia.md) | 4 |
-| [Serbia](countries/serbia.md) | 4 |
-| [Tunisia](countries/tunisia.md) | 4 |
 | [Cameroon](countries/cameroon.md) | 3 |
 | [Ireland](countries/ireland.md) | 3 |
 | [Peru](countries/peru.md) | 3 |
+| [Romania](countries/romania.md) | 3 |
+| [Serbia](countries/serbia.md) | 3 |
 | [Thailand](countries/thailand.md) | 3 |
+| [Tunisia](countries/tunisia.md) | 3 |
 | [Croatia](countries/croatia.md) | 2 |
-| [Qatar](countries/qatar.md) | 2 |
-| [Romania](countries/romania.md) | 2 |
 | [Rwanda](countries/rwanda.md) | 2 |
 | [Sri Lanka](countries/sri-lanka.md) | 2 |
 | [Bangladesh](countries/bangladesh.md) | 1 |
-| [Ghana](countries/ghana.md) | 1 |
+| [Chile](countries/chile.md) | 1 |
 | [New Zealand](countries/new-zealand.md) | 1 |
+| [Qatar](countries/qatar.md) | 1 |
 | [Uganda](countries/uganda.md) | 1 |
 
 </details>

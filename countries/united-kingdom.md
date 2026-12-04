@@ -1,198 +1,9 @@
 # Developer Events in United Kingdom
 
-367 upcoming events. [Back to the full directory](../README.md)
+290 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Product-Led Summit London | 2026-12-02 to 2026-12-03 | London | [↗](https://dev.events/conferences/product-led-summit-london-ffmjdiyx) |
-| SG London - AI Demo Night 2026 | 2026-12-02 | London, United Kingdom | [↗](https://www.startupgrind.com/events/details/startup-grind-london-presents-sg-london-ai-demo-night-2026/) |
-| AI Builders London - Dec 2 | 2026-12-02 | London, EN, GB | [↗](https://allevents.in/london/ai-builders-london-dec-2/100002004954381527) |
-| Hello, World... Model: Build Your First App with the Gemini API | 2026-12-02 | Manchester, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-the-university-of-manchester-manchester-united-kingdom-presents-hello-world-model-build-your-first-app-with-the-gemini-api/) |
-| Move & Mend - Yoga & Sound Bath with Jason DaPonte and Cheryl Ndione | 2026-12-02 | London, GB | [↗](https://lu.ma/k5a3pzji) |
-| Alma Breakfast Club ☕🥐 London | 2026-12-02 | London, GB | [↗](https://lu.ma/gl64eh8a) |
-| The Retail Breakfast: Shelf-Ready for 2027 | 2026-12-02 | London, GB | [↗](https://lu.ma/06mh9yat) |
-| AI & Business Breakfast with Gamma × Sterling Law | 2026-12-02 | London, GB | [↗](https://lu.ma/9gn3ofhb) |
-| Ethics in Medical Technology with Dr. Yath Prem | 2026-12-02 | London, GB | [↗](https://lu.ma/ql5jbrvv) |
-| CX Collective: Rethinking the Customer Journey 🛍️ | 2026-12-02 | London, GB | [↗](https://lu.ma/eitx8xbo) |
-| Lost&Found Session-Hire Me If You Can | 2026-12-02 | London, GB | [↗](https://lu.ma/y3cyxsjg) |
-| AI for Accountants: Transforming Your Practice and Unlocking New Opportunities for Clients | 2026-12-02 | London, GB | [↗](https://lu.ma/u2mz2gbu) |
-| Lunch & Learn - Sustainable Action for Founders and Creatives | 2026-12-02 | London, GB | [↗](https://lu.ma/4aqirerw) |
-| Super Women in the City \| Christmas Gathering | 2026-12-02 | London, GB | [↗](https://lu.ma/855pwrmf) |
-| CO:DECTA London | 2026-12-02 | London, GB | [↗](https://lu.ma/hkyl2kqm) |
-| CTA Demo Day & Conference | 2026-12-02 | London, GB | [↗](https://lu.ma/eybpp1kl) |
-| Build a Game w/JavaFX #3: Break, Build & Create | 2026-12-02 | London, GB | [↗](https://lu.ma/7dt3rru1) |
-| Eunice Festive Drink | 2026-12-02 | London, GB | [↗](https://lu.ma/72zm6dsw) |
-| LSESU Venture Capital Society - Will Bennett (Seedcamp) Fireside Chat | 2026-12-02 | London, GB | [↗](https://lu.ma/dwsgcl5m) |
-| NMD Marketing Xmas Drinks | 2026-12-02 | London, GB | [↗](https://lu.ma/sq3akjtb) |
-| The New Merchants of Doubt Book Launch | 2026-12-02 | London, GB | [↗](https://lu.ma/dgqnxoww) |
-| Why Growth Beats Income: Tax-Smart Investing for UK–India Families in a Higher-Tax Britain | 2026-12-02 | London, GB | [↗](https://lu.ma/it1hmimr) |
-| AI AFTER: London Founders & Entrepreneurs Hangout #2 | 2026-12-02 | London, GB | [↗](https://lu.ma/ai-v2rx) |
-| CipherX Flagship Store — Opening Party (Borough Market) | 2026-12-02 | London, GB | [↗](https://lu.ma/c6o6zt6y) |
-| Claude Code Curious: 1 year anniversary 🎉 | 2026-12-02 | London, GB | [↗](https://lu.ma/ccc-1year) |
-| Compare Factoring & Bibby Evening | 2026-12-02 | London, GB | [↗](https://lu.ma/c4uoeft3) |
-| Conversations in the AI era \| Builder Community Meetup | 2026-12-02 | London, GB | [↗](https://lu.ma/9xwcwwxz) |
-| End of Year Reception hosted by Origin | 2026-12-02 | London, GB | [↗](https://lu.ma/133eglda) |
-| Exploring Opportunities in... Space Innovation | 2026-12-02 | London, GB | [↗](https://lu.ma/dskg5yzc) |
-| feeling of computing \| london, december | 2026-12-02 | London, GB | [↗](https://lu.ma/x2n1n4v6) |
-| London Community Christmas Meet-up hosted by Tom Mills & Vertice 🎄🥂 | 2026-12-02 | London, GB | [↗](https://lu.ma/5ndyml4s) |
-| London Crew Social | 2026-12-02 | London, GB | [↗](https://lu.ma/opkdqtfa) |
-| London Trust & Safety Meetup | 2026-12-02 | London, GB | [↗](https://lu.ma/hxfdjarb) |
-| Opening Night w/Studio Waldemeyer \| The Spirit of a Flame | 2026-12-02 | London, GB | [↗](https://lu.ma/ebtrksy2) |
-| Software Factories | 2026-12-02 | London, GB | [↗](https://lu.ma/c3b43di7) |
-| The Power of Being Seen: How Real-World Presence Builds Brands | 2026-12-02 | London, GB | [↗](https://lu.ma/4etrgvpg) |
-| Tide Accountant Connect | 2026-12-02 | London, GB | [↗](https://lu.ma/fh82y75p) |
-| Women in AI Safety - London Meet-Up | 2026-12-02 | London, GB | [↗](https://lu.ma/f2jvwi4w) |
-| Notion 101 with PerfectTed | 2026-12-02 | London, GB | [↗](https://lu.ma/notion-101-ldn) |
-| Build with ASI:One: Fetch.ai x UCL DSS x CSS | 2026-12-02 | London, GB | [↗](https://lu.ma/3jhbqh21) |
-| 5th London QA Meetup: Testing Is About Risk, Not Bug Counts | 2026-12-02 | London, GB | [↗](https://lu.ma/ttt-5th-london) |
-| An Evening with MongoDB: Year-End Celebration | 2026-12-02 | London, GB | [↗](https://lu.ma/86zeco7b) |
-| Angel Knit Club | 2026-12-02 | London, GB | [↗](https://lu.ma/kc923ztd) |
-| Build Your API to the Physical World: Vision AI Agent Night + Win a Prize | 2026-12-02 | London, GB | [↗](https://lu.ma/4je68w8f) |
-| Cozy Club | 2026-12-02 | London, GB | [↗](https://lu.ma/6wt14mwm) |
-| Generate End of Year Social | 2026-12-02 | London, GB | [↗](https://lu.ma/cejit6sy) |
-| London Angel Squad Happy Hour | 2026-12-02 | London, GB | [↗](https://lu.ma/0pacveg8) |
-| London PyTorch meetup #29 | 2026-12-02 | London, GB | [↗](https://lu.ma/j7k2skh4) |
-| LSE Latin Society: Learn the Superpower of Connection | 2026-12-02 | London, GB | [↗](https://lu.ma/m0dbj6tp) |
-| Net Purpose End of Year Celebrations | 2026-12-02 | London, GB | [↗](https://lu.ma/vqo4iucq) |
-| Scaling to an Exit \| Bae HQ \| CMS equIP \| Airwallex | 2026-12-02 | London, GB | [↗](https://lu.ma/scalingtoexit26) |
-| The Healthies - Christmas Networking and Awards | 2026-12-02 | London, GB | [↗](https://lu.ma/fv7p7rv7) |
-| AlgoRhythms - CHRISTMAS SPECIAL | 2026-12-02 | London, GB | [↗](https://lu.ma/ic8r8jlw) |
-| Antidote Presents: News Night | 2026-12-02 | London, GB | [↗](https://lu.ma/antidote-37wg) |
-| Behind the Build: AI Demo night | 2026-12-02 | London, GB | [↗](https://lu.ma/n0gogxsw) |
-| Bioinformatics LDN end of year social | 2026-12-02 | London, GB | [↗](https://lu.ma/7kx0dcbt) |
-| Destination: AI \| A Dinner Conversation for In-House Legal Teams | 2026-12-02 | London, GB | [↗](https://lu.ma/jd9in5k6) |
-| Documentary Night | 2026-12-02 | London, GB | [↗](https://lu.ma/xexscfne) |
-| ExecDNA End of Year Networking | 2026-12-02 | London, GB | [↗](https://lu.ma/a60upwd0) |
-| Filmstack IRL: London *****1 YEAR ANNIVERSARY EDITION***** | 2026-12-02 | London, GB | [↗](https://lu.ma/qp2au9sv) |
-| Get Sh*t Done x Creators | 2026-12-02 | London, GB | [↗](https://lu.ma/mk0k4a0n) |
-| Girl Dinner 2.0 | 2026-12-02 | London, GB | [↗](https://lu.ma/encode-rq60) |
-| Giving After the AI Windfall: How Should Your Donations Change? | 2026-12-02 | London, GB | [↗](https://lu.ma/jxv8u9j6) |
-| LFG Westminster: Christmas Party | 2026-12-02 | London, GB | [↗](https://lu.ma/lfg-xh5c) |
-| Live Economy World Networking and After Party | 2026-12-02 | London, GB | [↗](https://lu.ma/cqs8um1x) |
-| Meet All3 Mantis: Live Robot Demo in London | 2026-12-02 | London, GB | [↗](https://lu.ma/rbz550a5) |
-| MMC x Wonderful AI: Forward Deployed Community Drinks | 2026-12-02 | London, GB | [↗](https://lu.ma/ffieaj1l) |
-| RUN RIOT SOIRÉE | 2026-12-02 | London, GB | [↗](https://lu.ma/gynt54ao) |
-| The Conversations We Avoid | 2026-12-02 | London, GB | [↗](https://lu.ma/m3qp20s7) |
-| ♟️ The Next Move: Where Will the Cheques Land in 2027? 🎄 | 2026-12-02 | London, GB | [↗](https://lu.ma/tjxij0ts) |
-| Urdu Poetry Workshop: Faiz Ahmed Faiz | 2026-12-02 | London, GB | [↗](https://lu.ma/bvgjuk3q) |
-| Christmas Event For Business Owners, Freelancers & Practitioners \| N.London | 2026-12-02 | London, GB | [↗](https://lu.ma/3owotyza) |
-| Filmstack IRL: London | 2026-12-02 | London, GB | [↗](https://lu.ma/uxw4spre) |
-| London Executive Dinner: Leveraging AI Agents | 2026-12-02 | London, GB | [↗](https://lu.ma/London-AI-Dinner) |
-| Looking Back to Look Forward: London | 2026-12-02 | London, GB | [↗](https://lu.ma/listen-6bvb) |
-| WEDNESDAY TRACK SESSIONS · 2 DECEMBER | 2026-12-02 | London, GB | [↗](https://lu.ma/6sfacfc3) |
-| Xmas Meet Up | 2026-12-02 | London, GB | [↗](https://lu.ma/4qh4otpn) |
-| How Buyers Want to See Product in 2027. A Dinner for London AI Leaders | 2026-12-02 | London, GB | [↗](https://lu.ma/85uxdp93) |
-| Quantum Computing \| Pulling the thread | 2026-12-02 | London, GB | [↗](https://lu.ma/vuugpcda) |
-| Source the Area x SOL Club at Heartcore | 2026-12-02 | London, GB | [↗](https://lu.ma/j9jywbov) |
-| Building for the Ummah: Baian.ai | 2026-12-02 | London, GB | [↗](https://lu.ma/45r92ueo) |
-| SURFACE CONTACT | 2026-12-02 | London, GB | [↗](https://lu.ma/i2jk50v7) |
-| Village Chess Club at Cöödie | 2026-12-02 | London, GB | [↗](https://lu.ma/qlm6pw5y) |
-| identity.vc \| Preheated Rivalry - Networking for the Gals and Gender-Diverse Pals | 2026-12-02 | London, GB | [↗](https://lu.ma/12f4lr48) |
-| identity.vc Reheated Rivalry Holiday Party 🏒 ❄️ ⛄ | 2026-12-02 | London, GB | [↗](https://lu.ma/xwm8yqla) |
-| Crafts Workshop | 2026-12-02 | London, GB | [↗](https://lu.ma/zs4nshu6) |
-| Founding, VC and taking a UK startup to the US - Fireside chat with Soma Pirityi (Forbes 30 under 30) | 2026-12-02 | London, GB | [↗](https://lu.ma/k3w7qdzg) |
-| FA Social Dinner | 2026-12-02 | London, GB | [↗](https://lu.ma/e7k0nuc8) |
-| SO-101 Humanoid Arm Workshop (Part 1) | 2026-12-02 | London, GB | [↗](https://lu.ma/93i8f7le) |
-| ATLAS x TRN - Christmas Social in London | 2026-12-02 | London, GB | [↗](https://lu.ma/hilo3b1d) |
-| FANTASTIC PLASTIC(ITY) 🧠 | 2026-12-02 | London, GB | [↗](https://lu.ma/sogp6dxg) |
-| Pakistani Cinema Vinyl Listening Session | 2026-12-02 | London, GB | [↗](https://lu.ma/pcaghbeu) |
-| Finance Transformation Deep-Dive | 2026-12-03 | London, GB | [↗](https://lu.ma/uwedtwts) |
-| ABM AGENTS IN THE WILD | 2026-12-03 | London, GB | [↗](https://lu.ma/t6tnxu53) |
-| BrandFlakes - The Breakfast of Marketing Champions | 2026-12-03 | London, GB | [↗](https://lu.ma/cv00ikvx) |
-| Build a reputation that sells itself: which media move will actually make you money? | 2026-12-03 | London, GB | [↗](https://lu.ma/033yawnc) |
-| PEF London - Monthly Breakfast/Coffee catch-up | 2026-12-03 | London, GB | [↗](https://lu.ma/6x9bqel3) |
-| Talent Wrapped 2026 with Dex and Hawkwood | 2026-12-03 | London, GB | [↗](https://lu.ma/dex-4qje) |
-| Your Agent Works. Can It Scale? | 2026-12-03 | London, GB | [↗](https://lu.ma/2scwsrbt) |
-| E-Commerce over Breakfast #15 London | 2026-12-03 | London, GB | [↗](https://lu.ma/erapccu6) |
-| Co-working for women in tech | 2026-12-03 | London, GB | [↗](https://lu.ma/7xu2kbc8) |
-| ONwrapped 2026 🎁 | 2026-12-03 | London, GB | [↗](https://lu.ma/onwrapped2026) |
-| Backcasting and Future Crafting | 2026-12-03 | London, GB | [↗](https://lu.ma/a2f91rhq) |
-| Pat's Prime Time Panel: An ask me anything with marketplace leaders | 2026-12-03 | London, GB | [↗](https://lu.ma/odjkjrf7) |
-| Startup2Stepup - The London Walk for Founders | 2026-12-03 | London, GB | [↗](https://lu.ma/s64f4za9) |
-| Signal Sessions 7 \| London Year-End: The Blind Spot | 2026-12-03 | London, GB | [↗](https://lu.ma/vj75ev4n) |
-| Celebrating the Edurio Community | 2026-12-03 | London, GB | [↗](https://lu.ma/bsuoazs2) |
-| Open Studio \| Formation Architects | 2026-12-03 | London, GB | [↗](https://lu.ma/formation-architects) |
-| Adornment Physics: Hackathon in a Church | 2026-12-03 | London, GB | [↗](https://lu.ma/12zicsyw) |
-| Breaking Into Law: From Application To Offer | 2026-12-03 | London, GB | [↗](https://lu.ma/24gzdser) |
-| FROM SKRETCH 001 | 2026-12-03 | London, GB | [↗](https://lu.ma/us28u3m7) |
-| Inside the Hedge Fund: Building Tech at Capula | 2026-12-03 | London, GB | [↗](https://lu.ma/bpyk1ku0) |
-| London \| Claude x Okta Developer: Build Enterprise-Ready MCP for AI Agents | 2026-12-03 | London, GB | [↗](https://lu.ma/claude-d7ud) |
-| 🥂 Super Connectors, Community Builders & Event Organisers - Let’s Connect! | 2026-12-03 | London, GB | [↗](https://lu.ma/1uwnnlim) |
-| AI x Bio Roundtables #5 | 2026-12-03 | London, GB | [↗](https://lu.ma/8iv7iti5) |
-| An Entrepreneurial Christmas Party | 2026-12-03 | London, GB | [↗](https://lu.ma/dj5menor) |
-| Pride in FinTech 2026 \| Celebratory Event | 2026-12-03 | London, GB | [↗](https://lu.ma/2wqgpvv2) |
-| RSBC Christmas Concert | 2026-12-03 | London, GB | [↗](https://lu.ma/5mzt3mj2) |
-| She Builds - Women In Tech | 2026-12-03 | London, GB | [↗](https://lu.ma/cvu4k03v) |
-| The Power Equation Live Launch Panel | 2026-12-03 | London, GB | [↗](https://lu.ma/79h9fg2s) |
-| AI Marketing, Unfiltered: Pints in London | 2026-12-03 | London, GB | [↗](https://lu.ma/a3amfrq7) |
-| Christmas Drinks | 2026-12-03 | London, GB | [↗](https://lu.ma/4jo61dti) |
-| COAT AT THE PUB | 2026-12-03 | London, GB | [↗](https://lu.ma/9nuw128h) |
-| Concentric x Horseshoe Christmas Drinks | 2026-12-03 | London, GB | [↗](https://lu.ma/6r8rynt9) |
-| Creative Block: Winter Builds | 2026-12-03 | London, GB | [↗](https://lu.ma/creativeblock-winterbuilds) |
-| Merge | 2026-12-03 | London, GB | [↗](https://lu.ma/1gvyil9c) |
-| TANGIBLE ASSETS | 2026-12-03 | London, GB | [↗](https://lu.ma/wjrfjaq1) |
-| UNBOUND: Meet the Collective | 2026-12-03 | London, GB | [↗](https://lu.ma/xdzyzknm) |
-| Using the Civic Tech Field Guide | 2026-12-03 | London, GB | [↗](https://lu.ma/az82oriq) |
-| OnlyLifts | 2026-12-03 | London, GB | [↗](https://lu.ma/nr9r46yu) |
-| Agent Connect London: Is your product agent-ready? | 2026-12-03 | London, GB | [↗](https://lu.ma/agent-connect-london) |
-| Agents in Prod \| London | 2026-12-03 | London, GB | [↗](https://lu.ma/k7l6o2lb) |
-| AI Jam: Show Us What You’ve Built | 2026-12-03 | London, GB | [↗](https://lu.ma/7hq71qyl) |
-| Collective Christmas Drinks - London | 2026-12-03 | London, GB | [↗](https://lu.ma/909lp1y3) |
-| Design Engineering Night #11 | 2026-12-03 | London, GB | [↗](https://lu.ma/granola-den-11) |
-| EA Community Board Game Night! | 2026-12-03 | London, GB | [↗](https://lu.ma/289bofum) |
-| HCI Reading Club + Workshop \| Accent, Voice and Being Heard | 2026-12-03 | London, GB | [↗](https://lu.ma/dwefiujs) |
-| Hugging Face London #5: AI & Agent Security | 2026-12-03 | London, GB | [↗](https://lu.ma/8pokxvph) |
-| 'Margins of Error' Private View | 2026-12-03 | London, GB | [↗](https://lu.ma/sw4lrnr5) |
-| micro1 researcher happy hour | 2026-12-03 | London, GB | [↗](https://lu.ma/7nyv7xmw) |
-| Paper Club #8 (Robot Learning Collective) | 2026-12-03 | London, GB | [↗](https://lu.ma/aaokawno) |
-| Revolut Connect: Tech in London | 2026-12-03 | London, GB | [↗](https://lu.ma/revolut-connect-tech-london) |
-| Taking It to the Nth Degree \| Tom Drowley | 2026-12-03 | London, GB | [↗](https://lu.ma/unjwfdzt) |
-| TouchDesigner Meetup - Talks, Open Visuals & Live Electronic Sets | 2026-12-03 | London, GB | [↗](https://lu.ma/psz1ba2x) |
-| UCL Entrepreneurs Hack Sprint: Fix London | 2026-12-03 | London, GB | [↗](https://lu.ma/39n852c6) |
-| Voice AI in HealthTech: The Future of Ambient Intelligence | 2026-12-03 | London, GB | [↗](https://lu.ma/fimimqjw) |
-| Flirt With The Universe: Private View | 2026-12-03 | London, GB | [↗](https://lu.ma/4biht6zd) |
-| 🌹 Sisters Nasheed Night | 2026-12-03 | London, GB | [↗](https://lu.ma/rj731han) |
-| AI and Tech Professionals Networking Event | 2026-12-03 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/ai-and-tech-professionals-networking-event-tickets-2004472146148) |
-| Morning Run Club @ Encode X Laylight | 2026-12-03 | London, GB | [↗](https://lu.ma/v8buokr5) |
-| AI Operator Breakfast - Shoreditch | 2026-12-03 | London, GB | [↗](https://lu.ma/4t1u1lrh) |
-| Caligra open house | 2026-12-03 | London, GB | [↗](https://lu.ma/1hai2s84) |
-| AI with Python, Week 4: Make Predictions with AI | 2026-12-03 | London, GB | [↗](https://lu.ma/ycybwgv7) |
-| EYMC New Joiners' Social | 2026-12-03 | London | [↗](https://lu.ma/151381gb) |
-| A Toast to 2026 (London) | 2026-12-03 | London, GB | [↗](https://lu.ma/focnqjps) |
-| Christmas Party 2026 🎄 | 2026-12-03 | London, GB | [↗](https://lu.ma/uwr64y4l) |
-| Christmas party- Curl & Connect | 2026-12-03 | London, GB | [↗](https://lu.ma/flagright-london-christmas-party) |
-| Health Foundry turns 10 | 2026-12-03 | London, GB | [↗](https://lu.ma/fp4naovw) |
-| Incomplete Ideas | 2026-12-03 | London, GB | [↗](https://lu.ma/9cqk1272) |
-| Inward Bound Industry Panel | 2026-12-03 | London, GB | [↗](https://lu.ma/sj3bdm34) |
-| London Fintech and Agentic Commerce Drinks #2 | 2026-12-03 | London, GB | [↗](https://lu.ma/2ifnn4la) |
-| London Orbit - Space Socials | 2026-12-03 | London, GB | [↗](https://lu.ma/i7w4fh0y) |
-| Showcase: Artlist x Wonder | 2026-12-03 | London, GB | [↗](https://lu.ma/wonder-817j) |
-| Social Media Creators & Influencers Meetup London #26 | 2026-12-03 | London, GB | [↗](https://lu.ma/h21fmgsj) |
-| South LDN Women’s Only 🏀 | 2026-12-03 | London, GB | [↗](https://lu.ma/92ol894k) |
-| Supper Club in London featuring Rox Holohan | 2026-12-03 | London, GB | [↗](https://lu.ma/cshl1ttm) |
-| The 12 Agents of Christmas | 2026-12-03 | London, GB | [↗](https://lu.ma/ae4shfwl) |
-| THE ART OF AGEING WELL, PANEL TALKS AND DISCUSSION | 2026-12-03 | London, GB | [↗](https://lu.ma/ic8lb581) |
-| The Equity Estate Book Launch | 2026-12-03 | London, GB | [↗](https://lu.ma/dvoz9l54) |
-| Wine & Words | 2026-12-03 | London, GB | [↗](https://lu.ma/8o6704ou) |
-| Winter Wellness - UNTIL x W-Wellness | 2026-12-03 | London, GB | [↗](https://lu.ma/g6tsrsg1) |
-| Che3kz: CHE3KEH Link Up LONDON | 2026-12-03 | London, GB | [↗](https://lu.ma/y2eil0tv) |
-| Circle of Kurds: The Exit Code | 2026-12-03 | London, GB | [↗](https://lu.ma/6k9yfu3x) |
-| Hardo & Co - Closing Night | 2026-12-03 | London, GB | [↗](https://lu.ma/vd4m4qb6) |
-| Jack & Jill x Odin Poker night | 2026-12-03 | London, GB | [↗](https://lu.ma/c0930nft) |
-| ✨ Jingle & Mingle ✨ with Seapoint, Aether and Shuttle | 2026-12-03 | London, GB | [↗](https://lu.ma/tzp3nmju) |
-| LEV London — Second Edition | 2026-12-03 | London, GB | [↗](https://lu.ma/5v5ldswl) |
-| Moving Parts: A Night of Comedy & Clowning - GUCU Fundraiser | 2026-12-03 | London, GB | [↗](https://lu.ma/t0xr1p3p) |
-| Scores Over London: A Christmas Experience at Choisez Studio | 2026-12-03 | London, GB | [↗](https://lu.ma/ynrt0rdc) |
-| Sketch & Sip - Life Drawing at The Snooty Fox with Izy Dixon | 2026-12-03 | London, GB | [↗](https://lu.ma/lti79vsg) |
-| The Inner Circle: London edition | 2026-12-03 | London, GB | [↗](https://lu.ma/665on935) |
-| Vietnamese Appreciation Group: Monthly Dinner Dec-26 | 2026-12-03 | London, GB | [↗](https://lu.ma/i0z35k2f) |
-| Hardware Scale-up Night | 2026-12-03 | London, GB | [↗](https://lu.ma/fdh4jkyr) |
-| The WFH Coffee Break ☕ for Female Founders, Freelancers & Creators | 2026-12-03 | London, GB | [↗](https://lu.ma/ud77msp6) |
-| COAT AT THE PUB Save the date | 2026-12-03 | London, GB | [↗](https://lu.ma/1yktq9xy) |
-| Pub Club: Round 08 | 2026-12-03 | London, GB | [↗](https://lu.ma/aypewg22) |
-| COO Roundtable Christmas Drinks In The Bank Vault At Paradise Green [In Person] | 2026-12-03 | London, GB | [↗](https://lu.ma/coo-69wl) |
-| Venture Capital Winter Ball 2026 | 2026-12-03 | London, GB | [↗](https://lu.ma/vcball26) |
-| Bisou Christmas Special by SIMPLICT | 2026-12-03 | London, GB | [↗](https://lu.ma/kollektiv-glgy) |
 | Founder Nation: Co-working & Advisory Board Day - London - Come Build Together | 2026-12-04 | London, GB | [↗](https://lu.ma/8taxrvxn) |
 | Founders AI social demos | 2026-12-04 | London, GB | [↗](https://lu.ma/ih7j0bxf) |
 | Contribution Day - December 2026 | 2026-12-04 | London, GB | [↗](https://lu.ma/localgov-ay4p) |
@@ -224,6 +35,8 @@
 | 🎄 PD Ladies Christmas Social: Sip, Sparkle & Celebrate! 🥂 | 2026-12-04 | London, GB | [↗](https://lu.ma/0tgchbzi) |
 | The Nest by Swap x Prospa \| Residency @ The Hero Maida Vale (London) | 2026-12-04 | London, GB | [↗](https://lu.ma/eilagji7) |
 | 30+ Mixed Games Night by The Third Floor. | 2026-12-04 | London, GB | [↗](https://lu.ma/zy5g0b2q) |
+| KingsX Robotics Co-Working Fridays | 2026-12-04 | London, GB | [↗](https://lu.ma/t12auz81) |
+| Kings Rising After Hours: The Career Pivot Clinic - London | 2026-12-04 | London, GB | [↗](https://lu.ma/wtgxpv6v) |
 | TPU Learning Club: High-Performance AI — Build, Optimize & Scale | 2026-12-05 | Romford, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-essex-presents-tpu-learning-club-high-performance-ai-build-optimize-amp-scale/) |
 | Oxford DevFest 2026 | 2026-12-05 | Oxford, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-oxford-presents-oxford-devfest-2026/) |
 | Hellenic Tech Network Christmas Party | 2026-12-05 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/hellenic-tech-network-christmas-party-tickets-2005423788536) |
@@ -267,6 +80,7 @@
 | Padel Up's - 1 Year Anniversary | 2026-12-05 | London, GB | [↗](https://lu.ma/hp967e25) |
 | QUIZ & MOVIE NIGHT | 2026-12-05 | London, GB | [↗](https://lu.ma/tgh2tsxp) |
 | Grace - The Last Supper | 2026-12-05 | London, GB | [↗](https://lu.ma/m4l6mnkn) |
+| MONIK \| A Lunch Celebrating the Art of Silk | 2026-12-05 | London, GB | [↗](https://lu.ma/84s35tjo) |
 | PCB x RTB: Car Boot Run | 2026-12-06 | London, GB | [↗](https://lu.ma/yn5s51iq) |
 | Gaming Hack: Play with Purposes | 2026-12-06 | London, GB | [↗](https://lu.ma/eh93qaxe) |
 | Christmas Calligraphy Morning | 2026-12-06 | London, GB | [↗](https://lu.ma/ixylczob) |
@@ -284,6 +98,8 @@
 | We’re Not Really Nora | 2026-12-06 | London, GB | [↗](https://lu.ma/m5icrh5o) |
 | Hard To Explain, Easy To Feel - Sharkkana | 2026-12-06 | London, GB | [↗](https://lu.ma/sa3op419) |
 | Social 005: Dinner and Dilemmas Social | 2026-12-06 | London, GB | [↗](https://lu.ma/sck4tr7s) |
+| Brunch at the Borough Food Market - confirmed | 2026-12-06 | London, GB | [↗](https://lu.ma/vqzlprnn) |
+| HackWimbledon December #1 | 2026-12-06 | London, GB | [↗](https://lu.ma/5s39qz3l) |
 | Asia House Briefing with Nicola Pollitt, the UK's New Ambassador to Thailand | 2026-12-07 | London, GB | [↗](https://lu.ma/6sc2zrds) |
 | Lost&Found Lab- Application Lab | 2026-12-07 | London, GB | [↗](https://lu.ma/j5s3ba6x) |
 | Leveraging Payment Systems for Sustainability | 2026-12-07 | London, GB | [↗](https://lu.ma/dgyofm8b) |
@@ -301,13 +117,120 @@
 | The Agentic Marketing Masters Event | 2026-12-07 | London, GB | [↗](https://lu.ma/iqn3z1o0) |
 | Energy Societies Pub Social | 2026-12-07 | London, GB | [↗](https://lu.ma/40jxf4v3) |
 | Succession Bio Life Science Commercial Christmas Drinks | 2026-12-07 | London, GB | [↗](https://lu.ma/c2cve2r1) |
+| Central London \| LON10: CCCL Turns 1 | 2026-12-07 | London, GB | [↗](https://lu.ma/cccl.lon10) |
+| BeTheBand Live Show | 2026-12-07 | London, GB | [↗](https://lu.ma/dv1bts0i) |
+| Kernel Mag Launch Party | 2026-12-07 | London, GB | [↗](https://lu.ma/ux9sg6g6) |
+| London formal dinner v2 [AT CAPACITY] | 2026-12-07 | London, GB | [↗](https://lu.ma/hcpmdaq2) |
+| Up Club: Member's Christmas Party! 🍾🍸🍷 | 2026-12-07 | London, GB | [↗](https://lu.ma/fbslf14g) |
+| WNORTH Connect Dinner \| London | 2026-12-07 | London, GB | [↗](https://lu.ma/9uhs4j22) |
 | Rooftop Networking Night \| Founders, Finance, Tech & Business Professionals | 2026-12-08 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/rooftop-networking-night-founders-finance-tech-business-professionals-tickets-2004359094006) |
 | Tech Networking Event by Startup Valley in London | 2026-12-08 | London, England, GB | [↗](https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-in-london-tickets-2002217441265) |
 | Tech & Business Networking in London | 2026-12-08 | London, England, GB | [↗](https://www.eventbrite.com/e/tech-business-networking-in-london-tickets-2002217392118) |
+| HUMANS IN AI: BREAKFAST CLUB | 2026-12-08 | London, GB | [↗](https://lu.ma/yqpbxint) |
+| MyPholyo x Corgi: Work That Fits Morning | 2026-12-08 | London, GB | [↗](https://lu.ma/q05tkmtx) |
+| Campfire and Atlar Present: CFO AI Breakfast | 2026-12-08 | London, GB | [↗](https://lu.ma/bw34f9rr) |
+| CISOs & Security Leaders Breakfast | 2026-12-08 | London, GB | [↗](https://lu.ma/2vbv1akl) |
+| KQ Private View \| Where We Grow: Nature, Nurture & Childhood | 2026-12-08 | London, GB | [↗](https://lu.ma/wherewegrow) |
+| Voice AI Breakfast \| Tate Modern \| 8th Dec | 2026-12-08 | London, GB | [↗](https://lu.ma/5ri4ky7n) |
+| Female Agency Collective Coworking Day | 2026-12-08 | London, GB | [↗](https://lu.ma/3bjuaj8h) |
+| Misaligned | 2026-12-08 | London, GB | [↗](https://lu.ma/myplsmkh) |
+| Connected mum and baby class Kensal Rise - Tuesday 8th December | 2026-12-08 | London, GB | [↗](https://lu.ma/zvg3pbc5) |
+| Digital Sovereignty Series: AI Resilience: 007 A Licence To Respond | 2026-12-08 | London, GB | [↗](https://lu.ma/ku54bcpc) |
+| Kho Kho Session with London Kho | 2026-12-08 | London, GB | [↗](https://lu.ma/h0vfvtk4) |
+| Sanity Agency Partner Day - LDN | 2026-12-08 | London, GB | [↗](https://lu.ma/22m3h6jl) |
+| Matsec Cyber x BJJ Networking Presented by Artemis Security and Blaze Infosec and Supported by Intaso | 2026-12-08 | London, GB | [↗](https://lu.ma/svbanp38) |
+| Female Agency Collective Festive Drinks | 2026-12-08 | London, GB | [↗](https://lu.ma/t318f3vk) |
+| How to uncook yourself: a free workshop for tech students | 2026-12-08 | London, GB | [↗](https://lu.ma/u4qunqgr) |
+| Pride Network Festive Bash! | 2026-12-08 | London, GB | [↗](https://lu.ma/iqqwurkk) |
+| The New Rules of VC: Fundraising in the AI age | 2026-12-08 | London, GB | [↗](https://lu.ma/8giswzri) |
+| Friends of the Forest UK Christmas Drinks 2026 | 2026-12-08 | London, GB | [↗](https://lu.ma/yd1r0uo0) |
+| From Doom Loop to Boom Loop: The 2027 Forecast | 2026-12-08 | London, GB | [↗](https://lu.ma/hlow53t3) |
+| LONDON: SAIS x Premier League Networking Mixer | 2026-12-08 | London, GB | [↗](https://lu.ma/26pjparx) |
+| The Allocation Game - Trading (CBC) | 2026-12-08 | London, GB | [↗](https://lu.ma/0876t86d) |
+| Cinema Club \| Elf | 2026-12-08 | London, GB | [↗](https://lu.ma/354t9hhs) |
+| Grishin Robotics Accelerator Cohort 5 Demo Day | 2026-12-08 | London, GB | [↗](https://lu.ma/umiwi50l) |
+| AI Signals #37: Physics of Weather, Manga, Digital Twins, Transport and a Quiz! | 2026-12-08 | London, GB | [↗](https://lu.ma/ayalt6z8) |
+| CTOs Pitch Engineers | 2026-12-08 | London, GB | [↗](https://lu.ma/CTOs-pitch-engineers) |
+| Defending Modern Systems in the Age of AI Agents | 2026-12-08 | London, GB | [↗](https://lu.ma/4ile9d3s) |
+| Entrepreneurs Who Shaped London | 2026-12-08 | London, GB | [↗](https://lu.ma/8z6h43tw) |
+| From 0 to 1, and What's Next? 一人公司，从0到1，从1到？ | 2026-12-08 | London, GB | [↗](https://lu.ma/b5wzytov) |
+| growth hacking workshop + build evening for sidepreneurs | 2026-12-08 | London, GB | [↗](https://lu.ma/orftnk30) |
+| GS London | 2026-12-08 | London, GB | [↗](https://lu.ma/w7q066nb) |
+| Pegasus UK Grand Opening | 2026-12-08 | London, GB | [↗](https://lu.ma/tp7kjokx) |
+| Set Up Your AI Chief of Staff: A Builder Session with Town x Ignite London | 2026-12-08 | London, GB | [↗](https://lu.ma/town-n687) |
+| Startup Pitch & Networking in London | 2026-12-08 | London, GB | [↗](https://lu.ma/6pcxm6c6) |
+| The Decade of the Female Founder: AI After 5 x Entrepreneurs First | 2026-12-08 | London, GB | [↗](https://lu.ma/aiafter5-shgn) |
+| The Legendary Startup Christmas Party! | 2026-12-08 | London, GB | [↗](https://lu.ma/x37w6552) |
+| The Unsexy Stuff #2: Ops X Creativity | 2026-12-08 | London, GB | [↗](https://lu.ma/dh9ypato) |
+| Tuesdays @ Casa Tumbao 08.12.2026 | 2026-12-08 | London, GB | [↗](https://lu.ma/yyw7f43m) |
+| ABRC: PAINT & PLAY | 2026-12-08 | London, GB | [↗](https://lu.ma/spijxent) |
+| A New Liberal Christmas, at The National Liberal Club | 2026-12-08 | London, GB | [↗](https://lu.ma/NewLiberalChristmas) |
+| Business Owners & SME Networking \| London Rooftop Edition | 2026-12-08 | London, GB | [↗](https://lu.ma/ntl-fh4d) |
+| Chanukah event with Finnegan -🕎 Talking Tachles: Building Your IP Strategy from Day One | 2026-12-08 | London, GB | [↗](https://lu.ma/v3mramua) |
+| Clover Experiences \| London | 2026-12-08 | London, GB | [↗](https://lu.ma/k7if2l5j) |
+| CVC Club x Factory AI - Corporate Dinner | 2026-12-08 | London, GB | [↗](https://lu.ma/5xo4qgfz) |
+| DAILIESESSIONS: SIGNING & WORKING WITH AN AGENT | 2026-12-08 | London, GB | [↗](https://lu.ma/svmqlwvb) |
+| Entrepreneurs’ Dinner with Chris McDonald MP | 2026-12-08 | London, GB | [↗](https://lu.ma/n81ubov6) |
+| Festive Drinks with UNTIL x BCAM | 2026-12-08 | London, GB | [↗](https://lu.ma/jisdeklo) |
+| Fireside Chat with Peter Oppenheimer | 2026-12-08 | London, GB | [↗](https://lu.ma/iil1gnez) |
+| Intro to VC & PE: Investor Panel | 2026-12-08 | London, GB | [↗](https://lu.ma/ie8h27uw) |
+| KingsX Robotics Networking Night | 2026-12-08 | London, GB | [↗](https://lu.ma/o298gyq4) |
+| LCEF Christmas Reception 2026 | 2026-12-08 | London, GB | [↗](https://lu.ma/lcef-christmas26) |
+| Legal Networks & British-Kazakh Law Association (BKLA) Winter Reception | 2026-12-08 | London, GB | [↗](https://lu.ma/lnai-reception-081226) |
+| LIBS Winter Social: In Aid of Medical Aid for Palestinians 🇵🇸 | 2026-12-08 | London, GB | [↗](https://lu.ma/79c8agvk) |
+| Startup Funding & Networking: VCs, Angels & Founders | 2026-12-08 | London, GB | [↗](https://lu.ma/ntl-nf92) |
+| Tech is... Going for drinks | 2026-12-08 | London, GB | [↗](https://lu.ma/5u2zp2ap) |
+| Santa Run TRD: London Startups Operator RunClub & Social 🎅🎄 | 2026-12-08 | London, GB | [↗](https://lu.ma/pxqdpfce) |
+| The Finance Social: Careers, Connections & Conversations | 2026-12-08 | London, GB | [↗](https://lu.ma/niyejllg) |
+| The Year Is 2037. What Did We Get Right About AI? | 2026-12-08 | London, GB | [↗](https://lu.ma/8v5aqhbu) |
+| Turks in Tech UK - 8 December 2026 | 2026-12-08 | London, GB | [↗](https://lu.ma/mk5434yc) |
+| Backgammon Social x Casa216 | 2026-12-08 | London, GB | [↗](https://lu.ma/backga-guic) |
+| JARGO X COOKING WITH CATRINA SUPPER CLUB | 2026-12-08 | London, GB | [↗](https://lu.ma/9sh11zwp) |
 | droidcon London | 2026-12-09 | London, U.K. | [↗](https://london.droidcon.com) |
 | AI TECH Startup Pitch & Investor Networking I London | 2026-12-09 | London, England, GB | [↗](https://www.eventbrite.com/e/ai-tech-startup-pitch-investor-networking-i-london-tickets-2004865255950) |
 | AI Tech & Startup Night — London | 2026-12-09 | London, England, GB | [↗](https://www.eventbrite.com/e/ai-tech-startup-night-london-tickets-2004860104542) |
 | Tech and Business Networking \| Elevating Your Potential - London | 2026-12-09 | London, England, GB | [↗](https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-london-tickets-2004901925630) |
+| Cydea Breakfast Series: Black Hat Special - Business Cannot Take the Cyber Heat(Map) - Is it Time for Quantitative Risk Analysis? | 2026-12-09 | London, GB | [↗](https://lu.ma/hxoh26u2) |
+| The New Normal (TNN): The Future of...THE WORLD w/Tom Standage (The Economist) | 2026-12-09 | London, GB | [↗](https://lu.ma/y451zkeo) |
+| GC Wrapped Rendez-Vous | 2026-12-09 | London, GB | [↗](https://lu.ma/hstrccms) |
+| Casual breakfast for security leaders | 2026-12-09 | London, GB | [↗](https://lu.ma/xplboi39) |
+| Colorintech: Community Co-working Day | 2026-12-09 | London, GB | [↗](https://lu.ma/colori-ymkl) |
+| AI + Good Company | 2026-12-09 | London, GB | [↗](https://lu.ma/anrn9b4a) |
+| Founders & Investors Coffee and Co-work | 2026-12-09 | London, GB | [↗](https://lu.ma/qi45re8v) |
+| The Hive at Black Hat London | 2026-12-09 | London, GB | [↗](https://lu.ma/HiveLondon26) |
+| Cyber War Forum at Black Hat Europe | 2026-12-09 | London, GB | [↗](https://lu.ma/imrhnb8r) |
+| GenAI Project Agentic AI Security Summit Europe, 2026 | 2026-12-09 | London, GB | [↗](https://lu.ma/cyc69yq9) |
+| VentureSpace Induction | 2026-12-09 | London, GB | [↗](https://lu.ma/imbyynua) |
+| Startup Lab: Enter the Dragon: can you ignore the China healthcare market? | 2026-12-09 | London, GB | [↗](https://lu.ma/9qp9wrhd) |
+| Overwatch EMEA \| Christmas Happy Hour | 2026-12-09 | London, GB | [↗](https://lu.ma/74hi95p1) |
+| RE:PLAY by Reboxed | 2026-12-09 | London, GB | [↗](https://lu.ma/8t70qpgv) |
+| Black Hat(HER) EU Executive Leadership Gathering | 2026-12-09 | London, GB | [↗](https://lu.ma/oekhq864) |
+| Patchworks Partner Holiday Meet Up | 2026-12-09 | London, GB | [↗](https://lu.ma/n2yislqq) |
+| Agents After Dark - Black Hat Happy Hour | 2026-12-09 | London, GB | [↗](https://lu.ma/jgzrjsvq) |
+| Building a brand with attitude - easyJet’s Founding Marketing Director Tony Anderson x UCLe | 2026-12-09 | London, GB | [↗](https://lu.ma/o1ql83ye) |
+| Maestro London Meetup | 2026-12-09 | London, GB | [↗](https://lu.ma/obb2ltdq) |
+| Rocketlane London Calling | 2026-12-09 | London, GB | [↗](https://lu.ma/london-calling-december26) |
+| UCL x LSE Planning: Snacks, Drinks & 'Wicked Problems' | 2026-12-09 | London, GB | [↗](https://lu.ma/duns6qlu) |
+| ALN AI at Work 倫敦 跨產業 AI 與職涯交流 | 2026-12-09 | London, GB | [↗](https://lu.ma/6lz1apbt) |
+| BlackHat After Hours | 2026-12-09 | London, GB | [↗](https://lu.ma/epur6dvx) |
+| Building Again: An Event For Second Time Founder's | 2026-12-09 | London, GB | [↗](https://lu.ma/av5llsy4) |
+| CTO Craft Mixers: London | 2026-12-09 | London, GB | [↗](https://lu.ma/op6k9zst) |
+| Cye’s After-Hours Party @ Zero Sette | 2026-12-09 | London, GB | [↗](https://lu.ma/b5232mqs) |
+| ElevenCreative x Byteplus After Hours: London | 2026-12-09 | London, GB | [↗](https://lu.ma/afterhourslondon) |
+| How to become an AI-native product manager (London Data & AI Product Management meetup #26) | 2026-12-09 | London, GB | [↗](https://lu.ma/london-dpm-nov-2026) |
+| Innovation and Transformation Christmas Drinks | 2026-12-09 | London, GB | [↗](https://lu.ma/wkkh2uv1) |
+| London: Muslims@Braze Panel Event | 2026-12-09 | London, GB | [↗](https://lu.ma/p7h1ero1) |
+| Women in Finance Group presents: The Christmas Poker Social | 2026-12-09 | London, GB | [↗](https://lu.ma/cxla7nji) |
+| Cashback Party with Simply Smashed | 2026-12-09 | London, GB | [↗](https://lu.ma/yjzfrgsp) |
+| Critical AI Conversation · Who pays for AI | 2026-12-09 | London, GB | [↗](https://lu.ma/7eat2dvi) |
+| Hyperliquid UK Meetup | 2026-12-09 | London, GB | [↗](https://lu.ma/f04rko2t) |
+| London "Geo" Meetup #8 | 2026-12-09 | London, GB | [↗](https://lu.ma/f5zzmhb4) |
+| London L&D Shakers Meetup #47 | 2026-12-09 | London, GB | [↗](https://lu.ma/tmcugzlt) |
+| RedBar London Holiday Cocktails | 2026-12-09 | London, GB | [↗](https://lu.ma/m3s025s3) |
+| Social Software: Diff & Demo | 2026-12-09 | London, GB | [↗](https://lu.ma/39zyk324) |
+| Talk To My Agent - turn AI into your executive assistant 💅 | 2026-12-09 | London, GB | [↗](https://lu.ma/q9e4jucq) |
+| The CMO Circle Christmas Party, 2026 Awards & Complimentary Headshots | 2026-12-09 | London, GB | [↗](https://lu.ma/9hfsqoz8) |
+| WHAT WE DID ON CITIZEN FRIDAY | 2026-12-09 | London, GB | [↗](https://lu.ma/kye2znn0) |
 | London FinTechs Network City Xmas "Tech Toast" Make FinTech Connections | 2026-12-10 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-fintechs-network-city-xmas-tech-toast-make-fintech-connections-tickets-1998867325980) |
 | Xmas 2026 Fintech & Tech Startup Networking Breakfast In The City | 2026-12-10 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/xmas-2026-fintech-tech-startup-networking-breakfast-in-the-city-tickets-1998867239722) |
 | BSides London 2026 | 2026-12-12 | London (UK) | [↗](http://bsides.london/) |

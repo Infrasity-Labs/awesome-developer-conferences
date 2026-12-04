@@ -1,21 +1,17 @@
 # Developer Events in Kenya
 
-20 upcoming events. [Back to the full directory](../README.md)
+16 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Builders Jam Series \| Session 2: Full-Stack AI Web Apps & Cloud Games | 2026-12-02 | Chuka, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chuka-university-chuka-kenya-presents-builders-jam-series-session-2-full-stack-ai-web-apps-amp-cloud-games/) |
-| Cybersecurity Bootcamp: Master Linux & Penetration Testing. | 2026-12-02 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-cybersecurity-bootcamp-master-linux-amp-penetration-testing/) |
-| The Liftoff: Deploying a Live Web App on Google Cloud Compute Engine. | 2026-12-03 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-the-liftoff-deploying-a-live-web-app-on-google-cloud-compute-engine/) |
-| Builders Jam Series \| Session 3: Android AI Apps & Location Intelligence Agents | 2026-12-03 | Chuka, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chuka-university-chuka-kenya-presents-builders-jam-series-session-3-android-ai-apps-amp-location-intelligence-agents/) |
-| Builder’s Jam: Intelligent Data Agents & Secure Mobile Apps | 2026-12-03 | Eldoret, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-moi-university-eldoret-kenya-presents-builders-jam-intelligent-data-agents-amp-secure-mobile-apps/) |
-| Linear Regression with Scikit-Learn | 2026-12-03 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-linear-regression-with-scikit-learn/) |
 | Decoding The Lead: AI/ML Kickoff | 2026-12-04 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-decoding-the-lead-aiml-kickoff/) |
 | Future-Ready Tech Workshop: AI Agents, Cloud & Open Source | 2026-12-04 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-technical-university-of-kenya-nairobi-kenya-presents-future-ready-tech-workshop-ai-agents-cloud-amp-open-source/) |
+| Friday Night Tech Dive: Cybersecurity and AI/ML | 2026-12-04 | Kisumu, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-maseno-university-kisumu-kenya-presents-friday-night-tech-dive-cybersecurity-and-aiml/) |
+| ARP Part 2: Intro to Linux Socket Programming in Python | 2026-12-04 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-arp-part-2-intro-to-linux-socket-programming-in-python/) |
 | JKUAT AI BUILD HACKDAY | 2026-12-05 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-jkuat-ai-build-hackday/) |
 | Capture The Flag (CTF) Cybersecurity Challenge | 2026-12-05 | Chuka, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chuka-university-chuka-kenya-presents-capture-the-flag-ctf-cybersecurity-challenge/) |
 | Build Your First Android App with AI \| Builders Jam Track 03 | 2026-12-05 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-nairobi-nairobi-kenya-presents-build-your-first-android-app-with-ai-builders-jam-track-03/) |
-| Launch Your Web-Based Video Game with AI | 2026-12-08 | Baraton, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-eastern-africa-baraton-eldoret-kenya-presents-launch-your-web-based-video-game-with-ai/) |
+| Digital Forensics 101: Becoming a Cyber Detective | 2026-12-05 | Embu, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-embu-embu-kenya-presents-digital-forensics-101-becoming-a-cyber-detective/) |
 | Africa Tech Summit Nairobi 2027 | 2027-02-10 to 2027-02-11 | Nairobi | [↗](https://dev.events/conferences/africa-tech-summit-nairobi-2027-d-hbcxtg) |
 | STARTUP GRIND NAIROBI TECH WEEK - DAY 1: "DEV(SEC)OPS & INFRASTRUCTURE" | 2027-06-28 | Nairobi, Kenya | [↗](https://www.startupgrind.com/events/details/startup-grind-nairobi-presents-startup-grind-nairobi-tech-week-day-1-devsecops-amp-infrastructure/) |
 | STARTUP GRIND NAIROBI WEEK - DEEP TECH FRONTIER | 2027-06-28 | Nairobi, Kenya | [↗](https://www.startupgrind.com/events/details/startup-grind-nairobi-presents-startup-grind-nairobi-week-deep-tech-frontier/) |
