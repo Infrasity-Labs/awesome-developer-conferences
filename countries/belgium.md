@@ -1,6 +1,6 @@
 # Developer Events in Belgium
 
-12 upcoming events. [Back to the full directory](../README.md)
+14 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -12,7 +12,9 @@
 | MySQL Belgian Days 2027 | 2027-01-28 to 2027-01-29 | Brussels | [↗](https://dev.events/conferences/my-sql-belgian-days-2027-beusug25) |
 | Drupal 4 Gov 2027 | 2027-01-28 | Brussels | [↗](https://dev.events/conferences/drupal-4-gov-2027-tfnxu30n) |
 | Code & Compliance 2027 | 2027-01-28 | Brussels | [↗](https://dev.events/conferences/code-and-compliance-2027-v0ndz59k) |
+| FOSDEM PGDay 2027 | 2027-01-28 to 2027-01-29 | Brussels (Belgium) | [↗](https://2027.fosdempgday.org/) |
 | FOSSapalooza | 2027-01-29 | Brussels | [↗](https://dev.events/conferences/fos-sapalooza-ceyxnhw3) |
 | FOSDEM 2027 | 2027-01-30 to 2027-01-31 | Brussels (Belgium) | [↗](https://fosdem.org/2027/) |
+| OSOD 2027 - Open Source Observability Day | 2027-02-03 | Ghent (Belgium) | [↗](https://osoday.com) |
 | Open Community Experience | 2027-04-13 to 2027-04-15 | Brussels | [↗](https://dev.events/conferences/open-community-experience-8epmj-ck) |
 | Cybersec Europe 2027 | 2027-05-26 to 2027-05-27 | Brussels, Belgium | [↗](https://www.cyberseceurope.com/) |

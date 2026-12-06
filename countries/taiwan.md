@@ -4,7 +4,6 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| DevFest Taoyuan 2026 | 2026-12-05 | Taoyuan, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-taoyuan-presents-devfest-taoyuan-2026/) |
 | DevFest Changhua 2026 | 2026-12-06 | Changhua City, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-changhua-presents-devfest-changhua-2026/) |
 | Vibe Coding: Google AI Studio 入門 | 2026-12-07 | Taipei, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-taipei-medical-university-taipei-taiwan-presents-vibe-coding-google-ai-studio-ru-men/) |
 | TOOCON #48 | 2026-12-08 | Kaohsiung, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-48/) |
@@ -16,4 +15,5 @@
 | DevFest Taipei 2026 | 2026-12-13 | Taipei, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2026/) |
 | 你的資料庫安全嗎？SQL 語法解析與實戰 | 2026-12-16 | Taoyuan, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chung-yuan-christian-university-taoyuan-taiwan-presents-ni-de-zi-liao-ku-an-quan-ma-sql-yu-fa-jie-xi-yu-shi-zhan/) |
 | 漂浮在音軌之上：Antigravity × Gemini × DAW 流行音樂創作實錄 | 2026-12-16 | Kaohsiung, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-kaohsiung-university-of-science-and-technology-kaohsiung-taiwan-presents-piao-fu-zai-yin-gui-zhi-shang-antigravity-x-gemini-x-daw-liu-xing-yin-le-chuang-zuo-shi-lu/) |
+| 【GDG on Campus NCU｜期末專案成果分享會 🚀】 | 2026-12-19 | Taoyuan, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-central-university-taoyuan-city-taiwan-presents-gdg-on-campus-ncuqi-mo-zhuan-an-cheng-guo-fen-xiang-hui/) |
 | SantaCode 2026 聖誕交換程式碼 | 2026-12-25 | Kaohsiung, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-santacode-2026-sheng-dan-jiao-huan-cheng-shi-ma/) |

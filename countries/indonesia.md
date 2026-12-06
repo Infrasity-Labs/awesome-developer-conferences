@@ -1,26 +1,13 @@
 # Developer Events in Indonesia
 
-23 upcoming events. [Back to the full directory](../README.md)
+10 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| DevFest Depok 2026 | 2026-12-05 | Depok, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-depok-presents-devfest-depok-2026/) |
-| Study Jam AI Agentic Development: Accelerating Fullstack Web with Agentic AI | 2026-12-05 | Jakarta, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sekolah-tinggi-teknologi-terpadu-nurul-fikri-jakarta-indonesia-presents-study-jam-ai-agentic-development-accelerating-fullstack-web-with-agentic-ai/) |
-| NGABUILD: Ngobrol, Ngulik, Build Something | 2026-12-05 | Bandung, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-bandung-presents-ngabuild-ngobrol-ngulik-build-something-1/) |
-| Weekly Class #3 Crafting Responsive Layouts and Styling with CSS! | 2026-12-05 | Makassar, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-makassar-makassar-indonesia-presents-weekly-class-3-crafting-responsive-layouts-and-styling-with-css/) |
-| Weekly Class #4 High-Fidelity Design & Components | 2026-12-05 | Makassar, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-makassar-makassar-indonesia-presents-weekly-class-4-high-fidelity-design-amp-components/) |
-| Study Jam #1 Front-End: Get Started with Git & Web Development | 2026-12-05 | Makassar, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-hasanuddin-makassar-indonesia-presents-study-jam-1-front-end-get-started-with-git-amp-web-development/) |
-| GDGoC IPB Study Jam #4: Vibecode the Proper Way | 2026-12-05 | Bogor, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ipb-university-bogor-indonesia-presents-gdgoc-ipb-study-jam-4-vibecode-the-proper-way/) |
-| Study Jam Cybersecurity [Hybrid]: Business Logic Flaws & Professional Reporting | 2026-12-05 | Bandung, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-widyatama-university-bandung-indonesia-presents-study-jam-cybersecurity-hybrid-business-logic-flaws-amp-professional-reporting/) |
-| Study Jam Data Analyst [Hybrid]: Interactive Dashboard & Project Briefing | 2026-12-05 | Bandung, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-widyatama-university-bandung-indonesia-presents-study-jam-data-analyst-hybrid-interactive-dashboard-amp-project-briefing/) |
-| Study Jam UI/UX [Hybrid]: Uji Nyali Desainmu: Usability Testing & Project Showcase | 2026-12-05 | Bandung, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-widyatama-university-bandung-indonesia-presents-study-jam-uiux-hybrid-uji-nyali-desainmu-usability-testing-amp-project-showcase/) |
-| Study Jam AI [Hybrid]: Final Arcade | 2026-12-05 | Bandung, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-widyatama-university-bandung-indonesia-presents-study-jam-ai-hybrid-final-arcade/) |
-| Study Jam Full-Stack Web [Hybrid]: Tugas Akhir Mini Blog Laravel | 2026-12-05 | Bandung, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-widyatama-university-bandung-indonesia-presents-study-jam-full-stack-web-hybrid-tugas-akhir-mini-blog-laravel/) |
-| Study Jam Mobile Dev [Hybrid]: Make It Live, Make It Light - JSON, OkHttp, Coil & R8 Optimization in Android | 2026-12-05 | Bandung, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-widyatama-university-bandung-indonesia-presents-study-jam-mobile-dev-hybrid-make-it-live-make-it-light-json-okhttp-coil-amp-r8-optimization-in-android/) |
-| Onboarding Core Team GDGoC UIN Jakarta 2026/2027 [Only for Core Team] | 2026-12-05 | South Tangerang, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-uin-syarif-hidayatullah-jakarta-south-tangerang-indonesia-presents-onboarding-core-team-gdgoc-uin-jakarta-20262027-only-for-core-team/) |
 | DevFest Live Indonesia 2026 x KodingDeepDive S3 - Ep 3 \| Lab 2: Secure the Engine Room | 2026-12-06 | Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-live-indonesia-presents-devfest-live-indonesia-2026-x-kodingdeepdive-s3-ep-3-lab-2-secure-the-engine-room/) |
 | Weekly Class #3 Middleware Implementation | 2026-12-06 | Makassar, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-makassar-makassar-indonesia-presents-weekly-class-3-middleware-implementation/) |
 | Welcome & Onboarding Session for New Core Team | 2026-12-07 | South Jakarta, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-trilogi-university-south-jakarta-indonesia-presents-welcome-amp-onboarding-session-for-new-core-team/) |
+| Project Management & AI: Managing Projects Smarter in the AI Era | 2026-12-08 | Bandung, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-pasundan-bandung-indonesia-presents-project-management-amp-ai-managing-projects-smarter-in-the-ai-era/) |
 | DevFest Cloud Jakarta 2026 | 2026-12-12 | Jakarta (Indonesia) | [↗](https://app.advocu.com/events/6ab9dae89716fe1c1a4d2074) |
 | DevFest 2026 Surabaya : Build Secure and Scalable Agent | 2026-12-12 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-surabaya-presents-devfest-2026-surabaya-build-secure-and-scalable-agent/) |
 | DevFest 2026 Semarang | 2026-12-12 | Semarang, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-semarang-presents-devfest-2026-semarang/) |

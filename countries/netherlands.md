@@ -1,6 +1,6 @@
 # Developer Events in Netherlands
 
-37 upcoming events. [Back to the full directory](../README.md)
+38 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -30,6 +30,7 @@
 | Design Leadership Ateliers 2027 | 2027-05-20 to 2027-05-21 | Amsterdam | [↗](https://dev.events/conferences/design-leadership-ateliers-2027-vwi-t9g0) |
 | Tech Lead Conference 2027 | 2027-05-20 | Amsterdam (Netherlands) | [↗](https://techleadconf.com/) |
 | Upstream Festival 2027 | 2027-05-20 | Rotterdam, Netherlands | [↗](https://upstreamfestival.com/) |
+| AI Coding Summit 2027 | 2027-05-20 to 2027-05-24 | Amsterdam (Netherlands) | [↗](https://aicodingsummit.com/amsterdam/) |
 | JSNation | 2027-05-21 | Amsterdam, Netherlands | [↗](https://jsnation.com/) |
 | React Summit 2027 | 2027-05-21 to 2027-05-25 | Amsterdam | [↗](https://dev.events/conferences/react-summit-2027-ok0ohjyz) |
 | RustWeek 2027 | 2027-05-24 to 2027-05-29 | Utrecht (Netherlands) | [↗](https://2027.rustweek.org) |
