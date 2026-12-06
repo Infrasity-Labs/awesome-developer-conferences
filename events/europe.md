@@ -501,7 +501,6 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | GDG x Kubernetes Community Days Provence 2026 🇫🇷 | 2026-12-10 | Valbonne, France | [↗](https://gdg.community.dev/events/details/google-gdg-sophia-antipolis-presents-gdg-x-kubernetes-community-days-provence-2026/) |
 | .NET Conf 2026 Bulgaria | 2026-12-10 | Sofia | [↗](https://dev.events/conferences/net-conf-2026-bulgaria-1gnguv0l) |
 | .NET Conf 2026 | 2026-12-10 | Sofia (Bulgaria) | [↗](https://dotNetConf2026.eventbrite.com) |
-| From Population Models to Personalized Digital Twins | 2026-12-10 | Girona, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-girona-presents-from-population-models-to-personalized-digital-twins-1/) |
 | Lunch&Learn \| GTM Squad \| How to kick start your partnership revenue channel as a seed stage company. | 2026-12-10 | Paris, FR | [↗](https://lu.ma/c0qf2ty9) |
 | 🍃 Apéro Adaptation et Résilience 🍃 | 2026-12-10 | Paris, FR | [↗](https://lu.ma/f8hj7pet) |
 | Après NeurIPS Drinks with H Company, Modal , Encord, TFC, Balderton | 2026-12-10 | Paris, FR | [↗](https://lu.ma/ehy8iwul) |
@@ -509,7 +508,6 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | MUTT & MEET - Christmas Party | 2026-12-10 | Paris, FR | [↗](https://lu.ma/r0fywpl6) |
 | Winter Cocktail: Next Gen Patrimoine side event | 2026-12-10 | Paris, FR | [↗](https://lu.ma/41uoikvf) |
 | From Research to Company @ NeurIPS 2026 Paris | 2026-12-10 | Paris, FR | [↗](https://lu.ma/s5ebs4ix) |
-| Study Jam - Programación Agética: Desarrollar con Criterio \| S02 | 2026-12-10 | Ourense, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-ourense-presents-study-jam-programacion-agetica-desarrollar-con-criterio-s02/) |
 | 🚶Curious Walking Club — Paris 🇫🇷 · Friends of Screate Labs | 2026-12-10 | Paris, FR | [↗](https://lu.ma/fq8xod9v) |
 | Afterwork – Club Expertise & Marché de l’Art 🍸 | 2026-12-10 | Paris, FR | [↗](https://lu.ma/bdxrh1no) |
 | Afterwork de fin d'année 🥂 | 2026-12-10 | Paris, FR | [↗](https://lu.ma/s61kqlqw) |
@@ -522,7 +520,6 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Startup Grind Anniversary Party | 2026-12-10 | Valencia, Spain | [↗](https://www.startupgrind.com/events/details/startup-grind-valencia-presents-startup-grind-anniversary-party/) |
 | Agents in Production: Context Engineering | 2026-12-10 | Berlin, BE, DE | [↗](https://allevents.in/berlin/agents-in-production-context-engineering/4700031087222815) |
 | Sessió d'estudi GDG: Prepara els finals amb IA | 2026-12-10 | Girona, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-girona-presents-sessio-destudi-gdg-prepara-els-finals-amb-ia/) |
-| Study Jam - Programación Agéntica: Desarrollar con Criterio \| S02 | 2026-12-10 | Ourense, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-ourense-presents-study-jam-programacion-agentica-desarrollar-con-criterio-s02/) |
 | London FinTechs Network City Xmas "Tech Toast" Make FinTech Connections | 2026-12-10 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-fintechs-network-city-xmas-tech-toast-make-fintech-connections-tickets-1998867325980) |
 | Xmas 2026 Fintech & Tech Startup Networking Breakfast In The City | 2026-12-10 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/xmas-2026-fintech-tech-startup-networking-breakfast-in-the-city-tickets-1998867239722) |
 | Building the Software Factory: 3 Startup CTOs on What Worked and What Didn’t | 2026-12-10 | Berlin, DE | [↗](https://lu.ma/lbhywe5s) |
@@ -650,7 +647,6 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Founders' Brunch Paris | 2026-12-12 | Paris, FR | [↗](https://lu.ma/ng6lims1) |
 | Unwrap the Brief | 2026-12-12 | Paris, FR | [↗](https://lu.ma/mmn3ifx4) |
 | HoldMyClub Christmas Party \| Make new friends | 2026-12-12 | Paris, FR | [↗](https://lu.ma/5zn7rwdb) |
-| Hackathon - Retos de Economía Circular | 2026-12-12 | Ourense, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-ourense-presents-hackathon-retos-de-economia-circular/) |
 | Female Founders Breakfast: Berlin | 2026-12-12 | Berlin, DE | [↗](https://lu.ma/t741sivt) |
 | The Enchanted Forest · Winter Hike · 16 km | 2026-12-12 | Berlin, DE | [↗](https://lu.ma/4bk4c9ps) |
 | Christmas Market by Nina Alwina: Vintage Gold, Leder, Matcha & mehr | 2026-12-12 | Berlin, DE | [↗](https://lu.ma/sye55ila) |
@@ -761,7 +757,6 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | 🎸 Open Jam Session - Woodbrass x Avalon | 2026-12-18 | Paris, FR | [↗](https://lu.ma/gmnn4xjz) |
 | DevFest Istanbul 2026 | 2026-12-19 | Istanbul, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-istanbul-presents-devfest-istanbul-2026/) |
 | 🎉🎉 Christmas dinner with Startup Grind Rome near Piazza Navona 🎉🎉 | 2026-12-19 | Rome, Italy | [↗](https://www.startupgrind.com/events/details/startup-grind-rome-presents-christmas-dinner-with-startup-grind-rome-near-piazza-navona/) |
-| Season Finale Hackathon · aivancity Tech Club × GDG on Campus aivancity | 2026-12-19 | Villejuif, France | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-aivancity-villejuif-france-presents-season-finale-hackathon-aivancity-tech-club-x-gdg-on-campus-aivancity/) |
 | Build with AI: TPU Learning Club \| Week 1: Why TPU? (CPU vs. GPU vs. TPU) | 2026-12-19 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-1-why-tpu-cpu-vs-gpu-vs-tpu/) |
 | Liquid Galaxy general MEET | 2026-12-19 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-liquid-galaxy-general-meet/) |
 | Harnessing Agentic AI for Real-world Solutions | 2026-12-19 | Vaasa, Finland | [↗](https://gdg.community.dev/events/details/google-gdg-vaasa-presents-harnessing-agentic-ai-for-real-world-solutions/) |

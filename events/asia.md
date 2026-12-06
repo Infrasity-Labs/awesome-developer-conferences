@@ -10,7 +10,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | OpenSource Con India 2026 | 2026-12-05 | Kolkata (India) | [↗](https://opensourcecon.in/) |
 | Manotsava \| National Mental Health Festival | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/8wnf217g) |
 | DevFest in Tokushima | 2026-12-05 | Takamatsu, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-shikoku-presents-devfest-in-tokushima/) |
-| Keka x SpringVerify HR Leaders Roundtable in Bangalore | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/8ctce3ll) |
 | データ利活用やってみよう！ハッカソン2026 成果発表会 #DevFest | 2026-12-05 | Osaka, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-osaka-presents-detali-huo-yong-yatsutemiyouhatsukason2026-cheng-guo-fa-biao-hui-devfest/) |
 | GDG DevFest 2026 山形 (Tohoku Tech Dojo) | 2026-12-05 | Yamagata, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-tohoku-tech-dojo-yamagata-presents-gdg-devfest-2026-shan-xing-tohoku-tech-dojo/) |
 | Devfest Mumbai 2026 | 2026-12-05 | Mumbai | [↗](https://dev.events/conferences/devfest-mumbai-2026-qo08wdku) |
@@ -20,11 +19,9 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | GDG Ahmedabad DevFest 2026 | 2026-12-05 | Ahmedabad | [↗](https://dev.events/conferences/gdg-ahmedabad-dev-fest-2026-g64t0-9l) |
 | Bangalore Product Mixer #4 \| Product Reactor | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/232qy3xn) |
 | Agents of Change: Buildathon | 2026-12-05 | Kathmandu, Nepal | [↗](https://gdg.community.dev/events/details/google-gdg-kathmandu-presents-agents-of-change-buildathon/) |
-| Startup Networking Open House | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/5w030u0g) |
 | DevFest Bengaluru 2026 | 2026-12-05 | Bangalore, India | [↗](https://gdg.community.dev/events/details/google-gdg-bangalore-presents-devfest-bengaluru-2026/) |
 | DevFest Depok 2026 | 2026-12-05 | Depok, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-depok-presents-devfest-depok-2026/) |
 | 2026 Devfest: AFK - Away From Keyboard | 2026-12-05 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-campus-korea-presents-2026-devfest-afk-away-from-keyboard/) |
-| Is It You? [Liar Games Edition] | 2026-12-05 | Singapore, SG | [↗](https://lu.ma/q7nvm6pd) |
 | The Munger Circle \| Roundtable #2 | 2026-12-05 | Singapore, SG | [↗](https://lu.ma/9950mkwb) |
 | DevFest Cloud Lahore 2026 : AGENTS OF CHANGE | 2026-12-05 | Lahore, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-lahore-presents-devfest-cloud-lahore-2026-agents-of-change/) |
 | Road to Google GDE – Your Journey Starts Here! | 2026-12-05 | Madurai, India | [↗](https://gdg.community.dev/events/details/google-gdg-madurai-presents-road-to-google-gde-your-journey-starts-here/) |
@@ -39,7 +36,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Building AI Agents on Production-ready Data! | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/ava2v4tm) |
 | 💜AI-SEC COMMUNITY December Summit \| Bangalore Chapter 2026 | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/00se3goc) |
 | Aithon26 \| Pre-Event | 2026-12-05 | Coimbatore, India | [↗](https://gdg.community.dev/events/details/google-gdg-coimbatore-presents-aithon26-pre-event/) |
-| Blow Your Own Trumpet: Find Your Genius. Build Your Authority. Monetize Your Visibility. | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/aic-be-12-5) |
 | JustBuildLah with Gemini 4 for Everyone | 2026-12-05 | Singapore, SG | [↗](https://lu.ma/6k3jow8e) |
 | Climate Career Forum | 2026-12-05 | Singapore, SG | [↗](https://lu.ma/d2e9kgzm) |
 | KS Breakfast Club Special - KS Christmas Brunch 🎄 | 2026-12-05 | Singapore, SG | [↗](https://lu.ma/wsjx7agf) |
@@ -61,7 +57,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | DevFest on Campus HCMC 2026 - GDGoC Ho Chi Minh City University of Technology | 2026-12-05 | Ho Chi Minh City, Vietnam | [↗](https://gdg.community.dev/events/details/google-gdg-ho-chi-minh-city-presents-devfest-on-campus-hcmc-2026-gdgoc-ho-chi-minh-city-university-of-technology/) |
 | Unshameable: You Were Never Broken \| Workshop | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/t3ol8l48) |
 | Gavipuram and Basavanagudi heritage walk | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/mpwsni6h) |
-| Build Your First AI Agent: Hands-on Workshop for Beginners (HSR Layout) | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/u0pyhl35) |
 | Lakehouse build workshop, Sat 5 Dec | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/olake-s4bn) |
 | Beyond the Demo: What It Takes to Build an AI Agent People Can Use | 2026-12-05 | Nagpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-nagpur-presents-beyond-the-demo-what-it-takes-to-build-an-ai-agent-people-can-use/) |
 | Agentic Saturday \| AAIF x CDF x AI Dev Circle x Harness \| 4th Edition | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/t2w02t41) |
@@ -86,7 +81,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Rap Writing for Self-Expression & Community Identity: Govandi Arts Festival x Kali \| Workshop | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/hvm8rvsn) |
 | Bengaluru Startup Meetup | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/n675lgbi) |
 | 新加坡首站 AI 亲子巴菲特｜AI时代下的孩子破局出路 | 2026-12-05 | Singapore, SG | [↗](https://lu.ma/mguhr8lr) |
-| Web3 founders meetup @ ace ideation centre | 2026-12-05 | Singapore, SG | [↗](https://lu.ma/zpz7pmjz) |
 | Design School S10: Designer's guide to consumer confidence and trust in India | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/7p1pq2tk) |
 | AI Projection Mapping Jam | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/wqbcix7k) |
 | Founders’ Night(Mares) - Edition #1 | 2026-12-05 | Bengaluru, IN | [↗](https://lu.ma/ogjokddg) |
@@ -125,7 +119,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | WORKSHOP: GITEX Lead Catcher: Build Your Own AI Business Card Scanner with Antigravity | 2026-12-06 | Dubai, United Arab Emirates | [↗](https://gdg.community.dev/events/details/google-gdg-dubai-presents-workshop-gitex-lead-catcher-build-your-own-ai-business-card-scanner-with-antigravity/) |
 | AInvestment Master Class (WA-201A) | 2026-12-06 | Singapore, SG | [↗](https://lu.ma/welltyai2dec26) |
 | DevFest 2026 | 2026-12-06 | Ishikawa, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-kanazawa-institute-of-technology-ishikawa-japan-presents-devfest-2026/) |
-| The Colour Walk | 2026-12-06 | Bengaluru, IN | [↗](https://lu.ma/888ow2nu) |
 | Drawing Minds: Comics, Care, and Conversations \| Workshop | 2026-12-06 | Bengaluru, IN | [↗](https://lu.ma/bdehovna) |
 | Pause with Paws: An Experiential Workshop with Therapy Dogs \| Workshop | 2026-12-06 | Bengaluru, IN | [↗](https://lu.ma/a4ua14tx) |
 | Free Movie Screening @ Fernvale CC | 2026-12-06 | Singapore, SG | [↗](https://lu.ma/w6mhd7ri) |
