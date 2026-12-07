@@ -6,8 +6,6 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Africa Games Week | 2026-12-06 | Cape Town, South Africa | [↗](https://gamesweek.africa/) |
-| Detect the unusual. Protect the system | 2026-12-06 | Ife, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-obafemi-awolowo-university-ife-nigeria-presents-detect-the-unusual-protect-the-system/) |
 | Africa's Talking Developer Workshop: Ship Your First SMS, USSD & Voice App in One Evening | 2026-12-07 | Kampala, Uganda | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-makerere-university-kampala-uganda-presents-africas-talking-developer-workshop-ship-your-first-sms-ussd-amp-voice-app-in-one-evening/) |
 | Empowering University Staff Through AI | 2026-12-07 | Wudil, Nigeria, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-aliko-dangote-university-of-science-and-technology-wudil-nigeria-presents-empowering-university-staff-through-ai/) |
 | Launch your portfolio website with AI | 2026-12-07 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-launch-your-portfolio-website-with-ai/) |
@@ -15,6 +13,9 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | Builders Jam - Launch Your Portfolio Website with AI | 2026-12-08 | Umudike, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-michael-okpara-university-of-agriculture-umudike-nigeria-presents-builders-jam-launch-your-portfolio-website-with-ai/) |
 | Building Smarter AI Agents Workshop | 2026-12-08 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-building-smarter-ai-agents-workshop/) |
 | Launch Your Web-Based Video Game with AI | 2026-12-08 | Baraton, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-eastern-africa-baraton-eldoret-kenya-presents-launch-your-web-based-video-game-with-ai/) |
+| Build your first Database -Backed Web App with Google AI Studio and Cloud SQL | 2026-12-08 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-technical-university-of-kenya-nairobi-kenya-presents-build-your-first-database-backed-web-app-with-google-ai-studio-and-cloud-sql/) |
+| How Hackers Break Web Applications | 2026-12-09 | Casablanca, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ecole-marocaine-des-sciences-de-lingenieur-casablanca-morocco-presents-how-hackers-break-web-applications-1/) |
+| Hack the Year Goodbye | 2026-12-10 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-kenyatta-university-nairobi-kenya-presents-hack-the-year-goodbye/) |
 | GDG on Campus LASU Builder Jam | 2026-12-11 | Alasia, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-lagos-state-university-ojo-nigeria-presents-gdg-on-campus-lasu-builder-jam/) |
 | DevFest Benin 2026: Connect, Learn, Innovate | 2026-12-12 | Benin, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-benin-presents-devfest-benin-2026-connect-learn-innovate/) |
 | DevFest Meetup Ikot Ekpene 2026 | 2026-12-12 | Ikot Ekpene, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-ikot-ekpene-presents-devfest-meetup-ikot-ekpene-2026/) |
@@ -76,6 +77,8 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | DevOpsDays Cairo 2027 | 2027-09-01 | Cairo | [↗](https://devopsdays.org/events/2027-cairo) |
 | Escape 2027 | 2027-09-09 | Johannesburg | [↗](https://dev.events/conferences/escape-2027-qrigjafz) |
 | AGNTSummit Nairobi | 2027-11-17 | Nairobi (Kenya) | [↗](https://events.linuxfoundation.org/agntsummit-nairobi/) |
+| Africa Games Week | 2026-12-06 | Cape Town, South Africa | [↗](https://gamesweek.africa/) |
+| Detect the unusual. Protect the system | 2026-12-06 | Ife, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-obafemi-awolowo-university-ife-nigeria-presents-detect-the-unusual-protect-the-system/) |
 | Devfest Gusau 2026 Kickoff | 2026-12-05 | Gusau, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-gusau-presents-devfest-gusau-2026-kickoff/) |
 | DevFest Aba 2026 | 2026-12-05 | Aba, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-aba-presents-devfest-aba-2026/) |
 | Devfest Gusau 2026 | 2026-12-05 | Gusau, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-gusau-presents-devfest-gusau-2026/) |
@@ -147,8 +150,3 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | ARP Part 1: Our Toolkit | 2026-11-30 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-arp-part-1-our-toolkit/) |
 | Hackathon Navigator: How to find the right one for you | 2026-11-30 | Juja, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jomo-kenyatta-university-of-agriculture-and-technology-juja-kenya-presents-hackathon-navigator-how-to-find-the-right-one-for-you/) |
 | CSS Mastery: Tips and Tricks | 2026-11-30 | Kenitra, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-school-of-applied-sciences-kenitra-morocco-presents-css-mastery-tips-and-tricks/) |
-| « Code for Life : bâtir la santé de demain grâce à l’IA et à l’innovation numérique. » | 2026-11-29 | Maroua, Cameroon | [↗](https://gdg.community.dev/events/details/google-gdg-maroua-presents-code-for-life-batir-la-sante-de-demain-grace-a-lia-et-a-linnovation-numerique/) |
-| Builder’s Jam: Playable Web Games & Conversational AI Analytics | 2026-11-29 | Eldoret, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-moi-university-eldoret-kenya-presents-builders-jam-playable-web-games-amp-conversational-ai-analytics/) |
-| GDG on Campus Game Night | 2026-11-29 | Zaria, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ahmadu-bello-university-zaria-nigeria-presents-gdg-on-campus-game-night/) |
-| Demystifying Google Tech: Evaluating LLM and Agentic Systems | 2026-11-29 | Sfax, Tunisia | [↗](https://gdg.community.dev/events/details/google-gdg-sfax-presents-demystifying-google-tech-evaluating-llm-and-agentic-systems/) |
-| Kickstart: Torch TPU & Agentic AI | 2026-11-29 | Sfax, Tunisia | [↗](https://gdg.community.dev/events/details/google-gdg-sfax-presents-kickstart-torch-tpu-amp-agentic-ai/) |
