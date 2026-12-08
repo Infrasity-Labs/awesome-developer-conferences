@@ -119,6 +119,13 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | DATA + AI world tour (Databricks) | 2026-12-08 | Nanterre, FR | [↗](https://lu.ma/1m3l79mn) |
 | UK offers SA £27-million for research, nothing earmarked for AI | 2026-12-08 | Unknown | [↗](https://techcentral.co.za/uk-south-africa-research-funding-ai-pledge/289244/) |
 | AI in Education: Empowering Teachers and Students | 2026-12-08 | Amarah, Iraq | [↗](https://gdg.community.dev/events/details/google-gdg-maysan-presents-ai-in-education-empowering-teachers-and-students/) |
+| JGG Run Club | 2026-12-08 | Shinjuku City, JP | [↗](https://lu.ma/iddeo5l6) |
+| Your Agents Need a Map, Not Just a Prompt | 2026-12-08 | Virtual/Online | [↗](https://www.meetup.com/all-things-ai-live/events/317689706/) |
+| Useful AI can still lose employees’ trust. Here’s how to gain it back | 2026-12-08 | Unknown | [↗](https://www.cio.com/article/4257478/useful-ai-can-still-lose-employees-trust-heres-how-to-gain-it-back.html) |
+| Price the task, not the token: How to evaluate models for AI agents | 2026-12-08 | Unknown | [↗](https://www.cio.com/article/4257471/price-the-task-not-the-token-how-to-evaluate-models-for-ai-agents.html) |
+| Your AI assistant can respect permissions — and still reveal too much | 2026-12-08 | Unknown | [↗](https://www.csoonline.com/article/4257456/your-ai-assistant-can-respect-permissions-and-still-reveal-too-much.html) |
+| You can’t give AI back, but you may struggle to afford it | 2026-12-08 | Unknown | [↗](https://techcentral.co.za/ai-costs-cant-give-ai-back-contactable/289257/) |
+| Encryption isn’t broken. The way AI labs handled it is | 2026-12-08 | Unknown | [↗](https://techcentral.co.za/ai-encryption-scare-anthropic-nsa/289215/) |
 | Great International AI Native Summit (GAINS) | 2026-12-09 to 2026-12-10 | Karnataka | [↗](https://ainativesummit.com) |
 | AI Context Series Paris | 2026-12-09 | Puteaux, FR | [↗](https://lu.ma/rikjfvfm) |
 | BlackHat | 2026-12-09 | Unknown | [↗](https://blackhatmea.com/tickets-2026) |
@@ -245,6 +252,7 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | DevFest Southlake: Hands-On with Gemini 3 (Tuesday Evening) | 2026-12-09 | Virtual/Online | [↗](https://www.meetup.com/google-developer-group-cloud-southlake-dfw/events/317350485/) |
 | AI Business and FinTech Summit Dubai | 2026-12-09 | Unknown | [↗](https://www.nextevent.ai/united-arab-emirates/dubai/al-khoory-sky-garden-hotel/fintech/event/ai-business-2026-dubai/paid) |
 | Designing the OpenPay UCB Sandbox | 2026-12-09 | Bukavu, Congo (the Democratic Republic of the) | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universite-catholique-de-bukavu-bukavu-democratic-republic-of-the-congo-presents-designing-the-openpay-ucb-sandbox/) |
+| 12/9 皇居ラン 20:00- | 2026-12-09 | Chiyoda City, JP | [↗](https://lu.ma/ry96n05w) |
 | Clean Architecture Masterclass | 2026-12-10 to 2026-12-11 | Online | [↗](https://dev.events/conferences/clean-architecture-online-4-2023) |
 | KCD Provence | 2026-12-10 | Aix-en-Provence | [↗](https://dev.events/conferences/kcd-provence-eyhzpa6i) |
 | CloudBrew 2026 - A two-day Microsoft Azure event | 2026-12-10 to 2026-12-11 | Mechelen | [↗](https://dev.events/conferences/cloud-brew-2026-a-two-day-microsoft-azure-event-seai8w0u) |
@@ -519,6 +527,7 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | FMC MORNING RUN at New Balance Run Hub ☀️👟 | 2026-12-12 | Shibuya, JP | [↗](https://lu.ma/oi28jutd) |
 | Salaam Spaces Badminton Night 🏸 | 2026-12-12 | Mississauga, CA | [↗](https://lu.ma/kbe12v9b) |
 | Byte Night | 2026-12-12 | San Antonio, us | [↗](https://www.meetup.com/alamotechcollective/events/317553386/) |
+| 11th Global Conference on European Healthcare & Hospital Management | 2026-12-12 | Sipson, GB | [↗](https://lu.ma/s5ltqbw7) |
 | DevFest 2026 Ahlen | 2026-12-13 | Ahlen | [↗](https://dev.events/conferences/dev-fest-2026-ahlen-iroa3a2e) |
 | DevFest Shenzhen 2026 | 2026-12-13 | Shenzhen | [↗](https://dev.events/conferences/dev-fest-shenzhen-2026-ywczj5hi) |
 | Friendmas Candle Painting Party | 2026-12-13 | Surry Hills, AU | [↗](https://lu.ma/tjj9vv9o) |
@@ -742,6 +751,7 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | Experienced and Back on the Market - Your Next Move for your Career | 2026-12-22 | Virtual/Online | [↗](https://www.meetup.com/ac-phx/events/317660418/) |
 | AlohAI | 2026-12-23 | Honolulu | [↗](https://dev.events/conferences/aloh-ai-7kolgbza) |
 | Houston Engineering, Energy & Transportation Networking Event | 2026-12-23 | Houston, TX, US | [↗](https://www.eventbrite.ca/e/houston-engineering-energy-transportation-networking-event-tickets-2003294861859) |
+| AI for Your First Job or Internship - Start Your Career with AI Skills | 2026-12-23 | Virtual/Online | [↗](https://www.meetup.com/ac-rdu/events/317661834/) |
 | HackerX - Cleveland (AI) - Employer Ticket - 12/24 | 2026-12-24 | Cleveland, OH, US | [↗](https://www.eventbrite.com/e/hackerx-cleveland-ai-employer-ticket-1224-tickets-1980431775753) |
 | HackerX - St. Louis (AI) - Employer Ticket - 12/24 | 2026-12-24 | St. Louis, MO, US | [↗](https://www.eventbrite.com/e/hackerx-st-louis-ai-employer-ticket-1224-tickets-1980431768732) |
 | Cyber Ops - Meet Up | 2026-12-24 | San Antonio, us | [↗](https://www.meetup.com/san-antonio-cyber-ops-academy-meetup-group/events/317666250/) |
@@ -917,6 +927,8 @@ Online and hybrid developer events you can join from anywhere. [Back to the dire
 | APEX World | 2027-03-18 to 2027-03-19 | Ede | [↗](https://dev.events/conferences/apex-world-s2jtqx0y) |
 | XRP AUSTRALIA 2027 🇦🇺 | 2027-03-18 | Barangaroo, AU | [↗](https://lu.ma/xrp-australia-2027) |
 | Umbraco Spark 2027 | 2027-03-19 | Bristol | [↗](https://dev.events/conferences/umbraco-spark-2027-d6xw63ie) |
+| Bondi Sunrise Yoga | 2027-03-19 | Bondi Beach, AU | [↗](https://lu.ma/ejt4741g) |
+| Bondi Icebaths & Breathwork | 2027-03-19 | Bondi Beach, AU | [↗](https://lu.ma/09561tqh) |
 | BSides Rocket City | 2027-03-20 | Huntsville | [↗](https://dev.events/conferences/b-sides-rocket-city-qpfc0p6b) |
 | Laracon India 2027 | 2027-03-20 to 2027-03-21 | Goa | [↗](https://dev.events/conferences/laracon-india-2027-ifmx2ui6) |
 | Day of Data Richmond 2027 | 2027-03-20 | Richmond | [↗](https://dev.events/conferences/day-of-data-richmond-2027-d37zfeia) |

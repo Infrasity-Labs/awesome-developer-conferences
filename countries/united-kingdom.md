@@ -1,6 +1,6 @@
 # Developer Events in United Kingdom
 
-301 upcoming events. [Back to the full directory](../README.md)
+304 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -238,6 +238,9 @@
 | The Long Table: The Proust Mixer | 2026-12-11 | London, GB | [↗](https://lu.ma/roqnzdpd) |
 | 🎤 Новогодний MusicQuiz — последняя игра года \| Лондон | 2026-12-11 | London, GB | [↗](https://lu.ma/n2naxyey) |
 | BSides London 2026 | 2026-12-12 | London (UK) | [↗](http://bsides.london/) |
+| ComputeWorks | 2026-12-12 | London, GB | [↗](https://lu.ma/g8mm8h5v) |
+| Orchestra Hackathon | 2026-12-12 | London, GB | [↗](https://lu.ma/qga6hf4t) |
+| The Founder Exhale: London | 2026-12-12 | London, GB | [↗](https://lu.ma/d3t1o9ki) |
 | AI & Business Growth - Business Networking Event in London | 2026-12-17 | London, EN, GB | [↗](https://allevents.in/london/ai-and-business-growth-business-networking-event-in-london/100002000256826012) |
 | Tech, AI, FinTech & Start-ups Business Networking Event London | 2026-12-18 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/tech-ai-fintech-start-ups-business-networking-event-london-tickets-2005136684801) |
 | AI, SaaS, Software, Cybersecurity & Tech Founders Networking Event London | 2026-12-18 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/ai-saas-software-cybersecurity-tech-founders-networking-event-london-tickets-2005136826224) |

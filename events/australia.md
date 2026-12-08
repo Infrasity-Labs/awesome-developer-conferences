@@ -81,6 +81,8 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Health AI Researchers Cruise Around the Bay at NeurIPS | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/protege-7pwl) |
 | Modal Mixer | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/6mskqswl) |
 | Safety for Swarms & Multi-Agent Systems | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/rp8yp5rz) |
+| Ephemeral Experiments: A Dinner | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/modal-zutm) |
+| Science & AI Funders Breakfast @ NeurIPS | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/rp-sydney) |
 | Difinity Conference - Melbourne - 2026 | 2026-12-10 to 2026-12-11 | Melbourne (Australia) | [↗](https://difinitymelbourne.com/) |
 | End of Year Celebration! | 2026-12-10 | Melbourne, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-melbourne-presents-end-of-year-celebration/) |
 | AI Safety Networking Night - Sydney Conference Week | 2026-12-10 | Sydney, AU | [↗](https://lu.ma/qw32xqfa) |
@@ -150,6 +152,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Women in Tech Fest 2027 | 2027-02-23 | Sydney, Australia | [↗](https://www.womenintechfest.com.au/) |
 | Sydney 2027 Venture Capital World Summit | 2027-02-23 | Sydney, AU | [↗](https://lu.ma/3ldyfsiz) |
 | AWIE Sydney | 2027-03-03 | Sydney, AU | [↗](https://lu.ma/tkmqm1ck) |
+| Climate Leadership Forum \| CAWSYD27 Opening Day | 2027-03-07 | Sydney, AU | [↗](https://lu.ma/cawsyd-27-leadership-forum) |
 | Breaking Barriers 2027: An IWD Summit for Women in Digital Marketing & Tech | 2027-03-10 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/breaking-barriers-2027-an-iwd-summit-for-women-in-digital-marketing-tech-tickets-2005734626260) |
 | Programmable 2027 - Melbourne | 2027-03-16 | Melbourne | [↗](https://dev.events/conferences/programmable-2027-melbourne-w1-hgrrf) |
 | Programmable 2027 | 2027-03-16 | Melbourne (Australia) | [↗](https://programmable.tech) |
