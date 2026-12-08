@@ -25,10 +25,9 @@ REPO = "Infrasity-Labs/awesome-developer-conferences"
 BRANCH = "master"
 ASSETS = "./.github/assets"
 TOP_COUNTRIES_SHOWN = 12
-NEXT_CONFERENCES = 10
 WORKFLOW = os.path.join(".github", "workflows", "update-all-events.yml")
 
-# Community meetup platforms: kept in the regional lists, left out of "Next conferences"
+# Community meetup platforms: kept in the regional lists, left out of "Conferences by month"
 MEETUP_HOSTS = ("lu.ma", "luma.com", "meetup.com", "gdg.community.dev", "ocgroups.dev", "eventbrite.com",
                 "allevents.in", "eventbrite.co.uk", "10times.com", "startupgrind.com")
 MAX_CONFERENCE_DAYS = 7
@@ -143,7 +142,7 @@ def _cut(text, n):
 
 
 def next_conferences(stats, today):
-    """The next in-person conferences by start date, skipping community meetup platforms."""
+    """All upcoming in-person conferences by start date, skipping community meetup platforms."""
     picks = []
     for e in stats["events"]:
         host = urlparse(e["url"]).netloc.lower()
@@ -156,7 +155,38 @@ def next_conferences(stats, today):
             continue
         picks.append(e)
     picks.sort(key=lambda e: (e["start"], e["name"]))
-    return picks[:NEXT_CONFERENCES]
+    return picks
+
+
+def write_month_files(stats, today, root="."):
+    """events/by-month/YYYY-MM.md: every upcoming event (meetups and online included) per month.
+
+    Months match the "When events happen" chart (an event already running counts in the current month).
+    Returns {(year, month): count}.
+    """
+    by_month = {}
+    for e in stats["events"]:
+        m = max(e["start"], today)
+        by_month.setdefault((m.year, m.month), []).append(e)
+    out_dir = os.path.join(root, es.EVENTS_DIR, "by-month")
+    os.makedirs(out_dir, exist_ok=True)
+    keep = set()
+    for (y, m), evs in by_month.items():
+        name = f"{y}-{m:02d}.md"
+        keep.add(name)
+        label = datetime(y, m, 1).strftime("%B %Y")
+        rows = [f"# All developer events: {label}\n",
+                f"{len(evs)} upcoming events, soonest first. [Back to the directory](../../README.md)\n",
+                "| Event Name | Date | Location | Region | Register |", "|---|---|---|---|---|"]
+        for e in sorted(evs, key=lambda e: (e["start"], e["name"])):
+            rows.append(f"| {_cut(e['name'], 90)} | {e['date']} | {_cut(e['location'], 50) or '—'} | "
+                        f"{e['region']} | [↗]({e['url']}) |")
+        with open(os.path.join(out_dir, name), "w", encoding="utf-8") as f:
+            f.write("\n".join(rows) + "\n")
+    for old in os.listdir(out_dir):   # months that are over
+        if old.endswith(".md") and old not in keep:
+            os.remove(os.path.join(out_dir, old))
+    return {k: len(v) for k, v in by_month.items()}
 
 
 def head():
@@ -184,7 +214,7 @@ def head():
 
 <p align="center">
   <a href="#browse-by-region"><b>Browse by region</b></a> &nbsp;·&nbsp;
-  <a href="#next-conferences"><b>Next conferences</b></a> &nbsp;·&nbsp;
+  <a href="#conferences-by-month"><b>Conferences by month</b></a> &nbsp;·&nbsp;
   <a href="#browse-by-country"><b>Browse by country</b></a> &nbsp;·&nbsp;
   <a href="#how-it-works"><b>How it works</b></a> &nbsp;·&nbsp;
   <a href="#add-an-event"><b>Add an event</b></a> &nbsp;·&nbsp;
@@ -221,11 +251,28 @@ def body(stats, today):
         rows.append(f"| [{r['label']}](events/{r['key']}.md) | **{r['count']:,}** | {new} | "
                     f"{picture('bars/' + r['key'], str(r['count']) + ' events')} |".replace("\n", " "))
 
-    nxt = ["| Conference | Date | Location | |", "|:--|:--|:--|:-:|"]
+    def conf_table(events):
+        out = ["| Conference | Date | Location | |", "|:--|:--|:--|:-:|"]
+        for e in events:
+            tag = f' <img src="{ASSETS}/new.svg" height="16" alt="new">' if e["new"] else ""
+            out.append(f"| **{_cut(e['name'], 70)}**{tag} | {e['date']} | {_cut(e['location'], 40) or '—'} | "
+                       f"[Register ↗]({e['url']}) |")
+        return "\n".join(out)
+
+    month_totals = stats["month_totals"]
+
+    # Every upcoming in-person conference, grouped by start month, no cap.
+    by_month = {}
     for e in next_conferences(stats, today):
-        tag = f' <img src="{ASSETS}/new.svg" height="16" alt="new">' if e["new"] else ""
-        nxt.append(f"| **{_cut(e['name'], 70)}**{tag} | {e['date']} | {_cut(e['location'], 40) or '—'} | "
-                   f"[Register ↗]({e['url']}) |")
+        by_month.setdefault((e["start"].year, e["start"].month), []).append(e)
+    month_md = []
+    for (y, m), evs in sorted(by_month.items()):
+        label = datetime(y, m, 1).strftime("%B %Y")
+        total = month_totals.get((y, m), len(evs))
+        link = (f"All {total:,} events in {label} (meetups and online included): "
+                f"[events/by-month/{y}-{m:02d}.md](events/by-month/{y}-{m:02d}.md)")
+        month_md.append(f"<details>\n<summary><b>{label}</b> ({len(evs)} conferences, {total:,} events in all)</summary>\n\n"
+                        f"{link}\n\n{conf_table(evs)}\n\n</details>\n")
 
     ordered, by_country = stats["ordered"], stats["by_country"]
     def country_rows(names):
@@ -242,9 +289,9 @@ def body(stats, today):
         "Every event sits in one list per region, soonest first. Events drop off a week after they end.", "",
         "\n".join(rows), "",
         "<sub>Bars share one scale. The darker part of each bar is events added in the last run.</sub>", "",
-        "## Next conferences", "",
-        "The next in-person conferences by start date. Community meetups from Meetup, Luma and GDG are in the regional lists.", "",
-        "\n".join(nxt), "",
+        "## Conferences by month", "",
+        "All upcoming in-person conferences, grouped by start month. Each month links to a page with every event that month, community meetups and online events included, matching the chart below.", "",
+        "\n".join(month_md), "",
         "## Events at a glance", "",
         "<p align=\"center\">", picture("by-month", "Upcoming events by month", "49%"),
         picture("top-countries", "Upcoming events by country", "49%"), "</p>", "",
@@ -261,6 +308,7 @@ def body(stats, today):
 def build(today=None, root=".", previous_ref=None, when=None):
     today = today or datetime.now().date()
     stats = compute_stats(today, root, previous_lines(root, previous_ref), when)
+    stats["month_totals"] = write_month_files(stats, today, root)
     text = head() + "\n" + body(stats, today) + tail()
     with open(os.path.join(root, "README.md"), "w", encoding="utf-8") as f:
         f.write(text)
