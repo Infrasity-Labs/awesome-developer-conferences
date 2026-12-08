@@ -1,15 +1,9 @@
 # Developer Events in Singapore
 
-245 upcoming events. [Back to the full directory](../README.md)
+250 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Founders' Run | 2026-12-07 | Singapore, SG | [↗](https://lu.ma/l173gvyh) |
-| AI Salon Singapore (7 Dec 2026) \| The Mega AI Year-End Party | 2026-12-07 | Singapore, SG | [↗](https://lu.ma/AI-Salon-Singapore-December-2026) |
-| Silverdale Target Return Fund June 2030: Meet the CIO | 2026-12-07 | Singapore, SG | [↗](https://lu.ma/o09laphs) |
-| Real Estate Supper Club: CapitaLand Investment | 2026-12-07 | Singapore, SG | [↗](https://lu.ma/0qiv62w4) |
-| Solopreneurs Run | 2026-12-07 | Singapore, SG | [↗](https://lu.ma/k69ciipu) |
-| Kling AI x FizzDragon AI Movie Launch：Born of the TideDEC7 | 2026-12-07 | Singapore, SG | [↗](https://lu.ma/TideDEC7) |
 | Singapore AI & Robotics Demo Night (Dec 2026) | 2026-12-08 | Singapore, SG | [↗](https://lu.ma/iue679ne) |
 | Finance in the agentic era: Building AI for how businesses move money | 2026-12-08 | Singapore, SG | [↗](https://lu.ma/8wkjy3vc) |
 | HFPG '27 Speaker Series - Teo You Yenn | 2026-12-08 | Singapore, SG | [↗](https://lu.ma/bsui7jv0) |
@@ -42,6 +36,7 @@
 | The One About Local and Production-Scale LLM Inference | 2026-12-09 | Singapore, SG | [↗](https://lu.ma/o3kfon43) |
 | AI Braintrust Coworking: Singapore Edition | 2026-12-09 | Singapore, SG | [↗](https://lu.ma/m3z0o0k0) |
 | Satay & AI Agents with Faisal Masood - FDE at Langchain | 2026-12-09 | Singapore, SG | [↗](https://lu.ma/87y7531e) |
+| {Whitepaper} Quantum Threats to Cryptography - Hardware Reality vs. Classical Catch-up | 2026-12-09 | Singapore, SG | [↗](https://lu.ma/wprc-sg-261209-quantum-threats-to-cryptography-har) |
 | 🎉 Just Recruit Christmas Party 2026! 🎉 | 2026-12-10 | Singapore, SG | [↗](https://lu.ma/xs018d2u) |
 | Founder’s Reality Check: Raising Capital in A Challenging Market | 2026-12-10 | Singapore, SG | [↗](https://lu.ma/f7cyjpdt) |
 | HR Connect: Connect. Celebrate. Wrap Up 2026! | 2026-12-10 | Singapore, SG | [↗](https://lu.ma/7ym490rf) |
@@ -67,6 +62,7 @@
 | Healthier Relationships - Foundations | 2026-12-10 | Singapore, SG | [↗](https://lu.ma/healthier-relationships-1226) |
 | RBN Dinner Club @ Dallas Restaurant and Bar: A Year-End Dinner Among Friends | 2026-12-10 | Singapore, SG | [↗](https://lu.ma/lcd0fvtu) |
 | field:work \| Exploring KiCad | 2026-12-10 | Singapore, SG | [↗](https://lu.ma/irq2pdi6) |
+| Patch End of Year Drinks | 2026-12-10 | Singapore, SG | [↗](https://lu.ma/SingaporeDrinks) |
 | Chief of Staff Connect - Singapore Forum | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/utr575f1) |
 | [新加坡江苏会] 新苏经贸文化发展论坛 | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/hyucpfym) |
 | Gateway Year-End BBQ Party 2026 | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/g210oma0) |
@@ -84,6 +80,7 @@
 | The Agent-Powered Business: A Leadership Dinner with Replit in Singapore | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/p3d6xu69) |
 | BOTTY APAC REGIONAL LAUNCH IN SINGAPORE \| Non-Custodial Automated Execution for Digital Assets | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/ocwdhoqe) |
 | Databricks Build Day @Databricks Singapore Office | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/nupzpwnf) |
+| Codex Community Meetup - Singapore | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/smu-x-codexsg) |
 | Unfurling: A Year-End Forest Bathing Walk | 2026-12-12 | Singapore, SG | [↗](https://lu.ma/vv6n3cfw) |
 | Sentient, Sentimental: Group Artshow by senisini | 2026-12-12 | Singapore, SG | [↗](https://lu.ma/zn4ckap4) |
 | Looking Forward Looking Back: A Creative Year-end Reflection Workshop | 2026-12-12 | Singapore, SG | [↗](https://lu.ma/b2o9fz41) |
@@ -103,6 +100,7 @@
 | AiSP x SIT Cybersecurity Career Fair 2026 | 2026-12-12 | Singapore, SG | [↗](https://www.eventbrite.sg/e/aisp-x-sit-cybersecurity-career-fair-2026-tickets-2000108396054) |
 | OFF:FORM \| X'MAS:RUN - "IT'S A WRAP" 5K SOCIAL RUN Collab with CQ @ Clarke Quay | 2026-12-12 | Singapore, SG | [↗](https://lu.ma/yfk2snj2) |
 | Top Tier Institute: Introductory Seminar | 2026-12-12 | Singapore, SG | [↗](https://lu.ma/l92894qu) |
+| Grand Christmas Carols | 2026-12-12 | Singapore, SG | [↗](https://lu.ma/lu4zujg2) |
 | Dreaming in Blue - A Christmas Cyanotype Experience | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/it5smpnu) |
 | SORÉA \| Private Launch Brunch 🥂 | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/i979rp9n) |
 | 新国大中文EMBA年度大师讲堂：长期利率下的地缘经济学 Geoeconomics in the Context of Long-Term Interest Rates | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/rzf3i6pb) |
@@ -119,6 +117,7 @@
 | Educators' Collective | 2026-12-14 | Singapore, SG | [↗](https://lu.ma/wvageagu) |
 | dinner & games @ The Bondfire Tavern [Inclusive of SGD5 credit!] | 2026-12-14 | Singapore, SG | [↗](https://lu.ma/1ao4tszu) |
 | Tech & AI Networking Night \| Meet New People Through Board Games! | 2026-12-14 | Singapore, SG | [↗](https://lu.ma/33s67irj) |
+| [SOCIAL] Steady x Kossa: Match Made In Music | 2026-12-14 | Singapore, SG | [↗](https://lu.ma/vi8ebs8l) |
 | AI Discovery Clinic by Singapore AI Association | 2026-12-15 | Singapore, SG | [↗](https://lu.ma/r7tqc2sp) |
 | Be Curious Presents Haemin Sunim | 2026-12-15 | Singapore, SG | [↗](https://lu.ma/be-curious-presents-haemin) |
 | The Night Shift: AI That Never Clocks Out | 2026-12-15 | Singapore, SG | [↗](https://lu.ma/hxwuxbho) |
@@ -133,6 +132,7 @@
 | FaithTech Singapore x The Digital Collective presents: Missions Reimagined | 2026-12-16 | Singapore, SG | [↗](https://lu.ma/mmu3kfya) |
 | Why are some tech stocks collapsing? | 2026-12-16 | Singapore, SG | [↗](https://www.eventbrite.sg/e/why-are-some-tech-stocks-collapsing-tickets-2005560526523) |
 | 🎄 MedTech Actuator Xmas Meet & Mingle 🌟 | 2026-12-16 | Singapore, SG | [↗](https://lu.ma/wwoeape1) |
+| The Executive Table: Your Next Mandate | 2026-12-16 | Singapore, SG | [↗](https://lu.ma/2q7b0ios) |
 | Hackware - December 2026 | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/me82sl7w) |
 | Open Source Xmas Meetup 2026 | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/jaxygqfx) |
 | AI TECH Tech Founders & Investors: Pitch & Connect I Singapore | 2026-12-17 | Singapore, SG | [↗](https://www.eventbrite.com/e/ai-tech-tech-founders-investors-pitch-connect-i-singapore-tickets-2004866399370) |
@@ -163,6 +163,7 @@
 | Trail Chats: After Hours Edition | 2026-12-19 | Singapore, SG | [↗](https://lu.ma/sv0ekkfr) |
 | BYOC: Bring Your Own Chair \| A Year-End Gathering for Artists & Creatives | 2026-12-19 | Singapore, SG | [↗](https://lu.ma/1y108rhi) |
 | Good Drinks, Bad Gifts \| 20s-30s X'Mas Social Mixer | 2026-12-19 | Singapore, SG | [↗](https://lu.ma/jqrd4m1a) |
+| Solotogether presents \| IN SESSION SERIES : The Best of Grey Ying | 2026-12-19 | Singapore, SG | [↗](https://lu.ma/77ca6n9z) |
 | Physical AI Hackathon by Hebbian Robotics & OpenAI | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/8lkh4gy4) |
 | Tarot & Chill: Year-end Edition | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/o6nfzfvu) |
 | Vibefam Studio Partner Awards 2026: Celebrating the studios that move Singapore | 2026-12-21 | Singapore, SG | [↗](https://lu.ma/6a5ztlej) |
@@ -173,6 +174,7 @@
 | No Decks, No Pitches - Boxing Day BBQ at East Coast | 2026-12-26 | Singapore, SG | [↗](https://lu.ma/kdjndd7c) |
 | Singapore Creators Mixer and Candlemaking | 2026-12-26 | Singapore, SG | [↗](https://lu.ma/mgwrn6cc) |
 | ABON Christmas Party 2026 \| ACS Christmas Feast | 2026-12-28 | Singapore, SG | [↗](https://lu.ma/v4p9e6zj) |
+| Alpha Vitality Christmas and New Year Party | 2026-12-28 | Singapore, SG | [↗](https://lu.ma/alpha-xmas) |
 | Founders Co-working Monday - Call For Interest | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/2vkmpimw) |
 | Creative Building with Meng To Waitlist | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/3iu15nnf) |
 | Waitlist: Get Better Results from AI Agents in One Day (For Non-Technical Professionals) | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/cmm5fg7j) |
@@ -181,6 +183,7 @@
 | Singapore AI Builders New Year Count Down Party | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/aibuilders2027) |
 | NYE with the 3 Delinquents crew | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/1qfhg79n) |
 | Certified Generative AI Professional - Self Study | 2026-12-31 | Singapore, SG | [↗](https://www.eventbrite.sg/e/certified-generative-ai-professional-self-study-tickets-1992288958907) |
+| HFPG '27 Learning Journey: SGH (Radiography x Dementia Care x Acupuncture) | 2027-01-05 | Singapore, SG | [↗](https://lu.ma/ljpol1tc) |
 | HSBC Innovation Banking Quarterly Padel Social | 2027-01-06 | Singapore | [↗](https://lu.ma/jhwwfdzs) |
 | Roast My TechStack #12 | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/x2fog0xw) |
 | HFPG '27 Learning Journey: Thye Hua Kuan Family Service Centre | 2027-01-08 | Singapore, SG | [↗](https://lu.ma/x36lmnxj) |
@@ -224,6 +227,8 @@
 | Run for Spines | 2027-01-30 | Singapore, SG | [↗](https://lu.ma/to9v2rxt) |
 | AI4Life Conference 2027 | 2027-02-12 | Singapore, SG | [↗](https://lu.ma/zwfe58i3) |
 | Singapore AI & Robotics Demo Night (Feb 2027) | 2027-02-16 | Singapore, SG | [↗](https://lu.ma/rygdiz56) |
+| B2B TECH TABLE | 2027-02-18 | Singapore, SG | [↗](https://lu.ma/uzsl0e3t) |
+| TRIREC CNY Dinner 2027 | 2027-02-18 | Singapore, SG | [↗](https://lu.ma/bctl7v9p) |
 | Terra Goddesses Presents: The Body Knows with Daphne Picq - Exploring Emotions Through Kinesiology | 2027-02-19 | Singapore, SG | [↗](https://lu.ma/r5o08sra) |
 | Climate Career Forum | 2027-02-27 | Singapore, SG | [↗](https://lu.ma/d2e9kgzm) |
 | AI Engineering Summit Singapore | 2027-03-03 | Singapore, SG | [↗](https://www.eventbrite.com/e/ai-engineering-summit-singapore-tickets-1995178186665) |

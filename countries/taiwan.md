@@ -4,12 +4,12 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Vibe Coding: Google AI Studio 入門 | 2026-12-07 | Taipei, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-taipei-medical-university-taipei-taiwan-presents-vibe-coding-google-ai-studio-ru-men/) |
-| 用你訓練的模型眼光，做一個聖誕節禮物 | 2026-12-07 | Kaohsiung, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-kaohsiung-normal-university-kaohsiung-city-taiwan-presents-yong-ni-xun-lian-de-mo-xing-yan-guang-zuo-yi-ge-sheng-dan-jie-li-wu/) |
 | TOOCON #48 | 2026-12-08 | Kaohsiung, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-toocon-48/) |
 | 【GDG '26A 期末專案成果發表會｜12/8（二）明達講堂見！】 | 2026-12-08 | Taipei, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-chengchi-university-taipei-taiwan-presents-gdg-26a-qi-mo-zhuan-an-cheng-guo-fa-biao-hui-128er-ming-da-jiang-tang-jian/) |
 | ✨不會寫程式也能開發？用 Vibe Coding 一晚搓出你的Pro 級工具！✨ | 2026-12-08 | Kaohsiung, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-university-of-kaohsiung-kaohsiung-city-taiwan-presents-bu-hui-xie-cheng-shi-ye-neng-kai-fa-yong-vibe-coding-yi-wan-cuo-chu-ni-de-pro-ji-gong-ju/) |
+| Under the C - 2｜C++ 程式設計 | 2026-12-08 | Kaohsiung, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-sun-yat-sen-university-kaohsiung-city-taiwan-presents-under-the-c-2c-cheng-shi-she-ji/) |
 | [新手友善] AI 代理素養工作坊 #1｜Vibe Coding × Agent Skills | 2026-12-09 | Changhua City, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-changhua-university-of-education-changhua-city-taiwan-presents-xin-shou-you-shan-ai-dai-li-su-yang-gong-zuo-fang-1vibe-coding-x-agent-skills/) |
+| 期末社員大會 - 儲備幹部說明會 | 2026-12-09 | Taipei, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-taiwan-university-of-science-and-technology-taipei-taiwan-presents-qi-mo-she-yuan-da-hui-chu-bei-gan-bu-shuo-ming-hui/) |
 | [新手友善] AI 代理素養工作坊 #2｜MCP × Browser Agent × 自動排程 | 2026-12-11 | Changhua City, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-changhua-university-of-education-changhua-city-taiwan-presents-xin-shou-you-shan-ai-dai-li-su-yang-gong-zuo-fang-2mcp-x-browser-agent-x-zi-dong-pai-cheng/) |
 | DevFest Tainan 2026 — Build What You Can See | 2026-12-12 | Tainan, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-tainan-presents-devfest-tainan-2026-build-what-you-can-see/) |
 | DevFest Taipei 2026 | 2026-12-13 | Taipei, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2026/) |

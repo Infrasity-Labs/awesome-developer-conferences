@@ -1,6 +1,6 @@
 # Developer Events in United States
 
-679 upcoming events. [Back to the full directory](../README.md)
+714 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -12,60 +12,9 @@
 | Model-Based Systems Engineering with SysML | 2026-11-28 to 2027-08-28 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/model-based-systems-engineering-with-sysml/100002003559666898) |
 | OSINT for Cybersecurity and Threat Intelligence | 2026-11-28 to 2027-08-28 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/osint-for-cybersecurity-and-threat-intelligence/100002003559731090) |
 | Agentic AI Foundation ( AAIF ) December Talks | 2026-12-01 to 2026-12-15 | Washington, DC (USA) | [↗](https://luma.com/aaif-seattle) |
-| DistrictCon | 2026-12-06 to 2026-12-07 | Washington D.C. (USA) | [↗](https://www.districtcon.org/) |
 | ArchConf | 2026-12-07 to 2026-12-10 | Clearwater, FL (USA) | [↗](https://archconf.com) |
 | Gartner Identity & Access Management Summit | 2026-12-07 to 2026-12-09 | Las Vegas | [↗](https://dev.events/conferences/gartner-identity-and-access-management-summit-0tmnvzg3) |
-| Quantum Developer Day 2026: Quantum in Production | 2026-12-07 | Chicago | [↗](https://dev.events/conferences/quantum-developer-day-2026-quantum-in-production-c-q1rw0n) |
-| Study With Me: Fall Finals Study Hall with Google | 2026-12-07 | Towson, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-towson-university-towson-usa-presents-study-with-me-fall-finals-study-hall-with-google/) |
-| End-of-Semester Project Showcase | 2026-12-07 | St. Louis, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-washington-university-in-st-louis-st-louis-united-states-presents-end-of-semester-project-showcase/) |
-| Christmas Lessons & Carols | 2026-12-07 | San Francisco, US | [↗](https://lu.ma/l9afu4kk) |
-| Sunset Holiday Jamboree | 2026-12-07 | San Francisco, US | [↗](https://lu.ma/4f1omde6) |
-| "Academia's Epistemic Implosion" with Ben Landau-Taylor | 2026-12-07 | San Francisco, US | [↗](https://lu.ma/the-mer7) |
-| Accelr8 \| Dinner + Demo Night | 2026-12-07 | San Francisco, US | [↗](https://lu.ma/accelr8-rbjj) |
-| Haight St Commons - Rotating Community Potluck - KSCO House | 2026-12-07 | San Francisco, US | [↗](https://lu.ma/v4jbq9rn) |
-| Moda's Poker Night | 2026-12-07 | San Francisco, US | [↗](https://lu.ma/4sjzwoiv) |
-| ✨ Roots, Wings & Wishes ✨ | 2026-12-07 | San Francisco, US | [↗](https://lu.ma/unbound-4xba) |
-| Supper club jazz is back on Broadway. "Archbishop" Gregory Richardson David Hardiman & the Sextet Dec 6 for a Sunday BBQ dinner, live music | 2026-12-07 | San Francisco, US | [↗](https://lu.ma/c2sa5srv) |
-| a16z Speedrun x TUM.ai | 2026-12-07 | San Francisco, US | [↗](https://lu.ma/l6l1vl10) |
-| holiday party | 2026-12-07 | New York, US | [↗](https://lu.ma/bngx8fqc) |
-| Sunday at the Ace | 2026-12-07 | New York, US | [↗](https://lu.ma/hgkeovk8) |
-| 一路声花 · 心声三周年音乐会 \| Songs Along the Way | 2026-12-07 | New York, US | [↗](https://lu.ma/k3eryt6p) |
-| Pitch and Run Monday | 2026-12-07 | New York, US | [↗](https://lu.ma/0yc5aeut) |
-| Build Your Human + AI Team | 2026-12-07 | New York, US | [↗](https://lu.ma/duibr32y) |
-| Mastering Claude Code: New York | 2026-12-07 | New York, US | [↗](https://lu.ma/r056c6wo) |
-| Monday Founders Coworking | 2026-12-07 | New York, US | [↗](https://lu.ma/hvuvchwd) |
-| NYC Homeschool Meetup: Museum of the City of NY \| Gingerbread Great Borough Bake-Off Exhibit | 2026-12-07 | New York, US | [↗](https://lu.ma/niekwarb) |
-| 2027 Investment Outlook Lunch - Underwriting the AI Economy | 2026-12-07 | New York, US | [↗](https://lu.ma/2yyt86ei) |
-| Women in Prediction Markets Happy Hour: NYC | 2026-12-07 | New York, US | [↗](https://lu.ma/nz5z2quw) |
-| CMWallStreet Etherealize World.inc Troutman Pepper Locke NYC Holiday Party Dec 7th | 2026-12-07 | New York, US | [↗](https://lu.ma/CryptoMondaysWallStreetHoliday26) |
-| FoundersBoost NYC Demo Day, Fall 2026 | 2026-12-07 | New York, US | [↗](https://lu.ma/nyc-demoday) |
-| NY Fintech Connect | 2026-12-07 | New York, US | [↗](https://lu.ma/hpaufekc) |
-| VC Late Night | 2026-12-07 | New York, US | [↗](https://lu.ma/dg233i92) |
-| Founders & Funders: NYC VC Reverse Pitch™ | 2026-12-07 | New York, US | [↗](https://lu.ma/fnfxnyc1226) |
-| Brits in Tech Christmas Curry | 2026-12-07 | New York, US | [↗](https://lu.ma/the-2cs3) |
-| Deepline GTM + AI Lightning Talks NYC - Speakers from Ramp, Rippling, Profound, Sequen, Cognition, OneGTM, Dust on Outcome Engineering | 2026-12-07 | New York, US | [↗](https://lu.ma/tnz8kiaa) |
-| dinner @ inspired | 2026-12-07 | New York, US | [↗](https://lu.ma/yy3wz0mv) |
-| Elephants in the Fog: New York Screening Hosted by Elliot Page and Isabel Sandoval | 2026-12-07 | New York, US | [↗](https://lu.ma/5esolkmb) |
-| 🍷 Open Social Happy Hour \| 12.07 | 2026-12-07 | New York, US | [↗](https://lu.ma/z4xchzka) |
-| Private Equity AI NYC Meetup #1 | 2026-12-07 | New York, US | [↗](https://lu.ma/1ybt75pg) |
-| Spirit of Giving Happy Hour | 2026-12-07 | New York, US | [↗](https://lu.ma/jb5ieu7t) |
-| The Enterprise AI Roundtable : New York City | 2026-12-07 | New York, US | [↗](https://lu.ma/ygo3k9he) |
-| The Future of AI Infrastructure | 2026-12-07 | New York, US | [↗](https://lu.ma/gzudtj1k) |
-| The Shortlist: December Founder Showcase | 2026-12-07 | New York, US | [↗](https://lu.ma/shortlistdecember) |
-| When Agents Run the Company: The Rise of the Autonomous Firm | 2026-12-07 | New York, US | [↗](https://lu.ma/48nsr2lg) |
-| Accessibility And Compliance in eCommerce | 2026-12-07 | New York, US | [↗](https://lu.ma/ngdhzpz8) |
-| Clinical Development Leaders Dinner \| NYC | 2026-12-07 | New York, US | [↗](https://lu.ma/d5s9hrdz) |
-| Hanukkah Night: Israeli Entrepreneurs, Investors & Community | 2026-12-07 | New York, US | [↗](https://lu.ma/cjpbeuan) |
-| Holiday Book Swap | 2026-12-07 | New York, US | [↗](https://lu.ma/o1zr7u6q) |
-| Neocloud x AI Executive Dinner Party in the West Village | 2026-12-07 | New York, US | [↗](https://lu.ma/y5glde64) |
-| Shelf Life: An Honest Conversation on Consumer Capital | 2026-12-07 | New York, US | [↗](https://lu.ma/94tm3ok4) |
-| Scooter Holiday Party | 2026-12-07 | San Francisco, US | [↗](https://lu.ma/jw0sasv5) |
-| SF (1680 Mission St) Bus to Sacramento Ban RSI Rally | 2026-12-07 | San Francisco, US | [↗](https://lu.ma/gy17gk1j) |
-| SF (Union Square) Bus to Sacramento Ban RSI Rally | 2026-12-07 | San Francisco, US | [↗](https://lu.ma/m7p3i93n) |
-| Micro Monday's Coworking | 2026-12-07 | New York, US | [↗](https://lu.ma/b8o1txnu) |
-| Artificial Intelligence & the VA: A Conversation with Assemblymember Alex Bores | 2026-12-07 | New York, US | [↗](https://lu.ma/five-flvv) |
-| Intellectuals: The Great Divide | 2026-12-07 | New York, US | [↗](https://lu.ma/4jy5br4q) |
-| DevFest - Launch your web-based video game with AI! | 2026-12-07 | Fairfax, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-george-mason-university-fairfax-united-states-presents-devfest-launch-your-web-based-video-game-with-ai/) |
+| Want to start a career in Data Science, Data Analytics or Cyber Security-scholarship Test | 2026-12-08 to 2026-12-13 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/want-to-start-a-career-in-data-science-data-analytics-or-cyber-security-scholarship-test-tickets/80004536171407) |
 | Conversations Roadshow: New York by CTO Craft | 2026-12-08 | New York | [↗](https://dev.events/conferences/conversations-roadshow-new-york-by-cto-craft-sfmyk0ol) |
 | Convergence 2026 | 2026-12-08 to 2026-12-11 | Miami | [↗](https://dev.events/conferences/convergence-2026-lhz-vler) |
 | Interactive Angular Q&A Session with GDEs | 2026-12-08 | Salt Lake City, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-salt-lake-city-presents-interactive-angular-qampa-session-with-gdes/) |
@@ -190,6 +139,12 @@
 | App Leaders Holiday Dinner | 2026-12-08 | New York, US | [↗](https://lu.ma/6l2ljfsl) |
 | Dutch Founders Happy Hour: Corgi x Nasdaq Private Market x ScaleNL | 2026-12-08 | New York, US | [↗](https://lu.ma/corginyc-cgma) |
 | New York \| Claude & Coffee | 2026-12-08 | New York, US | [↗](https://lu.ma/claude-d1r0) |
+| Cake x Verci Founder Lunch | 2026-12-08 | New York, US | [↗](https://lu.ma/6pq52tot) |
+| Box Partner and Customer Event: Jimmy V Classic College Hoops at MSG NYC | 2026-12-08 | New York, US | [↗](https://lu.ma/jws9y9uv) |
+| First Look at Ceramics by Lourenço Providência: Uprise Art x Apartment387 | 2026-12-08 | New York, US | [↗](https://lu.ma/dv22slk1) |
+| Tech@NYU Tech Treks Showcase | 2026-12-08 | New York, US | [↗](https://lu.ma/c7cheq86) |
+| Employment in the Age of AI | 2026-12-08 | New York, US | [↗](https://lu.ma/7ioh2wqu) |
+| Vinyasa Flow w/ Tim & Jena | 2026-12-08 | New York, US | [↗](https://lu.ma/qgkqrm8s) |
 | Startup Talks by CEDAT | 2026-12-09 | Bangalore, KA, IN | [↗](https://allevents.in/bangalore/startup-talks-by-cedat-tickets/80001766613179) |
 | Are Emojis & AI Killing Words? | 2026-12-09 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/are-emojis-and-ai-killing-words/3900031116926340) |
 | CYBERSECURITY: Inside the 2026 Payout API Attacks | 2026-12-09 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/cybersecurity-inside-the-2026-payout-api-attacks/4700031150277735) |
@@ -324,6 +279,37 @@
 | Technology, Religion, Future x Columbia: “Dear 2050, Sincerely 2026” @ Tibet House NYC | 2026-12-09 | New York, US | [↗](https://lu.ma/3d6lbldg) |
 | THE AI SUMMIT - After hours. | 2026-12-09 | New York, US | [↗](https://lu.ma/ai-summit-ny-after-hours) |
 | The Winter Social with The Vanguard Suite | 2026-12-09 | New York, US | [↗](https://lu.ma/teimhlmd) |
+| Daniel Swain: 2026 Stephen Schneider Award for Outstanding Climate Science Communication | 2026-12-09 | San Francisco, US | [↗](https://lu.ma/cu4j2kgk) |
+| The Common Table: San Francisco | 2026-12-09 | San Francisco, US | [↗](https://lu.ma/sustainability-SF) |
+| Where is AI in 2026 and Where is it Going? | 2026-12-09 | New York, US | [↗](https://lu.ma/ke8l40wl) |
+| Founders Breakfast Club | 2026-12-09 | New York, US | [↗](https://lu.ma/5x1blga4) |
+| December SysdrinkNYC | 2026-12-09 | New York, US | [↗](https://lu.ma/86fn09my) |
+| Dear Body - Longevity Series | 2026-12-09 | New York, US | [↗](https://lu.ma/uqwfd6l4) |
+| Happy Hour Chat w Founders and Business Owners | 2026-12-09 | New York, US | [↗](https://lu.ma/17mqsrem) |
+| Junto Founder Dinner (Hosted by Andrew & Friends) | 2026-12-09 | New York, US | [↗](https://lu.ma/juntodinnerdec9) |
+| Prediction Markets Afterparty | 2026-12-09 | New York, US | [↗](https://lu.ma/32v3ncfy) |
+| SMB Deal Hunter NYC Holiday Happy Hour | 2026-12-09 | New York, US | [↗](https://lu.ma/gifab2a6) |
+| TICC Alumni Casing Workshop | 2026-12-09 | New York, US | [↗](https://lu.ma/q75i0mpe) |
+| UGLY TALK: THE UGLY SIDE OF MOVING YOUR STARTUP TO NYC | 2026-12-09 | New York, US | [↗](https://lu.ma/uglytalk-mjsk) |
+| Creator Economy NYC's Creator Holiday Mixer with Launchpad | 2026-12-09 | New York, US | [↗](https://lu.ma/t522l51z) |
+| IE New York Holiday Celebration | 2026-12-09 | New York, US | [↗](https://lu.ma/6ug5y2mq) |
+| NY ~ Women in Recruiting ✨ Holiday Mixer | 2026-12-09 | New York, US | [↗](https://lu.ma/dy50313h) |
+| After the Demo: NYC Data & AI Builders Happy Hour | 2026-12-09 | New York, US | [↗](https://lu.ma/8yn991bq) |
+| AI Creative Masterclass with Chef's Counter Dining | 2026-12-09 | New York, US | [↗](https://lu.ma/pkwqrbrm) |
+| Celebrating Tennis at Silence Please by TOTC | 2026-12-09 | New York, US | [↗](https://lu.ma/d9vatw44) |
+| Design Engineering Night: Agentic Commerce | 2026-12-09 | New York, US | [↗](https://lu.ma/x0r9xhus) |
+| Hand-Embroidery Workshop | 2026-12-09 | New York, US | [↗](https://lu.ma/93q8h5ow) |
+| Holiday Supper Club in NYC featuring Pooja Kothari & Jean Lin | 2026-12-09 | New York, US | [↗](https://lu.ma/eo4nwr0t) |
+| IRL is the New URL | 2026-12-09 | New York, US | [↗](https://lu.ma/founders-h6od) |
+| Missed Connections | 2026-12-09 | New York, US | [↗](https://lu.ma/sebbstsw) |
+| OSP Hospitality Presents… It’s A Wonderful Life | 2026-12-09 | New York, US | [↗](https://lu.ma/0cr9tbio) |
+| Sips & Sleeves | 2026-12-09 | New York, US | [↗](https://lu.ma/s4akll2h) |
+| Tech Leader Dinner Series - New York City | 2026-12-09 | New York, US | [↗](https://lu.ma/revelo-dinner-nyc-120926) |
+| Totalis Poker Night | 2026-12-09 | New York, US | [↗](https://lu.ma/f1073u1k) |
+| Unleash Your Inner Goddess: An Evening with Abiola Abrams Celebrating Honey Goddess | 2026-12-09 | New York, US | [↗](https://lu.ma/c1lbsj7q) |
+| Finals Study Hall | 2026-12-09 | Seattle, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-washington-seattle-united-states-presents-finals-study-hall/) |
+| Study With Me: Fall Finals Study Hall with Google | 2026-12-09 | Boston, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-northeastern-university-boston-united-states-of-america-presents-study-with-me-fall-finals-study-hall-with-google/) |
+| CS Finals Review | 2026-12-09 | Newark, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-new-jersey-institute-of-technology-newark-united-states-of-america-presents-cs-finals-review/) |
 | HackerX - Delhi NCR (AI) - Employer Ticket - 12/10 | 2026-12-10 to 2026-12-11 | New Delhi, DL, IN | [↗](https://allevents.in/new-delhi/hackerx-delhi-ncr-ai-employer-ticket-12-10/100001982000892022) |
 | Voice AI Day Bengaluru | 2026-12-10 | Bengaluru, KA, IN | [↗](https://allevents.in/bengaluru/voice-ai-day-bengaluru/4700031093964653) |
 | Agents in Production: Context Engineering | 2026-12-10 | Berlin, BE, DE | [↗](https://allevents.in/berlin/agents-in-production-context-engineering/4700031087222815) |
@@ -406,6 +392,30 @@
 | BAD Collective Game Devs Gathering | 2026-12-10 | San Francisco, US | [↗](https://lu.ma/l580985b) |
 | Bio-Rad Lunch & Learn: New Lab Equipment, Emerging Applications & Innovations in PCR and Protein Analysis | 2026-12-10 | San Francisco, US | [↗](https://lu.ma/y5nf97px) |
 | 🌐 Redesign It, Waste Free. A Cradle to Cradle Workshop | 2026-12-10 | San Francisco, US | [↗](https://lu.ma/9zero-e2mx) |
+| FULU Action Hour | 2026-12-10 | San Francisco, US | [↗](https://lu.ma/6el33ji9) |
+| Revenue Leaders Happy Hour: Meet Letter AI | 2026-12-10 | San Francisco, US | [↗](https://lu.ma/69ka7sdo) |
+| SF Tech Holiday Party: AI, Physical AI, Robotics--Angel Launch Partner | 2026-12-10 | San Francisco, US | [↗](https://lu.ma/angellaunchdec9) |
+| Marketing Girly Holidays, Bay Area Pop Up | 2026-12-10 | San Francisco, US | [↗](https://lu.ma/amd6ua3k) |
+| FPP Holiday Party - SF | 2026-12-10 | San Francisco, US | [↗](https://lu.ma/70rnflfb) |
+| Female Founders and Funders Walk | 2026-12-10 | San Francisco, US | [↗](https://lu.ma/mjtth9i2) |
+| Notion Market | 2026-12-10 | San Francisco, US | [↗](https://lu.ma/notion-market) |
+| App Founders Dinner · NYC | 2026-12-10 | New York, US | [↗](https://lu.ma/sw-dinner-ny-dec) |
+| Dorothy Chang Fireside Chat - GIVC x CVP x CORE | 2026-12-10 | New York, US | [↗](https://lu.ma/atbshgt8) |
+| European Club NYC: Happy Hour | 2026-12-10 | New York, US | [↗](https://lu.ma/s5mjila0) |
+| Guided Meditation with Walden | 2026-12-10 | New York, US | [↗](https://lu.ma/e9g3ah83) |
+| GWM Holiday Dinner Party 🎀🍸 | 2026-12-10 | New York, US | [↗](https://lu.ma/girlswho-snzj) |
+| Monk Dinner Series: Finance Leaders Edition | 2026-12-10 | New York, US | [↗](https://lu.ma/monk-hkiu) |
+| ReCON - Coinspiracy II | 2026-12-10 | New York, US | [↗](https://lu.ma/recon) |
+| Single Jingle Mingle | 2026-12-10 | New York, US | [↗](https://lu.ma/jinglemingle) |
+| Startup Partnerships Dinner w/ Verci, Pearl Talent, and Harmonic | 2026-12-10 | New York, US | [↗](https://lu.ma/te7qwu0g) |
+| The Birthday Party: A Christmas Formal | 2026-12-10 | New York, US | [↗](https://lu.ma/dogood-rn6w) |
+| THE CIRCLE: Inner Soundscape ft. Esteban Roa | 2026-12-10 | New York, US | [↗](https://lu.ma/t3dp86fh) |
+| Valid.co Consumer Poker Night — NYC | 2026-12-10 | New York, US | [↗](https://lu.ma/s15kzi2l) |
+| Flatiron AI Reading Group (FLAIR) | 2026-12-10 | New York, US | [↗](https://lu.ma/sapien-rg-1209) |
+| 1800VGM: COFFEE MEETUP | 2026-12-10 | New York, US | [↗](https://lu.ma/uk4e4g14) |
+| Claude for Security Leaders: Cyber Executive Workshop with Tenex \| New York City | 2026-12-10 | New York, US | [↗](https://lu.ma/tenex-cyber-exec-workshop-nyc-dec) |
+| December Holiday Ecomm Coffee Collective | 2026-12-10 | New York, US | [↗](https://lu.ma/exbm2un9) |
+| CPG Co-working Day | 2026-12-10 | New York, US | [↗](https://lu.ma/ocb1iy5d) |
 | Women in AI Berlin Christmas Party | 2026-12-11 | Berlin, BE, DE | [↗](https://www.eventbrite.de/e/women-in-ai-berlin-christmas-party-tickets-2005774902728) |
 | KCD Florida 2026 – Miami | 2026-12-11 | Miami, United States of America | [↗](https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/) |
 | Carpool to Los Angeles Devfest | 2026-12-11 | Fresno, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-fresno-presents-carpool-to-los-angeles-devfest/) |
@@ -429,6 +439,27 @@
 | Google AI Conference: DevFest | 2026-12-11 | Tulsa, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-tulsa-presents-google-ai-conference-devfest/) |
 | Hardware Happy Hour (3H) Phoenix (metro) | 2026-12-11 | Phoenix, us | [↗](https://www.meetup.com/hardware-happy-hour-3h-phoenix/events/317660351/) |
 | NYC IT & Tech Social Mixer – Every Friday @ 7PM | 2026-12-11 | New York, NY, US | [↗](https://www.eventbrite.com/e/nyc-it-tech-social-mixer-every-friday-7pm-tickets-1507566334489) |
+| Can your AI be talked into giving unlawful advice? A hands-on workshop for fintech builders by Alinia AI | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/h16bqbjc) |
+| Bell AI Demo Day and Winter Celebration | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/gzqrh5hn) |
+| GTM AI Roundtable: Year in Review and What’s Next | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/x2nk0evz) |
+| Holiday Candle-Making Workshop with Alma | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/tryalma-omie) |
+| NXTVC - Holiday Happy Hour (Investor Only) | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/6k75efky) |
+| The Game Awards Watch Party with Meshy | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/6ozq1fal) |
+| Argentina at Silicon Valley \| End-of-Year Toast 🥂 | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/5ye167ye) |
+| E2B SF HOLIDAY PARTY 2026 | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/e2b-ngtr) |
+| Holidaymaxxing Over Drinks @ Kinelo | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/9ntevepb) |
+| Letters & Lattes | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/wzzm7a7t) |
+| Margarita Making, Holidays, and not caring about AI! | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/r5ohaehe) |
+| Snowed In @ The Within Lodge | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/1g2mmxhg) |
+| The 2026 Agent Stack Retro | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/agentretro) |
+| The Right Fit - An InsureMEP Investor Gathering | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/k2oevkvx) |
+| Surreal Dinner Series: Safety & Mechanistic Interpretability with Goodfire's CEO | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/surreal-try3) |
+| ✨AI Trivia Night- Holiday Edition! | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/mux-ddc1) |
+| AWS x SFVibehouse 2— Technical Thursdays | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/technical-thursday) |
+| Can your AI be talked into giving unlawful advice? Drinks with Alinia AI | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/u3edm0y1) |
+| Supabase Builder Day × Codex Community: San Francisco | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/supabase-builder-day-san-francisco) |
+| The Agentic Web: AI Demo Night | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/copilo-7nsn) |
+| Web Data for Startups #02 — Search, Research & Intelligence | 2026-12-11 | San Francisco, US | [↗](https://lu.ma/web-data-startups-search-dec10-2026) |
 | Generative AI Unleashed by Google Cloud @IIT B | 2026-12-12 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/generative-ai-unleashed-by-google-cloud-iit-b/3900031011921736) |
 | AI Search Lab | 2026-12-12 | Bangalore, KA, IN | [↗](https://allevents.in/bangalore/ai-search-lab-tickets/80002654232364) |
 | Build your own office of AI coworkers \| Hack Hour by Munder Difflin | 2026-12-12 | Bengaluru, KA, IN | [↗](https://allevents.in/bengaluru/build-your-own-office-of-ai-coworkers-hack-hour-by-munder-difflin/4700031093989724) |
@@ -445,6 +476,7 @@
 | DevFest Chapel Hill 2026: Build, Secure, Scale with Google AI | 2026-12-12 | Chapel Hill, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-chapel-hill-presents-devfest-chapel-hill-2026-build-secure-scale-with-google-ai/) |
 | TechWalk \| Phoenix, 12/12 | 2026-12-12 | Phoenix, us | [↗](https://www.meetup.com/phoenix-ai-for-business-workshops-networking-strategy/events/317563324/) |
 | Build & Career Session | 2026-12-12 | College Park, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-college-park-presents-build-amp-career-session/) |
+| Anthropic x Microsoft x Durable Intelligence: Swarm Engineering Hackathon | 2026-12-12 | San Francisco, CA, US | [↗](https://allevents.in/san-francisco/anthropic-x-microsoft-x-durable-intelligence-swarm-engineering-hackathon/4700031205840829) |
 | SF AI Code & Coffee Sunday December 13! | 2026-12-13 | San Francisco, CA, US | [↗](https://allevents.in/san-francisco/sf-ai-code-and-coffee-sunday-december-13/4700031226978053) |
 | AI for the Performing Arts | 2026-12-14 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/ai-for-the-performing-arts/3900031055193452) |
 | Exploring AI: Future of Coding | 2026-12-14 | Salt Lake City, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-salt-lake-city-presents-exploring-ai-future-of-coding/) |
@@ -527,6 +559,7 @@
 | Minimum Viable Pitch @ the NJ AI Hub | 2027-01-14 | Princeton, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-princeton-presents-minimum-viable-pitch-the-nj-ai-hub/) |
 | HVTech Virtual: Building with ADK for Java and Gemini | 2027-01-14 | Hudson, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-hudson-presents-hvtech-virtual-building-with-adk-for-java-and-gemini/) |
 | Tech Startup Networking Toronto Trinity-Bellwoods - Series A / Venture Capital Networking Event | 2027-01-14 | Toronto, ON, CA | [↗](https://www.eventbrite.co.uk/e/tech-startup-networking-toronto-trinity-bellwoods-series-a-venture-capital-networking-event-tickets-2001178112605) |
+| AI/ML Lecture & Networking @ Intuit | 2027-01-14 | New York, NY, US | [↗](https://allevents.in/new-york/ai-ml-lecture-and-networking-intuit/4700031086712101) |
 | Red Hat & GDG Newport Beach | 2027-01-16 | Newport Beach, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-newport-beach-presents-red-hat-amp-gdg-newport-beach/) |
 | DataHacks 2027 | 2027-01-16 | San Diego, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-at-university-of-california-san-diego-united-states-presents-datahacks-2027/) |
 | Python Meeting | 2027-01-16 | Phoenix, us | [↗](https://www.meetup.com/pyphoenix-meetup-group/events/317531164/) |
@@ -630,12 +663,14 @@
 | MinuteCon | 2027-04-30 to 2027-05-01 | Boston | [↗](https://dev.events/conferences/minute-con-n0vhjwwg) |
 | DevOpsDays Nashville 2027 | 2027-05-01 | Nashville | [↗](https://devopsdays.org/events/2027-nashville) |
 | Build with Gemma: 305 CodeStorm Hackathon Edition May 2027 (Session A In-Person @ FIU - Date & Room TBD / Session B - May 1-31, 2027 - Virtual Asynchronous) \| Build W AI | 2027-05-01 | Miami, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-florida-international-university-presents-build-with-gemma-305-codestorm-hackathon-edition-may-2027-session-a-in-person-fiu-date-amp-room-tbd-session-b-may-1-31-2027-virtual-asynchronous-build-w-ai/) |
+| DevOpsDays Austin 2027 | 2027-05-01 | Austin | [↗](https://devopsdays.org/events/2027-austin) |
 | Visual Studio Live! Austin 2027 | 2027-05-02 to 2027-05-06 | Austin | [↗](https://dev.events/conferences/visual-studio-live-austin-2027-mwwcflm) |
 | Write the Docs Portland 2027 | 2027-05-02 to 2027-05-04 | Portland | [↗](https://dev.events/conferences/write-the-docs-portland-2027-uuhfdbhx) |
 | Innovate QA 2027 | 2027-05-04 to 2027-05-06 | Bellevue, WA (USA) | [↗](https://innovateqaevents.com) |
 | Consensus Miami 2027 | 2027-05-04 to 2027-05-06 | Miami | [↗](https://dev.events/conferences/consensus-miami-2027-qcf8noaq) |
 | Enterprise AI Summit 2027 | 2027-05-05 to 2027-05-06 | Portland | [↗](https://dev.events/conferences/enterprise-ai-summit-2027-qdjrhlxi) |
 | Twilio SIGNAL | 2027-05-06 to 2027-05-07 | San Francisco, USA | [↗](https://signal.twilio.com) |
+| BSidesSLC 2027 | 2027-05-06 to 2027-05-07 | Sandy, UT (USA) | [↗](https://www.bsidesslc.org/) |
 | SquiggleConf 2027 | 2027-05-07 | Boston | [↗](https://dev.events/conferences/squiggle-conf-2027-gzjve1cd) |
 | Connect+ 2027 | 2027-05-10 to 2027-05-12 | Orlando | [↗](https://dev.events/conferences/connect-2027-ntrqam6z) |
 | SaaStr AI Annual 2027 | 2027-05-11 to 2027-05-12 | San Francisco | [↗](https://dev.events/conferences/saa-str-ai-annual-2027-p2wvm8-y) |

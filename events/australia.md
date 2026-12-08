@@ -6,28 +6,6 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| YOW! Brisbane 2026 | 2026-12-07 to 2026-12-09 | Brisbane | [↗](https://dev.events/conferences/yow-brisbane-2026-wwf7hor1) |
-| The State of Frontier AI Evaluation and Red Teaming | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/h88d5x3l) |
-| Whispers: An Interactive Screening | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/a1lzm56r) |
-| NeurIPS 2026 Meetup | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/bafr55ap) |
-| Prolific at NeurIPS 2026 | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/prolific-at-neurips2026) |
-| Prolific NeurIPS: Rooftop Welcome Party | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/prolific-meub) |
-| NeurIPS Harbourside Happy Hour | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/9zsvgnqs) |
-| Meet the Deccan AI team @ NeurIPS 2026 \| Booth #63 | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/deccanai-6m03) |
-| Abaka AI @ NeurIPS 2026 — Booth #96 | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/neurips-booth) |
-| Mercor NeurIPS Sydney Booth 59 at ICC Sydney | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/2r74lyxy) |
-| NeurIPS 2026 Warm Up at Machine Hall | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/sbcd7naa) |
-| Vinci Synthesis: A Dinner in Sydney | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/ckhlhg64) |
-| ☕ Product of SYD: AI Week Edition | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/xf5qmhff) |
-| Reactor & NVIDIA NeurIPS Happy Hour | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/dobo4fx0) |
-| Morning Coffee for NeurIPS | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/l8nqdwy8) |
-| NeurIPS - Local AGI with Base Compute | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/9luykkpm) |
-| ✨ AI SUPER NIGHT by 500Global-🇦🇺 NeurIPS 2026 Edition | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/bt7kehoh) |
-| NeurIPS, but Everyone's Jetlagged | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/qlji389t) |
-| Rapidata @ NeurIPS Sydney 2026 - Booth #10 | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/itwvcpug) |
-| NeurIPS Security coffee | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/zzc36ek3) |
-| NeurlPS 2026 \| VESSL AI Rooftop Happy Hour | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/vy61yxm7) |
-| ScaleML Dinner @ NeurIPS Sydney | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/43qefg87) |
 | NeurIPS x Appen: Evaluating Long-Horizon Agents | 2026-12-08 | Sydney, AU | [↗](https://lu.ma/whdzlte4) |
 | Dead Reckoning: NeurIPS Happy Hour for Researchers Navigating Without Ground Truth | 2026-12-08 | Sydney, AU | [↗](https://lu.ma/z2yusp2k) |
 | [Sydney] Build AI x NeurIPS: Physical AI & Koalas After Dark | 2026-12-08 | Sydney, AU | [↗](https://lu.ma/hxduf68y) |
@@ -60,6 +38,10 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Korea AI Lunch @ NeurIPS Sydney: Chips × Physical AI | 2026-12-08 | Sydney, AU | [↗](https://lu.ma/team-aadq) |
 | AI After Dark @ NeurIPS 2026 | 2026-12-08 | Sydney, AU | [↗](https://lu.ma/hatgz68z) |
 | Rehearsing Reality Dinner | 2026-12-08 | Sydney, AU | [↗](https://lu.ma/modal-physicalai-neurips) |
+| AI for Engineering Software: Private Dinner (NeurIPS Sydney) | 2026-12-08 | Sydney, AU | [↗](https://lu.ma/84v9r75f) |
+| The Linux Foundation NeurIPS Evening Reception | 2026-12-08 | Sydney, AU | [↗](https://lu.ma/e5a8mxck) |
+| WiML Social - Sydney | 2026-12-08 | Sydney, AU | [↗](https://lu.ma/b5do5y95) |
+| China–West AI Safety Meetup (NeurIPS Sydney) | 2026-12-08 | Sydney, AU | [↗](https://lu.ma/87u3lyab) |
 | Community Breakfast ☕️✨ AI Week edition | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/vm0dlqjl) |
 | NeurIPS x Appen: Happy Hour on the Harbour | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/8wu2z11b) |
 | Arch Capital Christmas Party | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/mv93p04x) |
@@ -93,6 +75,12 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | makermaker.ai × NeurIPS Sydney: Wednesday pizza making & bottomless drinks | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/bmgywk3w) |
 | AI Executive Dinner @ NeurIPS Sydney | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/47mftbni) |
 | SubQ NeurIPS 2026 Happy Hour | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/wbmyi5xa) |
+| AI For Social Impact Meetup @ NeurIPS Sydney | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/ke7cvdzi) |
+| NeurIPS Goes to the Fish Market | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/hn9dy715) |
+| X-Demo Night \| Live Robot Demo & Social Event @ NeurIPS 2026 | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/bcmengin) |
+| Health AI Researchers Cruise Around the Bay at NeurIPS | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/protege-7pwl) |
+| Modal Mixer | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/6mskqswl) |
+| Safety for Swarms & Multi-Agent Systems | 2026-12-09 | Sydney, AU | [↗](https://lu.ma/rp8yp5rz) |
 | Difinity Conference - Melbourne - 2026 | 2026-12-10 to 2026-12-11 | Melbourne (Australia) | [↗](https://difinitymelbourne.com/) |
 | End of Year Celebration! | 2026-12-10 | Melbourne, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-melbourne-presents-end-of-year-celebration/) |
 | AI Safety Networking Night - Sydney Conference Week | 2026-12-10 | Sydney, AU | [↗](https://lu.ma/qw32xqfa) |
@@ -119,6 +107,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Frontier AI For Medicine Social | 2026-12-10 | Sydney, AU | [↗](https://lu.ma/ugaldxes) |
 | Burgers and beers: a NeurIPS lunch with the locals | 2026-12-10 | Sydney, AU | [↗](https://lu.ma/askable-xrx5) |
 | [Social] Tackling Climate Change with Machine Learning: NeurIPS 2026 | 2026-12-10 | Sydney, AU | [↗](https://lu.ma/26thjz3q) |
+| Mercor NeurIPS Sydney Private Dinner at Atelier | 2026-12-10 | Sydney, AU | [↗](https://lu.ma/t3r7wuev) |
 | Fabric Friday Melbourne | 2026-12-11 | Melbourne | [↗](https://dev.events/conferences/fabric-friday-melbourne-5wbxivr6) |
 | Full-Duplex Voice Al Meetup @ NeurIPS 2026 | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/ey5bxuwx) |
 | Devfest 2026: Build It, Guard It, Ship It: Building Secure AI Apps (Workshop) | 2026-12-11 | Darwin, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-darwin-presents-devfest-2026-build-it-guard-it-ship-it-building-secure-ai-apps-workshop/) |
@@ -130,6 +119,8 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Startup & Business Networking in Sydney | 2026-12-11 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/startup-business-networking-in-sydney-tickets-2004670011970) |
 | NeurIPS 2026 Yacht Party by micro1 | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/nxt51nb8) |
 | NeurIPS 2026 SIMBIOCHEM Social Event × NVIDIA, Novo Nordisk, Viva Biotech & Bioyond | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/lxx8jyzl) |
+| Call My Agent @ NeurIPS Sydney (Modal x Ramp) | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/modal-ramp-neurips) |
+| Safe & Social: A UK AISI Gathering | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/zvmdmvib) |
 | Kinetic x NeurIPS: Research Dinner | 2026-12-12 | Sydney, AU | [↗](https://lu.ma/d8vfrr5e) |
 | 13/12 - Royal Botanic Gardens Nature She Walk end at Parami | 2026-12-12 | Sydney, AU | [↗](https://lu.ma/sheruns-8vth) |
 | Harness²: Recursive Agent Harnessing for an Open World | 2026-12-15 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-harness2-recursive-agent-harnessing-for-an-open-world/) |
@@ -150,6 +141,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Everything Open 2027 | 2027-01-20 to 2027-01-22 | Brisbane | [↗](https://dev.events/conferences/everything-open-2027-fqdbc0md) |
 | HAPPY STARTUP™ – Connecting Startups, Investors & Universities \| Sydney | 2027-01-22 to 2027-01-24 | Sydney, NS, AU | [↗](https://allevents.in/sydney/happy-startup-connecting-startups-investors-and-universities-sydney/100001994916896138) |
 | Save the date as we kick off 2027 | 2027-02-03 | Sydney, AU | [↗](https://lu.ma/9y4hg4ae) |
+| Grok Build Sydney | 2027-02-10 | Sydney, AU | [↗](https://lu.ma/gecedsr4) |
 | Australia NextGen Payments & RegTech Forum | 2027-02-11 | Sydney | [↗](https://dev.events/conferences/australia-next-gen-payments-and-reg-tech-forum-186zfp1f) |
 | GTM ANZ Kickoff Breakfast · Sydney · 12 Feb 2027 | 2027-02-11 | Sydney, AU | [↗](https://lu.ma/gtmanz-fkvb) |
 | Atlassian & Konnectile event: Beyond Vibe Coding: Leading AI-Native Engineering Teams | 2027-02-17 | Sydney, AU | [↗](https://lu.ma/konnec-r56h) |
@@ -179,6 +171,28 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Data Centres & Digital Infrastructure Show | 2027-11-09 to 2027-11-10 | Sydney | [↗](https://dev.events/conferences/data-centres-and-digital-infrastructure-show-cvx5rhmk) |
 | The Enterprise Tech, Cloud & AI Expo | 2027-11-09 to 2027-11-10 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/the-enterprise-tech-cloud-ai-expo-tickets-2002390864980) |
 | GopherConAU 2027 | 2027-11-10 to 2027-11-12 | Sydney (Australia) | [↗](https://gophercon.com.au/) |
+| YOW! Brisbane 2026 | 2026-12-07 to 2026-12-09 | Brisbane | [↗](https://dev.events/conferences/yow-brisbane-2026-wwf7hor1) |
+| The State of Frontier AI Evaluation and Red Teaming | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/h88d5x3l) |
+| Whispers: An Interactive Screening | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/a1lzm56r) |
+| NeurIPS 2026 Meetup | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/bafr55ap) |
+| Prolific at NeurIPS 2026 | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/prolific-at-neurips2026) |
+| Prolific NeurIPS: Rooftop Welcome Party | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/prolific-meub) |
+| NeurIPS Harbourside Happy Hour | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/9zsvgnqs) |
+| Meet the Deccan AI team @ NeurIPS 2026 \| Booth #63 | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/deccanai-6m03) |
+| Abaka AI @ NeurIPS 2026 — Booth #96 | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/neurips-booth) |
+| Mercor NeurIPS Sydney Booth 59 at ICC Sydney | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/2r74lyxy) |
+| NeurIPS 2026 Warm Up at Machine Hall | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/sbcd7naa) |
+| Vinci Synthesis: A Dinner in Sydney | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/ckhlhg64) |
+| ☕ Product of SYD: AI Week Edition | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/xf5qmhff) |
+| Reactor & NVIDIA NeurIPS Happy Hour | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/dobo4fx0) |
+| Morning Coffee for NeurIPS | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/l8nqdwy8) |
+| NeurIPS - Local AGI with Base Compute | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/9luykkpm) |
+| ✨ AI SUPER NIGHT by 500Global-🇦🇺 NeurIPS 2026 Edition | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/bt7kehoh) |
+| NeurIPS, but Everyone's Jetlagged | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/qlji389t) |
+| Rapidata @ NeurIPS Sydney 2026 - Booth #10 | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/itwvcpug) |
+| NeurIPS Security coffee | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/zzc36ek3) |
+| NeurlPS 2026 \| VESSL AI Rooftop Happy Hour | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/vy61yxm7) |
+| ScaleML Dinner @ NeurIPS Sydney | 2026-12-07 | Sydney, AU | [↗](https://lu.ma/43qefg87) |
 | Matcha Monday: NeurIPS | 2026-12-06 | Sydney, AU | [↗](https://lu.ma/7nna36rn) |
 | 5km a day @ NeurIPS Sydney | 2026-12-06 | Sydney, AU | [↗](https://lu.ma/m08mjsfm) |
 | Meet with Modal at NeurIPS Sydney '26 | 2026-12-06 | Sydney, AU | [↗](https://lu.ma/modal_neurips_sydney) |
@@ -208,5 +222,4 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | KSUG.AI Australia #73 – Melbourne Meetup – 2 Dec 2026 | 2026-12-02 | Melbourne | [↗](https://au.ksug.ai) |
 | DevFest Extended: Android for the Agentic Era | 2026-12-01 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-sydney-presents-devfest-extended-android-for-the-agentic-era/) |
 | She Runs Weekly Wednesday City Run | 2026-12-01 | Sydney | [↗](https://lu.ma/z6srx9cg) |
-| Global Security Bootcamp Melbourne 2026 | 2026-11-30 | Melbourne | [↗](https://dev.events/conferences/global-security-bootcamp-melbourne-2026-w3oskhgv) |
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |
