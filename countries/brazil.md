@@ -4,12 +4,12 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Cloud Lab BH #03 | 2026-12-08 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-03/) |
 | Brazil Tech Summit | 2026-12-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/brazil-tech-summit/1000065499469677) |
 | DevFest Marília 2026 | 2026-12-09 | Marília, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-marilia-presents-devfest-marilia-2026/) |
 | 🎉 Confraternização das Comunidades Tech do Rio — Fechamento 2026 | 2026-12-09 | Rio de Janeiro, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-rio-de-janeiro-presents-confraternizacao-das-comunidades-tech-do-rio-fechamento-2026/) |
 | Build Together AI Native Founders Cubo | 2026-12-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/build-together-ai-native-founders-cubo/4700031097078327) |
 | Quarta na AI House #66 · A inauguração continua | 2026-12-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/quarta-na-ai-house-66-·-a-inauguração-continua/4700031227026423) |
+| Código, Café & IA: RPI (Research, Plan and Implement) uma prática para desenvolver software com Inteligência Artificial | 2026-12-10 | São João da Boa Vista, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-sao-joao-da-boa-vista-presents-codigo-cafe-amp-ia-rpi-research-plan-and-implement-uma-pratica-para-desenvolver-software-com-inteligencia-artificial/) |
 | Google DevFest Agreste'26 - BUILD, SECURE AND SCALE IN THE AGENTIC ERA. | 2026-12-11 | Arapiraca, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-arapiraca-presents-google-devfest-agreste26-build-secure-and-scale-in-the-agentic-era/) |
 | Devopsdays Recife | 2026-12-12 | Recife (Brazil) | [↗](https://devopsdays.org/events/2026-recife) |
 | DevFest Nova Lima 2026: Da ideia à aplicação com IA | 2026-12-12 | Nova Lima, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-nova-lima-presents-devfest-nova-lima-2026-da-ideia-a-aplicacao-com-ia/) |

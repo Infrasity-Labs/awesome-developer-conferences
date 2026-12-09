@@ -6,13 +6,13 @@ Developer conferences and community events across South America. [Back to the di
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Cloud Lab BH #03 | 2026-12-08 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-03/) |
 | Brazil Tech Summit | 2026-12-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/brazil-tech-summit/1000065499469677) |
 | DevFest Marília 2026 | 2026-12-09 | Marília, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-marilia-presents-devfest-marilia-2026/) |
 | 🎉 Confraternização das Comunidades Tech do Rio — Fechamento 2026 | 2026-12-09 | Rio de Janeiro, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-rio-de-janeiro-presents-confraternizacao-das-comunidades-tech-do-rio-fechamento-2026/) |
 | Build Together AI Native Founders Cubo | 2026-12-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/build-together-ai-native-founders-cubo/4700031097078327) |
 | Quarta na AI House #66 · A inauguração continua | 2026-12-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/quarta-na-ai-house-66-·-a-inauguração-continua/4700031227026423) |
 | STARTUP FEST 2026 \| End of Year Party by Startup Grind Buenos Aires | 2026-12-10 | Buenos Aires, Argentina | [↗](https://www.startupgrind.com/events/details/startup-grind-buenos-aires-presents-startup-fest-2026-end-of-year-party-by-startup-grind-buenos-aires/) |
+| Código, Café & IA: RPI (Research, Plan and Implement) uma prática para desenvolver software com Inteligência Artificial | 2026-12-10 | São João da Boa Vista, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-sao-joao-da-boa-vista-presents-codigo-cafe-amp-ia-rpi-research-plan-and-implement-uma-pratica-para-desenvolver-software-com-inteligencia-artificial/) |
 | Google DevFest Agreste'26 - BUILD, SECURE AND SCALE IN THE AGENTIC ERA. | 2026-12-11 | Arapiraca, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-arapiraca-presents-google-devfest-agreste26-build-secure-and-scale-in-the-agentic-era/) |
 | PyDay Lima 2026 | 2026-12-11 | Lima | [↗](https://dev.events/conferences/py-day-lima-2026-ylgu-rcb) |
 | DevFest Machala 2026 | 2026-12-11 | Machala, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-machala-presents-devfest-machala-2026/) |
@@ -26,6 +26,7 @@ Developer conferences and community events across South America. [Back to the di
 | Devfest Salvador 2026 | 2026-12-12 | Salvador, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-salvador-presents-devfest-salvador-2026/) |
 | TechDay - GDG Blumenau - Último Encontro do Ano! | 2026-12-12 | Blumenau, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-blumenau-presents-techday-gdg-blumenau-ultimo-encontro-do-ano/) |
 | Hackathon DevFest Lima 2026 | 2026-12-12 | Lima, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-lima-presents-hackathon-devfest-lima-2026/) |
+| Christmas Picnic 🎄🎁🍪🧺 | 2026-12-12 | Callao, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-callao-presents-christmas-picnic/) |
 | TDC Tech Talk São Paulo | 2026-12-15 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/tdc-tech-talk-são-paulo/4700031150537625) |
 | Hackathon São Paulo - Hub de Inovação Climática | 2026-12-16 to 2026-12-18 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/hackathon-são-paulo-hub-de-inovação-climática/4700031116686000) |
 | Papo sobre AGNO e o incidente OpenAI x Hugging Face | 2026-12-17 | Foz do Iguaçu, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-foz-do-iguacu-presents-papo-sobre-agno-e-o-incidente-openai-x-hugging-face/) |
@@ -39,6 +40,7 @@ Developer conferences and community events across South America. [Back to the di
 | Devopsdays Belo Horizonte | 2027-05-15 | Belo Horizonte (Brazil) | [↗](https://devopsdays.org/events/2027-belo-horizonte) |
 | Devopsdays Curitiba | 2027-08-21 | Curitiba (Brazil) | [↗](https://devopsdays.org/events/2027-curitiba) |
 | DevFest Belo Horizonte | 2027-11-27 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-devfest-belo-horizonte-3/) |
+| Cloud Lab BH #03 | 2026-12-08 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-03/) |
 | Workshop Prático: Construindo Aplicações Web com Event Sourcing [Terceira Turma] | 2026-12-07 | Uberlandia, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-uberlandia-presents-workshop-pratico-construindo-aplicacoes-web-com-event-sourcing-terceira-turma/) |
 | DevFest São José dos Campos 2026 | 2026-12-05 | São José dos Campos, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-sao-jose-dos-campos-presents-devfest-sao-jose-dos-campos-2026/) |
 | Dev Fest RECIFE 2026 | 2026-12-05 | Recife, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-recife-presents-dev-fest-recife-2026/) |
@@ -56,8 +58,3 @@ Developer conferences and community events across South America. [Back to the di
 | Road to DevFest Session N°2 | 2026-12-03 | Potosi, Bolivia | [↗](https://gdg.community.dev/events/details/google-gdg-potosi-presents-road-to-devfest-session-ndeg2/) |
 | Code Beer \| GDG Uberlândia | 2026-12-02 | Uberlandia, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-uberlandia-presents-code-beer-gdg-uberlandia/) |
 | O futuro dos devs na era da IA | 2026-12-02 | Juiz de Fora, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-juiz-de-fora-presents-o-futuro-dos-devs-na-era-da-ia/) |
-| DevOpsDays Salvador 2026 | 2026-12-01 | Salvador | [↗](https://devopsdays.org/events/2026-salvador) |
-| Cloud Lab BH #2 | 2026-12-01 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-2/) |
-| Tech Leadership Circle #6 | 2026-12-01 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/tech-leadership-circle-6/4700031097073009) |
-| Puliendo datos con BI e IA: charlando con expertos | 2026-12-01 | Asunción, Paraguay | [↗](https://gdg.community.dev/events/details/google-gdg-asuncion-presents-puliendo-datos-con-bi-e-ia-charlando-con-expertos/) |
-| Arvo Tech Session - Beyond Notebooks | 2026-12-01 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/arvo-tech-session-beyond-notebooks/4700031097075025) |
