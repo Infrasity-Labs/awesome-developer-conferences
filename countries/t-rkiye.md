@@ -1,11 +1,9 @@
 # Developer Events in Türkiye
 
-7 upcoming events. [Back to the full directory](../README.md)
+5 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| DevFest Kırklareli'26 | 2026-12-09 | Kırklareli Merkez (Turkey) | [↗](https://gdg.community.dev/events/details/google-gdg-kirklareli-presents-devfest-kirklareli26-1/) |
-| Siber Güvenlik Zirvesi | 2026-12-09 | Istanbul, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-uskudar-university-istanbul-turkiye-presents-siber-guvenlik-zirvesi/) |
 | DevFest Adana 2026 | 2026-12-11 | Sarıçam (Turkey) | [↗](https://gdg.community.dev/events/details/google-gdg-adana-presents-devfest-adana-2026/) |
 | DevFest Denizli'26 | 2026-12-12 | Denizli (Turkey) | [↗](https://gdg.community.dev/events/details/google-gdg-denizli-presents-devfest-denizli26/) |
 | DevFest Edirne | 2026-12-12 | Edirne Merkez (Turkey) | [↗](https://gdg.community.dev/events/details/google-gdg-edirne-presents-devfest-edirne/) |

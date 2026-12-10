@@ -1,16 +1,19 @@
 # Developer Events in Italy
 
-32 upcoming events. [Back to the full directory](../README.md)
+35 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | 🚀 Tech Quest \| Study Smarter, Not Harder | 2026-12-10 | Rome, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sapienza-university-of-rome-rome-italy-presents-tech-quest-study-smarter-not-harder/) |
 | XmasDev 2026 | 2026-12-11 | Rome | [↗](https://dev.events/conferences/xmas-dev-2026-2ykpzzfq) |
 | Christmas Party | 2026-12-11 | Vicenza, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-vicenza-presents-christmas-party/) |
+| Didaskaleion on AI: Ethics Forum for High School Students | 2026-12-11 | Gela, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-gela-presents-didaskaleion-on-ai-ethics-forum-for-high-school-students/) |
 | DevFest Bari 2026 | 2026-12-12 | Bari, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-bari-presents-devfest-bari-2026/) |
+| Edge AI e startup: dall’idea al prodotto con Zeno Dynamics | 2026-12-12 | Modena, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-modena-presents-edge-ai-e-startup-dallidea-al-prodotto-con-zeno-dynamics/) |
 | Workshop Stampa 3D | 2026-12-16 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-workshop-stampa-3d-1/) |
 | Meetup dei Meetup 2026: Unisciti alla Festa Tech! | 2026-12-16 | Rome, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-roma-citta-presents-meetup-dei-meetup-2026-unisciti-alla-festa-tech/) |
 | Yohooo! – L'arte di essere meno developer e più pirata (anche se con meno rum e più caffè) | 2026-12-17 | Brescia, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-brescia-presents-yohooo-larte-di-essere-meno-developer-e-piu-pirata-anche-se-con-meno-rum-e-piu-caffe/) |
+| X-mas Party 2026 | 2026-12-17 | Treviso, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-treviso-presents-x-mas-party-2026/) |
 | Project G: Scrivere e Ingegnerizzare Idee | 2026-12-18 | Agrigento, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-agrigento-presents-project-g-scrivere-e-ingegnerizzare-idee/) |
 | GDG DevFest Messina 2026 Special Edition | 2026-12-18 | Sant'Agata di Militello, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-nebrodi-presents-gdg-devfest-messina-2026-special-edition/) |
 | 🎉🎉 Christmas dinner with Startup Grind Rome near Piazza Navona 🎉🎉 | 2026-12-19 | Rome, Italy | [↗](https://www.startupgrind.com/events/details/startup-grind-rome-presents-christmas-dinner-with-startup-grind-rome-near-piazza-navona/) |
