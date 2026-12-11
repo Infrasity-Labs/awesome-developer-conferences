@@ -1,10 +1,9 @@
 # Developer Events in Brazil
 
-18 upcoming events. [Back to the full directory](../README.md)
+19 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Código, Café & IA: RPI (Research, Plan and Implement) uma prática para desenvolver software com Inteligência Artificial | 2026-12-10 | São João da Boa Vista, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-sao-joao-da-boa-vista-presents-codigo-cafe-amp-ia-rpi-research-plan-and-implement-uma-pratica-para-desenvolver-software-com-inteligencia-artificial/) |
 | Google DevFest Agreste'26 - BUILD, SECURE AND SCALE IN THE AGENTIC ERA. | 2026-12-11 | Arapiraca, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-arapiraca-presents-google-devfest-agreste26-build-secure-and-scale-in-the-agentic-era/) |
 | Devopsdays Recife | 2026-12-12 | Recife (Brazil) | [↗](https://devopsdays.org/events/2026-recife) |
 | DevFest Nova Lima 2026: Da ideia à aplicação com IA | 2026-12-12 | Nova Lima, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-nova-lima-presents-devfest-nova-lima-2026-da-ideia-a-aplicacao-com-ia/) |
@@ -14,7 +13,9 @@
 | Workshop: Construindo Inteligência Editorial em Escala no Google Cloud | 2026-12-15 | Uberlandia, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-uberlandia-presents-workshop-construindo-inteligencia-editorial-em-escala-no-google-cloud/) |
 | Cloud Lab BH #04 | 2026-12-15 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-04/) |
 | Hackathon São Paulo - Hub de Inovação Climática | 2026-12-16 to 2026-12-18 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/hackathon-são-paulo-hub-de-inovação-climática/4700031116686000) |
+| Workshop IA no Desenvolvimento Profissional | 2026-12-16 | Passo Fundo, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-passo-fundo-presents-workshop-ia-no-desenvolvimento-profissional/) |
 | Papo sobre AGNO e o incidente OpenAI x Hugging Face | 2026-12-17 | Foz do Iguaçu, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-foz-do-iguacu-presents-papo-sobre-agno-e-o-incidente-openai-x-hugging-face/) |
+| Cloud Lab BH #05 | 2026-12-17 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-05/) |
 | TECH SUMMIT CAFÉ EM CODIGO 2027 | 2027-01-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/tech-summit-cafÉ-em-codigo-2027/4700031205397457) |
 | Devopsdays Vitoria | 2027-01-23 | Vitória, ES (Brazil) | [↗](https://devopsdays.org/events/2027-vitoria) |
 | HackerX - São Paulo (AI) - Employer Ticket - 1/28 | 2027-01-28 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/hackerx-são-paulo-ai-employer-ticket-1-28/100002004498693552) |

@@ -1,6 +1,6 @@
 # Developer Events in Nigeria
 
-24 upcoming events. [Back to the full directory](../README.md)
+26 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -14,7 +14,9 @@
 | DevFest Lokoja 2026 | 2026-12-12 | Lokoja, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-lokoja-presents-devfest-lokoja-2026/) |
 | Builder's Jam: Launch Your AI-Powered Portfolio | 2026-12-12 | Ilorin, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-ilorin-ilorin-nigeria-presents-builders-jam-launch-your-ai-powered-portfolio/) |
 | Launch Your To-Do Web App with AI | 2026-12-12 | Bauchi, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-abubakar-tafawa-balewa-university-bauchi-nigeria-presents-launch-your-to-do-web-app-with-ai/) |
+| Get Google Certified (ACE) - Week 5: Networking | 2026-12-12 | Awka, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-nnamdi-azikiwe-university-awka-nigeria-presents-get-google-certified-ace-week-5-networking/) |
 | Career Readiness Series: Understanding CVs, Resumes & Portfolios | 2026-12-16 | Birnin Kebbi, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-birnin-kebbi-presents-career-readiness-series-understanding-cvs-resumes-amp-portfolios/) |
+| Builder Jam Series: From Zero to Live | 2026-12-17 | Ibadan, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-abiola-ajimobi-technical-university-ibadan-nigeria-presents-builder-jam-series-from-zero-to-live/) |
 | DevFest Yenagoa 2026 | 2026-12-18 | Yenagoa, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-yenagoa-presents-devfest-yenagoa-2026/) |
 | DevFest Yola 2026 | 2026-12-19 | Jimeta, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-yola-presents-devfest-yola-2026/) |
 | DevFest Dutse '26 | 2026-12-19 | Dutse, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-dutse-presents-devfest-dutse-26/) |

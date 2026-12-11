@@ -1,10 +1,9 @@
 # Developer Events in Malaysia
 
-9 upcoming events. [Back to the full directory](../README.md)
+8 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Beyond the Prompt: Build Your AI Agents Workshop | 2026-12-10 | Kuala Lumpur, Malaysia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universiti-malaya-kuala-lumpur-malaysia-presents-beyond-the-prompt-build-your-ai-agents-workshop/) |
 | DevQuest George Town 2026 | 2026-12-11 | Penang, Malaysia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universiti-sains-malaysia-penang-malaysia-presents-devquest-george-town-2026/) |
 | (Week 2) Friday Night Buildin' Theme 1 | 2026-12-11 | Johor Bahru, Malaysia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universiti-teknologi-malaysia-johor-bahru-malaysia-presents-week-2-friday-night-buildin-theme-1/) |
 | DevFest George Town 2026 | 2026-12-12 | Georgetown, Malaysia | [↗](https://gdg.community.dev/events/details/google-gdg-george-town-presents-devfest-george-town-2026/) |
