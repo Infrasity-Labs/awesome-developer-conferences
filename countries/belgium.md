@@ -1,10 +1,9 @@
 # Developer Events in Belgium
 
-13 upcoming events. [Back to the full directory](../README.md)
+12 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| CloudBrew 2026 - A two-day Microsoft Azure event | 2026-12-10 to 2026-12-11 | Mechelen (Belgium) | [↗](https://www.cloudbrew.be) |
 | Startup Grind Monthly Pitch & Feedback Session (Online) | 2026-12-24 | Brussels, Belgium | [↗](https://www.startupgrind.com/events/details/startup-grind-brussels-presents-startup-grind-monthly-pitch-amp-feedback-session-online-2026-12-24/) |
 | PHPBenelux 2027 | 2027-01-23 | Antwerp | [↗](https://dev.events/conferences/php-benelux-2027-gwdh5z6j) |
 | EU Open Source Week | 2027-01-25 to 2027-02-01 | Brussels | [↗](https://dev.events/conferences/eu-open-source-week-yzwrxni4) |

@@ -1,27 +1,9 @@
 # Developer Events in Singapore
 
-236 upcoming events. [Back to the full directory](../README.md)
+221 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Chief of Staff Connect - Singapore Forum | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/utr575f1) |
-| [新加坡江苏会] 新苏经贸文化发展论坛 | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/hyucpfym) |
-| Gateway Year-End BBQ Party 2026 | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/g210oma0) |
-| Fxchange Gala Dinner 2026 | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/mhzfdx65) |
-| Mom Mixer: Year-End Edition | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/sygq37n9) |
-| The Next Frontier \| Research Dinner Series by Clairva and B71 | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/xw06lud8) |
-| Women who AI: Show & Tell over Snacks & Stories | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/oeg9u81i) |
-| AI Career Unlocked: AIxTech Student Career Event | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/0rzcuc75) |
-| Maitreya AI In Finance Roundtable Dinner | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/nwd6d9n9) |
-| Demo Day: QwenWork x Hashmeta AI One-Person Company (OPC) Hackathon | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/5n1jql7l) |
-| Building on Robotic Foundation Models | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/crij0haa) |
-| Fireside Chat with Maximillian Diez, Founder & CEO of Twenty Five Ventures | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/9dre1g8j) |
-| Catalyst Community Day - Dec 2026 | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/tehcue1f) |
-| NHT 8km Career Walk | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/lmbhyo71) |
-| The Agent-Powered Business: A Leadership Dinner with Replit in Singapore | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/p3d6xu69) |
-| BOTTY APAC REGIONAL LAUNCH IN SINGAPORE \| Non-Custodial Automated Execution for Digital Assets | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/ocwdhoqe) |
-| Databricks Build Day @Databricks Singapore Office | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/nupzpwnf) |
-| Codex Community Meetup - Singapore | 2026-12-11 | Singapore, SG | [↗](https://lu.ma/smu-x-codexsg) |
 | Unfurling: A Year-End Forest Bathing Walk | 2026-12-12 | Singapore, SG | [↗](https://lu.ma/vv6n3cfw) |
 | Sentient, Sentimental: Group Artshow by senisini | 2026-12-12 | Singapore, SG | [↗](https://lu.ma/zn4ckap4) |
 | Looking Forward Looking Back: A Creative Year-end Reflection Workshop | 2026-12-12 | Singapore, SG | [↗](https://lu.ma/b2o9fz41) |
@@ -53,6 +35,7 @@
 | Bro's Workout | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/anqjr5lk) |
 | 《技术陷阱》：从工业革命到 AI 时代（下） | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/s10psejz) |
 | Women Changemakers Workshop in Singapore | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/fmoxbh1f) |
+| Dunesday Sunday: Dune + Marvel Games + More \| Board Knight at Kent Ridge | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/0aj10brf) |
 | Div0 EOY Meetup | 2026-12-14 | Singapore, SG | [↗](https://lu.ma/27y7efsw) |
 | Tech Leadership Circle — Year-End Wrap | 2026-12-14 | Singapore, SG | [↗](https://lu.ma/qyk5blwj) |
 | HFPG '27 Learning Journey: The Straits Times | 2026-12-14 | Singapore, SG | [↗](https://lu.ma/iruree60) |
@@ -124,9 +107,11 @@
 | 🎄 A Cosy Creators’ Christmas Brunch | 2026-12-19 | Singapore, SG | [↗](https://lu.ma/30rlqdpu) |
 | Physical AI Hackathon by Hebbian Robotics & OpenAI | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/8lkh4gy4) |
 | Tarot & Chill: Year-end Edition | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/o6nfzfvu) |
+| [Christmas Karaoke Social Mixer] Meet, Sing & Connect! Freeflow Drinks! | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/vmg31ddl) |
 | Vibefam Studio Partner Awards 2026: Celebrating the studios that move Singapore | 2026-12-21 | Singapore, SG | [↗](https://lu.ma/6a5ztlej) |
 | Gemini at Work - Lunch and Learn | 2026-12-21 | Singapore, SG | [↗](https://lu.ma/13d14ga0) |
 | US Stock Market 23 Hour Trading: The Good, Bad and Ugly | 2026-12-21 | Singapore, SG | [↗](https://lu.ma/8f439ipc) |
+| [CHRISTMAS BOARDGAMES PARTY] Meet, Play & Win Prizes! Free-Flow Snacks & Drinks! | 2026-12-21 | Singapore, SG | [↗](https://lu.ma/li7xuc37) |
 | {div0-AISQ} Workshop — the builders' Christmas special | 2026-12-22 | Singapore, SG | [↗](https://lu.ma/qb8i6riw) |
 | Meet Buddy @ Happy Hour SG | 2026-12-22 | Singapore, SG | [↗](https://lu.ma/xriaubsh) |
 | Dear 2026: A Female Friendship Audit & Journalling Workshop | 2026-12-23 | Singapore, SG | [↗](https://lu.ma/yvj6rc8n) |

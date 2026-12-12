@@ -4,9 +4,6 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| XmasDev 2026 | 2026-12-11 | Rome | [↗](https://dev.events/conferences/xmas-dev-2026-2ykpzzfq) |
-| Christmas Party | 2026-12-11 | Vicenza, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-vicenza-presents-christmas-party/) |
-| Didaskaleion on AI: Ethics Forum for High School Students | 2026-12-11 | Gela, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-gela-presents-didaskaleion-on-ai-ethics-forum-for-high-school-students/) |
 | DevFest Bari 2026 | 2026-12-12 | Bari, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-bari-presents-devfest-bari-2026/) |
 | Edge AI e startup: dall’idea al prodotto con Zeno Dynamics | 2026-12-12 | Modena, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-modena-presents-edge-ai-e-startup-dallidea-al-prodotto-con-zeno-dynamics/) |
 | Workshop Stampa 3D | 2026-12-16 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-workshop-stampa-3d-1/) |
@@ -15,6 +12,7 @@
 | X-mas Party 2026 | 2026-12-17 | Treviso, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-treviso-presents-x-mas-party-2026/) |
 | A Christmas workflow | 2026-12-17 | Torino, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-torino-presents-a-christmas-workflow/) |
 | Unleashing the Power of OpenWrt: Bringing Your Router Back to Life | 2026-12-17 | Roma, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-roma-presents-unleashing-the-power-of-openwrt-bringing-your-router-back-to-life/) |
+| Aperitivo di Fine Anno 2026 - Saluti & Brindisi GDG Pescara | 2026-12-17 | Pescara, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-pescara-presents-aperitivo-di-fine-anno-2026-saluti-amp-brindisi-gdg-pescara/) |
 | Project G: Scrivere e Ingegnerizzare Idee | 2026-12-18 | Agrigento, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-agrigento-presents-project-g-scrivere-e-ingegnerizzare-idee/) |
 | GDG DevFest Messina 2026 Special Edition | 2026-12-18 | Sant'Agata di Militello, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-nebrodi-presents-gdg-devfest-messina-2026-special-edition/) |
 | Facciamo un piano - 2^ incontro | 2026-12-18 | Gela, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-gela-presents-facciamo-un-piano-2-incontro/) |
@@ -22,7 +20,9 @@
 | 🎉🎉 Christmas dinner with Startup Grind Rome near Piazza Navona 🎉🎉 | 2026-12-19 | Rome, Italy | [↗](https://www.startupgrind.com/events/details/startup-grind-rome-presents-christmas-dinner-with-startup-grind-rome-near-piazza-navona/) |
 | CER Arena — GDG Brescia & EffAI Hackathon | 2026-12-19 | Brescia, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-brescia-presents-cer-arena-gdg-brescia-amp-effai-hackathon/) |
 | XMASYNC 2026 - Un brindisi col GDG! | 2026-12-19 | Catania, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-catania-presents-xmasync-2026-un-brindisi-col-gdg/) |
+| GDG Venezia Christmas's Dinner | 2026-12-21 | Venice, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-venezia-presents-gdg-venezia-christmass-dinner/) |
 | Christmas Party - Secret Santa | 2026-12-23 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-christmas-party-secret-santa/) |
+| Christmas Party 2026 | 2026-12-23 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-christmas-party-2026/) |
 | Wintertech '27 | 2027-02-07 | Aosta (Italy) | [↗](https://wintertech.it) |
 | AI Festival 2027 | 2027-02-11 to 2027-02-12 | Milan, Italy | [↗](https://www.aifestival.it/) |
 | Winter Tech '27 | 2027-02-20 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-winter-tech-27/) |

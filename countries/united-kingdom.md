@@ -1,43 +1,9 @@
 # Developer Events in United Kingdom
 
-288 upcoming events. [Back to the full directory](../README.md)
+290 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Founder Friday: Coworking at H.O.M.E London | 2026-12-11 | London, GB | [↗](https://lu.ma/i6tfm13i) |
-| Get Your Mornings Back (Literally) ☕ | 2026-12-11 | London, GB | [↗](https://lu.ma/jh9rdw5c) |
-| LGBTQ+ Grind | 2026-12-11 | London, GB | [↗](https://lu.ma/rare-32g2) |
-| Networks November: Green and Blue Water Networks | 2026-12-11 | London, GB | [↗](https://lu.ma/fwa-s1kx) |
-| Tech for Good coffee morning - London | 2026-12-11 | London, GB | [↗](https://lu.ma/r37o36z2) |
-| Build & Belong x Girls Who Walk LDN: Coworking Session @Cofoundry London | 2026-12-11 | London, GB | [↗](https://lu.ma/fw0enfw7) |
-| Your AI Search Teammate: Smarter research, better content, and human oversight. | 2026-12-11 | London, GB | [↗](https://lu.ma/jsq0cl7l) |
-| Marker Writers Meetup | 2026-12-11 | London, GB | [↗](https://lu.ma/hhxbe9kq) |
-| A Festive Founders' Lunch at C. Hoare & Co | 2026-12-11 | London, GB | [↗](https://lu.ma/9u1v5s1r) |
-| Inside Market Volatility： London Finance Seminar | 2026-12-11 | London, GB | [↗](https://lu.ma/eqqctf6l) |
-| Concord Cowork at Good Space | 2026-12-11 | London, GB | [↗](https://lu.ma/cojtbsqk) |
-| Marker’s Festive Book Fair in Shoreditch | 2026-12-11 | London, GB | [↗](https://lu.ma/ytbmmitp) |
-| Starlight Demo 🌟✨ | 2026-12-11 | London, GB | [↗](https://lu.ma/f0g0q55l) |
-| Aldgate in Winter Parade | 2026-12-11 | London, GB | [↗](https://lu.ma/gn3ay32g) |
-| Beyond the Classroom — Panel Discussion | 2026-12-11 | London, GB | [↗](https://lu.ma/kl6ghd2s) |
-| Hack the Heck: AI Hacking Hackathon | 2026-12-11 | London, GB | [↗](https://lu.ma/woinor1c) |
-| ApprenticeHack Winter Build Night | 2026-12-11 | London, GB | [↗](https://lu.ma/tz3nxtub) |
-| StrideUp's End of Year Broker Dinner 2026 | 2026-12-11 | London, GB | [↗](https://lu.ma/yrtgwmw9) |
-| Victoria Kennedy: Christmas Concert in London | 2026-12-11 | London, GB | [↗](https://lu.ma/7kupm964) |
-| Ward Zero x Various Labs: Medics meets Engineers Supper Club | 2026-12-11 | London, GB | [↗](https://lu.ma/wx4t3asv) |
-| End of Year Friendsmas | 2026-12-11 | London, GB | [↗](https://lu.ma/h02l55wz) |
-| NEƎR \| LISTEN, MOVE & CREATE \| SAATCHI GALLERY | 2026-12-11 | London, GB | [↗](https://lu.ma/u9i21uxw) |
-| OnePercentMore Christmas Social | 2026-12-11 | London, GB | [↗](https://lu.ma/l4mnwgv9) |
-| Indian Singles Christmas Ball - 11th Dec | 2026-12-11 | London, GB | [↗](https://lu.ma/3ni6hmoc) |
-| Mr Porter \| Nouva Group | 2026-12-11 | London, GB | [↗](https://lu.ma/jbb4vfqv) |
-| The Long Table: The Proust Mixer | 2026-12-11 | London, GB | [↗](https://lu.ma/roqnzdpd) |
-| 🎤 Новогодний MusicQuiz — последняя игра года \| Лондон | 2026-12-11 | London, GB | [↗](https://lu.ma/n2naxyey) |
-| Sam's Soiree - Friday 11th December - Spirit Yacht, Cadogan Pier, Chelsea. 5:30pm to 9pm | 2026-12-11 | London, GB | [↗](https://lu.ma/yahbernm) |
-| London Matrix: Deep Tech Speed-Dating | 2026-12-11 | London, GB | [↗](https://lu.ma/r7riv7bx) |
-| Candy & Cashmere: MECKBO x Skandy | 2026-12-11 | London, GB | [↗](https://lu.ma/xquon20o) |
-| Christmas Tree PCB Soldering Social | 2026-12-11 | London, GB | [↗](https://lu.ma/im6gkbgi) |
-| SpeechLab: Founders Public Speaking Gym! | 2026-12-11 | London, GB | [↗](https://lu.ma/lezxxvmx) |
-| How To Hack Silicon Valley? | 2026-12-11 | London, GB | [↗](https://lu.ma/12g0e54u) |
-| Sindhi Singles Soirée - 11th Dec | 2026-12-11 | London, GB | [↗](https://lu.ma/44s53g5d) |
 | BSides London 2026 | 2026-12-12 | London (UK) | [↗](http://bsides.london/) |
 | ComputeWorks | 2026-12-12 | London, GB | [↗](https://lu.ma/g8mm8h5v) |
 | Orchestra Hackathon | 2026-12-12 | London, GB | [↗](https://lu.ma/qga6hf4t) |
@@ -70,6 +36,7 @@
 | Star Studios Turns 1 ❤️ | 2026-12-12 | London, GB | [↗](https://lu.ma/wrwg0trb) |
 | UNA NOCHEBUENA \| A CASA TUMBAO CUBAN CHRISTMAS x XAVSKITCHEN \| 12.12.2026 | 2026-12-12 | London, GB | [↗](https://lu.ma/1wtp8bxd) |
 | Ladies Love DÒDÒ | 2026-12-12 | London, GB | [↗](https://lu.ma/xokl8pjt) |
+| Christmas Extra Long Gong Bath | 2026-12-12 | London, GB | [↗](https://lu.ma/bpbwv0ic) |
 | EXP: Haslemere Hike 📍 | 2026-12-13 | London, GB | [↗](https://lu.ma/c5njaex5) |
 | Algosoup FDE Hackathon | 2026-12-13 | London, GB | [↗](https://lu.ma/3us4w42d) |
 | All In London: 5k run & coffee | 2026-12-13 | London, GB | [↗](https://lu.ma/3hed7dio) |
@@ -102,6 +69,7 @@
 | LTF - THE BIG FAT QUIZ OF THE YEAR 2026 | 2026-12-13 | London, GB | [↗](https://lu.ma/dgwlijbn) |
 | Busy Babes Retreats: The Ice & Sauna Reunion | 2026-12-13 | London, GB | [↗](https://lu.ma/xyr1xdjs) |
 | Private Christmas Dinner with Southeast Asians professionals🎄 | 2026-12-13 | London, GB | [↗](https://lu.ma/vf5pj8a5) |
+| OnlyLifts | 2026-12-13 | London, GB | [↗](https://lu.ma/nt6a8ggg) |
 | Get your AI stack right: AI for Growth × Corgi Café | 2026-12-14 | London, GB | [↗](https://lu.ma/87c6ioqq) |
 | The Xmass Market by Mumble Forum | 2026-12-14 | London, GB | [↗](https://lu.ma/3mrf4zg3) |
 | CDT Maker Club - End of Year Celebration | 2026-12-14 | London, GB | [↗](https://lu.ma/xpv6uozx) |
@@ -166,6 +134,7 @@
 | The Labyrinth · Edition 001 | 2026-12-15 | London, GB | [↗](https://lu.ma/9hv2xrki) |
 | Wellbeing Café Launch | 2026-12-15 | London, GB | [↗](https://lu.ma/wellbeingcafe) |
 | Brazilian Fitdance Class in London \| DANCEWORKS | 2026-12-15 | London, GB | [↗](https://lu.ma/3zs8thtu) |
+| Tuesdays @ Casa Tumbao 15.12.2026 | 2026-12-15 | London, GB | [↗](https://lu.ma/oh1vkn0f) |
 | Let’s Talk AI ☕ A Women of the Wharf breakfast with special guest Narmin | 2026-12-16 | London, GB | [↗](https://lu.ma/evvx821b) |
 | Pre-Christmas Hack & Founders Meetup | 2026-12-16 | London, GB | [↗](https://lu.ma/ukai-4vid) |
 | Red Roast: The Coffee Compass Tour - North | 2026-12-16 | London, GB | [↗](https://lu.ma/olhfri8t) |
@@ -205,6 +174,7 @@
 | LFG Progress Salon: Christmas Drinks & The Year Ahead | 2026-12-16 | London, GB | [↗](https://lu.ma/uwaykuxb) |
 | The World’s Largest Startup Santa Party | 2026-12-16 | London, GB | [↗](https://lu.ma/jumpstart-i1de) |
 | Olympic track for all levels + christmas gifts 🌟🌟🌟 with Christine Ohuruogu | 2026-12-16 | London, GB | [↗](https://lu.ma/4qjs70lj) |
+| Christmas Drinks! | 2026-12-16 | London, GB | [↗](https://lu.ma/u9034qar) |
 | AI & Business Growth - Business Networking Event in London | 2026-12-17 | London, EN, GB | [↗](https://allevents.in/london/ai-and-business-growth-business-networking-event-in-london/100002000256826012) |
 | Finance Automation Breakfast: Going into 2027 | 2026-12-17 | London, GB | [↗](https://lu.ma/raqrzdah) |
 | AI-era Design & Marketing: Embacy Meetup in London | 2026-12-17 | London, GB | [↗](https://lu.ma/7p4w1947) |
@@ -223,8 +193,40 @@
 | WISE-LDN: Christmas Dinner | 2026-12-17 | London, GB | [↗](https://lu.ma/roo0iv9q) |
 | Better The Devil You Know | 2026-12-17 | London, GB | [↗](https://lu.ma/57qmzwvi) |
 | AI for Small Business: Data Analysis with ChatGPT, Claude & Kuro AI - Free | 2026-12-17 | London, EN, GB | [↗](https://allevents.in/london/ai-for-small-business-data-analysis-with-chatgpt-claude-and-kuro-ai-free/100002005107371123) |
+| Ground Zero: The £0 GTM Hackathon | 2026-12-17 | London, GB | [↗](https://lu.ma/xup4lrou) |
+| Codex Shipmas London | 2026-12-17 | London, GB | [↗](https://lu.ma/codex-shipmas-ldn) |
+| 11:11 SESSIONS 🇬🇧 002 | 2026-12-17 | London, GB | [↗](https://lu.ma/uj92gsgy) |
+| Skate Lates at Somerset House | 2026-12-17 | London, GB | [↗](https://lu.ma/emh6o1n5) |
+| The Christmas Social — For Founders, Freelancers & Entrepreneurs | 2026-12-17 | London, GB | [↗](https://lu.ma/e5c8r6is) |
+| Haseeb Iqbal Presents : In Conversation with Charlie Phillips (OBE) | 2026-12-17 | London, GB | [↗](https://lu.ma/ycqcn6cb) |
 | Tech, AI, FinTech & Start-ups Business Networking Event London | 2026-12-18 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/tech-ai-fintech-start-ups-business-networking-event-london-tickets-2005136684801) |
 | AI, SaaS, Software, Cybersecurity & Tech Founders Networking Event London | 2026-12-18 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/ai-saas-software-cybersecurity-tech-founders-networking-event-london-tickets-2005136826224) |
+| AI & Business Breakfast with ElevenLabs × Sterling Law | 2026-12-18 | London, GB | [↗](https://lu.ma/h1vq5pxr) |
+| Christmas Changemaker Celebration and Coding | 2026-12-18 | London, GB | [↗](https://lu.ma/cc7qn350) |
+| 'Dear December' Winter Market By Chiffon Magazine ❄ | 2026-12-18 | London, GB | [↗](https://lu.ma/856l3l2i) |
+| Careers in Venture Beyond Investing | 2026-12-18 | London, GB | [↗](https://lu.ma/05qnp58t) |
+| Jam session at Newspeak House | 2026-12-18 | London, GB | [↗](https://lu.ma/duqmo97m) |
+| Vision Board Night | 2026-12-18 | London, GB | [↗](https://lu.ma/9ukzx6qe) |
+| 445 x KISS: NIGHT SHIFT \| 5K RUN | 2026-12-18 | London, GB | [↗](https://lu.ma/ly15d1py) |
+| Building Wealth Faithfully - End Of The Year Dinner (Part 3) | 2026-12-18 | London, GB | [↗](https://lu.ma/6v2qvz3z) |
+| Flowjam Christmas Party 2026 | 2026-12-18 | London, GB | [↗](https://lu.ma/wfim879m) |
+| Maraoke: A party! With karaoke! And video game jokes??? | 2026-12-18 | London, GB | [↗](https://lu.ma/qjwb4to9) |
+| Slow Down: A Conversation with Neo Muyanga | 2026-12-18 | London, GB | [↗](https://lu.ma/kqqfoojp) |
+| "The Thirty Before Thirty List" By Tasneem Abdur-Rashid | 2026-12-18 | London, GB | [↗](https://lu.ma/8yh4e97t) |
+| London \| Curated Dinner for Creatives | 2026-12-18 | London, GB | [↗](https://lu.ma/trn0jvqq) |
+| 11:11 The Sound of Alignment | 2026-12-18 | London, GB | [↗](https://lu.ma/8a06joi6) |
+| pretty girlz luv piano. | 2026-12-18 | London, GB | [↗](https://lu.ma/xvju2vm1) |
+| ALO REGENT STREET: ALO RUNNERS CLUB | 2026-12-19 | London, GB | [↗](https://lu.ma/3pi7hkig) |
+| An Introduction to Nature Journaling (with tea!) | 2026-12-19 | London, GB | [↗](https://lu.ma/5w5h2f4o) |
+| Make Your 2027 Bingo Card: A New Year's Resolution Workshop | 2026-12-19 | London, GB | [↗](https://lu.ma/2z6qn7r7) |
+| Hot Sculpt: Drake Vs Rihanna Vs Future | 2026-12-19 | London, GB | [↗](https://lu.ma/oj9u2bua) |
+| The Girl's Apartment: Friendsmas | 2026-12-19 | London, GB | [↗](https://lu.ma/nty1x3qy) |
+| Habeenkii Haweenka - End Of Year Baraanbur Night! | 2026-12-19 | London, GB | [↗](https://lu.ma/mpkumdri) |
+| Winter Solstice Tea Social | 2026-12-19 | London, GB | [↗](https://lu.ma/g16117cm) |
+| AI for Analytics Meetup \| DATO London | 2026-12-19 | London, GB | [↗](https://lu.ma/mjegjty4) |
+| HackWimbledon December #2 | 2026-12-20 | London, GB | [↗](https://lu.ma/s88rjney) |
+| SIST8RS Vision Board Workshop | 2026-12-20 | London, GB | [↗](https://lu.ma/srsxoogw) |
+| Father's world: Fathers and Mothers chat @ Mentivity house | 2026-12-20 | London, GB | [↗](https://lu.ma/os5s6now) |
 | GDG-Tees: You Built It. Now Showcase It. | 2026-12-21 | Middlesbrough, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-teesside-university-middlesbrough-united-kingdom-presents-gdg-tees-you-built-it-now-showcase-it-2026-12-21/) |
 | London Tech Night for Startups, Funding, Investors & Innovation | 2026-12-23 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-tech-night-for-startups-funding-investors-innovation-tickets-2005076548933) |
 | London AI Networking Event \| Fintech, Digital & Tech Innovation Meetup | 2026-12-23 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-ai-networking-event-fintech-digital-tech-innovation-meetup-tickets-2004074144715) |
