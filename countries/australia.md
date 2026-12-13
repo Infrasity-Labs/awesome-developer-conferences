@@ -1,17 +1,10 @@
 # Developer Events in Australia
 
-62 upcoming events. [Back to the full directory](../README.md)
+56 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |
-| Kinetic x NeurIPS: Research Dinner | 2026-12-12 | Sydney, AU | [↗](https://lu.ma/d8vfrr5e) |
-| 13/12 - Royal Botanic Gardens Nature She Walk end at Parami | 2026-12-12 | Sydney, AU | [↗](https://lu.ma/sheruns-8vth) |
-| ML for Systems Happy Hour @ NeurIPS ‘26 | 2026-12-12 | Sydney, AU | [↗](https://lu.ma/btydutcu) |
-| 🍦 Researcher Founders over Ice Cream @ NeurIPS 2026 | 2026-12-12 | Sydney, AU | [↗](https://lu.ma/nj952k7x) |
-| IAB @ NeurIPS 2026 — After Workshop Dinner | 2026-12-12 | Sydney, AU | [↗](https://lu.ma/hitcwrw4) |
-| NeurIPS Happy Hour: Who Verifies the Agents Workshop, sponsored by AIX, Arena, Fidian, Snorkel AI, Temporal | 2026-12-12 | Sydney, AU | [↗](https://lu.ma/mvm82xuz) |
-| AI Safety Beach Trip to Manly \| "Last Christmas Day Out" | 2026-12-12 | Sydney, AU | [↗](https://lu.ma/601ub6o3) |
 | Harness²: Recursive Agent Harnessing for an Open World | 2026-12-15 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-harness2-recursive-agent-harnessing-for-an-open-world/) |
 | Launch Walk | 2026-12-15 | Sydney, AU | [↗](https://lu.ma/2v0x3bnp) |
 | Blockchain Sydney Bitmas Party | 2026-12-15 | Sydney, AU | [↗](https://lu.ma/ila13qmx) |
@@ -33,6 +26,7 @@
 | Everything Open 2027 | 2027-01-20 to 2027-01-22 | Brisbane | [↗](https://dev.events/conferences/everything-open-2027-fqdbc0md) |
 | HAPPY STARTUP™ – Connecting Startups, Investors & Universities \| Sydney | 2027-01-22 to 2027-01-24 | Sydney, NS, AU | [↗](https://allevents.in/sydney/happy-startup-connecting-startups-investors-and-universities-sydney/100001994916896138) |
 | Save the date as we kick off 2027 | 2027-02-03 | Sydney, AU | [↗](https://lu.ma/9y4hg4ae) |
+| Microsoft Ignite //localhost | 2027-02-09 | North Sydney, AU | [↗](https://lu.ma/znxbk33o) |
 | Grok Build Sydney | 2027-02-10 | Sydney, AU | [↗](https://lu.ma/gecedsr4) |
 | Australia NextGen Payments & RegTech Forum | 2027-02-11 | Sydney | [↗](https://dev.events/conferences/australia-next-gen-payments-and-reg-tech-forum-186zfp1f) |
 | GTM ANZ Kickoff Breakfast · Sydney · 12 Feb 2027 | 2027-02-11 | Sydney, AU | [↗](https://lu.ma/gtmanz-fkvb) |
@@ -61,8 +55,8 @@
 | Product-Led Summit \| Sydney | 2027-10-26 | Sydney | [↗](https://dev.events/conferences/product-led-summit-sydney-5snwexpw) |
 | AgenticCon - Sydney | 2027-10-27 | Sydney, AU | [↗](https://lu.ma/agenticcon-sydney) |
 | Sydney Tech Week | 2027-11-08 to 2027-11-11 | Sydney, NS, AU | [↗](https://allevents.in/sydney/sydney-tech-week/100001991188594688) |
-| Sydney Tech Expo 2027 | 2027-11-09 to 2027-11-10 | Sydney | [↗](https://dev.events/conferences/sydney-tech-expo-2027-ctiuizx4) |
 | The Enterprise Tech, Cloud & AI Show | 2027-11-09 to 2027-11-10 | Sydney | [↗](https://dev.events/conferences/the-enterprise-tech-cloud-and-ai-show-pxb0upxf) |
 | Data Centres & Digital Infrastructure Show | 2027-11-09 to 2027-11-10 | Sydney | [↗](https://dev.events/conferences/data-centres-and-digital-infrastructure-show-cvx5rhmk) |
 | The Enterprise Tech, Cloud & AI Expo | 2027-11-09 to 2027-11-10 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/the-enterprise-tech-cloud-ai-expo-tickets-2002390864980) |
+| Sydney Tech Expo | 2027-11-09 to 2027-11-10 | Sydney, NS, AU | [↗](https://allevents.in/sydney/sydney-tech-expo/80002110594497) |
 | GopherConAU 2027 | 2027-11-10 to 2027-11-12 | Sydney (Australia) | [↗](https://gophercon.com.au/) |

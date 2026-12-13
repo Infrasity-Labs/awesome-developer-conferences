@@ -1,6 +1,6 @@
 # Developer Events in Switzerland
 
-16 upcoming events. [Back to the full directory](../README.md)
+17 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -20,3 +20,4 @@
 | Data Conference Switzerland 2027 | 2027-05-21 | Zurich (Switzerland) | [↗](https://data-conference.ch/) |
 | Devopsdays Geneva | 2027-05-25 to 2027-05-26 | Geneva (Switzerland) | [↗](https://devopsdays.org/events/2027-geneva) |
 | Swiss Startup Days 2027 | 2027-05-27 | Bern, Switzerland | [↗](https://startupdays.ch) |
+| BaselOne | 2027-10-27 to 2027-10-28 | Basel (Switzerland) | [↗](https://baselone.org/) |

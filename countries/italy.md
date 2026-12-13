@@ -1,11 +1,9 @@
 # Developer Events in Italy
 
-39 upcoming events. [Back to the full directory](../README.md)
+37 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| DevFest Bari 2026 | 2026-12-12 | Bari, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-bari-presents-devfest-bari-2026/) |
-| Edge AI e startup: dall’idea al prodotto con Zeno Dynamics | 2026-12-12 | Modena, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-modena-presents-edge-ai-e-startup-dallidea-al-prodotto-con-zeno-dynamics/) |
 | Workshop Stampa 3D | 2026-12-16 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-workshop-stampa-3d-1/) |
 | Meetup dei Meetup 2026: Unisciti alla Festa Tech! | 2026-12-16 | Rome, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-roma-citta-presents-meetup-dei-meetup-2026-unisciti-alla-festa-tech/) |
 | Yohooo! – L'arte di essere meno developer e più pirata (anche se con meno rum e più caffè) | 2026-12-17 | Brescia, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-brescia-presents-yohooo-larte-di-essere-meno-developer-e-piu-pirata-anche-se-con-meno-rum-e-piu-caffe/) |
