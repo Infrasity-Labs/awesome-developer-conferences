@@ -51,18 +51,15 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | DevFest Kigali 2026: Build, Secure, Scale in the Agentic Era | 2026-12-19 | Kigali, Rwanda | [↗](https://gdg.community.dev/events/details/google-gdg-kigali-presents-devfest-kigali-2026-build-secure-scale-in-the-agentic-era/) |
 | DevFest EL Jadida 2026 | 2026-12-19 to 2026-12-20 | El Jadida (Morocco) | [↗](https://gdg.community.dev/events/details/google-gdg-el-jadida-presents-devfest-el-jadida-2026/) |
 | DevFest Dutse '26 | 2026-12-19 | Dutse, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-dutse-presents-devfest-dutse-26/) |
-| Business Intelligence Saturday | 2026-12-19 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-business-intelligence-saturday-2026-12-19-1/) |
 | DevFest Morocco 26 | 2026-12-19 | Marrakesh, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-marrakesh-presents-devfest-morocco-26/) |
 | From Developer to AI Engineer: Biweekly Live Developer Series | 2026-12-19 | Port Harcourt, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-port-harcourt-presents-from-developer-to-ai-engineer-biweekly-live-developer-series-2026-12-19/) |
 | Build with AI: Data Science-AI-Cloud Sundays | 2026-12-20 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-build-with-ai-data-science-ai-cloud-sundays-2026-12-20/) |
 | Social Media to Income: Unlock Your Potential | 2026-12-21 | Malete, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-kwara-state-university-malete-nigeria-presents-social-media-to-income-unlock-your-potential/) |
 | Retro Game AI: From Idea to Desktop Game | 2026-12-23 | Hurghada, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-hurghada-presents-retro-game-ai-from-idea-to-desktop-game/) |
 | Tech talk - What's new in AI | 2026-12-23 | Agadir, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-agadir-presents-tech-talk-whats-new-in-ai/) |
-| A Beginner's Guide to Google Cloud Data & AI Services | 2026-12-25 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-a-beginners-guide-to-google-cloud-data-amp-ai-services-2026-12-25/) |
 | Alexandria DevFest 2026 | 2026-12-26 | Alexandria, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-alexandria-presents-alexandria-devfest-2026/) |
 | TechVentures | 2026-12-26 | Aswan, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-aswan-presents-techventures/) |
 | Data Science-AI-Cloud Sundays | 2026-12-27 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-data-science-ai-cloud-sundays-2026-12-27/) |
-| Hands-On AI Workshop: Building Careers with Google AI & Cloud | 2026-12-29 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-hands-on-ai-workshop-building-careers-with-google-ai-amp-cloud-2026-12-29/) |
 | Mentorship Session | 2026-12-30 | Abeokuta, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-agriculture-abeokuta-nigeria-presents-mentorship-session-2026-12-30/) |
 | AI-Ready | 2026-12-31 | Tripoli (Libya) | [↗](https://gdg.community.dev/events/details/google-gdg-tripoli-presents-ai-ready-from-campus-to-caree/) |
 | Cloud & AI Kickstart: From Zero to Your First Automated App | 2027-01-03 | Hurghada, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-hurghada-presents-cloud-amp-ai-kickstart-from-zero-to-your-first-automated-app/) |
