@@ -1,11 +1,14 @@
 # Developer Events in South Korea
 
-7 upcoming events. [Back to the full directory](../README.md)
+10 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| 2026 DevFest Golang Korea | 2026-12-13 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-golang-korea-presents-2026-devfest-golang-korea/) |
+| GDG on Campus Soongsil University 5th SSUmall Seminar | 2026-12-16 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-soongsil-university-seoul-south-korea-presents-gdg-on-campus-soongsil-university-5th-ssumall-seminar-1/) |
 | 2026 SSU DEVCON | 2026-12-18 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-soongsil-university-seoul-south-korea-presents-2026-ssu-devcon/) |
+| 2026 SSU DEVCON Day 1 | 2026-12-18 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-soongsil-university-seoul-south-korea-presents-2026-ssu-devcon-day-1/) |
+| 2026 SSU DEVCON Day 2 | 2026-12-19 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-soongsil-university-seoul-south-korea-presents-2026-ssu-devcon-day-2/) |
+| IT 강냉이 소모임 5회차 | 2026-12-22 | Yongin, South Korea, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-kangnam-university-yongin-south-korea-presents-it-gangnaengi-somoim-5hoeca/) |
 | GDG on Campus SKHU AIOS: Growthon - Final Presentation | 2026-12-28 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sungkonghoe-university-seoul-south-korea-presents-gdg-on-campus-skhu-aios-growthon-final-presentation/) |
 | HACK Conference 2027 | 2027-03-31 | Seoul (South Korea) | [↗](https://dothack.io/) |
 | ChurConf Seoul | 2027-04-03 | Seoul | [↗](https://dev.events/conferences/chur-conf-seoul-yevygxc0) |

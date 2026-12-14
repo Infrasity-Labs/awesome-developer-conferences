@@ -1,6 +1,6 @@
 # Developer Events in Australia
 
-56 upcoming events. [Back to the full directory](../README.md)
+61 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -15,8 +15,10 @@
 | Tech & Business Networking in Sydney | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/tech-business-networking-in-sydney-tickets-2002219115272) |
 | AI & Tech Networking Event in Sydney by Startup Valley | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/ai-tech-networking-event-in-sydney-by-startup-valley-tickets-2003764252820) |
 | NSWCLS End-of-Year Christmas Drinks \| Wednesday, 16 December \| You're Invited! | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/az9xx6oh) |
+| Startup Pitch & Networking Sydney | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/startup-pitch-networking-sydney-tickets-2002219194509) |
 | Afternoon Breathwork Session | 2026-12-17 | Sydney, AU | [↗](https://lu.ma/48jo248u) |
 | AI Salon Sydney & AWS - End of year Gathering | 2026-12-17 | Sydney, AU | [↗](https://lu.ma/AI-Salon-Sydney-December-2026) |
+| Sydney \| Claude for Developers Meetup | 2026-12-17 | Sydney, AU | [↗](https://lu.ma/claude-2scy) |
 | 12th International Conference on AI Driven Data Systems (AIDDS 2026) | 2026-12-19 | Sydney, NS, AU | [↗](https://allevents.in/sydney/12th-international-conference-on-ai-driven-data-systems-aidds-2026/80003711457105) |
 | AHOY DAYS SERVING SUMMER | 2026-12-19 | Sydney, AU | [↗](https://lu.ma/gcn4c1j9) |
 | Breakast at Vogue: Women in Business with Konnectile [5th Edition] | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/konnec-mhxe) |
@@ -24,17 +26,20 @@
 | Startup Coffee Social #40 | 2027-01-07 | Sydney, AU | [↗](https://lu.ma/z0j7kmle) |
 | Founders Outside: Harbour Bridge Walk & Drinks | 2027-01-08 | Sydney, AU | [↗](https://lu.ma/xztblvmf) |
 | Everything Open 2027 | 2027-01-20 to 2027-01-22 | Brisbane | [↗](https://dev.events/conferences/everything-open-2027-fqdbc0md) |
+| Sydney AI meetup - Emerging Technologies and Market Trends | 2027-01-21 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/sydney-ai-meetup-emerging-technologies-and-market-trends-tickets-2004870644066) |
 | HAPPY STARTUP™ – Connecting Startups, Investors & Universities \| Sydney | 2027-01-22 to 2027-01-24 | Sydney, NS, AU | [↗](https://allevents.in/sydney/happy-startup-connecting-startups-investors-and-universities-sydney/100001994916896138) |
 | Save the date as we kick off 2027 | 2027-02-03 | Sydney, AU | [↗](https://lu.ma/9y4hg4ae) |
 | Microsoft Ignite //localhost | 2027-02-09 | North Sydney, AU | [↗](https://lu.ma/znxbk33o) |
 | Grok Build Sydney | 2027-02-10 | Sydney, AU | [↗](https://lu.ma/gecedsr4) |
 | Australia NextGen Payments & RegTech Forum | 2027-02-11 | Sydney | [↗](https://dev.events/conferences/australia-next-gen-payments-and-reg-tech-forum-186zfp1f) |
 | GTM ANZ Kickoff Breakfast · Sydney · 12 Feb 2027 | 2027-02-11 | Sydney, AU | [↗](https://lu.ma/gtmanz-fkvb) |
+| Mood of the Sales Leader Preview · Sydney · 11 Feb 2027 | 2027-02-11 | Sydney, AU | [↗](https://lu.ma/gtmanz-oab8) |
 | Atlassian & Konnectile event: Beyond Vibe Coding: Leading AI-Native Engineering Teams | 2027-02-17 | Sydney, AU | [↗](https://lu.ma/konnec-r56h) |
 | SydPy February 2027 | 2027-02-18 | Sydney, AU | [↗](https://lu.ma/reuqij35) |
 | DDD Melbourne 2027 | 2027-02-20 | Melbourne | [↗](https://dev.events/conferences/ddd-melbourne-2027-qab5yabl) |
 | Women in Tech Fest 2027 | 2027-02-23 | Sydney, Australia | [↗](https://www.womenintechfest.com.au/) |
 | Sydney 2027 Venture Capital World Summit | 2027-02-23 | Sydney, AU | [↗](https://lu.ma/3ldyfsiz) |
+| Ellect Women Hybrid: February 2027 | 2027-02-23 | Sydney, AU | [↗](https://lu.ma/21vkbe2a) |
 | AWIE Sydney | 2027-03-03 | Sydney, AU | [↗](https://lu.ma/tkmqm1ck) |
 | ALOHA FESTIVAL: Ocean Minded Morning | 2027-03-05 | Sydney | [↗](https://lu.ma/qcfemeao) |
 | Climate Leadership Forum \| CAWSYD27 Opening Day | 2027-03-07 | Sydney, AU | [↗](https://lu.ma/cawsyd-27-leadership-forum) |
