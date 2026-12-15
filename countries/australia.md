@@ -1,6 +1,6 @@
 # Developer Events in Australia
 
-61 upcoming events. [Back to the full directory](../README.md)
+62 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -9,6 +9,7 @@
 | Launch Walk | 2026-12-15 | Sydney, AU | [↗](https://lu.ma/2v0x3bnp) |
 | Blockchain Sydney Bitmas Party | 2026-12-15 | Sydney, AU | [↗](https://lu.ma/ila13qmx) |
 | Kith Climate \| Sydney Sustainability Holiday Happy Hour | 2026-12-15 | Sydney, AU | [↗](https://lu.ma/ycxsx4xk) |
+| She Runs Weekly Wednesday City Run | 2026-12-15 | Sydney | [↗](https://lu.ma/5fl8ngqt) |
 | Christmas Networking Drinks | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/9judywon) |
 | Junior Christmas Drinks | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/dnh467bi) |
 | Tech Networking Event by Startup Valley Sydney | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-sydney-tickets-2002219189494) |

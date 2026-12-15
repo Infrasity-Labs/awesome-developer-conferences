@@ -6,62 +6,6 @@ Developer conferences, summits and community events across Europe. [Back to the 
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Meetup Xmas Edition: IA y Accesibilidad en Proyectos Legacy | 2026-12-14 | Madrid, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-madrid-presents-meetup-xmas-edition-ia-y-accesibilidad-en-proyectos-legacy/) |
-| Git & GitHub Workshop: From First Commit to a Merged Pull Request | 2026-12-14 | Koper, Slovenia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-primorska-koper-slovenia-presents-git-amp-github-workshop-from-first-commit-to-a-merged-pull-request/) |
-| Despliega tu portfolio: empleabilidad y CV para todos 📝📞 | 2026-12-14 | Madrid, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-autonomous-university-of-madrid-madrid-spain-presents-despliega-tu-portfolio-empleabilidad-y-cv-para-todos/) |
-| Ciné-conférence : Partage des invisibles | 2026-12-14 | Paris, FR | [↗](https://lu.ma/8vpn288r) |
-| HerPOWERHOUSE Paris \| A Curated Dinner for Women Building Businesses | 2026-12-14 | Paris, FR | [↗](https://lu.ma/7p6jjdsa) |
-| Raclette Night 🧀🔥 라클렛 나이트 | 2026-12-14 | Paris, FR | [↗](https://lu.ma/kore-4qub) |
-| ✨ Voyage sonore aux bols de cristal x Spark Club ✨ | 2026-12-14 | Paris, FR | [↗](https://lu.ma/7brhj20o) |
-| Speed Playing x Temple & Chapon | 2026-12-14 | Paris, FR | [↗](https://lu.ma/xgoxmgnb) |
-| 61. Paris Women in Machine Learning & Data Science @Helsing | 2026-12-14 | Paris, FR | [↗](https://lu.ma/yo5l9kgs) |
-| Soirée de lancement Grand Palais de Glace | 2026-12-14 | Paris, FR | [↗](https://lu.ma/91si35j2) |
-| FlexUp Startup Networking Workshop #51, Station F (Boardroom Open AI), Paris • Monday 14th December 2026, 6pm (CET) | 2026-12-14 | Paris, FR | [↗](https://lu.ma/048jt7fu) |
-| La mensuelle | 2026-12-14 | Paris, FR | [↗](https://lu.ma/zx4k243v) |
-| DACHINA Berlin 2026 | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/6makjlfs) |
-| Grok Build x Grok Bot Community Meetup Berlin | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/4ola3o3m) |
-| VVB- Mit Pfiff und Psyche - Themenfeld 1 (2/3) | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/68om06d7) |
-| 🎄 Italian Tech Club Berlin – Christmas Meetup | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/pnvlc5yu) |
-| nook Christmas Dinner @EINS44 | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/vja8wvlh) |
-| Play to Thrive! @ The Dive | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/o75lkb0v) |
-| Young Operators Dinner 🍷 | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/k8z8be4r) |
-| Meet the Machines | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/oo59x7wz) |
-| GDG Pub Quiz Night | 2026-12-14 | Zurich, Switzerland | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-eth-zurich-zurich-switzerland-presents-gdg-pub-quiz-night/) |
-| Slow Poke Run Club: Monday Run | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/imh3g85p) |
-| SASI Alumni & 2026 Cohort Christmas Drinks 🎄 | 2026-12-14 | Paris, FR | [↗](https://lu.ma/595zmcjo) |
-| Petite structure, pleine maîtrise : l’IA à la mesure de votre cabinet \| Avocats | 2026-12-14 | Paris, FR | [↗](https://lu.ma/63msd5c1) |
-| Hirondo Holiday Drinks 🥂 | 2026-12-14 | Paris, FR | [↗](https://lu.ma/ls67ye39) |
-| Get your AI stack right: AI for Growth × Corgi Café | 2026-12-14 | London, GB | [↗](https://lu.ma/87c6ioqq) |
-| The Xmass Market by Mumble Forum | 2026-12-14 | London, GB | [↗](https://lu.ma/3mrf4zg3) |
-| CDT Maker Club - End of Year Celebration | 2026-12-14 | London, GB | [↗](https://lu.ma/xpv6uozx) |
-| L7: All I Want For Xmas is GPU (!) | 2026-12-14 | London, GB | [↗](https://lu.ma/vrb2c6fj) |
-| SOMSOC Networking & Entrepreneurship Evening | 2026-12-14 | London, GB | [↗](https://lu.ma/jqwgh4bq) |
-| Speedstrap London: drinks with Third Sphere | 2026-12-14 | London, GB | [↗](https://lu.ma/nw9y8hfm) |
-| The Future of Giving: From Donations to Real-World Impact | 2026-12-14 | London, GB | [↗](https://lu.ma/93tu663n) |
-| Alterra Labs: London Mixer | 2026-12-14 | London, GB | [↗](https://lu.ma/y8zj6min) |
-| Christmas Phone-Free Ceramic Painting in Farringdon! | 2026-12-14 | London, GB | [↗](https://lu.ma/ojzev1ru) |
-| Close Club Christmas Dinner — London 🎄 | 2026-12-14 | London, GB | [↗](https://lu.ma/rillet-5017) |
-| Tech for Good Lightning Talks | 2026-12-14 | London, GB | [↗](https://lu.ma/47pym3yg) |
-| The Boys Book Club (#22) Never Let Me Go | 2026-12-14 | London, GB | [↗](https://lu.ma/oil4esy8) |
-| Campaign Lab Christmas Hack Night! | 2026-12-14 | London, GB | [↗](https://lu.ma/kcld9hn7) |
-| Ice Skating- Winter social | 2026-12-14 | London, GB | [↗](https://lu.ma/2shs2kj2) |
-| Sleigh the Network - OutBritain's Christmas Business Networking with Purpose | 2026-12-14 | London, GB | [↗](https://lu.ma/46frv0jk) |
-| Bill Pay The Musical: West End! | 2026-12-14 | London, GB | [↗](https://lu.ma/billpaythemusical) |
-| Union House Presents: Noah Henderson | 2026-12-14 | London, GB | [↗](https://lu.ma/hrhhcjbo) |
-| MOTHER CIRCLE. | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/av68nhp7) |
-| A Sunny Pop-Up Lunch & Learn: A Taste of Uganda at C*SPACE Creative Hub & Co-Working | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/glsywg3i) |
-| Built to Last — Muscle, Fat and the Science of Body Recomposition | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/b30hwltl) |
-| Codex Community Meetup | 2026-12-14 | Paris, FR | [↗](https://lu.ma/82gyn9y0) |
-| Boat.dev meetup paris | 2026-12-14 | Paris, FR | [↗](https://lu.ma/qd08esjb) |
-| Co-Working & Connections in partnership with The Arding Rooms | 2026-12-14 | London, GB | [↗](https://lu.ma/w94tbwbo) |
-| Seedance 2.5 Creator Night | 2026-12-14 | London, GB | [↗](https://lu.ma/mynoetic-j7yl) |
-| SELF: A film by SIOH. Curated by New Currency | 2026-12-14 | London, GB | [↗](https://lu.ma/m68dcxg3) |
-| BreakfastInMotion | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/rzw8lr7s) |
-| Café-débat "IA et Lien Humain | 2026-12-14 | Paris, FR | [↗](https://lu.ma/jurj2g4b) |
-| Dîner Machine, #12 : Les transformations sociétales liées à l'IA | 2026-12-14 | Paris, FR | [↗](https://lu.ma/mfe7fnh2) |
-| Mama Baby Yoga, Postnatales Yoga mit/ohne Baby 0+ mit Cornelia | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/2vh2q188) |
-| Musikkurs für 1,5 bis 4-jährige Kinder bei ENNA | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/u607s47j) |
-| Santa Paws Cake Atelier — Exclusive Paris Edition | 2026-12-14 | Paris, FR | [↗](https://lu.ma/g3uqfdw5) |
 | Global AI Nights Sofia | 2026-12-15 | Sofia | [↗](https://globalai.community/e/3bpbrt9d) |
 | How to Turn AI into a Real Performance Driver for Your Business | 2026-12-15 | Luxembourg City, Luxembourg | [↗](https://myconnectivity.lu/en/event/how-to-turn-ai-into-a-real-performance-driver-for-your-business/) |
 | AI Builders Monthly - Berlin - Dec 15 | 2026-12-15 | Berlin, BE, DE | [↗](https://allevents.in/berlin/ai-builders-monthly-berlin-dec-15/100002004954447725) |
@@ -157,6 +101,11 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Déjeuner SKareers - Cyril TOMA | 2026-12-15 | Paris, FR | [↗](https://lu.ma/ihwgelq8) |
 | Tuesdays @ Casa Tumbao 15.12.2026 | 2026-12-15 | London, GB | [↗](https://lu.ma/oh1vkn0f) |
 | Coworking Day: Longevity + Membership Trial ⚕️🌱 | 2026-12-15 | Berlin, DE | [↗](https://lu.ma/olib9yad) |
+| Wardrobe Sale for a Cause In Mayfair | 2026-12-15 | London, GB | [↗](https://lu.ma/ye4k55is) |
+| Goldsmiths Anti-Cuts Fight - Solidarity Night @ The Bread & Roses | 2026-12-15 | London, GB | [↗](https://lu.ma/yvg0wcmy) |
+| Reflection & Mind Clarity Circle \| Week's Topic: Nudge + Reflections & Meditations | 2026-12-15 | Berlin, DE | [↗](https://lu.ma/6p7ynkns) |
+| LeetCode Night #1: GDG on Campus 42 Paris | 2026-12-15 | Paris, France | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-42-paris-paris-france-presents-leetcode-night-1-gdg-on-campus-42-paris/) |
+| AI360: Büyük Buluşma | 2026-12-15 | Istanbul, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-istanbul-okan-university-istanbul-turkiye-presents-ai360-buyuk-bulusma/) |
 | Workshop Stampa 3D | 2026-12-16 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-workshop-stampa-3d-1/) |
 | Building Modern Cloud & AI Applications on Google Cloud | 2026-12-16 | Athens, Greece | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-west-attica-athens-greece-presents-building-modern-cloud-amp-ai-applications-on-google-cloud/) |
 | Christmas Market Get-Together | 2026-12-16 | Frankfurt, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-frankfurt-school-of-finance-management-frankfurt-germany-presents-christmas-market-get-together/) |
@@ -251,6 +200,9 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | FOLO MOM BRUNCH | 2026-12-16 | Berlin, DE | [↗](https://lu.ma/mq9m1ird) |
 | Le Magasin's Dry Bar Presents: This Week’s Events | 2026-12-16 | Berlin, DE | [↗](https://lu.ma/ani327tv) |
 | Co-sensing Lab #6: Integration and Celebration | 2026-12-16 | Paris, FR | [↗](https://lu.ma/lt509v47) |
+| Computer Vision PART 2 | 2026-12-16 | London, GB | [↗](https://lu.ma/hrnexot0) |
+| Decorate Candles - Art Club | 2026-12-16 | Berlin, DE | [↗](https://lu.ma/ht1omk6p) |
+| School of Witches - Christmas Magic: Choosing Love in Chaos | 2026-12-16 | Berlin, DE | [↗](https://lu.ma/znwdc91a) |
 | aMP Day Luxembourg 2026 | 2026-12-17 | Luxembourg (Luxembourg) | [↗](https://ampcommunity.online/amp-day-luxembourg-2026/) |
 | Yohooo! – L'arte di essere meno developer e più pirata (anche se con meno rum e più caffè) | 2026-12-17 | Brescia, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-brescia-presents-yohooo-larte-di-essere-meno-developer-e-piu-pirata-anche-se-con-meno-rum-e-piu-caffe/) |
 | Taller: Crea tu producto con Antigravity y Gemini 2/3 | 2026-12-17 | Marbella, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-marbella-presents-taller-crea-tu-producto-con-antigravity-y-gemini-23/) |
@@ -331,6 +283,17 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Festive Soirée 2026 | 2026-12-17 | London, GB | [↗](https://lu.ma/ug7hdu5d) |
 | Work Together | 2026-12-17 | Berlin, DE | [↗](https://lu.ma/0jvszals) |
 | Release and Renew | 2026-12-17 | Berlin, DE | [↗](https://lu.ma/9e2qyd5h) |
+| Morning Run Club @ Encode X Laylight | 2026-12-17 | London, GB | [↗](https://lu.ma/u1m3tmhd) |
+| The Mandem: Celebration Dinner! | 2026-12-17 | London, GB | [↗](https://lu.ma/qia2ocge) |
+| Pub Club: Round 10 | 2026-12-17 | London, GB | [↗](https://lu.ma/pos6gdrt) |
+| South LDN Women’s Only 🏀 | 2026-12-17 | London, GB | [↗](https://lu.ma/kojsnjvq) |
+| Cena Di Natale | 2026-12-17 | London, GB | [↗](https://lu.ma/ug2gblk6) |
+| Kirk Sora – Nephilim's Choice – Finissage | 2026-12-17 | Berlin, DE | [↗](https://lu.ma/so1iwi9y) |
+| The JM Christmas Social | 2026-12-17 | Berlin, DE | [↗](https://lu.ma/i4nz930e) |
+| Finissage: To Make a World Out of Sediment and Sky | 2026-12-17 | Paris, FR | [↗](https://lu.ma/3ok2p2pe) |
+| Super Intelligence Creators Circle Paris (Online) | 2026-12-17 | Paris, FR | [↗](https://lu.ma/7v7wn3fy) |
+| ❄️ Winter Tournament : Notion Campus Leaders × Albert Muse | 2026-12-17 | Paris, FR | [↗](https://lu.ma/8vple1zo) |
+| [APLAZADO] Charla abierta: ser junior en la era centáurica | 2026-12-17 | Toledo, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-toledo-presents-aplazado-charla-abierta-ser-junior-en-la-era-centaurica/) |
 | Devfest Lleida 2026, Intel.ligència Artesanal, 13a edición | 2026-12-18 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-devfest-lleida-2026-intelligencia-artesanal-13a-edicion/) |
 | DevFest Menorca 2026 | 2026-12-18 | Mahon, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-menorca-presents-devfest-menorca-2026/) |
 | Project G: Scrivere e Ingegnerizzare Idee | 2026-12-18 | Agrigento, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-agrigento-presents-project-g-scrivere-e-ingegnerizzare-idee/) |
@@ -375,6 +338,12 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | London Startups and Small Business Networking Event | 2026-12-18 | London, GB | [↗](https://lu.ma/0nmypim4) |
 | KingsX Robotics Co-Working Fridays | 2026-12-18 | London, GB | [↗](https://lu.ma/jcdj8cc5) |
 | Dance Friends X Dschungel | 2026-12-18 | Berlin, DE | [↗](https://lu.ma/nuot9cr9) |
+| Polymath Poker Club - Winter '26 | 2026-12-18 | London, GB | [↗](https://lu.ma/owzubop4) |
+| NEER \| CHEESE : Comedy Show | 2026-12-18 | London, GB | [↗](https://lu.ma/08f8oo1p) |
+| FEMALE VC CLUB CHRISTMAS SPECIAL \| SAUNA RAVE @ANTI | 2026-12-18 | Berlin, DE | [↗](https://lu.ma/0mbbt1fo) |
+| 🎄 Internet Friends Berlin Vol. XII – Coworking & Glühwein | 2026-12-18 | Berlin, DE | [↗](https://lu.ma/l57m31kp) |
+| Demo Night · Bootcamp Vibe Coding · IQ Project · S21 | 2026-12-18 | Paris, FR | [↗](https://lu.ma/iq-lp2s) |
+| Верните мой 2k17 | 2026-12-18 | Paris, FR | [↗](https://lu.ma/qis1qtu9) |
 | DevFest Istanbul 2026 | 2026-12-19 | Istanbul, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-istanbul-presents-devfest-istanbul-2026/) |
 | 🎉🎉 Christmas dinner with Startup Grind Rome near Piazza Navona 🎉🎉 | 2026-12-19 | Rome, Italy | [↗](https://www.startupgrind.com/events/details/startup-grind-rome-presents-christmas-dinner-with-startup-grind-rome-near-piazza-navona/) |
 | Build with AI: TPU Learning Club \| Week 1: Why TPU? (CPU vs. GPU vs. TPU) | 2026-12-19 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-1-why-tpu-cpu-vs-gpu-vs-tpu/) |
@@ -420,6 +389,16 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | YOGA ART and CHILL | 2026-12-19 | Berlin, DE | [↗](https://lu.ma/zrbna727) |
 | READY OR NOT | 2026-12-19 | Berlin, DE | [↗](https://lu.ma/9wcp6opx) |
 | La course des pères noël | 2026-12-19 | Paris, FR | [↗](https://lu.ma/o6r75nnd) |
+| Founders Running Club :: London | 2026-12-19 | London, GB | [↗](https://lu.ma/founders-la71) |
+| Founders Running Club :: Berlin 🏃‍♀️🏃‍♂️ | 2026-12-19 | Berlin, DE | [↗](https://lu.ma/founders-34xx) |
+| Neu Atelier · Vernissage | 2026-12-19 | Berlin, DE | [↗](https://lu.ma/zh8ez9mj) |
+| *Nik Dandelion & *CALMDOWN at a HOUSE SPECIAL CONCERT // Live Sessions & Vinyl Lottery (Limited to 20) | 2026-12-19 | Berlin, DE | [↗](https://lu.ma/ro4gwq00) |
+| TSP x COLLISION | 2026-12-19 | Paris, FR | [↗](https://lu.ma/incctc87) |
+| Showroom | 2026-12-19 | Paris, FR | [↗](https://lu.ma/8mmjqrs6) |
+| Le Dix Dix | 2026-12-19 | Paris, FR | [↗](https://lu.ma/34rqpphm) |
+| Creator Night Paris - Compound x Swanbase | 2026-12-19 | Paris, FR | [↗](https://lu.ma/o9ynfr9u) |
+| How to Make Content People Want, with Adil Mania & Simon Lorenzo | 2026-12-19 | Paris, FR | [↗](https://lu.ma/qqb77cu4) |
+| Taller de Base de Datos (2º Año) | 2026-12-19 | UCAM Catholic University of Murcia, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-de-base-de-datos-2o-ano/) |
 | #136-th Event ✨ Built with AI & Cloud Workshop | 2026-12-20 | Sarajevo, Bosnia and Herzegovina | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-sarajevo-presents-136-th-event-built-with-ai-amp-cloud-workshop/) |
 | Pilates Reformer avec Soft Hours Club | 2026-12-20 | Paris, FR | [↗](https://lu.ma/q598p4ib) |
 | Advent Run Series #04 \| LOVE | 2026-12-20 | Berlin, DE | [↗](https://lu.ma/ztmymo30) |
@@ -441,6 +420,12 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Longevity London: End-of-Year Social | 2026-12-20 | London, GB | [↗](https://lu.ma/age-5vi2) |
 | BREATHWORK FOR HOPE | 2026-12-20 | London, GB | [↗](https://lu.ma/cpvpmjlx) |
 | QueerNext Christmas Market Meetup 🎄 | 2026-12-20 | Berlin, DE | [↗](https://lu.ma/dcxplntg) |
+| EA Women & NB December Social: Cosy reading together | 2026-12-20 | London, GB | [↗](https://lu.ma/4dwxc0fb) |
+| Sunday Soundbaths with Sammie | 2026-12-20 | London, GB | [↗](https://lu.ma/ntkt35s8) |
+| Dramaless Reading Group in Friedrichshain | 2026-12-20 | Berlin, DE | [↗](https://lu.ma/snj28505) |
+| Cosmic Spa - Winter Solstice edition at UHU Salon | 2026-12-20 | Berlin, DE | [↗](https://lu.ma/z85vtgrz) |
+| Builder Coffee | 2026-12-20 | Paris, FR | [↗](https://lu.ma/gqcujd8z) |
+| Creators x Founders Coffee | 2026-12-20 | Paris, FR | [↗](https://lu.ma/cm6ypxff) |
 | Assemblée générale Team for the Planet | 2026-12-21 | Paris, FR | [↗](https://lu.ma/team-93qc) |
 | Dîner Machine, #13: Bye-bye 2026 (AI Safety) | 2026-12-21 | Paris, FR | [↗](https://lu.ma/drzfaoul) |
 | GDG-Tees: You Built It. Now Showcase It. | 2026-12-21 | Middlesbrough, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-teesside-university-middlesbrough-united-kingdom-presents-gdg-tees-you-built-it-now-showcase-it-2026-12-21/) |
@@ -453,11 +438,13 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | One Big Unit - Winter Solstice | 2026-12-21 | London, GB | [↗](https://lu.ma/nvx5qqoy) |
 | Marketers and Startups meet up | 2026-12-21 | London, GB | [↗](https://lu.ma/pbl21hh1) |
 | THE DREAM OF THE 90S IS BACK - DANNY O'BRIEN LIVE ON A BOAT, LAUNCHING THINGS (NOT THE BOAT) | 2026-12-21 | London, GB | [↗](https://lu.ma/4p90xgq3) |
+| Code Gym S01 - Data Analyst | 2026-12-21 | Ourense, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-ourense-presents-code-gym-s01-data-analyst/) |
 | Celebrate 2026 avec Axel Ramponi + Projection de ma première vidéo Youtube 🥳 | 2026-12-22 | Paris, FR | [↗](https://lu.ma/4nmorv78) |
 | Founders' Aligot Night 🧀 Cantal dinner | 2026-12-22 | Paris, FR | [↗](https://lu.ma/f8tzxgot) |
 | Closing Bell 2026 - Money Talks Club | 2026-12-22 | Paris, FR | [↗](https://lu.ma/vvrhabsq) |
 | Community Board Game Night | 2026-12-22 | Berlin, DE | [↗](https://lu.ma/7ylvbazh) |
 | Founders, Lights & Glühwein: SG Berlin Christmas Edition | 2026-12-22 | Berlin, DE | [↗](https://lu.ma/mt3oz8ln) |
+| BIOHackathon 2027 · Hands-on AI Workshop · Session 1 · 22 Dec | 2026-12-22 | Athens, Greece | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-and-kapodistrian-university-of-athens-athens-greece-presents-biohackathon-2027-hands-on-ai-workshop-session-1-22-dec/) |
 | Christmas Party - Secret Santa | 2026-12-23 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-christmas-party-secret-santa/) |
 | London Tech Night for Startups, Funding, Investors & Innovation | 2026-12-23 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-tech-night-for-startups-funding-investors-innovation-tickets-2005076548933) |
 | London AI Networking Event \| Fintech, Digital & Tech Innovation Meetup | 2026-12-23 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-ai-networking-event-fintech-digital-tech-innovation-meetup-tickets-2004074144715) |
@@ -469,6 +456,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | A Very Merry Christmas with Strangers 🎄✨ | 2026-12-23 | London, GB | [↗](https://lu.ma/9nl3ri2c) |
 | Startup Grind Monthly Pitch & Feedback Session (Online) | 2026-12-24 | Brussels, Belgium | [↗](https://www.startupgrind.com/events/details/startup-grind-brussels-presents-startup-grind-monthly-pitch-amp-feedback-session-online-2026-12-24/) |
 | Films for Foodies - New York Style Christmas Edition - Chinese Food & Movie Night 🎄🇨🇳🗽 | 2026-12-24 | Berlin, DE | [↗](https://lu.ma/jklgm5j0) |
+| Christmas Eve Banya 🌿🔥✨ with Rita | 2026-12-24 | Berlin, DE | [↗](https://lu.ma/1bwb5t6z) |
 | New Year Charity Quiz | 2026-12-25 | Belgrade, Serbia | [↗](https://gdg.community.dev/events/details/google-gdg-belgrade-presents-new-year-charity-quiz/) |
 | 🇧🇦 Google DevFest Bosnia & Herzegovina 2026 | 2026-12-26 | Sarajevo, Bosnia and Herzegovina | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-sarajevo-presents-google-devfest-bosnia-amp-herzegovina-2026/) |
 | Build with AI: TPU Learning Club \| Week 2: Inside TPU Architecture Fundamentals | 2026-12-26 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-2-inside-tpu-architecture-fundamentals/) |
@@ -485,10 +473,13 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Microrrelatos ✦ Futuras Ficciones | 2026-12-27 | Berlin, DE | [↗](https://lu.ma/igv76aem) |
 | Movie Meet up - KING | 2026-12-28 | London, GB | [↗](https://lu.ma/gocbiuym) |
 | NYAandFriends Go Dodgeball 🟢 | 2026-12-28 | London, GB | [↗](https://lu.ma/xvva4rw9) |
+| Taller Arquitectura de los computadores | 2026-12-28 | UCAM Catholic University of Murcia, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-arquitectura-de-los-computadores-1/) |
 | World Models Europe: Paris Night | 2026-12-29 | Paris, FR | [↗](https://lu.ma/hckpmckj) |
+| Taller de Liquid Galaxy y robótica con Gemini | 2026-12-29 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-taller-de-liquid-galaxy-y-robotica-con-gemini/) |
 | Weekly Meeten en Drinken | 2026-12-30 | Amsterdam, Netherlands | [↗](https://gdg.community.dev/events/details/google-gdg-amsterdam-presents-weekly-meeten-en-drinken-2026-12-30/) |
 | 🌺 THE LAST NETWORKING – La dernière de l'année ! | 2026-12-30 | Paris, FR | [↗](https://lu.ma/569u5uch) |
 | Between the Years – Candlelight Night & Vinyl | 2026-12-30 | Berlin, DE | [↗](https://lu.ma/szm727ky) |
+| Video edition: Devfest Lleida 2026, Intel.ligència Artesanal, 13a edición, by GDG Lleida Creators Studio | 2026-12-30 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-video-edition-devfest-lleida-2026-intelligencia-artesanal-13a-edicion-by-gdg-lleida-creators-studio/) |
 | 31.12. Ostriche & Champagne | 2026-12-31 | Berlin, DE | [↗](https://lu.ma/n1jx7ees) |
 | New Year's Eve · Night Hike · 11–15 km | 2026-12-31 | Berlin, DE | [↗](https://lu.ma/960d9ogt) |
 | Zoom to the Moon! KindHaus Day Time NYE Party | 2026-12-31 | London, GB | [↗](https://lu.ma/bh0yy5t4) |
@@ -503,6 +494,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | 🥞Offline Women Brunch (Food & Coffee) | 2027-01-02 | London, GB | [↗](https://lu.ma/dy396k9t) |
 | ZOUK LOVE NEW YEAR EDITION ✨🥂 | 2027-01-02 | London, GB | [↗](https://lu.ma/zouklovenewyear2027) |
 | Purrlates - Kitten & Pilates | 2027-01-03 | London, GB | [↗](https://lu.ma/bskiiytc) |
+| 24H WITH Marvin Ndiaye \| Grand Rex | 2027-01-03 | Paris, FR | [↗](https://lu.ma/grandrexmarvin) |
 | Pilates at CrateSJS | 2027-01-04 | London, GB | [↗](https://lu.ma/du0t036d) |
 | Berlin Non-Alc Industry Night @ Schwips Bar | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/9u3tatwe) |
 | FLINTAs in Tech Hangout | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/gf2xrw89) |
@@ -520,6 +512,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | IRL: Beyond the UK: How to spot the next big trend before it lands with Annabelle Baker, MD at Monica Vinader | 2027-01-06 | London, GB | [↗](https://lu.ma/cvlh6rlt) |
 | Startup Pitch & Networking in London | 2027-01-06 | London, GB | [↗](https://lu.ma/zm7e7jwf) |
 | Run Rate #001: the launch run \| The founders' run club | 2027-01-06 | London, GB | [↗](https://lu.ma/fau0l7cc) |
+| Inclusive Hour SISTA x XAnge | 2027-01-06 | Paris, FR | [↗](https://lu.ma/qcerfq0h) |
 | Défilé Créateurs | 2027-01-07 | Paris, FR | [↗](https://lu.ma/675w1p8t) |
 | BloomParty | 2027-01-07 | Paris, FR | [↗](https://lu.ma/gspvbhi3) |
 | Friends of Screate Labs — Paris 🇫🇷 · Thursday walk | 2027-01-07 | Paris, FR | [↗](https://lu.ma/fq8xod9v) |
@@ -530,17 +523,37 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Fifth Social | 2027-01-07 | London, GB | [↗](https://lu.ma/fcw4hc96) |
 | Candle Holder Painting - Off The Record #4 | 2027-01-07 | London, GB | [↗](https://lu.ma/bhc654xy) |
 | Lovable - Learn Something New | 2027-01-07 | London, GB | [↗](https://lu.ma/xcxrt7bm) |
+| THE VISION BOARD CLUB: a reflective vision boarding workshop for 2027 | 2027-01-07 | London, GB | [↗](https://lu.ma/4rlpyoj3) |
+| Alternatíva presents: SLOW BURN VOL. 1 | 2027-01-07 | London, GB | [↗](https://lu.ma/u6z1jd6b) |
+| XDub:Restart – eXtended Listening | 2027-01-07 | Berlin, DE | [↗](https://lu.ma/cvydp3ui) |
 | Kore New Year Party 2027 : jeux, speed friending & fête 🥂 2027 신년 파티 : 게임 & 스피드 프렌딩 🥂 | 2027-01-08 | Paris, FR | [↗](https://lu.ma/kore-j7hk) |
 | La Danse des faibles : soirée de lancement | 2027-01-08 | Paris, FR | [↗](https://lu.ma/5bc7ekol) |
 | POOR[arzhan]GY FEMALE OPEN CASTING | 2027-01-08 | Berlin, DE | [↗](https://lu.ma/t8bylm62) |
 | B-Movie Night: BLACK TANKTOP/DINOS MARATHON (2027) | 2027-01-08 | Berlin, DE | [↗](https://lu.ma/21jdv1oz) |
 | Elsewhere | 2027-01-08 | Berlin, DE | [↗](https://lu.ma/xzlnqdj3) |
+| ONTHENEEDLE: Sewing basics ( London ) | 2027-01-08 | London, GB | [↗](https://lu.ma/ez8r3fdr) |
+| Rare Grind | 2027-01-08 | London, GB | [↗](https://lu.ma/rare-6c6c) |
+| The Power Lunch Club (January Edition)✨ | 2027-01-08 | London, GB | [↗](https://lu.ma/nx9wqsgo) |
+| Marker Writers Meetup | 2027-01-08 | London, GB | [↗](https://lu.ma/d1i4i7tl) |
+| 🦞 Monthly OpenClaw Meetup @ Nesta \| FIDU | 2027-01-08 | London, GB | [↗](https://lu.ma/aikpugnf) |
+| ONTHENEEDLE: Beginner sewing workshop for Somali mums (North LONDON) | 2027-01-08 | London, GB | [↗](https://lu.ma/c83vhpkx) |
+| 2027 Reset: Build Your Career & Personal Brand Strategy | 2027-01-08 | London, GB | [↗](https://lu.ma/3eiem41j) |
 | Build with AI: TPU Learning Club \| Week 4: AI Frameworks & OpenXLA on Cloud TPU | 2027-01-09 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-4-ai-frameworks-amp-openxla-on-cloud-tpu/) |
 | AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps \| Week 4 | 2027-01-09 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/) |
 | Women's Book Club: The Colony by Audrey Magee | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/ww7n7zoc) |
+| ONTHENEEDLE: Upcycling Workshops (North LONDON) | 2027-01-09 | London, GB | [↗](https://lu.ma/vgt33y50) |
+| Palm Reading @ Corgi Cafe | 2027-01-09 | London, GB | [↗](https://lu.ma/mtk7076a) |
+| Rooted & Aligned | 2027-01-09 | London, GB | [↗](https://lu.ma/6gyceoa2) |
+| Peer Suite: Women's Walk and Talk | 2027-01-09 | London, GB | [↗](https://lu.ma/e5dlj80m) |
+| ai x drug dev coffee morning | 2027-01-09 | London, GB | [↗](https://lu.ma/uh0c6pyn) |
+| Drafts Unfiltered | 2027-01-09 | London, GB | [↗](https://lu.ma/ymjcm704) |
+| 🧶Offline Women Do Crafts | 2027-01-09 | London, GB | [↗](https://lu.ma/6j4pg46i) |
+| The Elsewhere Club: Journey to Calcutta's Tangra | 2027-01-09 | London, GB | [↗](https://lu.ma/0s8jso4n) |
+| Iyal - Connect through Stories: அத்தியாயம் - 4 | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/12k6nt5k) |
 | La Magicienne D'Ose est de retour @La Climate House Silent Disco expérience | 2027-01-10 | Paris, FR | [↗](https://lu.ma/arnmpk3x) |
 | Conférence Sans Frontière avec Camille Etienne | 2027-01-11 | Paris, FR | [↗](https://lu.ma/fpa0dnh3) |
 | FlexUp Startup Networking Workshop #53, Station F (Boardroom Open AI), Paris • Monday 11th January 2027, 6pm (CET) | 2027-01-11 | Paris, FR | [↗](https://lu.ma/esrmncfl) |
+| BIOHackathon 2027 · Hands-on AI Workshop · Session 2 · 11 Jan | 2027-01-11 | Athens, Greece | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-and-kapodistrian-university-of-athens-athens-greece-presents-biohackathon-2027-hands-on-ai-workshop-session-2-11-jan/) |
 | IKIG-IA : vivez en avant-première le nouvel atelier signature de Maria Schools | 2027-01-12 | Paris, FR | [↗](https://lu.ma/0fbc3vgj) |
 | What’s Next at Corma? Paris Breakfast | 2027-01-12 | Paris, FR | [↗](https://lu.ma/38cknocv) |
 | VISITE : Conseil de Prud’hommes de Paris - Jules Ferry (78) | 2027-01-12 | Paris, FR | [↗](https://lu.ma/4puc5rfc) |
@@ -556,6 +569,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Piloter l'adoption de l'IA à l'échelle - Témoignage Sicame | 2027-01-12 | Paris, FR | [↗](https://lu.ma/qtc401r6) |
 | Rooftop Business Networking London \| Founders, Finance & Tech Professionals | 2027-01-12 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/rooftop-business-networking-london-founders-finance-tech-professionals-tickets-2005497527090) |
 | Venture Capital + Tech January Business Networking At The Burlington Arms | 2027-01-12 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/venture-capital-tech-january-business-networking-at-the-burlington-arms-tickets-1999675489218) |
+| Rialety : des retours utilisateurs aux décisions business | 2027-01-12 | Paris, FR | [↗](https://lu.ma/weglkuhm) |
 | MXT Conference 2027 | 2027-01-13 | Groningen, Netherlands | [↗](https://mxtconference.com/) |
 | The London Network Event , Startup Founders, Tech Entrepreneurs, Investors | 2027-01-13 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-london-network-event-startup-founders-tech-entrepreneurs-investors-tickets-2001549917684) |
 | Tech and Business Networking \| Elevating Your Potential - Berlin | 2027-01-13 | Berlin, BE, DE | [↗](https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-berlin-tickets-1999293856745) |
@@ -564,6 +578,9 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | *Dad´s can do hair / Flechtende Väter* hosted by Family Skills Club | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/9r9kttan) |
 | Latitude Book Club | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/xhe6p1m5) |
 | 🌍 Les mythes de l’adaptation climatique racontés par ceux qui la vivent | 2027-01-13 | Paris, FR | [↗](https://lu.ma/50-tmk6) |
+| Launch Day: Marketing Engineering Berlin | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/0tz2rjpm) |
+| Sip, Brand, Repeat: personal branding workshop series. Part 1: message | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/u9k76lux) |
+| RBC Paris — Rencontre avec Vermobil & Patrick Norguet | 2027-01-13 | Paris, FR | [↗](https://lu.ma/qyi57mxm) |
 | SnowCamp 2027 | 2027-01-14 to 2027-01-16 | Grenoble (France) | [↗](https://snowcamp.io/) |
 | DLD Munich Conference 2027 | 2027-01-14 to 2027-01-16 | Munich, Germany | [↗](https://dld-conference.com/) |
 | 🥐 De l'appel à projets au sourcing : comment les fondations réinventent leur sélection d'associations | 2027-01-14 | Paris, FR | [↗](https://lu.ma/1u4sfhdp) |
@@ -581,6 +598,9 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Apéro SKL - Paris | 2027-01-14 | Paris, FR | [↗](https://lu.ma/mjtution) |
 | Duel... The most exciting event at Paper boy café, Paris | 2027-01-15 | Paris, FR | [↗](https://lu.ma/r1p3ade2) |
 | Cryptonic 5e édition | 2027-01-15 | Paris, FR | [↗](https://lu.ma/cryptonic5) |
+| BUNTE AUGEN | 2027-01-15 | Berlin, DE | [↗](https://lu.ma/uswu6b0i) |
+| Matinée découverte @Climate House | 2027-01-15 | Paris, FR | [↗](https://lu.ma/kvr87an5) |
+| BIOHackathon 2027 · Hands-on AI Workshop · Session 3 · 15 Jan | 2027-01-15 | Athens, Greece | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-and-kapodistrian-university-of-athens-athens-greece-presents-biohackathon-2027-hands-on-ai-workshop-session-3-15-jan/) |
 | Build with AI: TPU Learning Club \| Week 5: PyTorch & Keras 3 on Cloud TPUs | 2027-01-16 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-5-pytorch-amp-keras-3-on-cloud-tpus/) |
 | Pilates & Dentelles - Nouvelle édition | 2027-01-16 | Paris, FR | [↗](https://lu.ma/5sg2t0bl) |
 | LEISTUNGSSTEIGERUNG DER KRAFT DURCH BIOMECHANISCHES KNOW-HOW: OPTIMIERTE TRAININGSPLANUNG IN DER PHYSIOTHERAPIE VON & MIT ALEXANDER PÜRZEL | 2027-01-16 | Berlin, DE | [↗](https://lu.ma/0dr3qnie) |
@@ -589,6 +609,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Art & Business Meetup | 2027-01-16 | Berlin, DE | [↗](https://lu.ma/rnpmv9g8) |
 | 2000er & Paint | 2027-01-16 | Berlin, DE | [↗](https://lu.ma/nqyj301m) |
 | 🍻 BerlinExpats at Straßenbräu | 2027-01-16 | Berlin, DE | [↗](https://lu.ma/o1lovbwb) |
+| 4.° Aniversario Encuentro de Hispanos - Berlín | 2027-01-16 | Berlin, DE | [↗](https://lu.ma/owmg7rbc) |
 | Abnormal Paper Lamp Workshop! <3 | 2027-01-17 | Berlin, DE | [↗](https://lu.ma/jbx4wgz7) |
 | Data Community Day Austria 2027 | 2027-01-18 | Vienna (Austria) | [↗](https://datacommunity.at) |
 | ICE Barcelona 2027 | 2027-01-18 to 2027-01-20 | Barcelona | [↗](https://dev.events/conferences/ice-barcelona-2027-unbobjmz) |
@@ -600,6 +621,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Lunch & Learn: Institut du Cerveau | 2027-01-19 | Paris, FR | [↗](https://lu.ma/w1hhlgjv) |
 | Bergtreffen: Generative KI für den Mittelstand | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/eqnr98lc) |
 | The Art of Investment @Kunsthaus Dahlem | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/vuoneg5e) |
+| BILLIE. Wir sind VIELE. \| Film & Gespräch | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/c1m27occ) |
 | Bett Show UK 2027 | 2027-01-20 to 2027-01-22 | London | [↗](https://dev.events/conferences/bett-show-uk-2027-m4hosu6m) |
 | Your (un)typical Working Lunch 🪩 | 2027-01-20 | Berlin, DE | [↗](https://lu.ma/a04ophe6) |
 | Tech and Business Networking \| Elevating Your Potential - London | 2027-01-20 | London, England, GB | [↗](https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-london-tickets-2004901925630) |
@@ -610,7 +632,10 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Q4 Ecom Awards 2027 ✨ | 2027-01-21 | Paris, FR | [↗](https://lu.ma/uq45lno6) |
 | Hacker Room Demo Day | 2027-01-21 | Berlin, DE | [↗](https://lu.ma/hacker-room-demo-day-4) |
 | hyrise Revenue Leadership Dinner: Sales-Plan 2027 \| Fine Dining Berlin | 2027-01-21 | Berlin, DE | [↗](https://lu.ma/7wiaupz3) |
+| dlt Paris Meetup: Data Ingestion for the AI Era | 2027-01-21 | Paris, FR | [↗](https://lu.ma/mmwzota8) |
+| Entre deux deals : où placer ses liquidités en attendant le prochain investissement ? | 2027-01-21 | Paris, FR | [↗](https://lu.ma/tah4gqzv) |
 | Bitbash 2027 | 2027-01-22 to 2027-01-23 | Veenendaal (Netherlands) | [↗](https://www.bitbash.nl/) |
+| Café-débat : le goût du lien #3 · Du livre au terrain | 2027-01-22 | Paris, FR | [↗](https://lu.ma/rc5lydy4) |
 | PHPBenelux 2027 | 2027-01-23 | Antwerp | [↗](https://dev.events/conferences/php-benelux-2027-gwdh5z6j) |
 | Devopsdays Vitoria | 2027-01-23 | Vitoria (Spain) | [↗](https://devopsdays.org/events/2027-vitoria) |
 | DevFest London 2026 | 2027-01-23 | London | [↗](https://dev.events/conferences/dev-fest-london-2026-zqmywqov) |
@@ -620,6 +645,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | The Mum Lab: Women’s Build Night — 2-Hour Hackathon, Sponsored by Lovable | 2027-01-23 | Berlin, DE | [↗](https://lu.ma/c6yjgde7) |
 | Women's Book Club: Kitchen by Banana Yoshimoto | 2027-01-23 | Berlin, DE | [↗](https://lu.ma/8kgq0pex) |
 | Echoes of the Hills: A journey to Darjeeling through tea tasting | 2027-01-23 | Berlin, DE | [↗](https://lu.ma/c8u4bz8w) |
+| Mein Strauß – Workshop | 2027-01-23 | Berlin | [↗](https://lu.ma/45u5cgaf) |
 | Hubvisory Run Club - 10K Montmartre | 2027-01-24 | Paris, FR | [↗](https://lu.ma/gazlk18w) |
 | Fitness First Run Club x Hybrid Athletes Club x Clay | 2027-01-24 | Berlin, DE | [↗](https://lu.ma/5zp50a7o) |
 | KINDER RAVE: D IS FOR DOPAMINE | 2027-01-24 | Berlin, DE | [↗](https://lu.ma/l1xsahif) |
@@ -639,6 +665,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | BLISS AI Speaker Series: Agentic Web: Opportunities and Challenges - Nenad Tomasev | 2027-01-26 | Berlin, DE | [↗](https://lu.ma/smyd2k1z) |
 | Mushroom Meditations: A guided journey to Amanita muscaria | 2027-01-26 | Berlin, DE | [↗](https://lu.ma/lffyggw7) |
 | UNFOLD #6 - Banking Edition | 2027-01-26 | Paris, FR | [↗](https://lu.ma/jkjoqy2o) |
+| Inclusive Hour - SISTA x Serena | 2027-01-26 | Paris, FR | [↗](https://lu.ma/3itux3yl) |
 | Pharmapack Europe 2027 | 2027-01-27 to 2027-01-28 | Paris, France | [↗](https://www.pharmapackeurope.com) |
 | Trends in Defence Tech | 2027-01-27 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/trends-in-defence-tech-tickets-2005087200793) |
 | The City Tech & Startup Networking Lunch - January 2027 | 2027-01-27 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-city-tech-startup-networking-lunch-january-2027-tickets-2000849036329) |
@@ -667,6 +694,8 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Nachfolge Meetup Berlin: New Mittelstand Chapter Berlin 🇩🇪 | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/craf8gzm) |
 | XRP Community Night Berlin | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/xrp-community-night-berlin) |
 | CHAOSScon Europe 2027 | 2027-01-28 | Brussels (Belgium) | [↗](https://www.chaoss.community/chaosscon-2027-eu) |
+| Social Media Creators & Influencers Meetup Berlin #34 at Adler & Moriaty | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/712ms25z) |
+| ApéREP - win-loss : pourquoi vous perdez vraiment vos deals ? | 2027-01-28 | Paris, FR | [↗](https://lu.ma/aperep-winn-loss) |
 | FOSSapalooza | 2027-01-29 | Brussels | [↗](https://dev.events/conferences/fos-sapalooza-ceyxnhw3) |
 | EWiT Paris Awards Gala 2026 🇫🇷🥂 | 2027-01-29 | Paris, FR | [↗](https://lu.ma/g1hkt0v9) |
 | THE SHIFT - Ideas that changes what comes next | 2027-01-29 | Berlin, DE | [↗](https://lu.ma/9rm3tf9t) |
@@ -674,6 +703,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Data Saturday 2027 | 2027-01-30 | Kongens Lyngby (Denmark) | [↗](https://datasaturdays.com/Event/20260131-datasaturday0074) |
 | Build with AI: TPU Learning Club \| Week 7: Getting Started with Gemma on TPUs | 2027-01-30 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-7-getting-started-with-gemma-on-tpus/) |
 | DevFest Birmingham 2027 | 2027-01-30 | Birmingham (UK) | [↗](https://app.advocu.com/events/6adb23252cc193a61d3372f3) |
+| THE BREAKFAST — Brunch & Vision to Action | 2027-01-31 | Paris, FR | [↗](https://lu.ma/guix7g37) |
 | GDG Marseille x Epitech Summit - IA, Cloud & Cyber 🚀 | 2027-02-02 | Marseille, France | [↗](https://gdg.community.dev/events/details/google-gdg-marseille-presents-gdg-marseille-x-epitech-summit-ia-cloud-amp-cyber/) |
 | Swetugg Stockholm 2027 | 2027-02-02 to 2027-02-03 | Stockholm | [↗](https://dev.events/conferences/swetugg-stockholm-2027-xqdlszxe) |
 | Fabric February 2027 | 2027-02-02 to 2027-02-04 | Oslo (Norway) | [↗](https://www.fabricfebruary.com/) |
@@ -744,6 +774,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Global AI Bootcamp 2027 | 2027-02-20 | Castelló de la Plana (Spain) | [↗](https://www.globalaicastellon.es/) |
 | Winter Tech '27 | 2027-02-20 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-winter-tech-27/) |
 | TPU Learning Club: High-Performance AI — Build, Optimize & Scale | 2027-02-20 | Romford, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-essex-presents-tpu-learning-club-high-performance-ai-build-optimize-amp-scale/) |
+| Global Power Platform & Agent Bootcamp Madrid 2027 | 2027-02-20 | Madrid (Spain) | [↗](https://www.meetup.com/es-ES/Power-Platform-Madrid/) |
 | ContainerDays \| AI Context Warsaw 2027 | 2027-02-21 to 2027-02-23 | Warsaw | [↗](https://www.containerdays.io/containerdays-warsaw-2027) |
 | The Data Science and AI Summit | 2027-02-22 to 2027-02-23 | Rome | [↗](https://dev.events/conferences/the-data-science-and-ai-summit-arhok-vo) |
 | Saddle Up XXVI | 2027-02-22 | Berlin, DE | [↗](https://lu.ma/bofubpb5) |
@@ -755,6 +786,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Norfolk Developers Conference 2027 | 2027-02-24 to 2027-02-26 | Norwich (UK) | [↗](https://nordevcon.com/) |
 | V2 Security Aarhus 2027 | 2027-02-24 to 2027-02-25 | Aarhus, Denmark | [↗](https://v2security.dk/) |
 | Green Deep Tech Research Roundtable: How do you prove impact before revenue? | 2027-02-24 | Berlin, DE | [↗](https://lu.ma/x6nl8fze) |
+| SREday Warsaw 2027 Q1 | 2027-02-24 | Warsaw (Poland) | [↗](https://sreday.com/2027-warsaw-q1/) |
 | Data AI Sovereignty Summit | 2027-02-25 | Paris | [↗](https://dev.events/conferences/data-ai-sovereignty-summit-fndhc22o) |
 | BSides Tirol | 2027-02-25 | Innsbruck (Austria) | [↗](https://www.bsides.tirol/) |
 | Elastic{ON} | 2027-02-25 | London (UK) | [↗](https://www.elastic.co/events/elasticon) |
@@ -762,12 +794,14 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Databricks Skåne Meetup 2027 | 2027-02-25 | Malmo (Sweden) | [↗](https://usergroups.databricks.com/skane-databricks-user-group/) |
 | Créer son premier agent IA sans coder · Build Your First AI Agent Without Coding | 2027-02-25 | Paris, FR | [↗](https://lu.ma/3wftn8z5) |
 | Startup Grind Global Pitch Battle Royale: Luxembourg | 2027-02-25 | Luxembourg, Luxembourg | [↗](https://www.startupgrind.com/events/details/startup-grind-luxembourg-presents-startup-grind-global-pitch-battle-royale-luxembourg/) |
+| Startup Grind Global Pitch Battle Royale: Tuscany - Pisa-Lucca | 2027-02-25 | Pisa, Italy | [↗](https://www.startupgrind.com/events/details/startup-grind-pisa-lucca-presents-startup-grind-global-pitch-battle-royale-tuscany-pisa-lucca/) |
 | BOB 2027 | 2027-02-26 | Berlin | [↗](https://dev.events/conferences/bob-2027-9dteqcki) |
 | BOBCONF 2027 | 2027-02-26 | Berlin | [↗](https://dev.events/conferences/bobconf-2027-drvjnf7k) |
 | DevFest- 2026 [CodeRioja] | 2027-02-27 | La Rioja, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-la-rioja-presents-devfest-2026-coderioja/) |
 | Coderioja-2027 | 2027-02-27 | Logroño (Spain) | [↗](https://www.coderioja.com/) |
 | PyData Venice Day 2027 | 2027-02-27 | Mestre (Italy) | [↗](https://venice.pydata.org/pydata-venice-day-27/) |
 | Draki Pink Hackathon lll | 2027-02-27 | Berlin, DE | [↗](https://lu.ma/ifjmjp7u) |
+| DDD North 2027 | 2027-02-27 | Hull (UK) | [↗](https://www.dddnorth.co.uk) |
 | BASTA! Spring 2027 | 2027-03-01 to 2027-03-05 | Frankfurt | [↗](https://dev.events/conferences/basta-spring-2027-ywk7myr1) |
 | 4YFN 2027 | 2027-03-01 to 2027-03-04 | Barcelona, Spain | [↗](https://www.4yfn.com/) |
 | Workplace Ninjas Germany 2027 | 2027-03-01 | Munich | [↗](https://dev.events/conferences/workplace-ninjas-germany-2027-ipt7t-lo) |
@@ -858,6 +892,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Agile France 2027 | 2027-03-18 to 2027-03-19 | Paris (France) | [↗](https://2027.conf.agile-france.org/) |
 | German Legal Tech Awards 2027 | 2027-03-18 | Berlin, BE, DE | [↗](https://www.eventbrite.de/e/german-legal-tech-awards-2027-tickets-2002990056177) |
 | L'Année de l'Assurtech 2027 | 2027-03-18 | Paris, FR | [↗](https://lu.ma/LAnneedelAssurtech2027) |
+| SREday London 2027 Q1 | 2027-03-18 | London (UK) | [↗](https://sreday.com/2027-london-q1/) |
 | Entrypoint 2027 | 2027-03-19 to 2027-03-20 | Paris (France) | [↗](https://entrypoint.fr/) |
 | Lovable Berlin Spring Social | 2027-03-19 | Berlin, DE | [↗](https://lu.ma/0xd1py5z) |
 | AIML 2027 | 2027-03-20 to 2027-03-21 | Barcelona | [↗](https://dev.events/conferences/aiml-2027-ubnlxhkf) |
@@ -884,6 +919,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Food Hotel Tech 2027 | 2027-03-31 | Paris, France | [↗](https://www.foodhoteltech.com/en/badge/) |
 | Nerdearla España 2027 | 2027-04-01 to 2027-04-03 | Madrid | [↗](https://dev.events/conferences/nerdearla-espana-2027-pwmrii7p) |
 | Le Lunch de l’E-commerce · Avril 2027 | 2027-04-01 | Paris, FR | [↗](https://lu.ma/lr90hbj7) |
+| Salon Data & IA Lyon 2027 | 2027-04-01 | Lyon (France) | [↗](https://salondata.fr) |
 | WordCamp Vienna 2027 | 2027-04-02 to 2027-04-03 | Vienna | [↗](https://dev.events/conferences/word-camp-vienna-2027-6nv70vco) |
 | FOMO Kiez Dinner | 2027-04-03 | Berlin, DE | [↗](https://lu.ma/fomokiezdinner4) |
 | Laracon EU 2027 | 2027-04-05 to 2027-04-07 | Amsterdam | [↗](https://dev.events/conferences/laracon-eu-2027-xwuevfxz) |
@@ -893,6 +929,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | BSides Prague | 2027-04-07 to 2027-04-08 | Prague, Czech Republic | [↗](https://bsidesprg.cz) |
 | Energy Tech Summit 2027 | 2027-04-07 to 2027-04-08 | Bilbao, Spain | [↗](https://www.sesamers.com/event/energy-tech-summit-2027/) |
 | TAPOST NEXT 2027 | 2027-04-08 | Riga | [↗](https://dev.events/conferences/tapost-next-2027-crcqyzbu) |
+| Global Azure CollabDays 2027 | 2027-04-09 | Quinto di Treviso (Italy) | [↗](https://veneto.globalazure.it) |
 | Underwater Innovations: Elementz × GDG on Campus Aberdeen Hackathon \| £1,000 in Prizes | 2027-04-10 | Aberdeen, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-aberdeen-aberdeen-scotland-presents-underwater-innovations-elementz-x-gdg-on-campus-aberdeen-hackathon-ps1000-in-prizes/) |
 | Global Azure 2027 | 2027-04-10 | Lisbon (Portugal) | [↗](https://globalazure.pt/) |
 | PyCon Austria 2027 | 2027-04-11 to 2027-04-12 | Eisenstadt (Austria) | [↗](https://2027.pycon.at/) |
@@ -972,6 +1009,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Agentic Ateliers | 2027-05-13 to 2027-05-14 | Berlin, Germany | [↗](https://ateliers.design/agentic) |
 | Open Data Hub Day 2027 | 2027-05-13 | Bolzano (Italy) | [↗](https://opendatahub.com/events/day27/) |
 | EU-Startups Summit 2027 | 2027-05-13 to 2027-05-14 | Valletta, Malta | [↗](https://www.eu-startups.com/summit/) |
+| PLATFORMday London 2027 Q2 | 2027-05-13 | London (UK) | [↗](https://platformday.com/2027-london-q2/) |
 | Women in Tech London Summit 2027 | 2027-05-14 | London, England, GB | [↗](https://www.eventbrite.com/e/women-in-tech-london-summit-2027-tickets-1998880912618) |
 | Dutch Blockchain Week 2027 | 2027-05-17 to 2027-05-23 | Amsterdam | [↗](https://dev.events/conferences/dutch-blockchain-week-2027-5ktwo30e) |
 | Synapse AI Summit 2027 | 2027-05-17 to 2027-05-18 | Helsinki | [↗](https://synapsesummit.ai) |
@@ -1002,6 +1040,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | OffensiveCon27 | 2027-05-21 to 2027-05-22 | Berlin | [↗](https://dev.events/conferences/offensive-con27-4-mgsr5) |
 | OffensiveCon 2027 | 2027-05-21 to 2027-05-22 | Berlin (Germany) | [↗](https://pretalx.com/offensivecon27/) |
 | Data Conference Switzerland 2027 | 2027-05-21 | Zurich (Switzerland) | [↗](https://data-conference.ch/) |
+| Security BSides Dublin 2027 | 2027-05-22 | Dublin (Ireland) | [↗](https://www.bsidesdub.ie) |
 | Web Rebels 2027 | 2027-05-24 to 2027-05-25 | Oslo (Norway) | [↗](https://webrebels.org/) |
 | RustWeek 2027 | 2027-05-24 to 2027-05-29 | Utrecht (Netherlands) | [↗](https://2027.rustweek.org) |
 | AI Growth Summit Europe 2027 | 2027-05-24 to 2027-05-26 | London, United Kingdom | [↗](https://luma.com/eu27) |
@@ -1075,6 +1114,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Accelerate Tomorrow AI Summit | 2027-06-15 to 2027-06-16 | Berlin (Germany) | [↗](https://www.acceleratetomorrow.com) |
 | Perspektywy Women in Tech Summit 2027 | 2027-06-16 | Warsaw, Poland | [↗](https://womenintechsummit.pl/) |
 | Data CÃ©ilÃ­ 2027 | 2027-06-17 to 2027-06-18 | Dublin | [↗](https://www.dataceili.ie) |
+| DevConf.CZ 2027 | 2027-06-17 to 2027-06-18 | Brno (Czechia) | [↗](https://www.devconf.info/cz/) |
 | Home \| Product-Led Festival \| London | 2027-06-18 | London | [↗](https://dev.events/conferences/home-product-led-festival-london-ji0prvbi) |
 | VibeKode Munich 2027 | 2027-06-21 to 2027-06-25 | Munich | [↗](https://dev.events/conferences/vibe-kode-munich-2027-szaqgjqu) |
 | MLcon Munich 2027 | 2027-06-21 to 2027-06-25 | Munich | [↗](https://dev.events/conferences/m-lcon-munich-2027-niz0e-mm) |
@@ -1084,6 +1124,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Cloud Native & Open Source AI Conference 2027 | 2027-06-24 | London | [↗](https://dev.events/conferences/cloud-native-and-open-source-ai-conference-2027-xdplzyvd) |
 | AWS Community Summit Birmingham 2027 | 2027-06-24 | Birmingham (UK) | [↗](https://www.comsum.co.uk/brum-27) |
 | AI Conf 2027 | 2027-06-24 | Milan (Italy) | [↗](https://www.aiconf.it) |
+| TechSummit 2027 in Amsterdam | 2027-06-24 | Amsterdam (Netherlands) | [↗](https://techsummit.io/amsterdam-2027) |
 | DWX | 2027-06-28 to 2027-07-01 | Mannheim (Germany) | [↗](https://www.developer-world.com/dwx) |
 | Journée du Collectif des Grantmakers | 2027-06-28 | Paris, FR | [↗](https://lu.ma/7d6ca2id) |
 | Sunny Tech 2027 | 2027-07-01 to 2027-07-02 | Montpellier (France) | [↗](https://sunny-tech.io/) |
@@ -1119,10 +1160,67 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | International PHP Conference Munich | 2027-10-26 to 2027-10-30 | Munich | [↗](https://dev.events/conferences/international-php-conference-munich-p9gfrfmg) |
 | webinale Munich | 2027-10-26 to 2027-10-30 | Munich | [↗](https://dev.events/conferences/webinale-munich-bbp7lc2z) |
 | BaselOne | 2027-10-27 to 2027-10-28 | Basel (Switzerland) | [↗](https://baselone.org/) |
+| TechSummit 2027 in Berlin | 2027-10-27 | Berlin (Germany) | [↗](https://techsummit.io/berlin-2027) |
 | Porto Tech Hub | 2027-11-03 | Porto (Portugal) | [↗](https://portotechhub.com/conference-2027/) |
 | International JavaScript Conference Munich | 2027-11-08 to 2027-11-12 | Munich | [↗](https://dev.events/conferences/international-java-script-conference-munich-ztj8s4fl) |
 | Space Tech Expo Europe | 2027-11-30 to 2027-12-02 | Bremen, Germany | [↗](https://myconnectivity.lu/en/event/space-tech-expo-europe/) |
 | KubeCon + CloudNativeCon Europe 2028 | 2028-04-24 | Berlin (Germany) | [↗](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe-2028/) |
+| Meetup Xmas Edition: IA y Accesibilidad en Proyectos Legacy | 2026-12-14 | Madrid, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-madrid-presents-meetup-xmas-edition-ia-y-accesibilidad-en-proyectos-legacy/) |
+| Git & GitHub Workshop: From First Commit to a Merged Pull Request | 2026-12-14 | Koper, Slovenia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-primorska-koper-slovenia-presents-git-amp-github-workshop-from-first-commit-to-a-merged-pull-request/) |
+| Despliega tu portfolio: empleabilidad y CV para todos 📝📞 | 2026-12-14 | Madrid, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-autonomous-university-of-madrid-madrid-spain-presents-despliega-tu-portfolio-empleabilidad-y-cv-para-todos/) |
+| Ciné-conférence : Partage des invisibles | 2026-12-14 | Paris, FR | [↗](https://lu.ma/8vpn288r) |
+| HerPOWERHOUSE Paris \| A Curated Dinner for Women Building Businesses | 2026-12-14 | Paris, FR | [↗](https://lu.ma/7p6jjdsa) |
+| Raclette Night 🧀🔥 라클렛 나이트 | 2026-12-14 | Paris, FR | [↗](https://lu.ma/kore-4qub) |
+| ✨ Voyage sonore aux bols de cristal x Spark Club ✨ | 2026-12-14 | Paris, FR | [↗](https://lu.ma/7brhj20o) |
+| Speed Playing x Temple & Chapon | 2026-12-14 | Paris, FR | [↗](https://lu.ma/xgoxmgnb) |
+| 61. Paris Women in Machine Learning & Data Science @Helsing | 2026-12-14 | Paris, FR | [↗](https://lu.ma/yo5l9kgs) |
+| Soirée de lancement Grand Palais de Glace | 2026-12-14 | Paris, FR | [↗](https://lu.ma/91si35j2) |
+| FlexUp Startup Networking Workshop #51, Station F (Boardroom Open AI), Paris • Monday 14th December 2026, 6pm (CET) | 2026-12-14 | Paris, FR | [↗](https://lu.ma/048jt7fu) |
+| La mensuelle | 2026-12-14 | Paris, FR | [↗](https://lu.ma/zx4k243v) |
+| DACHINA Berlin 2026 | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/6makjlfs) |
+| Grok Build x Grok Bot Community Meetup Berlin | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/4ola3o3m) |
+| VVB- Mit Pfiff und Psyche - Themenfeld 1 (2/3) | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/68om06d7) |
+| 🎄 Italian Tech Club Berlin – Christmas Meetup | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/pnvlc5yu) |
+| nook Christmas Dinner @EINS44 | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/vja8wvlh) |
+| Play to Thrive! @ The Dive | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/o75lkb0v) |
+| Young Operators Dinner 🍷 | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/k8z8be4r) |
+| Meet the Machines | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/oo59x7wz) |
+| GDG Pub Quiz Night | 2026-12-14 | Zurich, Switzerland | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-eth-zurich-zurich-switzerland-presents-gdg-pub-quiz-night/) |
+| Slow Poke Run Club: Monday Run | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/imh3g85p) |
+| SASI Alumni & 2026 Cohort Christmas Drinks 🎄 | 2026-12-14 | Paris, FR | [↗](https://lu.ma/595zmcjo) |
+| Petite structure, pleine maîtrise : l’IA à la mesure de votre cabinet \| Avocats | 2026-12-14 | Paris, FR | [↗](https://lu.ma/63msd5c1) |
+| Hirondo Holiday Drinks 🥂 | 2026-12-14 | Paris, FR | [↗](https://lu.ma/ls67ye39) |
+| Get your AI stack right: AI for Growth × Corgi Café | 2026-12-14 | London, GB | [↗](https://lu.ma/87c6ioqq) |
+| The Xmass Market by Mumble Forum | 2026-12-14 | London, GB | [↗](https://lu.ma/3mrf4zg3) |
+| CDT Maker Club - End of Year Celebration | 2026-12-14 | London, GB | [↗](https://lu.ma/xpv6uozx) |
+| L7: All I Want For Xmas is GPU (!) | 2026-12-14 | London, GB | [↗](https://lu.ma/vrb2c6fj) |
+| SOMSOC Networking & Entrepreneurship Evening | 2026-12-14 | London, GB | [↗](https://lu.ma/jqwgh4bq) |
+| Speedstrap London: drinks with Third Sphere | 2026-12-14 | London, GB | [↗](https://lu.ma/nw9y8hfm) |
+| The Future of Giving: From Donations to Real-World Impact | 2026-12-14 | London, GB | [↗](https://lu.ma/93tu663n) |
+| Alterra Labs: London Mixer | 2026-12-14 | London, GB | [↗](https://lu.ma/y8zj6min) |
+| Christmas Phone-Free Ceramic Painting in Farringdon! | 2026-12-14 | London, GB | [↗](https://lu.ma/ojzev1ru) |
+| Close Club Christmas Dinner — London 🎄 | 2026-12-14 | London, GB | [↗](https://lu.ma/rillet-5017) |
+| Tech for Good Lightning Talks | 2026-12-14 | London, GB | [↗](https://lu.ma/47pym3yg) |
+| The Boys Book Club (#22) Never Let Me Go | 2026-12-14 | London, GB | [↗](https://lu.ma/oil4esy8) |
+| Campaign Lab Christmas Hack Night! | 2026-12-14 | London, GB | [↗](https://lu.ma/kcld9hn7) |
+| Ice Skating- Winter social | 2026-12-14 | London, GB | [↗](https://lu.ma/2shs2kj2) |
+| Sleigh the Network - OutBritain's Christmas Business Networking with Purpose | 2026-12-14 | London, GB | [↗](https://lu.ma/46frv0jk) |
+| Bill Pay The Musical: West End! | 2026-12-14 | London, GB | [↗](https://lu.ma/billpaythemusical) |
+| Union House Presents: Noah Henderson | 2026-12-14 | London, GB | [↗](https://lu.ma/hrhhcjbo) |
+| MOTHER CIRCLE. | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/av68nhp7) |
+| A Sunny Pop-Up Lunch & Learn: A Taste of Uganda at C*SPACE Creative Hub & Co-Working | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/glsywg3i) |
+| Built to Last — Muscle, Fat and the Science of Body Recomposition | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/b30hwltl) |
+| Codex Community Meetup | 2026-12-14 | Paris, FR | [↗](https://lu.ma/82gyn9y0) |
+| Boat.dev meetup paris | 2026-12-14 | Paris, FR | [↗](https://lu.ma/qd08esjb) |
+| Co-Working & Connections in partnership with The Arding Rooms | 2026-12-14 | London, GB | [↗](https://lu.ma/w94tbwbo) |
+| Seedance 2.5 Creator Night | 2026-12-14 | London, GB | [↗](https://lu.ma/mynoetic-j7yl) |
+| SELF: A film by SIOH. Curated by New Currency | 2026-12-14 | London, GB | [↗](https://lu.ma/m68dcxg3) |
+| BreakfastInMotion | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/rzw8lr7s) |
+| Café-débat "IA et Lien Humain | 2026-12-14 | Paris, FR | [↗](https://lu.ma/jurj2g4b) |
+| Dîner Machine, #12 : Les transformations sociétales liées à l'IA | 2026-12-14 | Paris, FR | [↗](https://lu.ma/mfe7fnh2) |
+| Mama Baby Yoga, Postnatales Yoga mit/ohne Baby 0+ mit Cornelia | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/2vh2q188) |
+| Musikkurs für 1,5 bis 4-jährige Kinder bei ENNA | 2026-12-14 | Berlin, DE | [↗](https://lu.ma/u607s47j) |
+| Santa Paws Cake Atelier — Exclusive Paris Edition | 2026-12-14 | Paris, FR | [↗](https://lu.ma/g3uqfdw5) |
 | RUN CLUB SPECIAL - LAST OF THE YEAR 13/12 @La Montgolfière 10ème | 2026-12-13 | Paris, FR | [↗](https://lu.ma/43q2aw6t) |
 | Sunday Morning Read-in | 2026-12-13 | Paris, FR | [↗](https://lu.ma/nblw9wf4) |
 | Longevity Café #09 🦠 Le microbiote, notre ami pour la vie, c'est lui. | 2026-12-13 | Paris, FR | [↗](https://lu.ma/lwrcc1pw) |
@@ -1367,7 +1465,6 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Tech for Good coffee morning - London | 2026-12-11 | London, GB | [↗](https://lu.ma/r37o36z2) |
 | Build & Belong x Girls Who Walk LDN: Coworking Session @Cofoundry London | 2026-12-11 | London, GB | [↗](https://lu.ma/fw0enfw7) |
 | Your AI Search Teammate: Smarter research, better content, and human oversight. | 2026-12-11 | London, GB | [↗](https://lu.ma/jsq0cl7l) |
-| Marker Writers Meetup | 2026-12-11 | London, GB | [↗](https://lu.ma/hhxbe9kq) |
 | A Festive Founders' Lunch at C. Hoare & Co | 2026-12-11 | London, GB | [↗](https://lu.ma/9u1v5s1r) |
 | Inside Market Volatility： London Finance Seminar | 2026-12-11 | London, GB | [↗](https://lu.ma/eqqctf6l) |
 | Volunteer at the AMD Hackathon | 2026-12-11 | Berlin, DE | [↗](https://lu.ma/85a90ju7) |
@@ -1854,64 +1951,8 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Yin Yoga with Marina @Galerie Joseph • Charity Class (FR/ENG) | 2026-12-08 | Paris, FR | [↗](https://lu.ma/v7q8tyrm) |
 | Build With Pattern | 2026-12-08 | Istanbul, Türkiye | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-istanbul-okan-university-istanbul-turkiye-presents-build-with-pattern/) |
 | APE 2026 | 2026-12-07 to 2026-12-11 | Apenheul (Netherlands) | [↗](https://ai-ape.nl/) |
-| IT-Tage | 2026-12-07 | Frankfurt am Main, Germany | [↗](https://www.it-tage.org) |
 | IT-Tage 2026 | 2026-12-07 to 2026-12-10 | Frankfurt | [↗](https://dev.events/conferences/it-tage-2026-6azb9oo) |
 | UnitedXR Europe | 2026-12-07 to 2026-12-09 | Brussels | [↗](https://dev.events/conferences/united-xr-europe-px-a6jf6) |
-| Projection & conférence participative Epop& - France, il était une fois demain avec Michaël Pitiot | 2026-12-07 | Paris, FR | [↗](https://lu.ma/thru0lkq) |
-| spektr x NEA supper club: paris | 2026-12-07 | Paris, FR | [↗](https://lu.ma/spektr-supper-club-paris) |
-| Le ciel au sol - Vernissage de l'exposition de Samir Ouriaghli | 2026-12-07 | Paris, FR | [↗](https://lu.ma/ghudhbq5) |
-| Avant-première de GIRLS \| Invitation du Grand Palais | 2026-12-07 | Paris, FR | [↗](https://lu.ma/i6lfopsz) |
-| Albert Founders Club x Thomas Minassian (.wave) | 2026-12-07 | Paris, FR | [↗](https://lu.ma/9j04ptfz) |
-| Gemeinsam Weihnachtsbriefe gestalten x ArtNight x Markthalle Neun x Nora Blum | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/nzlvtuqp) |
-| Maker Basics: Soldering & Electronics | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/j63yhcyx) |
-| Designing the Exit-Ready Tech Stack: Invite-Only Tech Forum | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/exit-ready-tech-stack) |
-| FLINTA* Hospitality Founders Meet Up - Speed Networking Edition | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/2woj9vbf) |
-| Ergorithmus, performance "Eyes on Me" by Elena Rabkina & Aliaksandra Sol | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/fs7eoyht) |
-| VISITE : Tribunal judiciaire de Paris (Porte de Clichy) - Jean Moulin (94) | 2026-12-07 | Paris, FR | [↗](https://lu.ma/bz8u8dk1) |
-| AI in Production: 2026 in Review, 2027 Ahead | 2026-12-07 | Paris, FR | [↗](https://lu.ma/claude-f7bl) |
-| Lunch & Learn - Active Recovery for Founders | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/825l6xz4) |
-| BRISA Reading Group 09 - RoboStriker: Hierarchical Decision-Making for Autonomous Humanoid Boxing | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/qau08syd) |
-| Cyber Sales Dinner #2 | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/gmlz9rqh) |
-| The Big Brain Afternoon · Viens mesurer ton cerveau | 2026-12-07 | Paris, FR | [↗](https://lu.ma/udbou0t2) |
-| Team1 France Uni Tour - Albert Eugenia School Paris | 2026-12-07 | Paris, FR | [↗](https://lu.ma/1w1avl5c) |
-| Ora Robotics Study Group | 2026-12-07 | Paris, FR | [↗](https://lu.ma/eyj910qs) |
-| Asia House Briefing with Nicola Pollitt, the UK's New Ambassador to Thailand | 2026-12-07 | London, GB | [↗](https://lu.ma/6sc2zrds) |
-| Lost&Found Lab- Application Lab | 2026-12-07 | London, GB | [↗](https://lu.ma/j5s3ba6x) |
-| Leveraging Payment Systems for Sustainability | 2026-12-07 | London, GB | [↗](https://lu.ma/dgyofm8b) |
-| LCCA Business Show | 2026-12-07 | London, GB | [↗](https://lu.ma/jppojgff) |
-| STVCF Alumni Networking Event | 2026-12-07 | London, GB | [↗](https://lu.ma/xvkw7uy2) |
-| Open Studio \| Heyne Tillett Steel | 2026-12-07 | London, GB | [↗](https://lu.ma/hts) |
-| Mayfair Business and Funding - Mayfair Mercato. MEETUP Sponsored by www.thefundingcaptain.com | 2026-12-07 | London, GB | [↗](https://lu.ma/ouun1mjm) |
-| Phoenix Court End of Year Celebration | 2026-12-07 | London, GB | [↗](https://lu.ma/pbbc9rq9) |
-| OxBrIm \| Co-Founder Matching \| Oxford 20th • Cambridge 23rd • Imperial 7th | 2026-12-07 | London, GB | [↗](https://lu.ma/zuqi73dv) |
-| The Art of Finding Money💰 | 2026-12-07 | London, GB | [↗](https://lu.ma/3n9tvg6j) |
-| AI Pilled [Builder] #05 & Festive Mixer | 2026-12-07 | London, GB | [↗](https://lu.ma/tuuzhv0n) |
-| EA London Community Happy Hour | 2026-12-07 | London, GB | [↗](https://lu.ma/1ul6n6jv) |
-| Fireside Chat with Hermann Hauser: From ARM to Scaleup Europe | 2026-12-07 | London, GB | [↗](https://lu.ma/q4lchudj) |
-| How Deep is Your... Latent Space | 2026-12-07 | London, GB | [↗](https://lu.ma/4d9o9tlo) |
-| The Agentic Marketing Masters Event | 2026-12-07 | London, GB | [↗](https://lu.ma/iqn3z1o0) |
-| Energy Societies Pub Social | 2026-12-07 | London, GB | [↗](https://lu.ma/40jxf4v3) |
-| Succession Bio Life Science Commercial Christmas Drinks | 2026-12-07 | London, GB | [↗](https://lu.ma/c2cve2r1) |
-| West China Second University Hospital \| Talent Recruitment & Research Opportunities in Berlin | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/j5aevnjo) |
-| FlexUp Startup Networking Workshop #50, Station F (Boardroom Open AI), Paris • Monday 7th December 2026, 6pm (CET) | 2026-12-07 | Paris, FR | [↗](https://lu.ma/uwnvzk0s) |
-| Dîner Machine, #11: Spécial fêtes (AI Safety) | 2026-12-07 | Paris, FR | [↗](https://lu.ma/5ewcumd2) |
-| Central London \| LON10: CCCL Turns 1 | 2026-12-07 | London, GB | [↗](https://lu.ma/cccl.lon10) |
-| BeTheBand Live Show | 2026-12-07 | London, GB | [↗](https://lu.ma/dv1bts0i) |
-| Kernel Mag Launch Party | 2026-12-07 | London, GB | [↗](https://lu.ma/ux9sg6g6) |
-| London formal dinner v2 [AT CAPACITY] | 2026-12-07 | London, GB | [↗](https://lu.ma/hcpmdaq2) |
-| Up Club: Member's Christmas Party! 🍾🍸🍷 | 2026-12-07 | London, GB | [↗](https://lu.ma/fbslf14g) |
-| WNORTH Connect Dinner \| London | 2026-12-07 | London, GB | [↗](https://lu.ma/9uhs4j22) |
-| Slow Poke Run Club: DAY GLOW EDITION! | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/yasunqgz) |
-| 5v5 casual football (Indoor) [U Schlesisches Tor] | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/uufqfweb) |
-| STUDIO VISIT: Bernhard Vierling | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/4onh3sdx) |
-| Berlin Türk Apple Developer Kahve Buluşması | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/weh2weaa) |
-| Islaah x ISOC x Taj Ali - Here to Stay: Resistance, Belonging and Islamophobia | 2026-12-07 | London, GB | [↗](https://lu.ma/mhpt9idz) |
-| Hardware Founders & Leaders Dinner | 2026-12-07 | London, GB | [↗](https://lu.ma/715jqdtt) |
-| Musikkurs für 4-6 jährige Kinder bei ENNA 16:50 | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/5ysrgq2b) |
-| 🔵 Focus Warriors Circle - ADHD Peer Support | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/3zdhavv6) |
-| Bliss Reading Group - December 7 | 2026-12-07 | Berlin, DE | [↗](https://lu.ma/ovxqenr1) |
-| React Day Berlin | 2026-12-04 to 2026-12-07 | Berlin (Germany) | [↗](https://reactday.berlin) |
-| AI Coding Summit - Berlin Edition | 2026-12-04 to 2026-12-07 | Berlin | [↗](https://dev.events/conferences/ai-coding-summit-berlin-edition-hqjzolfj) |
 | Let's Save Each Other: Community and Solidarity Through Art & Tech | 2026-11-09 to 2027-01-31 | Berlin, Berlin, DE | [↗](https://www.eventbrite.de/e/lets-save-each-other-community-and-solidarity-through-art-tech-tickets-2004219726153) |
 | meshcloud Con'26 | TBA | Frankfurt, Germany | [↗](https://con26.meshcloud.io/ ) |
 | QCon London | TBA | London, UK | [↗](https://qconlondon.com/) |

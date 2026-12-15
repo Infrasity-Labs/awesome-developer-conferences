@@ -1,6 +1,6 @@
 # Developer Events in Italy
 
-37 upcoming events. [Back to the full directory](../README.md)
+39 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -26,10 +26,12 @@
 | Winter Tech '27 | 2027-02-20 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-winter-tech-27/) |
 | The Data Science and AI Summit | 2027-02-22 to 2027-02-23 | Rome | [↗](https://dev.events/conferences/the-data-science-and-ai-summit-arhok-vo) |
 | Startup Grind Pitch Battle Royale: Rome Chapter | 2027-02-25 | Rome, Italy | [↗](https://www.startupgrind.com/events/details/startup-grind-rome-presents-startup-grind-pitch-battle-royale-rome-chapter-2/) |
+| Startup Grind Global Pitch Battle Royale: Tuscany - Pisa-Lucca | 2027-02-25 | Pisa, Italy | [↗](https://www.startupgrind.com/events/details/startup-grind-pisa-lucca-presents-startup-grind-global-pitch-battle-royale-tuscany-pisa-lucca/) |
 | PyData Venice Day 2027 | 2027-02-27 | Mestre (Italy) | [↗](https://venice.pydata.org/pydata-venice-day-27/) |
 | Incontro DevOps Italia (IDI) 2027 | 2027-03-09 | Bologna (Italy) | [↗](https://incontrodevops.it/) |
 | RE-FRAME 2027 · Didacthaton 🧩 l'AI generativa si fa in classe | 2027-03-14 | Potenza, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-basilicata-presents-re-frame-2027-didacthaton-lai-generativa-si-fa-in-classe/) |
 | Web Day 2027 | 2027-03-25 | Milan | [↗](https://dev.events/conferences/web-day-2027-p-gvpgqh) |
+| Global Azure CollabDays 2027 | 2027-04-09 | Quinto di Treviso (Italy) | [↗](https://veneto.globalazure.it) |
 | dxday 2027 &#8211; AI Edition | 2027-04-12 | Bologna, Italy | [↗](https://www.dxday.it/) |
 | dxday AI Edition 2027 | 2027-04-12 | Bologna (Italy) | [↗](https://dxday.it) |
 | GITEX AI MEDITERRANEAN ITALY/ROME 2027 | 2027-04-21 to 2027-04-22 | Rome | [↗](https://dev.events/conferences/gitex-ai-mediterranean-italy-rome-2027-rcgivosk) |
