@@ -1,15 +1,10 @@
 # Developer Events in Australia
 
-62 upcoming events. [Back to the full directory](../README.md)
+59 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |
-| Harness²: Recursive Agent Harnessing for an Open World | 2026-12-15 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-harness2-recursive-agent-harnessing-for-an-open-world/) |
-| Launch Walk | 2026-12-15 | Sydney, AU | [↗](https://lu.ma/2v0x3bnp) |
-| Blockchain Sydney Bitmas Party | 2026-12-15 | Sydney, AU | [↗](https://lu.ma/ila13qmx) |
-| Kith Climate \| Sydney Sustainability Holiday Happy Hour | 2026-12-15 | Sydney, AU | [↗](https://lu.ma/ycxsx4xk) |
-| She Runs Weekly Wednesday City Run | 2026-12-15 | Sydney | [↗](https://lu.ma/5fl8ngqt) |
 | Christmas Networking Drinks | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/9judywon) |
 | Junior Christmas Drinks | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/dnh467bi) |
 | Tech Networking Event by Startup Valley Sydney | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-sydney-tickets-2002219189494) |
@@ -23,6 +18,7 @@
 | 12th International Conference on AI Driven Data Systems (AIDDS 2026) | 2026-12-19 | Sydney, NS, AU | [↗](https://allevents.in/sydney/12th-international-conference-on-ai-driven-data-systems-aidds-2026/80003711457105) |
 | AHOY DAYS SERVING SUMMER | 2026-12-19 | Sydney, AU | [↗](https://lu.ma/gcn4c1j9) |
 | Breakast at Vogue: Women in Business with Konnectile [5th Edition] | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/konnec-mhxe) |
+| AI Data Centres × Australia's Future Power Systems | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/0qg0mstw) |
 | HackerX - Sydney (AI) - Employer Ticket - 12/21 | 2026-12-21 | Sydney, NS, AU | [↗](https://allevents.in/sydney/hackerx-sydney-ai-employer-ticket-12-21/100001980430990404) |
 | Startup Coffee Social #40 | 2027-01-07 | Sydney, AU | [↗](https://lu.ma/z0j7kmle) |
 | Founders Outside: Harbour Bridge Walk & Drinks | 2027-01-08 | Sydney, AU | [↗](https://lu.ma/xztblvmf) |
@@ -30,6 +26,7 @@
 | Sydney AI meetup - Emerging Technologies and Market Trends | 2027-01-21 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/sydney-ai-meetup-emerging-technologies-and-market-trends-tickets-2004870644066) |
 | HAPPY STARTUP™ – Connecting Startups, Investors & Universities \| Sydney | 2027-01-22 to 2027-01-24 | Sydney, NS, AU | [↗](https://allevents.in/sydney/happy-startup-connecting-startups-investors-and-universities-sydney/100001994916896138) |
 | Save the date as we kick off 2027 | 2027-02-03 | Sydney, AU | [↗](https://lu.ma/9y4hg4ae) |
+| I Have No Idea and I Must Code | 2027-02-04 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-i-have-no-idea-and-i-must-code/) |
 | Microsoft Ignite //localhost | 2027-02-09 | North Sydney, AU | [↗](https://lu.ma/znxbk33o) |
 | Grok Build Sydney | 2027-02-10 | Sydney, AU | [↗](https://lu.ma/gecedsr4) |
 | Australia NextGen Payments & RegTech Forum | 2027-02-11 | Sydney | [↗](https://dev.events/conferences/australia-next-gen-payments-and-reg-tech-forum-186zfp1f) |

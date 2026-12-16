@@ -6,10 +6,6 @@ Developer conferences and community events across South America. [Back to the di
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| TDC Tech Talk São Paulo | 2026-12-15 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/tdc-tech-talk-são-paulo/4700031150537625) |
-| Workshop: Construindo Inteligência Editorial em Escala no Google Cloud | 2026-12-15 | Uberlandia, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-uberlandia-presents-workshop-construindo-inteligencia-editorial-em-escala-no-google-cloud/) |
-| Cloud Lab BH #04 | 2026-12-15 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-04/) |
-| There Are No Strings on Me: Autonomous Mobile Agents with Direct Silicon Control | 2026-12-15 | Sucre, Bolivia | [↗](https://gdg.community.dev/events/details/google-gdg-sucre-presents-there-are-no-strings-on-me-autonomous-mobile-agents-with-direct-silicon-control/) |
 | Hackathon São Paulo - Hub de Inovação Climática | 2026-12-16 to 2026-12-18 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/hackathon-são-paulo-hub-de-inovação-climática/4700031116686000) |
 | Workshop IA no Desenvolvimento Profissional | 2026-12-16 | Passo Fundo, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-passo-fundo-presents-workshop-ia-no-desenvolvimento-profissional/) |
 | Meetup OpenAI Codex \| Quarta na AI House nº 067 | 2026-12-16 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/meetup-openai-codex-quarta-na-ai-house-nº-067/4700031289014156) |
@@ -29,6 +25,10 @@ Developer conferences and community events across South America. [Back to the di
 | Devopsdays Curitiba | 2027-08-21 | Curitiba (Brazil) | [↗](https://devopsdays.org/events/2027-curitiba) |
 | Devopsdays Feira de Santana | 2027-09-04 | Feira de Santana (Brazil) | [↗](https://devopsdays.org/events/2027-feira-de-santana) |
 | DevFest Belo Horizonte | 2027-11-27 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-devfest-belo-horizonte-3/) |
+| TDC Tech Talk São Paulo | 2026-12-15 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/tdc-tech-talk-são-paulo/4700031150537625) |
+| Workshop: Construindo Inteligência Editorial em Escala no Google Cloud | 2026-12-15 | Uberlandia, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-uberlandia-presents-workshop-construindo-inteligencia-editorial-em-escala-no-google-cloud/) |
+| Cloud Lab BH #04 | 2026-12-15 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-04/) |
+| There Are No Strings on Me: Autonomous Mobile Agents with Direct Silicon Control | 2026-12-15 | Sucre, Bolivia | [↗](https://gdg.community.dev/events/details/google-gdg-sucre-presents-there-are-no-strings-on-me-autonomous-mobile-agents-with-direct-silicon-control/) |
 | NXTP Tech Dinner | 2026-12-14 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/nxtp-tech-dinner/4700031181684506) |
 | Devopsdays Recife | 2026-12-12 | Recife (Brazil) | [↗](https://devopsdays.org/events/2026-recife) |
 | DevFest Chimbote 2026 | 2026-12-12 | Chimbote, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-chimbote-presents-devfest-chimbote-2026/) |
@@ -52,4 +52,3 @@ Developer conferences and community events across South America. [Back to the di
 | 🎉 Confraternização das Comunidades Tech do Rio — Fechamento 2026 | 2026-12-09 | Rio de Janeiro, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-rio-de-janeiro-presents-confraternizacao-das-comunidades-tech-do-rio-fechamento-2026/) |
 | Build Together AI Native Founders Cubo | 2026-12-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/build-together-ai-native-founders-cubo/4700031097078327) |
 | Quarta na AI House #66 · A inauguração continua | 2026-12-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/quarta-na-ai-house-66-·-a-inauguração-continua/4700031227026423) |
-| Cloud Lab BH #03 | 2026-12-08 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-03/) |
