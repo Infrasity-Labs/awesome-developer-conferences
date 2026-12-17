@@ -1,29 +1,9 @@
 # Developer Events in France
 
-223 upcoming events. [Back to the full directory](../README.md)
+207 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Mika Ninagawa with EiM, Alive with shadows | 2026-12-16 | Paris, FR | [↗](https://lu.ma/wfpbyb9g) |
-| Bitcoin Actu à Paris | 2026-12-16 | Paris, FR | [↗](https://lu.ma/fu535ely) |
-| Tiramisu Run · AXLR x TIRÌA x &Swapp | 2026-12-16 | Paris, FR | [↗](https://lu.ma/7xz5r8rw) |
-| 💛 Members Only Wednesdays \| #3 Surprise Party \| Froufrou \| Paris 17th arr. | 2026-12-16 | Paris, FR | [↗](https://lu.ma/the-mxrn) |
-| Poetry Nights by Poésie Coffee | 2026-12-16 | Paris, FR | [↗](https://lu.ma/53o5sk5o) |
-| Rosé Psyché #3 🍷👀 | 2026-12-16 | Paris, FR | [↗](https://lu.ma/vv3ffrja) |
-| BREATHRAVE | 2026-12-16 | Paris, FR | [↗](https://lu.ma/bnky7ftk) |
-| MANIFESTO | 2026-12-16 | Paris, FR | [↗](https://lu.ma/5hddjco0) |
-| 🔥 OPEN MIC SCOP 🔥 | 2026-12-16 | Paris, FR | [↗](https://lu.ma/r4i98ft9) |
-| 16/12 YOGA'RT GALLERY Vinyasa Flow | 2026-12-16 | Paris, FR | [↗](https://lu.ma/1qt98saf) |
-| Hispanic House Dinner | 2026-12-16 | Paris, FR | [↗](https://lu.ma/sm4aogab) |
-| Wine Wednesdays with WISE: December 2026 | 2026-12-16 | Paris, FR | [↗](https://lu.ma/nel12mx4) |
-| Comedy Club au Comptoir Avalon | 2026-12-16 | Paris, FR | [↗](https://lu.ma/avalon-villette-comedy-club-05-decembre-2026) |
-| Distribution alimentaire | 2026-12-16 | Paris, FR | [↗](https://lu.ma/7kyuk1qm) |
-| Maraviya Holiday Apero | 2026-12-16 | Paris, FR | [↗](https://lu.ma/9ns6d0ir) |
-| Out in Tech 🏳️‍🌈- Monthly Meet-up | 2026-12-16 | Paris, FR | [↗](https://lu.ma/w1eeuhp7) |
-| Talk Sorare | 2026-12-16 | Paris, FR | [↗](https://lu.ma/8jwk0k8z) |
-| Co-sensing Lab #6: Integration and Celebration | 2026-12-16 | Paris, FR | [↗](https://lu.ma/lt509v47) |
-| POP-UP ARTIST BOUTIQUE, Marais, 16 décembre | 2026-12-16 | Paris, FR | [↗](https://lu.ma/a4ka1gkr) |
-| Masterclass : technique de SkiErg | 2026-12-16 | Paris, FR | [↗](https://lu.ma/9a5titwg) |
 | Hoche Hour with Alexis Mourre: Unpacking existential threats to international arbitration | 2026-12-17 | Paris, FR | [↗](https://lu.ma/hoche-hour-alexis-mourre) |
 | MY STARTUP SHOW | 2026-12-17 | Paris, FR | [↗](https://lu.ma/nuvyulhe) |
 | CHRISTMAS AFTER HOURS #3 | 2026-12-17 | Paris, FR | [↗](https://lu.ma/rrswbmnj) |
@@ -45,6 +25,7 @@
 | Finissage: To Make a World Out of Sediment and Sky | 2026-12-17 | Paris, FR | [↗](https://lu.ma/3ok2p2pe) |
 | Super Intelligence Creators Circle Paris (Online) | 2026-12-17 | Paris, FR | [↗](https://lu.ma/7v7wn3fy) |
 | ❄️ Winter Tournament : Notion Campus Leaders × Albert Muse | 2026-12-17 | Paris, FR | [↗](https://lu.ma/8vple1zo) |
+| Masterclass : Technique de RowErg | 2026-12-17 | Paris, FR | [↗](https://lu.ma/roy6aiqd) |
 | 📚 Offline Reading Party \| Sapiens \| Paris 12e arr. | 2026-12-18 | Paris, FR | [↗](https://lu.ma/the-r0v3) |
 | After de l’Hacienda // Spécial INSIDERS | 2026-12-18 | Paris, FR | [↗](https://lu.ma/tee4pj91) |
 | Chingu Night : Christmas Edition 🎄 dîner & Secret Santa · 친구 나이트 크리스마스 에디션 | 2026-12-18 | Paris, FR | [↗](https://lu.ma/kore-ywxm) |
@@ -75,6 +56,7 @@
 | On se remet en mouvement avant les fêtes – Run entre filles 💗 | 2026-12-20 | Paris, FR | [↗](https://lu.ma/crrk2y2t) |
 | Builder Coffee | 2026-12-20 | Paris, FR | [↗](https://lu.ma/gqcujd8z) |
 | Creators x Founders Coffee | 2026-12-20 | Paris, FR | [↗](https://lu.ma/cm6ypxff) |
+| 🎄 LE DERNIER BOOKCLUB DE L’ANNÉE ! 🎄 | 2026-12-20 | Paris, FR | [↗](https://lu.ma/mo930u1y) |
 | Assemblée générale Team for the Planet | 2026-12-21 | Paris, FR | [↗](https://lu.ma/team-93qc) |
 | Dîner Machine, #13: Bye-bye 2026 (AI Safety) | 2026-12-21 | Paris, FR | [↗](https://lu.ma/drzfaoul) |
 | Celebrate 2026 avec Axel Ramponi + Projection de ma première vidéo Youtube 🥳 | 2026-12-22 | Paris, FR | [↗](https://lu.ma/4nmorv78) |
@@ -82,6 +64,7 @@
 | Closing Bell 2026 - Money Talks Club | 2026-12-22 | Paris, FR | [↗](https://lu.ma/vvrhabsq) |
 | Startup Pitch & Networking in Paris | 2026-12-23 | Paris, FR | [↗](https://lu.ma/buv0u2qs) |
 | 💛 Members Only Wednesdays \| #4 Special Party: Journaling & Chocolate Tasting with Ben Tseitlin \| Froufrou \| Paris 17th arr. | 2026-12-23 | Paris, FR | [↗](https://lu.ma/the-7x5h) |
+| founders + startup ecosystem builders in Paris #9 | 2026-12-23 | Paris, FR | [↗](https://lu.ma/iop088ke) |
 | Ugly Christmas Sweater Karaoke | 2026-12-26 | Paris, FR | [↗](https://lu.ma/4gdrxyzs) |
 | World Models Europe: Paris Night | 2026-12-29 | Paris, FR | [↗](https://lu.ma/hckpmckj) |
 | 🌺 THE LAST NETWORKING – La dernière de l'année ! | 2026-12-30 | Paris, FR | [↗](https://lu.ma/569u5uch) |
@@ -174,6 +157,7 @@
 | World AI Cannes Festival 2027 | 2027-02-10 to 2027-02-11 | Cannes, France | [↗](https://waicf.com/) |
 | Hacktelier - HETIC - 3 jours pour passer de l’idée au projet | 2027-02-16 | Paris, FR | [↗](https://lu.ma/hx1aj1zt) |
 | Touraine Tech 2027 | 2027-02-18 to 2027-02-19 | Tours (France) | [↗](https://touraine.tech/) |
+| À table avec Augustin Paluel-Marmont : Premier Dîner des membres ! | 2027-02-22 | Paris, FR | [↗](https://lu.ma/diner-membres-2027) |
 | Dîner-conférence - Faire gagner la RSE dans les COMEX | 2027-02-23 | Paris, FR | [↗](https://lu.ma/evenem-amsr) |
 | Data AI Sovereignty Summit | 2027-02-25 | Paris | [↗](https://dev.events/conferences/data-ai-sovereignty-summit-fndhc22o) |
 | Créer son premier agent IA sans coder · Build Your First AI Agent Without Coding | 2027-02-25 | Paris, FR | [↗](https://lu.ma/3wftn8z5) |

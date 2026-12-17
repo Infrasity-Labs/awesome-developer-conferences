@@ -6,15 +6,15 @@ Developer conferences and community events across South America. [Back to the di
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Hackathon São Paulo - Hub de Inovação Climática | 2026-12-16 to 2026-12-18 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/hackathon-são-paulo-hub-de-inovação-climática/4700031116686000) |
-| Workshop IA no Desenvolvimento Profissional | 2026-12-16 | Passo Fundo, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-passo-fundo-presents-workshop-ia-no-desenvolvimento-profissional/) |
-| Meetup OpenAI Codex \| Quarta na AI House nº 067 | 2026-12-16 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/meetup-openai-codex-quarta-na-ai-house-nº-067/4700031289014156) |
 | Papo sobre AGNO e o incidente OpenAI x Hugging Face | 2026-12-17 | Foz do Iguaçu, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-foz-do-iguacu-presents-papo-sobre-agno-e-o-incidente-openai-x-hugging-face/) |
 | Lo construí con IA | 2026-12-17 | Cochabamba, Bolivia | [↗](https://gdg.community.dev/events/details/google-gdg-cochabamba-presents-lo-construi-con-ia/) |
 | Cloud Lab BH #05 | 2026-12-17 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-05/) |
+| Minicurso: Criando Agentes de IA com Google ADK | 2026-12-17 | Petrolina, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-petrolina-presents-minicurso-criando-agentes-de-ia-com-google-adk/) |
+| Taller: Construyendo IA desde Cero | 2026-12-17 | La Paz, Bolivia | [↗](https://gdg.community.dev/events/details/google-gdg-la-paz-presents-taller-construyendo-ia-desde-cero/) |
 | DevFest Open Lima 2026 | 2026-12-19 | Lima, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-open-presents-devfest-open-lima-2026/) |
 | TsáchiTech Fest | 2026-12-19 | Santo Domingo, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-santo-domingo-de-los-tsachilas-presents-tsachitech-fest/) |
 | DevFest Caracas 2026 \| Computación acelerada para IA: introducción a las TPUs | 2026-12-21 | Caracas, Venezuela | [↗](https://gdg.community.dev/events/details/google-gdg-caracas-presents-devfest-caracas-2026-computacion-acelerada-para-ia-introduccion-a-las-tpus/) |
+| Thinking Days #2: De la pizarra al código | 2026-12-22 | Quito, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-quito-presents-thinking-days-2-de-la-pizarra-al-codigo/) |
 | Informal Meetup - Virtual | 2026-12-24 | Sincelejo, Colombia | [↗](https://gdg.community.dev/events/details/google-gdg-sincelejo-presents-informal-meetup-virtual-2026-12-24/) |
 | TECH SUMMIT CAFÉ EM CODIGO 2027 | 2027-01-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/tech-summit-cafÉ-em-codigo-2027/4700031205397457) |
 | Devopsdays Vitoria | 2027-01-23 | Vitória, ES (Brazil) | [↗](https://devopsdays.org/events/2027-vitoria) |
@@ -25,6 +25,9 @@ Developer conferences and community events across South America. [Back to the di
 | Devopsdays Curitiba | 2027-08-21 | Curitiba (Brazil) | [↗](https://devopsdays.org/events/2027-curitiba) |
 | Devopsdays Feira de Santana | 2027-09-04 | Feira de Santana (Brazil) | [↗](https://devopsdays.org/events/2027-feira-de-santana) |
 | DevFest Belo Horizonte | 2027-11-27 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-devfest-belo-horizonte-3/) |
+| Hackathon São Paulo - Hub de Inovação Climática | 2026-12-16 to 2026-12-18 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/hackathon-são-paulo-hub-de-inovação-climática/4700031116686000) |
+| Workshop IA no Desenvolvimento Profissional | 2026-12-16 | Passo Fundo, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-passo-fundo-presents-workshop-ia-no-desenvolvimento-profissional/) |
+| Meetup OpenAI Codex \| Quarta na AI House nº 067 | 2026-12-16 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/meetup-openai-codex-quarta-na-ai-house-nº-067/4700031289014156) |
 | TDC Tech Talk São Paulo | 2026-12-15 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/tdc-tech-talk-são-paulo/4700031150537625) |
 | Workshop: Construindo Inteligência Editorial em Escala no Google Cloud | 2026-12-15 | Uberlandia, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-uberlandia-presents-workshop-construindo-inteligencia-editorial-em-escala-no-google-cloud/) |
 | Cloud Lab BH #04 | 2026-12-15 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-04/) |
@@ -47,8 +50,3 @@ Developer conferences and community events across South America. [Back to the di
 | Choco IA Tada 2026 – GDG Cusco | 2026-12-11 | Cusco, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-cusco-presents-choco-ia-tada-2026-gdg-cusco/) |
 | STARTUP FEST 2026 \| End of Year Party by Startup Grind Buenos Aires | 2026-12-10 | Buenos Aires, Argentina | [↗](https://www.startupgrind.com/events/details/startup-grind-buenos-aires-presents-startup-fest-2026-end-of-year-party-by-startup-grind-buenos-aires/) |
 | Código, Café & IA: RPI (Research, Plan and Implement) uma prática para desenvolver software com Inteligência Artificial | 2026-12-10 | São João da Boa Vista, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-sao-joao-da-boa-vista-presents-codigo-cafe-amp-ia-rpi-research-plan-and-implement-uma-pratica-para-desenvolver-software-com-inteligencia-artificial/) |
-| Brazil Tech Summit | 2026-12-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/brazil-tech-summit/1000065499469677) |
-| DevFest Marília 2026 | 2026-12-09 | Marília, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-marilia-presents-devfest-marilia-2026/) |
-| 🎉 Confraternização das Comunidades Tech do Rio — Fechamento 2026 | 2026-12-09 | Rio de Janeiro, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-rio-de-janeiro-presents-confraternizacao-das-comunidades-tech-do-rio-fechamento-2026/) |
-| Build Together AI Native Founders Cubo | 2026-12-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/build-together-ai-native-founders-cubo/4700031097078327) |
-| Quarta na AI House #66 · A inauguração continua | 2026-12-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/quarta-na-ai-house-66-·-a-inauguração-continua/4700031227026423) |

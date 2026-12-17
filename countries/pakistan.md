@@ -1,11 +1,9 @@
 # Developer Events in Pakistan
 
-18 upcoming events. [Back to the full directory](../README.md)
+16 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Beyond Code Day 3: Cloud & DevOps | 2026-12-16 | Islamabad, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-pakistan-institute-of-engineering-applied-sciences-islamabad-pakistan-presents-beyond-code-day-3-cloud-amp-devops/) |
-| Gemini Prompt Maxxing | 2026-12-16 | Islamabad, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-institute-of-space-technology-islamabad-pakistan-presents-gemini-prompt-maxxing/) |
 | Beyond Code Day 4: Robotics | 2026-12-17 | Islamabad, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-pakistan-institute-of-engineering-applied-sciences-islamabad-pakistan-presents-beyond-code-day-4-robotics/) |
 | Road to DevFest 2026 – NUST Islamabad \| Developers Workshop | 2026-12-18 | Islamabad, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-islamabad-presents-road-to-devfest-2026-nust-islamabad-developers-workshop/) |
 | Beyond Code Day 5: Cyber Security | 2026-12-18 | Islamabad, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-pakistan-institute-of-engineering-applied-sciences-islamabad-pakistan-presents-beyond-code-day-5-cyber-security/) |

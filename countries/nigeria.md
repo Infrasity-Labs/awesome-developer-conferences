@@ -1,10 +1,9 @@
 # Developer Events in Nigeria
 
-20 upcoming events. [Back to the full directory](../README.md)
+19 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Career Readiness Series: Understanding CVs, Resumes & Portfolios | 2026-12-16 | Birnin Kebbi, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-birnin-kebbi-presents-career-readiness-series-understanding-cvs-resumes-amp-portfolios/) |
 | Builder Jam Series: From Zero to Live | 2026-12-17 | Ibadan, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-abiola-ajimobi-technical-university-ibadan-nigeria-presents-builder-jam-series-from-zero-to-live/) |
 | GDGOC FUTA BUILDER'S JAM CHALLENGE '26 | 2026-12-17 | Akure, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-technology-akure-nigeria-presents-gdgoc-futa-builders-jam-challenge-26/) |
 | DevFest Yenagoa 2026 | 2026-12-18 | Yenagoa, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-yenagoa-presents-devfest-yenagoa-2026/) |

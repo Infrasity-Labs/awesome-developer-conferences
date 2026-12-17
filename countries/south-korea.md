@@ -1,11 +1,9 @@
 # Developer Events in South Korea
 
-12 upcoming events. [Back to the full directory](../README.md)
+10 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| GDG on Campus Soongsil University 5th SSUmall Seminar | 2026-12-16 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-soongsil-university-seoul-south-korea-presents-gdg-on-campus-soongsil-university-5th-ssumall-seminar-1/) |
-| GDG on Campus Sookmyung 26-27 Handson Session & Study Week9 | 2026-12-16 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sookmyung-womens-university-seoul-south-korea-presents-gdg-on-campus-sookmyung-26-27-handson-session-amp-study-week9/) |
 | 2026 SSU DEVCON | 2026-12-18 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-soongsil-university-seoul-south-korea-presents-2026-ssu-devcon/) |
 | 2026 SSU DEVCON Day 1 | 2026-12-18 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-soongsil-university-seoul-south-korea-presents-2026-ssu-devcon-day-1/) |
 | 2026 SSU DEVCON Day 2 | 2026-12-19 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-soongsil-university-seoul-south-korea-presents-2026-ssu-devcon-day-2/) |

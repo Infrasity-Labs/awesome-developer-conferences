@@ -1,17 +1,10 @@
 # Developer Events in Australia
 
-59 upcoming events. [Back to the full directory](../README.md)
+57 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |
-| Christmas Networking Drinks | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/9judywon) |
-| Junior Christmas Drinks | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/dnh467bi) |
-| Tech Networking Event by Startup Valley Sydney | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-sydney-tickets-2002219189494) |
-| Tech & Business Networking in Sydney | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/tech-business-networking-in-sydney-tickets-2002219115272) |
-| AI & Tech Networking Event in Sydney by Startup Valley | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/ai-tech-networking-event-in-sydney-by-startup-valley-tickets-2003764252820) |
-| NSWCLS End-of-Year Christmas Drinks \| Wednesday, 16 December \| You're Invited! | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/az9xx6oh) |
-| Startup Pitch & Networking Sydney | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/startup-pitch-networking-sydney-tickets-2002219194509) |
 | Afternoon Breathwork Session | 2026-12-17 | Sydney, AU | [↗](https://lu.ma/48jo248u) |
 | AI Salon Sydney & AWS - End of year Gathering | 2026-12-17 | Sydney, AU | [↗](https://lu.ma/AI-Salon-Sydney-December-2026) |
 | Sydney \| Claude for Developers Meetup | 2026-12-17 | Sydney, AU | [↗](https://lu.ma/claude-2scy) |
@@ -20,6 +13,8 @@
 | Breakast at Vogue: Women in Business with Konnectile [5th Edition] | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/konnec-mhxe) |
 | AI Data Centres × Australia's Future Power Systems | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/0qg0mstw) |
 | HackerX - Sydney (AI) - Employer Ticket - 12/21 | 2026-12-21 | Sydney, NS, AU | [↗](https://allevents.in/sydney/hackerx-sydney-ai-employer-ticket-12-21/100001980430990404) |
+| Sydney Tech Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/9rky9wzo) |
+| Sydney Founders Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/dglcd16x) |
 | Startup Coffee Social #40 | 2027-01-07 | Sydney, AU | [↗](https://lu.ma/z0j7kmle) |
 | Founders Outside: Harbour Bridge Walk & Drinks | 2027-01-08 | Sydney, AU | [↗](https://lu.ma/xztblvmf) |
 | Everything Open 2027 | 2027-01-20 to 2027-01-22 | Brisbane | [↗](https://dev.events/conferences/everything-open-2027-fqdbc0md) |
@@ -32,6 +27,7 @@
 | Australia NextGen Payments & RegTech Forum | 2027-02-11 | Sydney | [↗](https://dev.events/conferences/australia-next-gen-payments-and-reg-tech-forum-186zfp1f) |
 | GTM ANZ Kickoff Breakfast · Sydney · 12 Feb 2027 | 2027-02-11 | Sydney, AU | [↗](https://lu.ma/gtmanz-fkvb) |
 | Mood of the Sales Leader Preview · Sydney · 11 Feb 2027 | 2027-02-11 | Sydney, AU | [↗](https://lu.ma/gtmanz-oab8) |
+| Revenue Enablement Leaders Lunch · Sydney · 11 Feb 2027 | 2027-02-11 | Sydney, AU | [↗](https://lu.ma/gtmanz-c51s) |
 | Atlassian & Konnectile event: Beyond Vibe Coding: Leading AI-Native Engineering Teams | 2027-02-17 | Sydney, AU | [↗](https://lu.ma/konnec-r56h) |
 | SydPy February 2027 | 2027-02-18 | Sydney, AU | [↗](https://lu.ma/reuqij35) |
 | DDD Melbourne 2027 | 2027-02-20 | Melbourne | [↗](https://dev.events/conferences/ddd-melbourne-2027-qab5yabl) |
@@ -41,12 +37,14 @@
 | AWIE Sydney | 2027-03-03 | Sydney, AU | [↗](https://lu.ma/tkmqm1ck) |
 | ALOHA FESTIVAL: Ocean Minded Morning | 2027-03-05 | Sydney | [↗](https://lu.ma/qcfemeao) |
 | Climate Leadership Forum \| CAWSYD27 Opening Day | 2027-03-07 | Sydney, AU | [↗](https://lu.ma/cawsyd-27-leadership-forum) |
+| Future Minds Launch: Thriving, Not Just Surviving, in a Changing Climate | 2027-03-08 | Sydney, AU | [↗](https://lu.ma/21kv80f5) |
 | Breaking Barriers 2027: An IWD Summit for Women in Digital Marketing & Tech | 2027-03-10 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/breaking-barriers-2027-an-iwd-summit-for-women-in-digital-marketing-tech-tickets-2005734626260) |
 | Programmable 2027 - Melbourne | 2027-03-16 | Melbourne | [↗](https://dev.events/conferences/programmable-2027-melbourne-w1-hgrrf) |
 | Programmable 2027 | 2027-03-16 | Melbourne (Australia) | [↗](https://programmable.tech) |
 | AI Engineering Summit Sydney | 2027-03-17 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-engineering-summit-sydney/100001995177889777) |
 | RubyConf AU 2027 | 2027-03-18 to 2027-03-19 | Melbourne (Australia) | [↗](https://www.rubyconf.org.au/2027) |
 | GTM ANZ Community Evening · Sydney · 18 Mar 2027 | 2027-03-18 | Sydney, AU | [↗](https://lu.ma/gtmanz-kbo3) |
+| Tech Networking Event by Startup Valley Sydney | 2027-03-19 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-sydney-tickets-2005529680261) |
 | Brooks & Dunn with Aitken Mount | 2027-03-25 | Sydney Olympic Park, AU | [↗](https://lu.ma/wcsfbgqx) |
 | Data Saturday #93 Brisbane 2027 | 2027-04-03 | Brisbane (Australia) | [↗](https://sessionize.com/data-saturday-93-brisbane-2027/) |
 | Apac Microsoft Fabric + Microsoft SQL Community Conference | 2027-04-06 to 2027-04-09 | Sydney | [↗](https://dev.events/conferences/apac-microsoft-fabric-microsoft-sql-community-conference-i1yjsg-3) |

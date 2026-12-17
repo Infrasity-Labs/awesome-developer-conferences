@@ -4,7 +4,7 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Ho, Ho, AI! How Gemini Enterprise Saves Christmas at Santa & Co. 🎅🚀 | 2026-12-16 | Bydgoszcz, Poland | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-bydgoszcz-presents-ho-ho-ai-how-gemini-enterprise-saves-christmas-at-santa-amp-co-2026-12-16/) |
+| From Prompting to Orchestration: Hands-On Agentic AI in Google Antigravity | 2026-12-21 | Toruń, Poland | [↗](https://gdg.community.dev/events/details/google-gdg-torun-presents-from-prompting-to-orchestration-hands-on-agentic-ai-in-google-antigravity/) |
 | ContainerDays \| AI Context Warsaw 2027 | 2027-02-21 to 2027-02-23 | Warsaw | [↗](https://www.containerdays.io/containerdays-warsaw-2027) |
 | SREday Warsaw 2027 Q1 | 2027-02-24 | Warsaw (Poland) | [↗](https://sreday.com/2027-warsaw-q1/) |
 | AzureDay Poland 2027 | 2027-03-11 | Warsaw | [↗](https://dev.events/conferences/azure-day-poland-2027-3bmpn-mj) |
