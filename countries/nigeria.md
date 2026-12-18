@@ -4,8 +4,6 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Builder Jam Series: From Zero to Live | 2026-12-17 | Ibadan, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-abiola-ajimobi-technical-university-ibadan-nigeria-presents-builder-jam-series-from-zero-to-live/) |
-| GDGOC FUTA BUILDER'S JAM CHALLENGE '26 | 2026-12-17 | Akure, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-technology-akure-nigeria-presents-gdgoc-futa-builders-jam-challenge-26/) |
 | DevFest Yenagoa 2026 | 2026-12-18 | Yenagoa, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-yenagoa-presents-devfest-yenagoa-2026/) |
 | A Beginner's Guide to Google Cloud Data & AI Services | 2026-12-18 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-a-beginners-guide-to-google-cloud-data-amp-ai-services-2026-12-18/) |
 | GDGoC Unilorin Meet & Greet: Beyond the Screens | 2026-12-18 | Ilorin, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-ilorin-ilorin-nigeria-presents-gdgoc-unilorin-meet-amp-greet-beyond-the-screens/) |
@@ -17,7 +15,9 @@
 | Build with AI: Data Science-AI-Cloud Sundays | 2026-12-20 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-build-with-ai-data-science-ai-cloud-sundays-2026-12-20/) |
 | Designing For Trust - Understanding how your choices influence your Users | 2026-12-20 | Awka, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-nnamdi-azikiwe-university-awka-nigeria-presents-designing-for-trust-understanding-how-your-choices-influence-your-users/) |
 | Social Media to Income: Unlock Your Potential | 2026-12-21 | Malete, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-kwara-state-university-malete-nigeria-presents-social-media-to-income-unlock-your-potential/) |
+| Frontend Convo: Beyond UI - Building Frontend That Actually Works | 2026-12-21 | Ogbomosho, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ladoke-akintola-university-of-technology-ogbomosho-nigeria-presents-frontend-convo-beyond-ui-building-frontend-that-actually-works/) |
 | Hands-On AI Workshop: Building Careers with Google AI & Cloud | 2026-12-22 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-hands-on-ai-workshop-building-careers-with-google-ai-amp-cloud-2026-12-22/) |
+| AI Innovators Webinar | 2026-12-22 | Abeokuta, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-agriculture-abeokuta-nigeria-presents-ai-innovators-webinar/) |
 | Startup Grind Owerri: Coffee, Conversations & Closing Out 2026 | 2026-12-24 | Owerri, Nigeria | [↗](https://www.startupgrind.com/events/details/startup-grind-owerri-presents-startup-grind-owerri-coffee-conversations-amp-closing-out-2026/) |
 | Data Science-AI-Cloud Sundays | 2026-12-27 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-data-science-ai-cloud-sundays-2026-12-27/) |
 | Mentorship Session | 2026-12-30 | Abeokuta, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-agriculture-abeokuta-nigeria-presents-mentorship-session-2026-12-30/) |

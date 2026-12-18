@@ -1,28 +1,9 @@
 # Developer Events in Singapore
 
-204 upcoming events. [Back to the full directory](../README.md)
+195 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Hackware - December 2026 | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/me82sl7w) |
-| Open Source Xmas Meetup 2026 | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/jaxygqfx) |
-| AI TECH Tech Founders & Investors: Pitch & Connect I Singapore | 2026-12-17 | Singapore, SG | [↗](https://www.eventbrite.com/e/ai-tech-tech-founders-investors-pitch-connect-i-singapore-tickets-2004866399370) |
-| AI Tech & Startup Night — Singapore | 2026-12-17 | Singapore, SG | [↗](https://www.eventbrite.com/e/ai-tech-startup-night-singapore-tickets-2004860116578) |
-| Meet Your Alter Ego Dance Social: Bollywood Fusion | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/v2pu0m8i) |
-| Partner Connect: Christmas Networking | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/eor40hvq) |
-| Singapore Solofounders & Builders Night | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/o0fx4w9i) |
-| Dessert Social @ Sogurt - December 2026 | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/gsvujitd) |
-| A Little Pause, A Year-End Catch-Up 🌿 \| Potong Pasir & Bidadari | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/8xad8zks) |
-| 3 Delinquents Let the Chef In | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/ph9t4c3m) |
-| Saving Face vs. Going All-In: The Year-End Celebration BBQ (Stripe x INTERLUNAR) | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/4i1eu11i) |
-| social recharge night for all✨ | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/9wj15c94) |
-| Create Your 2027 Vision Board @AWS | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/760yovjb) |
-| AI Stories @ Boat Quay | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/7jfuhxd7) |
-| Artivity: A Community Drawing Event | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/artivity-17-dec) |
-| Don't Drown! Working at the Speed of Agents — Night 2 | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/aluipu3q) |
-| Meet up SG Apes | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/upjzt3j1) |
-| Dover Street Market Singapore presents: A Sexual History of the Internet by Mindy Seu | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/avnh3lt2) |
-| Super Intelligence Creators Circle Singapore (Online) | 2026-12-17 | Singapore, SG | [↗](https://lu.ma/038hgd8b) |
 | AI BOT MEETUP - BUILD YOUR AI TEAM BEFORE 2027 (Grok Bot) #03 | 2026-12-18 | Singapore, SG | [↗](https://lu.ma/j0ae45al) |
 | Vibe Coders Christmas Jam: feat. Base44 | 2026-12-18 | Singapore, SG | [↗](https://lu.ma/xmasbase44) |
 | TGIF Networking #47 | 2026-12-18 | Singapore, SG | [↗](https://lu.ma/55qi3i14) |
@@ -51,6 +32,7 @@
 | Furoshiki Bag Workshop | 2026-12-19 | Singapore, SG | [↗](https://lu.ma/uz57gsa9) |
 | The Good Mile by RDFD - A bakery run for good | 2026-12-19 | Singapore, SG | [↗](https://lu.ma/rdfd-tgm) |
 | SCRAM #1 - hosted by gia & joshua | 2026-12-19 | Singapore, SG | [↗](https://lu.ma/mkafi3ud) |
+| The Trail Mix - Nature Hike (Christmas Ed) | 2026-12-19 | Singapore, SG | [↗](https://lu.ma/jyyp2sh8) |
 | Physical AI Hackathon by Hebbian Robotics & OpenAI | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/8lkh4gy4) |
 | Tarot & Chill: Year-end Edition | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/o6nfzfvu) |
 | [Christmas Karaoke Social Mixer] Meet, Sing & Connect! Freeflow Drinks! | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/vmg31ddl) |
@@ -70,11 +52,13 @@
 | Dear 2026: A Female Friendship Audit & Journalling Workshop | 2026-12-23 | Singapore, SG | [↗](https://lu.ma/yvj6rc8n) |
 | Single Malt Freeflow Christmas Party | 2026-12-23 | Singapore, SG | [↗](https://lu.ma/ikvmiuf6) |
 | FINAL GAJA | 2026-12-23 | Singapore, SG | [↗](https://lu.ma/2klx0g0t) |
+| Bidacommunity Christmas Celebidation | 2026-12-23 | Singapore, SG | [↗](https://lu.ma/n3e28zmx) |
 | Panic! At The Cafe | 2026-12-24 | Singapore, SG | [↗](https://lu.ma/25dcqvqb) |
 | CAVA Christmas | 2026-12-24 | Singapore, SG | [↗](https://lu.ma/icaqr2ql) |
 | Christmas RALLY | 2026-12-25 | Singapore, SG | [↗](https://lu.ma/egmslcou) |
 | No Decks, No Pitches - Boxing Day BBQ at East Coast | 2026-12-26 | Singapore, SG | [↗](https://lu.ma/kdjndd7c) |
 | Singapore Creators Mixer and Candlemaking | 2026-12-26 | Singapore, SG | [↗](https://lu.ma/mgwrn6cc) |
+| OPC SG × Knock：BUILD → BOOM AI 增长实战局 Vol.03 | 2026-12-26 | Singapore, SG | [↗](https://lu.ma/k7gcamz3) |
 | Stillness & Roots: A Year-End Walk & Reflection | 2026-12-27 | Singapore, SG | [↗](https://lu.ma/yyi9w73c) |
 | lily 🪐🧝🏻‍♀️ | 2026-12-27 | Singapore, SG | [↗](https://lu.ma/ywjkh473) |
 | ABON Christmas Party 2026 \| ACS Christmas Feast | 2026-12-28 | Singapore, SG | [↗](https://lu.ma/v4p9e6zj) |
@@ -96,6 +80,7 @@
 | Roast My TechStack #12 | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/x2fog0xw) |
 | Establishing Singapore as a Leading Embodied AI Hub | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/qa7ifazz) |
 | THE NEXT ERA OF ENGINEERING: Meet the AI Agent Transforming 3D CAD and CAM Workflows | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/u2lz5w7d) |
+| French Tech Connect - January Edition | 2027-01-07 | Singapore, SG | [↗](https://www.eventbrite.sg/e/french-tech-connect-january-edition-tickets-2007052896241) |
 | HFPG '27 Learning Journey: Thye Hua Kuan Family Service Centre | 2027-01-08 | Singapore, SG | [↗](https://lu.ma/x36lmnxj) |
 | Why are some tech stocks collapsing? | 2027-01-08 | Singapore, SG | [↗](https://www.eventbrite.sg/e/why-are-some-tech-stocks-collapsing-tickets-2006615167984) |
 | Seeds of Change: Contested Nature with 4D Mapping | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/5adiodpb) |
@@ -118,6 +103,7 @@
 | JuniorDevSG - Code & Tell January 2027 | 2027-01-13 | Singapore, SG | [↗](https://lu.ma/fncchfze) |
 | TOKYO-SINGAPORE BUSINESS PARTNERSHIP SEMINAR 2027 | 2027-01-13 | Singapore, SG | [↗](https://lu.ma/ha2zbyg3) |
 | The Bitdeer AI Infrastructure Executive Roundtable Lunch | 2027-01-13 | Singapore, SG | [↗](https://lu.ma/udf2zp6z) |
+| The Quest to Build One Good QUBIT \| Quantum Technology Lecture over Drinks | 2027-01-13 | Singapore, SG | [↗](https://lu.ma/u2bo078u) |
 | Mamba MVP Program: Open House #3 | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/wbub6asg) |
 | Courage AI Playground: Build your Chief of Staff | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/wksstf8t) |
 | Startup Pitch & Networking in Singapore | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/js4vd2kz) |
@@ -156,16 +142,19 @@
 | GMI Cloud x AI Salon Singapore: From Prototype to Production (21 Jan 2027) | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/AI-Salon-Singapore-Jan-2027) |
 | An Evening with Rafay's Partner Ecosystem | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/bporhnrm) |
 | AI Deployment Workshop: Securing AI in Healthcare | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/w8nwbbw2) |
+| The New Bar for Talent: Finding and Keeping High-Impact Hires in an AI Era | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/eweft40e) |
 | National GRIP Run 2 Phase 3 — Graduation & Networking Dinner | 2027-01-22 | Singapore, SG | [↗](https://lu.ma/ge7dls39) |
 | Founder Park_AGI Playground Founder Show @Singapore | 2027-01-22 | Singapore, SG | [↗](https://lu.ma/unn3rz03) |
 | field:work \| Artist Talk & Tour | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/060c5aof) |
 | AI-Powered Sales Workshop: Prospect, Engage & Win More Clients | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/xm8xyepg) |
 | [线下研讨会] 2027 财富新局：全球市场趋势与投资机遇 | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/96xhc2no) |
 | Community Intertidal Walk (23 Jan 2027) | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/adzog93x) |
+| Mindstone Singapore January AI Meetup | 2027-01-26 | Singapore, SG | [↗](https://lu.ma/hasrwc13) |
 | Terra Goddesses \| Love, Written Down: Estate Planning as an Act of Care | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/flkgbdj6) |
 | Claude Impact Lab Singapore: Build Agentic AI for Greener Public Buildings | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/83a2sbfn) |
 | Nerd Out №03 · Physical AI, In Orbit | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/etnnvc1a) |
 | Mid Summer Night Scam : A startup murder mystery | 2027-01-29 | Singapore, SG | [↗](https://lu.ma/n6dbsqw6) |
+| METIS: Ready-to-Integrate Agentic Evals | 2027-01-29 | Singapore, SG | [↗](https://lu.ma/nsm9gavz) |
 | field:work \| Closing Performance | 2027-01-30 | Singapore, SG | [↗](https://lu.ma/zyur2uhg) |
 | Run for Spines | 2027-01-30 | Singapore, SG | [↗](https://lu.ma/to9v2rxt) |
 | Dean's Distinguished Speaker Series: Forensic Finance and Criminal Crypto Activity | 2027-02-01 | Singapore, SG | [↗](https://lu.ma/q8n1avep) |
@@ -174,6 +163,7 @@
 | Singapore AI & Robotics Demo Night (Feb 2027) | 2027-02-16 | Singapore, SG | [↗](https://lu.ma/rygdiz56) |
 | Women Founders & Leaders Dinner | 2027-02-17 | Singapore, SG | [↗](https://lu.ma/oq23bmuj) |
 | The Collective Mind: Turning Siloed Expertise into Shared Enterprise Intelligence | 2027-02-17 | Singapore, SG | [↗](https://lu.ma/pxk09kh6) |
+| Healthcare AI Day with AWS, Rezonate AI and Ingram Micro | 2027-02-17 | Singapore, SG | [↗](https://lu.ma/152een9p) |
 | B2B TECH TABLE | 2027-02-18 | Singapore, SG | [↗](https://lu.ma/uzsl0e3t) |
 | TRIREC CNY Dinner 2027 | 2027-02-18 | Singapore, SG | [↗](https://lu.ma/bctl7v9p) |
 | Terra Goddesses Presents: The Body Knows with Daphne Picq - Exploring Emotions Through Kinesiology | 2027-02-19 | Singapore, SG | [↗](https://lu.ma/r5o08sra) |
@@ -186,6 +176,7 @@
 | taqelah! Testing Conference (TTC) 2027 | 2027-03-05 | Singapore, SG | [↗](https://lu.ma/ttc2027) |
 | Singapore AI & Robotics Demo Night (Mar 2027) | 2027-03-09 | Singapore, SG | [↗](https://lu.ma/p0187r52) |
 | WikiEXPO SG 2027 | 2027-03-16 | Singapore, SG | [↗](https://lu.ma/g8ugjdae) |
+| "Beyond Lubrication: Why rFGF-2 for the Ocular Surface? Evidence and Clinical Experience from Dry Eye to Neuropathic Corneal Pain" | 2027-03-18 | Singapore, SG | [↗](https://lu.ma/dnw7qr4z) |
 | Elastic{ON} | 2027-03-23 | Singapore (Singapore) | [↗](https://www.elastic.co/events/elasticon) |
 | Singapore 2027 Venture Capital World Summit | 2027-03-23 | Singapore, SG | [↗](https://lu.ma/dx3259wj) |
 | Women in Tech Singapore - OutGeekWomen | 2027-04-08 | Singapore, SG | [↗](https://www.eventbrite.com/e/women-in-tech-singapore-outgeekwomen-tickets-2003085946989) |

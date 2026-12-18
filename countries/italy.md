@@ -1,14 +1,9 @@
 # Developer Events in Italy
 
-37 upcoming events. [Back to the full directory](../README.md)
+32 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Yohooo! – L'arte di essere meno developer e più pirata (anche se con meno rum e più caffè) | 2026-12-17 | Brescia, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-brescia-presents-yohooo-larte-di-essere-meno-developer-e-piu-pirata-anche-se-con-meno-rum-e-piu-caffe/) |
-| X-mas Party 2026 | 2026-12-17 | Treviso, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-treviso-presents-x-mas-party-2026/) |
-| A Christmas workflow | 2026-12-17 | Torino, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-torino-presents-a-christmas-workflow/) |
-| Unleashing the Power of OpenWrt: Bringing Your Router Back to Life | 2026-12-17 | Roma, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-roma-presents-unleashing-the-power-of-openwrt-bringing-your-router-back-to-life/) |
-| Aperitivo di Fine Anno 2026 - Saluti & Brindisi GDG Pescara | 2026-12-17 | Pescara, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-pescara-presents-aperitivo-di-fine-anno-2026-saluti-amp-brindisi-gdg-pescara/) |
 | Project G: Scrivere e Ingegnerizzare Idee | 2026-12-18 | Agrigento, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-agrigento-presents-project-g-scrivere-e-ingegnerizzare-idee/) |
 | GDG DevFest Messina 2026 Special Edition | 2026-12-18 | Sant'Agata di Militello, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-nebrodi-presents-gdg-devfest-messina-2026-special-edition/) |
 | Facciamo un piano - 2^ incontro | 2026-12-18 | Gela, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-gela-presents-facciamo-un-piano-2-incontro/) |

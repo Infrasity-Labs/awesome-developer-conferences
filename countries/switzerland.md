@@ -4,7 +4,6 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| GDG Cloud Zürich – 17 December 2026 Meetup (#40) | 2026-12-17 | Zürich, Switzerland | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-zurich-presents-gdg-cloud-zurich-17-december-2026-meetup-40/) |
 | Voxxed Days Ticino | 2027-02-19 | Lugano (Switzerland) | [↗](https://ticino.voxxeddays.ch/) |
 | Mountain Camp | 2027-03-02 to 2027-03-04 | Davos, Switzerland | [↗](https://drupalmountaincamp.ch) |
 | Health Tech Global Summit 2027 | 2027-03-02 to 2027-03-04 | Basel, Switzerland | [↗](https://health.tech/) |
@@ -19,5 +18,6 @@
 | Data Conference Switzerland 2027 | 2027-05-21 | Zurich (Switzerland) | [↗](https://data-conference.ch/) |
 | Devopsdays Geneva | 2027-05-25 to 2027-05-26 | Geneva (Switzerland) | [↗](https://devopsdays.org/events/2027-geneva) |
 | Swiss Startup Days 2027 | 2027-05-27 | Bern, Switzerland | [↗](https://startupdays.ch) |
+| Agentic Life Sciences Day 2027 | 2027-09-09 | Basel (Switzerland) | [↗](https://www.agenticlifesciencesday.com/) |
 | BaselOne | 2027-10-27 to 2027-10-28 | Basel (Switzerland) | [↗](https://baselone.org/) |
 | Agentic Engineering Days Zurich 2027 | 2027-11-17 to 2027-11-18 | Zurich (Switzerland) | [↗](https://www.agenticdays.com/) |

@@ -1,10 +1,9 @@
 # Developer Events in Portugal
 
-12 upcoming events. [Back to the full directory](../README.md)
+11 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Product at the Speed of AI | 2026-12-17 | Coimbra, Portugal | [↗](https://gdg.community.dev/events/details/google-gdg-coimbra-presents-product-at-the-speed-of-ai/) |
 | INFOTEC'27 - XVII | 2027-04-06 | Castelo Branco, Portugal | [↗](https://gdg.community.dev/events/details/google-gdg-castelo-branco-presents-infotec27-xvii/) |
 | Global Azure 2027 | 2027-04-10 | Lisbon (Portugal) | [↗](https://globalazure.pt/) |
 | Strategy Ateliers | 2027-04-21 to 2027-04-22 | Lisbon, Portugal | [↗](https://ateliers.design/strategy) |
