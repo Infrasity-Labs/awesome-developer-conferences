@@ -1,67 +1,83 @@
 import re
 
 import events_store
+from fetchers import config
+
+
+def _is_separator(line):
+    """True for Markdown table separator rows like |---|---| or |:--|--:|."""
+    line = line.strip()
+    return line.startswith('|') and set(line) <= set('|-: ')
+
+
+def _is_event_header(line):
+    """True for the header of a table that holds events (Date and Location columns)."""
+    cells = [c.strip().lower() for c in re.split(r'(?<!\\)\|', line)]
+    return 'date' in cells and 'location' in cells
+
+
+def event_from_row(line):
+    """Parse a table row into the {'name', 'date', 'location'} shape the dedup key expects."""
+    parts = re.split(r'(?<!\\)\|', line)
+    if len(parts) < 5:
+        return None
+
+    # README rows may carry inline HTML (for example the "new" badge); it is
+    # presentation, not part of the event's identity.
+    name = re.sub(r'<[^>]+>', '', parts[1]).strip()
+    return {
+        'name': name,
+        'date': parts[2].strip(),
+        'location': parts[3].strip(),
+    }
 
 
 def clean_file(path):
-    """Drop duplicate rows (same URL or same name) inside one region file."""
+    """Drop duplicate rows from the event tables in one Markdown file.
+
+    Rows are compared with fetchers.config.event_deduplication_key(), the same
+    key aggregate.py uses, so a duplicate means the same event name in the same
+    month and place. Different editions of a recurring conference (other date
+    or location) are kept.
+    """
     with open(path, 'r', encoding='utf-8') as f:
         content = f.read()
 
     lines = content.split('\n')
-    
-    seen_urls = set()
-    seen_names = []
-    
+
+    seen_keys = set()
+    in_event_table = False
     new_lines = []
     removed_count = 0
-    
-    for line in lines:
-        if line.strip().startswith('| Event Name'):
-            seen_urls.clear()
-            seen_names.clear()
+
+    for i, line in enumerate(lines):
+        stripped = line.strip()
+        next_line = lines[i + 1] if i + 1 < len(lines) else ''
+
+        # A header row is followed by a separator row; use it to scope dedup to
+        # event tables, so region and country summary tables are left alone.
+        if stripped.startswith('|') and _is_separator(next_line):
+            in_event_table = _is_event_header(line)
+            seen_keys.clear()
             new_lines.append(line)
             continue
-        elif line.strip().startswith('|-'):
+        if not in_event_table or not stripped.startswith('|') or _is_separator(line):
             new_lines.append(line)
             continue
-        elif line.strip().startswith('|'):
-            parts = re.split(r'(?<!\\)\|', line)
-            if len(parts) >= 5:
-                name_raw = parts[1].strip()
-                name_clean = re.sub(r'\[(.*?)\]\(.*?\)', r'\1', name_raw).lower()
-                
-                url_match = re.search(r'\[.*?\]\((.*?)\)', parts[4])
-                url = url_match.group(1).strip() if url_match else None
-                
-                # Ignore generic N/A or empty urls for deduplication
-                if url == 'N/A' or not url:
-                    url = None
-                
-                is_dup = False
-                
-                # 1. Dedupe by Exact URL
-                if url and url in seen_urls:
-                    is_dup = True
-                
-                # 2. Dedupe by Substring Name
-                if not is_dup:
-                    if name_clean in seen_names:
-                        is_dup = True
-                            
-                if not is_dup:
-                    if url:
-                        seen_urls.add(url)
-                    seen_names.append(name_clean)
-                    new_lines.append(line)
-                else:
-                    removed_count += 1
-                    print(f"Removed duplicate: {name_raw} -> {url}")
-            else:
-                new_lines.append(line)
+
+        event = event_from_row(line)
+        if event is None:
+            new_lines.append(line)
+            continue
+
+        key = config.event_deduplication_key(event)
+        if key in seen_keys:
+            removed_count += 1
+            print(f"Removed duplicate: {event['name']} ({event['date']}, {event['location']})")
         else:
+            seen_keys.add(key)
             new_lines.append(line)
-            
+
     with open(path, 'w', encoding='utf-8') as f:
         f.write('\n'.join(new_lines))
     return removed_count
