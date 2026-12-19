@@ -1,6 +1,6 @@
 # Developer Events in Belgium
 
-13 upcoming events. [Back to the full directory](../README.md)
+14 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -17,3 +17,4 @@
 | OSOD 2027 - Open Source Observability Day | 2027-02-03 | Ghent (Belgium) | [↗](https://osoday.com) |
 | Open Community Experience | 2027-04-13 to 2027-04-15 | Brussels | [↗](https://dev.events/conferences/open-community-experience-8epmj-ck) |
 | Cybersec Europe 2027 | 2027-05-26 to 2027-05-27 | Brussels, Belgium | [↗](https://www.cyberseceurope.com/) |
+| BC TechDays 2027 | 2027-06-15 to 2027-06-18 | Antwerp (Belgium) | [↗](https://bctechdays.com) |

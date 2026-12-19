@@ -8,6 +8,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 |------------|------|----------|----------|
 | 12th International Conference on AI Driven Data Systems (AIDDS 2026) | 2026-12-19 | Sydney, NS, AU | [↗](https://allevents.in/sydney/12th-international-conference-on-ai-driven-data-systems-aidds-2026/80003711457105) |
 | AHOY DAYS SERVING SUMMER | 2026-12-19 | Sydney, AU | [↗](https://lu.ma/gcn4c1j9) |
+| Aloha Saturdays - International Social + Latin Party | 2026-12-19 | Sydney, AU | [↗](https://lu.ma/y9ngmyj0) |
 | Breakast at Vogue: Women in Business with Konnectile [5th Edition] | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/konnec-mhxe) |
 | AI Data Centres × Australia's Future Power Systems | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/0qg0mstw) |
 | HackerX - Sydney (AI) - Employer Ticket - 12/21 | 2026-12-21 | Sydney, NS, AU | [↗](https://allevents.in/sydney/hackerx-sydney-ai-employer-ticket-12-21/100001980430990404) |
@@ -16,9 +17,11 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Startup Coffee Social #40 | 2027-01-07 | Sydney, AU | [↗](https://lu.ma/z0j7kmle) |
 | Founders Outside: Harbour Bridge Walk & Drinks | 2027-01-08 | Sydney, AU | [↗](https://lu.ma/xztblvmf) |
 | 🧩 Cowork Day with the Impact Fam (Sydney / Gadigal) | 2027-01-14 | Sydney, AU | [↗](https://lu.ma/8j94av7j) |
+| Learn to Create AI 3D Animation (Free Online) Sydney | 2027-01-14 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/learn-to-create-ai-3d-animation-free-online-sydney-tickets-2005553643937) |
 | Everything Open 2027 | 2027-01-20 to 2027-01-22 | Brisbane | [↗](https://dev.events/conferences/everything-open-2027-fqdbc0md) |
 | Sydney AI meetup - Emerging Technologies and Market Trends | 2027-01-21 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/sydney-ai-meetup-emerging-technologies-and-market-trends-tickets-2004870644066) |
 | HAPPY STARTUP™ – Connecting Startups, Investors & Universities \| Sydney | 2027-01-22 to 2027-01-24 | Sydney, NS, AU | [↗](https://allevents.in/sydney/happy-startup-connecting-startups-investors-and-universities-sydney/100001994916896138) |
+| Omarchy Sydney | 2027-01-27 | Sydney, AU | [↗](https://lu.ma/rd7k3of1) |
 | Save the date as we kick off 2027 | 2027-02-03 | Sydney, AU | [↗](https://lu.ma/9y4hg4ae) |
 | I Have No Idea and I Must Code | 2027-02-04 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-i-have-no-idea-and-i-must-code/) |
 | Microsoft Ignite //localhost | 2027-02-09 | North Sydney, AU | [↗](https://lu.ma/znxbk33o) |
@@ -39,7 +42,9 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Martin Place - Made By Waste Art Installation | 2027-03-07 | Sydney, AU | [↗](https://lu.ma/cawsyd-rwro) |
 | Future Minds Launch: Thriving, Not Just Surviving, in a Changing Climate | 2027-03-08 | Sydney, AU | [↗](https://lu.ma/21kv80f5) |
 | Litigating for Impact: From Courtrooms to Climate Action | 2027-03-09 | Sydney, AU | [↗](https://lu.ma/njgl5ed5) |
+| Protecting the Ocean’s Living Skin | 2027-03-09 | Sydney, AU | [↗](https://lu.ma/no2d6fvl) |
 | Breaking Barriers 2027: An IWD Summit for Women in Digital Marketing & Tech | 2027-03-10 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/breaking-barriers-2027-an-iwd-summit-for-women-in-digital-marketing-tech-tickets-2005734626260) |
+| Beyond the numbers: Is climate reporting delivering? | 2027-03-10 | Sydney, AU | [↗](https://lu.ma/zpwn1id9) |
 | Climate Reporting: Reported. Now What? Turning Climate Reporting into Investment and Resilience Decisions | 2027-03-11 | Sydney, AU | [↗](https://lu.ma/7em2rntk) |
 | Programmable 2027 - Melbourne | 2027-03-16 | Melbourne | [↗](https://dev.events/conferences/programmable-2027-melbourne-w1-hgrrf) |
 | Programmable 2027 | 2027-03-16 | Melbourne (Australia) | [↗](https://programmable.tech) |
@@ -85,22 +90,4 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | IAB @ NeurIPS 2026 — After Workshop Dinner | 2026-12-12 | Sydney, AU | [↗](https://lu.ma/hitcwrw4) |
 | NeurIPS Happy Hour: Who Verifies the Agents Workshop, sponsored by AIX, Arena, Fidian, Snorkel AI, Temporal | 2026-12-12 | Sydney, AU | [↗](https://lu.ma/mvm82xuz) |
 | AI Safety Beach Trip to Manly \| "Last Christmas Day Out" | 2026-12-12 | Sydney, AU | [↗](https://lu.ma/601ub6o3) |
-| Fabric Friday Melbourne | 2026-12-11 | Melbourne | [↗](https://dev.events/conferences/fabric-friday-melbourne-5wbxivr6) |
-| Full-Duplex Voice Al Meetup @ NeurIPS 2026 | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/ey5bxuwx) |
-| Devfest 2026: Build It, Guard It, Ship It: Building Secure AI Apps (Workshop) | 2026-12-11 | Darwin, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-darwin-presents-devfest-2026-build-it-guard-it-ship-it-building-secure-ai-apps-workshop/) |
-| Startup Pitch Events Sydney: 5 Founders on Stage | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/y7zwsise) |
-| Advancing AI-based Global Weather Forecasting | 2026-12-11 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-advancing-ai-based-global-weather-forecasting/) |
-| Startup Tech & AI Networking in Sydney | 2026-12-11 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/startup-tech-ai-networking-in-sydney-tickets-2004670025009) |
-| Startup Networking Sydney: Founders, Investors & Talent Mixer | 2026-12-11 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/startup-networking-sydney-founders-investors-talent-mixer-tickets-2004669429227) |
-| Startup & Business Networking in Sydney | 2026-12-11 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/startup-business-networking-in-sydney-tickets-2004670011970) |
-| NeurIPS 2026 Yacht Party by micro1 | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/nxt51nb8) |
-| NeurIPS 2026 SIMBIOCHEM Social Event × NVIDIA, Novo Nordisk, Viva Biotech & Bioyond | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/lxx8jyzl) |
-| Call My Agent @ NeurIPS Sydney (Modal x Ramp) | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/modal-ramp-neurips) |
-| Safe & Social: A UK AISI Gathering | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/zvmdmvib) |
-| Heidi x NeurIPS Secret Party | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/kmtszn72) |
-| Afters drinks with young cracked people from NeurIPS | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/cb3q2a2n) |
-| 🍦 Multi-Agent Research IRL & Ice Cream Social @ NeurIPS 2026 | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/k2knte3c) |
-| Physical AI After Hours \| LatentWorlds \| NeurIPS | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/329t35ip) |
-| Friday drinks: RL & post-training folks · NeurIPS Sydney edition | 2026-12-11 | Sydney, AU | [↗](https://lu.ma/g3agyieu) |
-| Difinity Conference - Melbourne - 2026 | 2026-12-10 to 2026-12-11 | Melbourne (Australia) | [↗](https://difinitymelbourne.com/) |
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |

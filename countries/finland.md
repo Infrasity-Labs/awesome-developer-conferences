@@ -1,6 +1,6 @@
 # Developer Events in Finland
 
-8 upcoming events. [Back to the full directory](../README.md)
+9 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -12,3 +12,4 @@
 | RoboCon 2027 | 2027-03-08 to 2027-03-12 | Helsinki (Finland) | [↗](https://www.robocon.io/) |
 | ScanAgile27 | 2027-03-10 to 2027-03-11 | Helsinki | [↗](https://dev.events/conferences/scan-agile27-7svqnxjs) |
 | Synapse AI Summit 2027 | 2027-05-17 to 2027-05-18 | Helsinki | [↗](https://synapsesummit.ai) |
+| Synapse AI Summit - supported by GDG Helsinki | 2027-05-17 | Helsinki, Finland | [↗](https://gdg.community.dev/events/details/google-gdg-helsinki-presents-synapse-ai-summit-supported-by-gdg-helsinki/) |

@@ -1,12 +1,13 @@
 # Developer Events in Poland
 
-14 upcoming events. [Back to the full directory](../README.md)
+15 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | From Prompting to Orchestration: Hands-On Agentic AI in Google Antigravity | 2026-12-21 | Toruń, Poland | [↗](https://gdg.community.dev/events/details/google-gdg-torun-presents-from-prompting-to-orchestration-hands-on-agentic-ai-in-google-antigravity/) |
 | ContainerDays \| AI Context Warsaw 2027 | 2027-02-21 to 2027-02-23 | Warsaw | [↗](https://www.containerdays.io/containerdays-warsaw-2027) |
 | SREday Warsaw 2027 Q1 | 2027-02-24 | Warsaw (Poland) | [↗](https://sreday.com/2027-warsaw-q1/) |
+| Startup Grind Global Pitch Battle Royale: Warsaw | 2027-02-25 | Warsaw, Poland | [↗](https://www.startupgrind.com/events/details/startup-grind-warsaw-presents-startup-grind-global-pitch-battle-royale-warsaw-1/) |
 | AzureDay Poland 2027 | 2027-03-11 | Warsaw | [↗](https://dev.events/conferences/azure-day-poland-2027-3bmpn-mj) |
 | AzureDay 2027 | 2027-03-11 | Warsaw (Poland) | [↗](https://azureday.pl) |
 | Boiling Frogs | 2027-03-20 | Wrocław, Poland | [↗](https://boilingfrogs.pl/) |

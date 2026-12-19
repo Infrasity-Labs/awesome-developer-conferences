@@ -1,12 +1,9 @@
 # Developer Events in Pakistan
 
-17 upcoming events. [Back to the full directory](../README.md)
+14 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Road to DevFest 2026 – NUST Islamabad \| Developers Workshop | 2026-12-18 | Islamabad, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-islamabad-presents-road-to-devfest-2026-nust-islamabad-developers-workshop/) |
-| Beyond Code Day 5: Cyber Security | 2026-12-18 | Islamabad, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-pakistan-institute-of-engineering-applied-sciences-islamabad-pakistan-presents-beyond-code-day-5-cyber-security/) |
-| AI Studio Workshop with Google Pakistan | 2026-12-18 | Lahore, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-engineering-and-technology-lahore-lahore-pakistan-presents-ai-studio-workshop-with-google-pakistan/) |
 | DevFest Lahore 2026 | 2026-12-19 | Lahore, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-lahore-presents-devfest-lahore-2026/) |
 | DevFest Pakistan 2026 - Demo Day @Haripur | 2026-12-19 | Peshawar, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-live-pakistan-presents-devfest-pakistan-2026-demo-day-haripur/) |
 | Cloud DevFest 2026 | 2026-12-20 | Islamabad, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-islamabad-presents-cloud-devfest-2026/) |

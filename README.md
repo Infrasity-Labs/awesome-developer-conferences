@@ -34,13 +34,13 @@ Every event sits in one list per region, soonest first. Events drop off a week a
 
 | Region | Upcoming | New | |
 |:--|--:|--:|:--|
-| [Africa](events/africa.md) | **54** | +4 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/africa-dark.svg">   <img alt="54 events" src="./.github/assets/bars/africa-light.svg"> </picture> |
-| [Asia](events/asia.md) | **531** | +37 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/asia-dark.svg">   <img alt="531 events" src="./.github/assets/bars/asia-light.svg"> </picture> |
-| [Australia](events/australia.md) | **59** | +5 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/australia-dark.svg">   <img alt="59 events" src="./.github/assets/bars/australia-light.svg"> </picture> |
-| [Europe](events/europe.md) | **1,063** | +69 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/europe-dark.svg">   <img alt="1063 events" src="./.github/assets/bars/europe-light.svg"> </picture> |
-| [North America](events/north-america.md) | **768** | +111 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/north-america-dark.svg">   <img alt="768 events" src="./.github/assets/bars/north-america-light.svg"> </picture> |
-| [South America](events/south-america.md) | **15** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/south-america-dark.svg">   <img alt="15 events" src="./.github/assets/bars/south-america-light.svg"> </picture> |
-| [Virtual/Online](events/virtual-online.md) | **1,098** | +124 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/virtual-online-dark.svg">   <img alt="1098 events" src="./.github/assets/bars/virtual-online-light.svg"> </picture> |
+| [Africa](events/africa.md) | **50** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/africa-dark.svg">   <img alt="50 events" src="./.github/assets/bars/africa-light.svg"> </picture> |
+| [Asia](events/asia.md) | **531** | +41 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/asia-dark.svg">   <img alt="531 events" src="./.github/assets/bars/asia-light.svg"> </picture> |
+| [Australia](events/australia.md) | **63** | +5 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/australia-dark.svg">   <img alt="63 events" src="./.github/assets/bars/australia-light.svg"> </picture> |
+| [Europe](events/europe.md) | **1,076** | +72 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/europe-dark.svg">   <img alt="1076 events" src="./.github/assets/bars/europe-light.svg"> </picture> |
+| [North America](events/north-america.md) | **742** | +95 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/north-america-dark.svg">   <img alt="742 events" src="./.github/assets/bars/north-america-light.svg"> </picture> |
+| [South America](events/south-america.md) | **16** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/south-america-dark.svg">   <img alt="16 events" src="./.github/assets/bars/south-america-light.svg"> </picture> |
+| [Virtual/Online](events/virtual-online.md) | **1,096** | +112 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/virtual-online-dark.svg">   <img alt="1096 events" src="./.github/assets/bars/virtual-online-light.svg"> </picture> |
 
 <sub>Bars share one scale. The darker part of each bar is events added in the last run.</sub>
 
@@ -49,14 +49,12 @@ Every event sits in one list per region, soonest first. Events drop off a week a
 All upcoming in-person conferences, grouped by start month. Each month links to a page with every event that month, community meetups and online events included, matching the chart below.
 
 <details>
-<summary><b>December 2026</b> (9 conferences, 1,508 events in all)</summary>
+<summary><b>December 2026</b> (7 conferences, 1,303 events in all)</summary>
 
-All 1,508 events in December 2026 (meetups and online included): [events/by-month/2026-12.md](events/by-month/2026-12.md)
+All 1,303 events in December 2026 (meetups and online included): [events/by-month/2026-12.md](events/by-month/2026-12.md)
 
 | Conference | Date | Location | |
 |:--|:--|:--|:-:|
-| **.NET Conf 2026** | 2026-12-18 | Italy | [Register ↗](https://dotnetliguria.net) |
-| **BSides RDU 2026** | 2026-12-18 | Raleigh, NC (USA) | [Register ↗](https://bsidesrdu.org) |
 | **SciPy India** | 2026-12-19 to 2026-12-20 | Chennai (India) | [Register ↗](https://scipy.in/2026/) |
 | **Toronto Tech Community Coffee Meetup** | 2026-12-19 | Toronto, ON, CA | [Register ↗](https://www.eventbrite.ca/e/toronto-tech-community-coffee-meetup-tickets-1994985931625) |
 | **AI Dev TLV '26** | 2026-12-21 | Tel Aviv | [Register ↗](https://dev.events/conferences/ai-dev-tlv-26-130xgfj) |
@@ -68,14 +66,14 @@ All 1,508 events in December 2026 (meetups and online included): [events/by-mont
 </details>
 
 <details>
-<summary><b>January 2027</b> (46 conferences, 836 events in all)</summary>
+<summary><b>January 2027</b> (46 conferences, 990 events in all)</summary>
 
-All 836 events in January 2027 (meetups and online included): [events/by-month/2027-01.md](events/by-month/2027-01.md)
+All 990 events in January 2027 (meetups and online included): [events/by-month/2027-01.md](events/by-month/2027-01.md)
 
 | Conference | Date | Location | |
 |:--|:--|:--|:-:|
 | **CES 2027** | 2027-01-06 to 2027-01-09 | Las Vegas | [Register ↗](https://dev.events/conferences/ces-2027-mc0vtou1) |
-| **French Tech Connect - January Edition** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-01-07 | Singapore, SG | [Register ↗](https://www.eventbrite.sg/e/french-tech-connect-january-edition-tickets-2007052896241) |
+| **French Tech Connect - January Edition** | 2027-01-07 | Singapore, SG | [Register ↗](https://www.eventbrite.sg/e/french-tech-connect-january-edition-tickets-2007052896241) |
 | **Why are some tech stocks collapsing?** | 2027-01-08 | Singapore, SG | [Register ↗](https://www.eventbrite.sg/e/why-are-some-tech-stocks-collapsing-tickets-2006615167984) |
 | **AI Conf Asia** | 2027-01-09 to 2027-01-10 | Kathmandu (Nepal) | [Register ↗](https://aiconf.asia) |
 | **CodeMash 2027** | 2027-01-12 | Sandusky, United States | [Register ↗](https://codemash.org/) |
@@ -124,9 +122,9 @@ All 836 events in January 2027 (meetups and online included): [events/by-month/2
 </details>
 
 <details>
-<summary><b>February 2027</b> (95 conferences, 287 events in all)</summary>
+<summary><b>February 2027</b> (97 conferences, 299 events in all)</summary>
 
-All 287 events in February 2027 (meetups and online included): [events/by-month/2027-02.md](events/by-month/2027-02.md)
+All 299 events in February 2027 (meetups and online included): [events/by-month/2027-02.md](events/by-month/2027-02.md)
 
 | Conference | Date | Location | |
 |:--|:--|:--|:-:|
@@ -171,13 +169,14 @@ All 287 events in February 2027 (meetups and online included): [events/by-month/
 | **Africa Tech Summit Nairobi 2027** | 2027-02-10 to 2027-02-11 | Nairobi | [Register ↗](https://dev.events/conferences/africa-tech-summit-nairobi-2027-d-hbcxtg) |
 | **ContainerDays & AI Context London 2027** | 2027-02-10 to 2027-02-11 | London (UK) | [Register ↗](https://pretix.eu/docklandmedia/cdsaicontextlondon27/) |
 | **ContainerDays & AI Context New York** | 2027-02-10 to 2027-02-11 | New York City, NY | [Register ↗](https://www.aicontextseries.com/new-york) |
-| **Physical AI Summit London 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-02-10 to 2027-02-11 | London | [Register ↗](https://www.physicalaiseries.com/london) |
+| **Physical AI Summit London 2027** | 2027-02-10 to 2027-02-11 | London | [Register ↗](https://www.physicalaiseries.com/london) |
 | **World AI Cannes Festival 2027** | 2027-02-10 to 2027-02-11 | Cannes, France | [Register ↗](https://waicf.com/) |
 | **AI Festival 2027** | 2027-02-11 to 2027-02-12 | Milan, Italy | [Register ↗](https://www.aifestival.it/) |
 | **Australia NextGen Payments & RegTech Forum** | 2027-02-11 | Sydney | [Register ↗](https://dev.events/conferences/australia-next-gen-payments-and-reg-tech-forum-186zfp1f) |
 | **SPARTA Defence Innovation Summit 2027** | 2027-02-11 | Munich, Germany | [Register ↗](https://www.deeptech.build/sparta) |
 | **DDX Tokyo 2027** | 2027-02-12 | Tokyo | [Register ↗](https://dev.events/conferences/ddx-tokyo-2027-yxawhhbv) |
 | **GopherCon Japan 2027** | 2027-02-13 to 2027-02-14 | Tokyo | [Register ↗](https://dev.events/conferences/gopher-con-japan-2027-x6vb4pme) |
+| **KCD Pune** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-02-13 | Pune (India) | [Register ↗](https://kcdpune.com/) |
 | **WordCamp Mumbai 2027** | 2027-02-13 | Mumbai | [Register ↗](https://dev.events/conferences/word-camp-mumbai-2027-n4icatdr) |
 | **NDC Security 2027** | 2027-02-15 to 2027-02-18 | Oslo | [Register ↗](https://dev.events/conferences/ndc-security-2027-t3zcfb2u) |
 | **Dynatrace Perform 2027** | 2027-02-16 to 2027-02-18 | Las Vegas, NV (USA) | [Register ↗](https://www.dynatrace.com/perform/) |
@@ -192,6 +191,7 @@ All 287 events in February 2027 (meetups and online included): [events/by-month/
 | **Experience Global Power Platform & Agent Bootcamp 2027** | 2027-02-19 | Kongens Lyngby (Denmark) | [Register ↗](https://www.powerplatformbootcamp.com/2027/location-detail/?id=fe7be890-a9b8-f111-aad2-000d3ae9a84f&city=Copenhagen) |
 | **Global Power Platform Bootcamp Barcelona 2027** | 2027-02-19 to 2027-02-20 | Barcelona (Spain) | [Register ↗](https://powerplatformbcn.cat) |
 | **Global Power Platform and Agentic AI Summit 2027** | 2027-02-19 | Aba (Nigeria) | [Register ↗](https://www.poweraisummit.com/) |
+| **KCD Florida** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-02-19 | Miami, FL (USA) | [Register ↗](https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/cohost-kcd-florida/) |
 | **KCD Florida 2026 – Miami** | 2027-02-19 | Miami, United States of America | [Register ↗](https://community2.cncf.io/events/details/cncf-kcd-florida-presents-kcd-florida-2026-miami/) |
 | **Voxxed Days Ticino** | 2027-02-19 | Lugano (Switzerland) | [Register ↗](https://ticino.voxxeddays.ch/) |
 | **DDD Melbourne 2027** | 2027-02-20 | Melbourne | [Register ↗](https://dev.events/conferences/ddd-melbourne-2027-qab5yabl) |
@@ -229,9 +229,9 @@ All 287 events in February 2027 (meetups and online included): [events/by-month/
 </details>
 
 <details>
-<summary><b>March 2027</b> (138 conferences, 283 events in all)</summary>
+<summary><b>March 2027</b> (139 conferences, 291 events in all)</summary>
 
-All 283 events in March 2027 (meetups and online included): [events/by-month/2027-03.md](events/by-month/2027-03.md)
+All 291 events in March 2027 (meetups and online included): [events/by-month/2027-03.md](events/by-month/2027-03.md)
 
 | Conference | Date | Location | |
 |:--|:--|:--|:-:|
@@ -279,7 +279,7 @@ All 283 events in March 2027 (meetups and online included): [events/by-month/202
 | **Digital Transformation Summit South Africa 2027** | 2027-03-10 | Johannesburg | [Register ↗](https://dev.events/conferences/digital-transformation-summit-south-africa-2027-xwtdlt4x) |
 | **Future Tech 2027** | 2027-03-10 to 2027-03-11 | Utrecht (Netherlands) | [Register ↗](https://futuretech.nl/) |
 | **JChateau** | 2027-03-10 to 2027-03-14 | Loire Valley (France) | [Register ↗](https://www.jchateau.org/) |
-| **Node \/ An AI & Microsoft 365 Event** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-03-10 | Nashville, TN | [Register ↗](https://sharegate.com/node) |
+| **Node \/ An AI & Microsoft 365 Event** | 2027-03-10 | Nashville, TN | [Register ↗](https://sharegate.com/node) |
 | **ScanAgile27** | 2027-03-10 to 2027-03-11 | Helsinki | [Register ↗](https://dev.events/conferences/scan-agile27-7svqnxjs) |
 | **TDX 2027** | 2027-03-10 to 2027-03-11 | San Francisco | [Register ↗](https://dev.events/conferences/tdx-2027-m2itxjpw) |
 | **Tech Show London 2027** | 2027-03-10 to 2027-03-11 | London, United Kingdom | [Register ↗](https://www.techshowlondon.co.uk/) |
@@ -348,6 +348,7 @@ All 283 events in March 2027 (meetups and online included): [events/by-month/202
 | **Day of Data - Richmond 2027** | 2027-03-20 | Richmond, VA (USA) | [Register ↗](https://dayofdata.org/richmond) |
 | **Hacking Health Camp 2027** | 2027-03-20 to 2027-03-22 | Strasbourg, France | [Register ↗](https://hackinghealth.camp/) |
 | **International Conference on Artificial Intelligence and Machine Learn…** | 2027-03-20 to 2027-03-21 | Barcelona (Spain) | [Register ↗](https://aiml.scientificmeditech.com) |
+| **KCD Beijing** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-03-20 | Beijing (China) | [Register ↗](https://community2.cncf.io/kcd-beijing/) |
 | **PyCascades** | 2027-03-20 to 2027-03-21 | Seattle | [Register ↗](https://dev.events/conferences/py-cascades-me9actnr) |
 | **PyCascades 2027** | 2027-03-20 to 2027-03-21 | Kane Hall, University of Washington, Se… | [Register ↗](https://joind.in/event/pycascades-2027) |
 | **DrupalCon Orlando** | 2027-03-22 to 2027-03-25 | Orlando | [Register ↗](https://dev.events/conferences/drupal-con-orlando-feob7xp) |
@@ -377,9 +378,9 @@ All 283 events in March 2027 (meetups and online included): [events/by-month/202
 </details>
 
 <details>
-<summary><b>April 2027</b> (109 conferences, 201 events in all)</summary>
+<summary><b>April 2027</b> (113 conferences, 207 events in all)</summary>
 
-All 201 events in April 2027 (meetups and online included): [events/by-month/2027-04.md](events/by-month/2027-04.md)
+All 207 events in April 2027 (meetups and online included): [events/by-month/2027-04.md](events/by-month/2027-04.md)
 
 | Conference | Date | Location | |
 |:--|:--|:--|:-:|
@@ -403,6 +404,7 @@ All 201 events in April 2027 (meetups and online included): [events/by-month/202
 | **TEAMZ SUMMIT 2027** | 2027-04-05 to 2027-04-07 | Tokyo | [Register ↗](https://dev.events/conferences/teamz-summit-2027-2xbozdvy) |
 | **Adaptive Organizations meet Architecture 2027** | 2027-04-06 to 2027-04-07 | Berlin | [Register ↗](https://dev.events/conferences/adaptive-organizations-meet-architecture-2026-bqyhbrhh) |
 | **Apac Microsoft Fabric + Microsoft SQL Community Conference** | 2027-04-06 to 2027-04-09 | Sydney | [Register ↗](https://dev.events/conferences/apac-microsoft-fabric-microsoft-sql-community-conference-i1yjsg-3) |
+| **Open Source AI Workshops 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-04-06 to 2027-04-07 | Fribourg (Switzerland) | [Register ↗](https://pretalx.com/open-source-ai-workshops-2027/) |
 | **BSides Prague** | 2027-04-07 to 2027-04-08 | Prague, Czech Republic | [Register ↗](https://bsidesprg.cz) |
 | **Devoxx France 2027** | 2027-04-07 to 2027-04-09 | Paris (France) | [Register ↗](https://www.devoxx.fr/) |
 | **Energy Tech Summit 2027** | 2027-04-07 to 2027-04-08 | Bilbao, Spain | [Register ↗](https://www.sesamers.com/event/energy-tech-summit-2027/) |
@@ -431,7 +433,7 @@ All 201 events in April 2027 (meetups and online included): [events/by-month/202
 | **Digital Transformation Summit Malaysia 2027** | 2027-04-14 | Kuala Lumpur | [Register ↗](https://dev.events/conferences/digital-transformation-summit-malaysia-2027-mevgmtk) |
 | **MODERN ENDPOINT MANAGEMENT EMEA SUMMIT 2027** | 2027-04-14 to 2027-04-16 | Paris (France) | [Register ↗](https://www.endpointsummit.com) |
 | **Span Cyber Security Arena 2027** | 2027-04-14 to 2027-04-16 | Poreč (Croatia) | [Register ↗](https://spanarena.eu) |
-| **2027 Applied Machine Learning Conference** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-04-15 to 2027-04-17 | Charlottesville, VA (USA) | [Register ↗](https://appliedml.us) |
+| **2027 Applied Machine Learning Conference** | 2027-04-15 to 2027-04-17 | Charlottesville, VA (USA) | [Register ↗](https://appliedml.us) |
 | **AI Coding Summit Asia** | 2027-04-15 to 2027-04-19 | Singapore, Singapore | [Register ↗](https://aicodingsummit.com/asia) |
 | **BFSI Innovation & Technology Summit Malaysia 2027** | 2027-04-15 | Kuala Lumpur | [Register ↗](https://dev.events/conferences/bfsi-innovation-and-technology-summit-malaysia-2027-hsfcev5a) |
 | **GENAIX 2027: Global Generative & Agentic AI Summit** | 2027-04-15 to 2027-04-16 | Singapore | [Register ↗](https://dev.events/conferences/genaix-2027-global-generative-and-agentic-ai-summit-c-m-oz7y) |
@@ -440,12 +442,14 @@ All 201 events in April 2027 (meetups and online included): [events/by-month/202
 | **React Summit Asia** | 2027-04-15 to 2027-04-19 | Singapore | [Register ↗](https://dev.events/conferences/react-summit-asia-kbvikigm) |
 | **SUGCON Europe 2027** | 2027-04-15 to 2027-04-16 | Alicante (Spain) | [Register ↗](https://europe.sugcon.events) |
 | **Digital Crafts Day 2027** | 2027-04-16 | Weiden in der Oberpfalz (Germany) | [Register ↗](https://dc-nordoberpfalz.de/DigitalCraftsDay/2027) |
+| **KCD Cairo 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-04-16 | Cairo (Egypt) | [Register ↗](https://www.kcdcairo.com/) |
 | **PyCon CZ 2027** | 2027-04-16 to 2027-04-18 | Pilsen (Czechia) | [Register ↗](https://cz.pycon.org/2027/) |
 | **PyTexas 2027** | 2027-04-16 to 2027-04-18 | Austin | [Register ↗](https://dev.events/conferences/py-texas-2027-sioa7qow) |
 | **SREday San Francisco 2027 Q2** | 2027-04-16 | San Francisco, CA (USA) | [Register ↗](https://sreday.com/2027-san-francisco-q2/) |
 | **Tech Passion Day 2027** | 2027-04-16 | Copenhagen | [Register ↗](https://techpassionday.com/2027) |
 | **ELC Conference** | 2027-04-17 | Prague | [Register ↗](https://dev.events/conferences/elc-conference-4v0nbak5) |
 | **Java Day Istanbul** | 2027-04-17 | Istanbul | [Register ↗](https://dev.events/conferences/java-day-istanbul-e-dno8bh) |
+| **KCD Hyderabad 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-04-17 | Hyderabad (India) | [Register ↗](https://kcdhyd.in/) |
 | **Orlando Code Camp 2027** | 2027-04-17 | Sanford, FL (USA) | [Register ↗](https://orlandocodecamp.com/) |
 | **All Things AI 2027** | 2027-04-18 to 2027-04-20 | Raleigh, NC (USA) | [Register ↗](https://events.allthingsai.org/events/all-things-ai-2027) |
 | **Arc of AI 2027** | 2027-04-19 to 2027-04-22 | Austin, TX (USA) | [Register ↗](https://www.arcofai.com/) |
@@ -474,6 +478,7 @@ All 201 events in April 2027 (meetups and online included): [events/by-month/202
 | **AGC Partners European Software Summit 2027** | 2027-04-23 | London, United Kingdom | [Register ↗](https://www.agcpartners.com/events/agc-partners-european-software-summit) |
 | **KCD Texas 2027** | 2027-04-23 | Austin, TX (USA) | [Register ↗](https://pretalx.com/kcd-texas-2027/) |
 | **BSidesCharm2027** | 2027-04-24 to 2027-04-25 | Baltimore, MD (USA) | [Register ↗](https://bsidescharm.org/) |
+| **KCD Guadalajara** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-04-24 | Guadalajara (Mexico) | [Register ↗](https://community2.cncf.io/kcd-guadalajara/) |
 | **STAREAST 2027** | 2027-04-25 to 2027-04-30 | Orlando | [Register ↗](https://dev.events/conferences/stareast-2027-7tbamlbb) |
 | **JCON EUROPE** | 2027-04-26 to 2027-04-29 | Cologne, Germany | [Register ↗](https://2027.europe.jcon.one) |
 | **TokioConf 2027** | 2027-04-26 to 2027-04-27 | Portland | [Register ↗](https://dev.events/conferences/tokio-conf-2027-binm2zuf) |
@@ -496,9 +501,9 @@ All 201 events in April 2027 (meetups and online included): [events/by-month/202
 </details>
 
 <details>
-<summary><b>May 2027</b> (111 conferences, 169 events in all)</summary>
+<summary><b>May 2027</b> (114 conferences, 174 events in all)</summary>
 
-All 169 events in May 2027 (meetups and online included): [events/by-month/2027-05.md](events/by-month/2027-05.md)
+All 174 events in May 2027 (meetups and online included): [events/by-month/2027-05.md](events/by-month/2027-05.md)
 
 | Conference | Date | Location | |
 |:--|:--|:--|:-:|
@@ -544,8 +549,11 @@ All 169 events in May 2027 (meetups and online included): [events/by-month/2027-
 | **EU-Startups Summit 2027** | 2027-05-13 to 2027-05-14 | Valletta, Malta | [Register ↗](https://www.eu-startups.com/summit/) |
 | **Open Data Hub Day 2027** | 2027-05-13 | Bolzano (Italy) | [Register ↗](https://opendatahub.com/events/day27/) |
 | **PLATFORMday London 2027 Q2** | 2027-05-13 | London (UK) | [Register ↗](https://platformday.com/2027-london-q2/) |
+| **Security BSides Budapest 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-05-13 | Budapest (Hungary) | [Register ↗](https://bsidesbud.com/) |
 | **phpday 2027** | 2027-05-13 to 2027-05-14 | Verona (Italy) | [Register ↗](https://www.phpday.it/) |
 | **Day of Data 2027** | 2027-05-14 to 2027-05-15 | Jacksonville, FL (USA) | [Register ↗](https://dayofdata.org/jax) |
+| **Ekoparty Security Conference 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-05-14 to 2027-05-15 | Fort Lauderdale, FL (USA) | [Register ↗](https://www.ekoparty.org/miami) |
+| **BSidesDayton 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-05-15 | Dayton, OH (USA) | [Register ↗](https://bsidesdayton.com/) |
 | **Devopsdays Belo Horizonte** | 2027-05-15 | Belo Horizonte (Brazil) | [Register ↗](https://devopsdays.org/events/2027-belo-horizonte) |
 | **Dutch Blockchain Week 2027** | 2027-05-17 to 2027-05-23 | Amsterdam | [Register ↗](https://dev.events/conferences/dutch-blockchain-week-2027-5ktwo30e) |
 | **DynamicsCon 2027** | 2027-05-17 to 2027-05-20 | Las Vegas | [Register ↗](https://dev.events/conferences/dynamics-con-2027-f0jui7e5) |
@@ -617,9 +625,9 @@ All 169 events in May 2027 (meetups and online included): [events/by-month/2027-
 </details>
 
 <details>
-<summary><b>June 2027</b> (68 conferences, 130 events in all)</summary>
+<summary><b>June 2027</b> (72 conferences, 135 events in all)</summary>
 
-All 130 events in June 2027 (meetups and online included): [events/by-month/2027-06.md](events/by-month/2027-06.md)
+All 135 events in June 2027 (meetups and online included): [events/by-month/2027-06.md](events/by-month/2027-06.md)
 
 | Conference | Date | Location | |
 |:--|:--|:--|:-:|
@@ -637,9 +645,9 @@ All 130 events in June 2027 (meetups and online included): [events/by-month/2027
 | **T-DOSE 2027** | 2027-06-05 to 2027-06-06 | Geldrop (Netherlands) | [Register ↗](https://www.t-dose.org) |
 | **AI Con USA 2027** | 2027-06-06 to 2027-06-11 | Seattle | [Register ↗](https://dev.events/conferences/ai-con-usa-2027-efsrcbcn) |
 | **Nordic Domain Days 2027** | 2027-06-06 to 2027-06-08 | Stockholm | [Register ↗](https://dev.events/conferences/nordic-domain-days-2027-e5hxgyf) |
-| **AI Native DevCon 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-06-07 to 2027-06-09 | London (UK) | [Register ↗](https://aidevcon.io/) |
+| **AI Native DevCon 2027** | 2027-06-07 to 2027-06-09 | London (UK) | [Register ↗](https://aidevcon.io/) |
 | **API Conference London 2027** | 2027-06-07 to 2027-06-11 | London | [Register ↗](https://dev.events/conferences/api-conference-london-2027-09fdhcid) |
-| **CascadiaJS** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-06-07 to 2027-06-08 | Seattle, WA (USA) | [Register ↗](https://cascadiajs.com) |
+| **CascadiaJS** | 2027-06-07 to 2027-06-08 | Seattle, WA (USA) | [Register ↗](https://cascadiajs.com) |
 | **DevOpsCon London 2027** | 2027-06-07 to 2027-06-11 | London | [Register ↗](https://dev.events/conferences/dev-ops-con-london-2027-etdrhrr) |
 | **ELIXIR All Hands 2027** | 2027-06-07 to 2027-06-10 | Budapest | [Register ↗](https://dev.events/conferences/elixir-all-hands-2027-eu7cwtx0) |
 | **IT Security Summit London** | 2027-06-07 to 2027-06-11 | London | [Register ↗](https://dev.events/conferences/it-security-summit-london-asc0ssri) |
@@ -650,6 +658,7 @@ All 130 events in June 2027 (meetups and online included): [events/by-month/2027
 | **Europe's Leading Cyber Security Event \/ Infosecurity Europe** | 2027-06-08 to 2027-06-10 | London | [Register ↗](https://dev.events/conferences/europe-s-leading-cyber-security-event-infosecurity-europe-onaf2vu1) |
 | **Cybersecurity, AI & Future Digital Infrastructure** | 2027-06-09 to 2027-06-11 | Singapore (Singapore) | [Register ↗](https://cyberfuture2027.com) |
 | **Datadog DASH** | 2027-06-09 to 2027-06-10 | New York, USA | [Register ↗](https://dash.datadoghq.com) |
+| **DevTalks 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-06-09 to 2027-06-10 | Bucharest (Romania) | [Register ↗](https://www.devtalks.ro/) |
 | **Hardware Pioneers Max 2027** | 2027-06-09 to 2027-06-10 | London | [Register ↗](https://dev.events/conferences/hardware-pioneers-max-2027-d8-ch7pk) |
 | **ICRAIAS 2027** | 2027-06-09 to 2027-06-11 | Singapore | [Register ↗](https://dev.events/conferences/icraias-2027-sqqn-owd) |
 | **International Conference on Robotics, Artificial Intelligence and Aut…** | 2027-06-09 to 2027-06-11 | Singapore, Singapore | [Register ↗](https://icraias2027.com) |
@@ -671,9 +680,10 @@ All 130 events in June 2027 (meetups and online included): [events/by-month/2027
 | **International PHP Conference Berlin 2027** | 2027-06-14 to 2027-06-18 | Berlin | [Register ↗](https://dev.events/conferences/international-php-conference-berlin-2027-ckm6-geo) |
 | **webinale Berlin 2027** | 2027-06-14 to 2027-06-18 | Berlin | [Register ↗](https://dev.events/conferences/webinale-berlin-2027-kw5atsp) |
 | **Accelerate Tomorrow AI Summit** | 2027-06-15 to 2027-06-16 | Berlin (Germany) | [Register ↗](https://www.acceleratetomorrow.com) |
+| **BC TechDays 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-06-15 to 2027-06-18 | Antwerp (Belgium) | [Register ↗](https://bctechdays.com) |
 | **AGNTSummit Sydney** | 2027-06-16 to 2027-06-17 | Sydney | [Register ↗](https://dev.events/conferences/agnt-summit-sydney-1tzele3z) |
 | **Data Centre North America** | 2027-06-16 to 2027-06-17 | San Jose, CA (USA) | [Register ↗](https://datacentrecongress.com/northamerica) |
-| **ISA OT Cybersecurity Summit** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-06-16 to 2027-06-17 | Athens (Greece) | [Register ↗](https://otcs.isa.org/) |
+| **ISA OT Cybersecurity Summit** | 2027-06-16 to 2027-06-17 | Athens (Greece) | [Register ↗](https://otcs.isa.org/) |
 | **Perspektywy Women in Tech Summit 2027** | 2027-06-16 | Warsaw, Poland | [Register ↗](https://womenintechsummit.pl/) |
 | **Product-Led Summit \/ Seattle** | 2027-06-16 to 2027-06-17 | Seattle | [Register ↗](https://dev.events/conferences/product-led-summit-seattle-gmg8-ai3) |
 | **Data CÃ©ilÃ­ 2027** | 2027-06-17 to 2027-06-18 | Dublin | [Register ↗](https://www.dataceili.ie) |
@@ -684,11 +694,13 @@ All 130 events in June 2027 (meetups and online included): [events/by-month/2027
 | **VibeKode Conference 2027** | 2027-06-21 to 2027-06-25 | Munich | [Register ↗](https://dev.events/conferences/vibe-kode-conference-2027-hca14fcl) |
 | **VibeKode Munich 2027** | 2027-06-21 to 2027-06-25 | Munich | [Register ↗](https://dev.events/conferences/vibe-kode-munich-2027-szaqgjqu) |
 | **Voxxed Days Luxembourg 2027** | 2027-06-21 to 2027-06-22 | Luxembourg (Luxembourg) | [Register ↗](https://luxembourg.voxxeddays.com/en/) |
+| **PlatformCon Live Day London 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-06-22 | London (UK) | [Register ↗](https://platformcon.com/london) |
 | **MWC Shanghai** | 2027-06-23 to 2027-06-25 | Shanghai | [Register ↗](https://dev.events/conferences/mwc-shanghai-b9x7jxqi) |
 | **AI Conf 2027** | 2027-06-24 | Milan (Italy) | [Register ↗](https://www.aiconf.it) |
 | **AWS Community Summit Birmingham 2027** | 2027-06-24 | Birmingham (UK) | [Register ↗](https://www.comsum.co.uk/brum-27) |
 | **Africa Payments & RegTech Forum** | 2027-06-24 | Johannesburg | [Register ↗](https://dev.events/conferences/africa-payments-and-reg-tech-forum-s2a81lvd) |
 | **Cloud Native & Open Source AI Conference 2027** | 2027-06-24 | London | [Register ↗](https://dev.events/conferences/cloud-native-and-open-source-ai-conference-2027-xdplzyvd) |
+| **PlatformCon Live Day New York 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-06-24 | New York, NY (USA) | [Register ↗](https://platformcon.com/new-york) |
 | **TechSummit 2027 in Amsterdam** | 2027-06-24 | Amsterdam (Netherlands) | [Register ↗](https://techsummit.io/amsterdam-2027) |
 | **DWX** | 2027-06-28 to 2027-07-01 | Mannheim (Germany) | [Register ↗](https://www.developer-world.com/dwx) |
 
@@ -703,7 +715,7 @@ All 27 events in July 2027 (meetups and online included): [events/by-month/2027-
 |:--|:--|:--|:-:|
 | **Sunny Tech 2027** | 2027-07-01 to 2027-07-02 | Montpellier (France) | [Register ↗](https://sunny-tech.io/) |
 | **Normandie.ai 2026** | 2027-07-02 | Rouen (France) | [Register ↗](https://normandie.ai) |
-| **Riviera DEV** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-07-05 to 2027-07-07 | Sophia Antipolis (France) | [Register ↗](https://rivieradev.fr/) |
+| **Riviera DEV** | 2027-07-05 to 2027-07-07 | Sophia Antipolis (France) | [Register ↗](https://rivieradev.fr/) |
 | **Signal Week** | 2027-07-06 to 2027-07-07 | Paris | [Register ↗](https://dev.events/conferences/signal-week-vl7ev2oy) |
 | **QCon AI Boston 2027** | 2027-07-08 to 2027-07-09 | Boston | [Register ↗](https://dev.events/conferences/q-con-ai-boston-2027-z-5yysnf) |
 | **ÜberConf** | 2027-07-13 | Denver, United States | [Register ↗](https://uberconf.com/) |
@@ -726,7 +738,7 @@ All 26 events in August 2027 (meetups and online included): [events/by-month/202
 | **DevOpsDays Chicago 2027** | 2027-08-01 | Chicago | [Register ↗](https://devopsdays.org/events/2027-chicago) |
 | **Visual Studio Live! & Artificial Intelligence Live! 2027** | 2027-08-02 to 2027-08-06 | Redmond, WA (USA) | [Register ↗](https://vslive.com/events/microsofthq-2027/home.aspx) |
 | **Ai4 2027** | 2027-08-03 to 2027-08-05 | Las Vegas | [Register ↗](https://dev.events/conferences/ai4-2027-0jqfbvk) |
-| **Association for Software Testing - CAST 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-08-03 to 2027-08-05 | Grand Rapids, MI (USA) | [Register ↗](https://sessionize.com/cast-2027/) |
+| **Association for Software Testing - CAST 2027** | 2027-08-03 to 2027-08-05 | Grand Rapids, MI (USA) | [Register ↗](https://sessionize.com/cast-2027/) |
 | **ClueCon** | 2027-08-09 | Chicago, United States | [Register ↗](https://www.cluecon.com/) |
 | **JuliaCon 2027** | 2027-08-09 to 2027-08-14 | Rhineland Palatinate (Germany) | [Register ↗](https://pretalx.com/juliacon-2027/) |
 | **TechMentor & Cybersecurity Live 2027** | 2027-08-09 to 2027-08-13 | Redmond, WA (USA) | [Register ↗](https://techmentorevents.com/events/microsofthq-2027/home.aspx) |
@@ -738,9 +750,9 @@ All 26 events in August 2027 (meetups and online included): [events/by-month/202
 </details>
 
 <details>
-<summary><b>September 2027</b> (29 conferences, 49 events in all)</summary>
+<summary><b>September 2027</b> (30 conferences, 50 events in all)</summary>
 
-All 49 events in September 2027 (meetups and online included): [events/by-month/2027-09.md](events/by-month/2027-09.md)
+All 50 events in September 2027 (meetups and online included): [events/by-month/2027-09.md](events/by-month/2027-09.md)
 
 | Conference | Date | Location | |
 |:--|:--|:--|:-:|
@@ -754,7 +766,7 @@ All 49 events in September 2027 (meetups and online included): [events/by-month/
 | **CYB3R DAYS Czechia 2027** | 2027-09-07 to 2027-09-08 | Prague (Czechia) | [Register ↗](https://www.cyb3r-days.com) |
 | **Global AI Summit (GAIN) 2027** | 2027-09-07 to 2027-09-09 | Riyadh, SA | [Register ↗](https://globalaisummit.org/) |
 | **RustConf 2027** | 2027-09-07 to 2027-09-10 | Vancouver, BC (Canada) & Online | [Register ↗](https://rustconf.com) |
-| **Agentic Life Sciences Day 2027** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-09-09 | Basel (Switzerland) | [Register ↗](https://www.agenticlifesciencesday.com/) |
+| **Agentic Life Sciences Day 2027** | 2027-09-09 | Basel (Switzerland) | [Register ↗](https://www.agenticlifesciencesday.com/) |
 | **Escape 2027** | 2027-09-09 | Johannesburg | [Register ↗](https://dev.events/conferences/escape-2027-qrigjafz) |
 | **Open Nexus India Featuring: AGNTSummit + KubeCon + CloudNativeCon + O…** | 2027-09-09 | Bengaluru (India) | [Register ↗](https://events.linuxfoundation.org/open-nexus-india/) |
 | **FinovateFall** | 2027-09-13 to 2027-09-15 | New York | [Register ↗](https://dev.events/conferences/finovate-fall-ictxrygf) |
@@ -772,6 +784,7 @@ All 49 events in September 2027 (meetups and online included): [events/by-month/
 | **BASTA! Fall 2027** | 2027-09-28 to 2027-10-01 | Mainz | [Register ↗](https://dev.events/conferences/basta-fall-2027-i4q5xbf3) |
 | **The Things Conference 2027** | 2027-09-28 to 2027-09-29 | Amsterdam | [Register ↗](https://dev.events/conferences/the-things-conference-2027-z-kcs5km) |
 | **Big Data & AI Paris** | 2027-09-29 to 2027-09-30 | Paris, France | [Register ↗](https://myconnectivity.lu/en/event/big-data-ai-paris/) |
+| **Cyber Security For Critical Assets #CS4CA** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2027-09-29 to 2027-09-30 | London (UK) | [Register ↗](https://europe.cs4ca.com/) |
 | **AWS Community Summit 2027** | 2027-09-30 | Manchester (UK) | [Register ↗](https://www.comsum.co.uk) |
 
 </details>
@@ -858,65 +871,64 @@ Jump straight to upcoming in-person events in a country. Each page is rebuilt ni
 
 | Country | Upcoming |
 |:--|--:|
-| [United States](countries/united-states.md) | 579 |
-| [United Kingdom](countries/united-kingdom.md) | 289 |
-| [Germany](countries/germany.md) | 266 |
+| [United States](countries/united-states.md) | 556 |
+| [United Kingdom](countries/united-kingdom.md) | 287 |
+| [Germany](countries/germany.md) | 271 |
 | [Canada](countries/canada.md) | 217 |
-| [India](countries/india.md) | 208 |
-| [France](countries/france.md) | 204 |
-| [Singapore](countries/singapore.md) | 195 |
-| [Australia](countries/australia.md) | 59 |
-| [Spain](countries/spain.md) | 57 |
+| [France](countries/france.md) | 210 |
+| [India](countries/india.md) | 209 |
+| [Singapore](countries/singapore.md) | 196 |
+| [Australia](countries/australia.md) | 63 |
+| [Spain](countries/spain.md) | 56 |
 | [Netherlands](countries/netherlands.md) | 41 |
-| [Italy](countries/italy.md) | 32 |
-| [Nigeria](countries/nigeria.md) | 19 |
+| [Italy](countries/italy.md) | 28 |
+| [Switzerland](countries/switzerland.md) | 18 |
 
 <details>
-<summary><b>Show 52 more countries</b></summary>
+<summary><b>Show 51 more countries</b></summary>
 
 | Country | Upcoming |
 |:--|--:|
-| [Switzerland](countries/switzerland.md) | 17 |
+| [Nigeria](countries/nigeria.md) | 16 |
 | [Japan](countries/japan.md) | 15 |
-| [Poland](countries/poland.md) | 14 |
+| [Poland](countries/poland.md) | 15 |
 | [Portugal](countries/portugal.md) | 11 |
 | [Sweden](countries/sweden.md) | 11 |
-| [South Korea](countries/south-korea.md) | 10 |
-| [United Arab Emirates](countries/united-arab-emirates.md) | 10 |
-| [Brazil](countries/brazil.md) | 9 |
-| [Egypt](countries/egypt.md) | 9 |
+| [United Arab Emirates](countries/united-arab-emirates.md) | 11 |
+| [Brazil](countries/brazil.md) | 10 |
+| [Egypt](countries/egypt.md) | 10 |
 | [Kenya](countries/kenya.md) | 9 |
+| [South Korea](countries/south-korea.md) | 8 |
+| [China](countries/china.md) | 6 |
 | [Indonesia](countries/indonesia.md) | 6 |
 | [Philippines](countries/philippines.md) | 5 |
 | [South Africa](countries/south-africa.md) | 5 |
-| [China](countries/china.md) | 4 |
+| [Taiwan](countries/taiwan.md) | 5 |
 | [Mexico](countries/mexico.md) | 4 |
-| [Taiwan](countries/taiwan.md) | 4 |
 | [Israel](countries/israel.md) | 2 |
 | [Türkiye](countries/t-rkiye.md) | 2 |
 | [Colombia](countries/colombia.md) | 1 |
-| [Pakistan](countries/pakistan.md) | 17 |
-| [Belgium](countries/belgium.md) | 13 |
+| [Belgium](countries/belgium.md) | 14 |
+| [Pakistan](countries/pakistan.md) | 14 |
 | [Czechia](countries/czechia.md) | 13 |
 | [Austria](countries/austria.md) | 9 |
 | [Denmark](countries/denmark.md) | 9 |
+| [Finland](countries/finland.md) | 9 |
 | [Greece](countries/greece.md) | 9 |
-| [Finland](countries/finland.md) | 8 |
 | [Norway](countries/norway.md) | 8 |
-| [Malaysia](countries/malaysia.md) | 6 |
+| [Hungary](countries/hungary.md) | 6 |
 | [Saudi Arabia](countries/saudi-arabia.md) | 6 |
-| [Hungary](countries/hungary.md) | 5 |
 | [Ireland](countries/ireland.md) | 5 |
 | [Latvia](countries/latvia.md) | 5 |
 | [Morocco](countries/morocco.md) | 5 |
+| [Thailand](countries/thailand.md) | 5 |
 | [Estonia](countries/estonia.md) | 4 |
-| [Thailand](countries/thailand.md) | 4 |
+| [Jordan](countries/jordan.md) | 4 |
+| [Malaysia](countries/malaysia.md) | 4 |
 | [Bulgaria](countries/bulgaria.md) | 3 |
-| [Jordan](countries/jordan.md) | 3 |
-| [Nepal](countries/nepal.md) | 3 |
+| [Romania](countries/romania.md) | 3 |
 | [Lithuania](countries/lithuania.md) | 2 |
-| [Romania](countries/romania.md) | 2 |
-| [Rwanda](countries/rwanda.md) | 2 |
+| [Nepal](countries/nepal.md) | 2 |
 | [Serbia](countries/serbia.md) | 2 |
 | [Sri Lanka](countries/sri-lanka.md) | 2 |
 | [Vietnam](countries/vietnam.md) | 2 |
@@ -924,9 +936,9 @@ Jump straight to upcoming in-person events in a country. Each page is rebuilt ni
 | [Cameroon](countries/cameroon.md) | 1 |
 | [Chile](countries/chile.md) | 1 |
 | [Croatia](countries/croatia.md) | 1 |
-| [Ghana](countries/ghana.md) | 1 |
 | [Peru](countries/peru.md) | 1 |
 | [Qatar](countries/qatar.md) | 1 |
+| [Rwanda](countries/rwanda.md) | 1 |
 | [Tunisia](countries/tunisia.md) | 1 |
 
 </details>
