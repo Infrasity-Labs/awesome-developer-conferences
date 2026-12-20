@@ -10,7 +10,6 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | DevFest Yola 2026 | 2026-12-19 | Jimeta, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-yola-presents-devfest-yola-2026/) |
 | DevFest Kigali 2026: Build, Secure, Scale in the Agentic Era | 2026-12-19 | Kigali, Rwanda | [↗](https://gdg.community.dev/events/details/google-gdg-kigali-presents-devfest-kigali-2026-build-secure-scale-in-the-agentic-era/) |
 | DevFest EL Jadida 2026 | 2026-12-19 to 2026-12-20 | El Jadida (Morocco) | [↗](https://gdg.community.dev/events/details/google-gdg-el-jadida-presents-devfest-el-jadida-2026/) |
-| DevFest Dutse '26 | 2026-12-19 | Dutse, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-dutse-presents-devfest-dutse-26/) |
 | DevFest Morocco 26 | 2026-12-19 | Marrakesh, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-marrakesh-presents-devfest-morocco-26/) |
 | From Developer to AI Engineer: Biweekly Live Developer Series | 2026-12-19 | Port Harcourt, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-port-harcourt-presents-from-developer-to-ai-engineer-biweekly-live-developer-series-2026-12-19/) |
 | Devfest 2026 | 2026-12-19 | Osogbo (Nigeria) | [↗](https://gdg.community.dev/events/details/google-gdg-osogbo-presents-devfest-2026-building-safe-secure-amp-scalable-solutions-with-ai-and-cloud-for-local-impact/) |

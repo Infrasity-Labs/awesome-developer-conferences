@@ -6,7 +6,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Beyond the Feature: How Do We Build True Innovation Moats That Competitors Cannot Easily Replicate? | 2026-12-19 | Bengaluru, IN | [↗](https://lu.ma/39738mc4) |
 | SciPy India | 2026-12-19 to 2026-12-20 | Chennai (India) | [↗](https://scipy.in/2026/) |
 | DevFest 2026：Recap of 2026 | 2026-12-19 | Tianjin, China | [↗](https://gdg.community.dev/events/details/google-gdg-tianjin-presents-devfest-2026recap-of-2026/) |
 | DevFest Nepal 2026 | 2026-12-19 | Kathmandu, Nepal | [↗](https://gdg.community.dev/events/details/google-gdg-kathmandu-presents-devfest-nepal-2026/) |
@@ -41,7 +40,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | 【GDG on Campus NCU｜期末專案成果分享會 🚀】 | 2026-12-19 | Taoyuan, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-central-university-taoyuan-city-taiwan-presents-gdg-on-campus-ncuqi-mo-zhuan-an-cheng-guo-fen-xiang-hui/) |
 | Agara Walks & Filter Kaapi: '26 Reflections & '27 Resolutions | 2026-12-19 | Bengaluru, IN | [↗](https://lu.ma/2ikl6xak) |
 | Gemini 4 Build Day | 2026-12-19 | Bengaluru, IN | [↗](https://lu.ma/78lctti2) |
-| The Trust Equation | 2026-12-19 | Bengaluru, IN | [↗](https://lu.ma/mvufal02) |
 | The Big Aaaaart Walk (Global Edition)- Bangalore | 2026-12-19 | Bengaluru, IN | [↗](https://lu.ma/xmq5pd2q) |
 | Good Drinks, Bad Gifts \| 20s-30s X'Mas Social Mixer | 2026-12-19 | Singapore, SG | [↗](https://lu.ma/jqrd4m1a) |
 | CONVERGE'26! Bought to you by GDG MSIT in collaboration with GDG TMSL | 2026-12-19 | Kolkata, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-techno-main-salt-lake-kolkata-india-presents-converge26-bought-to-you-by-gdg-msit-in-collaboration-with-gdg-tmsl/) |
@@ -68,13 +66,11 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | AI Product Management Meetup | 2026-12-19 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/ai-product-management-meetup/4700031123357307) |
 | AI-Native Experience Day | 2026-12-19 | Bengaluru, KA, IN | [↗](https://allevents.in/bengaluru/ai-native-experience-day/4700031272581231) |
 | Year-End Startup Gathering | 2026-12-19 | Doha, Qatar | [↗](https://www.startupgrind.com/events/details/startup-grind-doha-presents-year-end-startup-gathering/) |
-| A Very Merry 3D Christmas | 2026-12-19 | Bengaluru, IN | [↗](https://lu.ma/aic-christmas) |
 | Creators & Influencers Mixer - Bangalore | 2026-12-19 | Bengaluru, IN | [↗](https://lu.ma/52cu7jmz) |
 | Furoshiki Bag Workshop | 2026-12-19 | Singapore, SG | [↗](https://lu.ma/uz57gsa9) |
 | The Good Mile by RDFD - A bakery run for good | 2026-12-19 | Singapore, SG | [↗](https://lu.ma/rdfd-tgm) |
 | 🚀 GDG on Campus MVGR – Antigravity & Build with AI \| Explore, Experiment & Build | 2026-12-19 | Vizianagaram, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-maharaj-vijayaram-gajapathi-raj-college-of-engineering-vizianagaram-india-presents-gdg-on-campus-mvgr-antigravity-amp-build-with-ai-explore-experiment-amp-build/) |
 | Santa Doesn't Know U Like I Do: UI/UX Study Jam | 2026-12-19 | Manila, Philippines | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-polytechnic-university-of-the-philippines-manila-philippines-presents-santa-doesnt-know-u-like-i-do-uiux-study-jam/) |
-| ゼロから始める地図プログラミング | 2026-12-19 | Takamatsu, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-shikoku-presents-zerokarashi-merudi-tu-puroguramingu/) |
 | Gemini 4 — Idea Sprints: Road to MVP | 2026-12-19 | Pune, India | [↗](https://gdg.community.dev/events/details/google-gdg-pune-presents-gemini-4-idea-sprints-road-to-mvp/) |
 | 2026 SSU DEVCON Day 2 | 2026-12-19 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-soongsil-university-seoul-south-korea-presents-2026-ssu-devcon-day-2/) |
 | The hirist techground | 2026-12-19 | Bengaluru, IN | [↗](https://lu.ma/5a5y0igr) |
@@ -122,7 +118,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | The (Offline) Writers' Room #17 \| New Year Edition | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/kh7qy16f) |
 | AR Digital Fashion × Snapchat - Christmas Edition | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/24mtsc4u) |
 | Women's Research Paper Club | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/th5f6goj) |
-| Let's Discuss the future of Job Market | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/5y6p0l2r) |
 | To be discussed: The Correspondent by Virginia Evans | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/yddm7s76) |
 | Skill Boost Jam: Virtual Masterclass 01- Build Your First React Website | 2026-12-20 | Chandigarh, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chandigarh-university-chandigarh-india-presents-skill-boost-jam-virtual-masterclass-01-build-your-first-react-website/) |
 | The FOUNDERS CIRCLE ( Hyderabad's private founder problem-solving forum ) | 2026-12-20 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/the-founders-circle-hyderabads-private-founder-problem-solving-forum-tickets/80005522516939) |
