@@ -1,13 +1,10 @@
 # Developer Events in Australia
 
-63 upcoming events. [Back to the full directory](../README.md)
+62 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |
-| 12th International Conference on AI Driven Data Systems (AIDDS 2026) | 2026-12-19 | Sydney, NS, AU | [↗](https://allevents.in/sydney/12th-international-conference-on-ai-driven-data-systems-aidds-2026/80003711457105) |
-| AHOY DAYS SERVING SUMMER | 2026-12-19 | Sydney, AU | [↗](https://lu.ma/gcn4c1j9) |
-| Aloha Saturdays - International Social + Latin Party | 2026-12-19 | Sydney, AU | [↗](https://lu.ma/y9ngmyj0) |
 | Breakast at Vogue: Women in Business with Konnectile [5th Edition] | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/konnec-mhxe) |
 | AI Data Centres × Australia's Future Power Systems | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/0qg0mstw) |
 | HackerX - Sydney (AI) - Employer Ticket - 12/21 | 2026-12-21 | Sydney, NS, AU | [↗](https://allevents.in/sydney/hackerx-sydney-ai-employer-ticket-12-21/100001980430990404) |
@@ -21,6 +18,7 @@
 | Sydney AI meetup - Emerging Technologies and Market Trends | 2027-01-21 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/sydney-ai-meetup-emerging-technologies-and-market-trends-tickets-2004870644066) |
 | HAPPY STARTUP™ – Connecting Startups, Investors & Universities \| Sydney | 2027-01-22 to 2027-01-24 | Sydney, NS, AU | [↗](https://allevents.in/sydney/happy-startup-connecting-startups-investors-and-universities-sydney/100001994916896138) |
 | Omarchy Sydney | 2027-01-27 | Sydney, AU | [↗](https://lu.ma/rd7k3of1) |
+| AI × Robotics: Hands-On Discovery Workshop with a University Expert | 2027-01-27 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-×-robotics-hands-on-discovery-workshop-with-a-university-expert/100002006811072941) |
 | Save the date as we kick off 2027 | 2027-02-03 | Sydney, AU | [↗](https://lu.ma/9y4hg4ae) |
 | I Have No Idea and I Must Code | 2027-02-04 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-i-have-no-idea-and-i-must-code/) |
 | Microsoft Ignite //localhost | 2027-02-09 | North Sydney, AU | [↗](https://lu.ma/znxbk33o) |
@@ -44,6 +42,7 @@
 | Protecting the Ocean’s Living Skin | 2027-03-09 | Sydney, AU | [↗](https://lu.ma/no2d6fvl) |
 | Breaking Barriers 2027: An IWD Summit for Women in Digital Marketing & Tech | 2027-03-10 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/breaking-barriers-2027-an-iwd-summit-for-women-in-digital-marketing-tech-tickets-2005734626260) |
 | Beyond the numbers: Is climate reporting delivering? | 2027-03-10 | Sydney, AU | [↗](https://lu.ma/zpwn1id9) |
+| Closing Australia’s Nature Finance Gap: What the Latest Spend Data Tells Us | 2027-03-10 | Sydney, AU | [↗](https://lu.ma/tp26wpix) |
 | Climate Reporting: Reported. Now What? Turning Climate Reporting into Investment and Resilience Decisions | 2027-03-11 | Sydney, AU | [↗](https://lu.ma/7em2rntk) |
 | Programmable 2027 - Melbourne | 2027-03-16 | Melbourne | [↗](https://dev.events/conferences/programmable-2027-melbourne-w1-hgrrf) |
 | Programmable 2027 | 2027-03-16 | Melbourne (Australia) | [↗](https://programmable.tech) |

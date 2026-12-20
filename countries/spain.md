@@ -1,12 +1,9 @@
 # Developer Events in Spain
 
-56 upcoming events. [Back to the full directory](../README.md)
+54 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Liquid Galaxy general MEET | 2026-12-19 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-liquid-galaxy-general-meet/) |
-| Taller de FUP I | 2026-12-19 | UCAM Catholic University of Murcia, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-de-fup-i/) |
-| Taller de Base de Datos (2º Año) | 2026-12-19 | UCAM Catholic University of Murcia, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-de-base-de-datos-2o-ano/) |
 | Code Gym S01 - Data Analyst | 2026-12-21 | Ourense, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-ourense-presents-code-gym-s01-data-analyst/) |
 | Taller de POO (Online) | 2026-12-21 | UCAM Catholic University of Murcia, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-de-poo-online/) |
 | Taller Arquitectura de los computadores | 2026-12-28 | UCAM Catholic University of Murcia, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ucam-murcia-spain-presents-taller-arquitectura-de-los-computadores-1/) |
@@ -18,6 +15,7 @@
 | ADK workshop for the Liquid Galaxy community, by Google Developer Expert Victor Sanchez | 2027-01-21 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-adk-workshop-for-the-liquid-galaxy-community-by-google-developer-expert-victor-sanchez/) |
 | Devopsdays Vitoria | 2027-01-23 | Vitoria (Spain) | [↗](https://devopsdays.org/events/2027-vitoria) |
 | Integrated Systems Europe (ISE) 2027 | 2027-02-02 to 2027-02-05 | Barcelona, Spain | [↗](https://www.iseurope.org) |
+| Ask US Anything about Liquid Galaxy and GSoC, session 2 | 2027-02-06 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-ask-us-anything-about-liquid-galaxy-and-gsoc-session-2/) |
 | Global Power Platform Bootcamp Barcelona 2027 | 2027-02-19 to 2027-02-20 | Barcelona (Spain) | [↗](https://powerplatformbcn.cat) |
 | Global AI Bootcamp 2027 | 2027-02-20 | Castelló de la Plana (Spain) | [↗](https://www.globalaicastellon.es/) |
 | Global Power Platform & Agent Bootcamp Madrid 2027 | 2027-02-20 | Madrid (Spain) | [↗](https://www.meetup.com/es-ES/Power-Platform-Madrid/) |

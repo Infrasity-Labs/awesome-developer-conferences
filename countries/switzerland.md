@@ -1,9 +1,10 @@
 # Developer Events in Switzerland
 
-18 upcoming events. [Back to the full directory](../README.md)
+19 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
+| GDG Cloud Zürich – 21 January 2027 Meetup (#41) | 2027-01-21 | Zürich, Switzerland | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-zurich-presents-gdg-cloud-zurich-21-january-2027-meetup-41/) |
 | Voxxed Days Ticino | 2027-02-19 | Lugano (Switzerland) | [↗](https://ticino.voxxeddays.ch/) |
 | Mountain Camp | 2027-03-02 to 2027-03-04 | Davos, Switzerland | [↗](https://drupalmountaincamp.ch) |
 | Health Tech Global Summit 2027 | 2027-03-02 to 2027-03-04 | Basel, Switzerland | [↗](https://health.tech/) |

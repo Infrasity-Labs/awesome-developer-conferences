@@ -6,22 +6,24 @@ Developer conferences and community events across South America. [Back to the di
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| DevFest Open Lima 2026 | 2026-12-19 | Lima, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-open-presents-devfest-open-lima-2026/) |
-| TsáchiTech Fest | 2026-12-19 | Santo Domingo, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-santo-domingo-de-los-tsachilas-presents-tsachitech-fest/) |
 | DevFest Caracas 2026 \| Computación acelerada para IA: introducción a las TPUs | 2026-12-21 | Caracas, Venezuela | [↗](https://gdg.community.dev/events/details/google-gdg-caracas-presents-devfest-caracas-2026-computacion-acelerada-para-ia-introduccion-a-las-tpus/) |
 | Do Zero ao Deploy: Desenvolvimento do App do DevFest com Gemini 4 Neon no Google AI Studio | 2026-12-21 | São José dos Campos, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-sao-jose-dos-campos-presents-do-zero-ao-deploy-desenvolvimento-do-app-do-devfest-com-gemini-4-neon-no-google-ai-studio/) |
+| DevFest Caracas 2026 \| Sesión especial virtual: Gemma 4 y TPUs | 2026-12-21 | Caracas, Venezuela | [↗](https://gdg.community.dev/events/details/google-gdg-caracas-presents-devfest-caracas-2026-sesion-especial-virtual-gemma-4-y-tpus/) |
 | Thinking Days #2: De la pizarra al código | 2026-12-22 | Quito, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-quito-presents-thinking-days-2-de-la-pizarra-al-codigo/) |
 | Informal Meetup - Virtual | 2026-12-24 | Sincelejo, Colombia | [↗](https://gdg.community.dev/events/details/google-gdg-sincelejo-presents-informal-meetup-virtual-2026-12-24/) |
 | Bate-Papo: O Futuro da IA | 2026-12-25 | Barueri, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-barueri-presents-bate-papo-o-futuro-da-ia/) |
 | TECH SUMMIT CAFÉ EM CODIGO 2027 | 2027-01-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/tech-summit-cafÉ-em-codigo-2027/4700031205397457) |
 | Devopsdays Vitoria | 2027-01-23 | Vitória, ES (Brazil) | [↗](https://devopsdays.org/events/2027-vitoria) |
 | HackerX - São Paulo (AI) - Employer Ticket - 1/28 | 2027-01-28 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/hackerx-são-paulo-ai-employer-ticket-1-28/100002004498693552) |
+| ¡Postúlate a nuestra "Batalla de Pitch Global"! Startup Grind - Capítulo Mérida | 2027-02-25 | Merida, Venezuela | [↗](https://www.startupgrind.com/events/details/startup-grind-merida-presents-postulate-a-nuestra-batalla-de-pitch-global-startup-grind-capitulo-merida/) |
 | GITEX AI LATAM | 2027-03-16 | São Paulo, Brazil | [↗](https://www.gitexlatam.com) |
 | Nerdearla Chile 2027 | 2027-04-15 to 2027-04-17 | Santiago (Chile) | [↗](https://nerdearla.com/chile/) |
 | Devopsdays Belo Horizonte | 2027-05-15 | Belo Horizonte (Brazil) | [↗](https://devopsdays.org/events/2027-belo-horizonte) |
 | Devopsdays Curitiba | 2027-08-21 | Curitiba (Brazil) | [↗](https://devopsdays.org/events/2027-curitiba) |
 | Devopsdays Feira de Santana | 2027-09-04 | Feira de Santana (Brazil) | [↗](https://devopsdays.org/events/2027-feira-de-santana) |
 | DevFest Belo Horizonte | 2027-11-27 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-devfest-belo-horizonte-3/) |
+| DevFest Open Lima 2026 | 2026-12-19 | Lima, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-open-presents-devfest-open-lima-2026/) |
+| TsáchiTech Fest | 2026-12-19 | Santo Domingo, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-santo-domingo-de-los-tsachilas-presents-tsachitech-fest/) |
 | Papo sobre AGNO e o incidente OpenAI x Hugging Face | 2026-12-17 | Foz do Iguaçu, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-foz-do-iguacu-presents-papo-sobre-agno-e-o-incidente-openai-x-hugging-face/) |
 | Lo construí con IA | 2026-12-17 | Cochabamba, Bolivia | [↗](https://gdg.community.dev/events/details/google-gdg-cochabamba-presents-lo-construi-con-ia/) |
 | Cloud Lab BH #05 | 2026-12-17 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-05/) |
@@ -35,12 +37,3 @@ Developer conferences and community events across South America. [Back to the di
 | Cloud Lab BH #04 | 2026-12-15 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-04/) |
 | There Are No Strings on Me: Autonomous Mobile Agents with Direct Silicon Control | 2026-12-15 | Sucre, Bolivia | [↗](https://gdg.community.dev/events/details/google-gdg-sucre-presents-there-are-no-strings-on-me-autonomous-mobile-agents-with-direct-silicon-control/) |
 | NXTP Tech Dinner | 2026-12-14 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/nxtp-tech-dinner/4700031181684506) |
-| Devopsdays Recife | 2026-12-12 | Recife (Brazil) | [↗](https://devopsdays.org/events/2026-recife) |
-| DevFest Chimbote 2026 | 2026-12-12 | Chimbote, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-chimbote-presents-devfest-chimbote-2026/) |
-| DevFest Cuenca 2026 | 2026-12-12 | Cuenca, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-cuenca-presents-devfest-cuenca-2026/) |
-| DevFest Nova Lima 2026: Da ideia à aplicação com IA | 2026-12-12 | Nova Lima, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-nova-lima-presents-devfest-nova-lima-2026-da-ideia-a-aplicacao-com-ia/) |
-| Devfest Salvador 2026 | 2026-12-12 | Salvador, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-salvador-presents-devfest-salvador-2026/) |
-| TechDay - GDG Blumenau - Último Encontro do Ano! | 2026-12-12 | Blumenau, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-blumenau-presents-techday-gdg-blumenau-ultimo-encontro-do-ano/) |
-| Hackathon DevFest Lima 2026 | 2026-12-12 | Lima, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-lima-presents-hackathon-devfest-lima-2026/) |
-| Christmas Picnic 🎄🎁🍪🧺 | 2026-12-12 | Callao, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-callao-presents-christmas-picnic/) |
-| Criação de Agentes de IA com Google ADK | 2026-12-12 | Goiania, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-goiania-presents-criacao-de-agentes-de-ia-com-google-adk/) |

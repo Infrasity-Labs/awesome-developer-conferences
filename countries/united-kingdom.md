@@ -1,24 +1,9 @@
 # Developer Events in United Kingdom
 
-287 upcoming events. [Back to the full directory](../README.md)
+285 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| ALO REGENT STREET: ALO RUNNERS CLUB | 2026-12-19 | London, GB | [↗](https://lu.ma/3pi7hkig) |
-| An Introduction to Nature Journaling (with tea!) | 2026-12-19 | London, GB | [↗](https://lu.ma/5w5h2f4o) |
-| Make Your 2027 Bingo Card: A New Year's Resolution Workshop | 2026-12-19 | London, GB | [↗](https://lu.ma/2z6qn7r7) |
-| Hot Sculpt: Drake Vs Rihanna Vs Future | 2026-12-19 | London, GB | [↗](https://lu.ma/oj9u2bua) |
-| The Girl's Apartment: Friendsmas | 2026-12-19 | London, GB | [↗](https://lu.ma/nty1x3qy) |
-| Habeenkii Haweenka - End Of Year Baraanbur Night! | 2026-12-19 | London, GB | [↗](https://lu.ma/mpkumdri) |
-| Winter Solstice Tea Social | 2026-12-19 | London, GB | [↗](https://lu.ma/g16117cm) |
-| AI for Analytics Meetup \| DATO London | 2026-12-19 | London, GB | [↗](https://lu.ma/mjegjty4) |
-| Екскурсія в Музей визвольної боротьби ім. Степана Бандери та Архів ОУН | 2026-12-19 | London, GB | [↗](https://lu.ma/yyod0soz) |
-| Founders Running Club :: London | 2026-12-19 | London, GB | [↗](https://lu.ma/founders-la71) |
-| 🎮 Daddies & Diapers: Games Night – December Edition! | 2026-12-19 | London, GB | [↗](https://lu.ma/swy0k3sa) |
-| Easy Long Run | 2026-12-19 | London, GB | [↗](https://lu.ma/3t3a8d73) |
-| Girly Games Night | 2026-12-19 | London, GB | [↗](https://lu.ma/qz2pfids) |
-| Slow Mornings x @ogoisfooding presents: Puff Puff Café | 2026-12-19 | London, GB | [↗](https://lu.ma/bweduole) |
-| Orin Ìyìn | 2026-12-19 | London, GB | [↗](https://lu.ma/fg3hsmd2) |
 | HackWimbledon December #2 | 2026-12-20 | London, GB | [↗](https://lu.ma/s88rjney) |
 | SIST8RS Vision Board Workshop | 2026-12-20 | London, GB | [↗](https://lu.ma/srsxoogw) |
 | Father's world: Fathers and Mothers chat @ Mentivity house | 2026-12-20 | London, GB | [↗](https://lu.ma/os5s6now) |
@@ -62,6 +47,7 @@
 | THE LINK UP | 2027-01-01 | London, GB | [↗](https://lu.ma/ue2sp48f) |
 | 🥞Offline Women Brunch (Food & Coffee) | 2027-01-02 | London, GB | [↗](https://lu.ma/dy396k9t) |
 | ZOUK LOVE NEW YEAR EDITION ✨🥂 | 2027-01-02 | London, GB | [↗](https://lu.ma/zouklovenewyear2027) |
+| Urban Rise 2027 Workshop Money reset | 2027-01-02 | London, GB | [↗](https://lu.ma/3w28ux26) |
 | Purrlates - Kitten & Pilates | 2027-01-03 | London, GB | [↗](https://lu.ma/bskiiytc) |
 | Pilates at CrateSJS | 2027-01-04 | London, GB | [↗](https://lu.ma/du0t036d) |
 | Media, Entertainment & Tech Networking London \| Business Leaders & Founders | 2027-01-05 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/media-entertainment-tech-networking-london-business-leaders-founders-tickets-2005570242584) |
@@ -94,6 +80,7 @@
 | ONTHENEEDLE: Beginner sewing workshop for Somali mums (North LONDON) | 2027-01-08 | London, GB | [↗](https://lu.ma/c83vhpkx) |
 | 2027 Reset: Build Your Career & Personal Brand Strategy | 2027-01-08 | London, GB | [↗](https://lu.ma/3eiem41j) |
 | The Live Game Show | 2027-01-08 | London, GB | [↗](https://lu.ma/bgfwxoqx) |
+| Maraoke: A party! With karaoke! And video game jokes??? | 2027-01-08 | London, GB | [↗](https://lu.ma/cnmwmyfl) |
 | ONTHENEEDLE: Upcycling Workshops (North LONDON) | 2027-01-09 | London, GB | [↗](https://lu.ma/vgt33y50) |
 | Palm Reading @ Corgi Cafe | 2027-01-09 | London, GB | [↗](https://lu.ma/mtk7076a) |
 | Rooted & Aligned | 2027-01-09 | London, GB | [↗](https://lu.ma/6gyceoa2) |
@@ -110,6 +97,7 @@
 | January Sunday Roast Club | 2027-01-10 | London, GB | [↗](https://lu.ma/tgwtan2d) |
 | ONTHENEEDLE: beginner alteration class ( London) | 2027-01-10 | London, GB | [↗](https://lu.ma/ahrp5g6p) |
 | a little room… with Ania Koscianska | 2027-01-10 | London, GB | [↗](https://lu.ma/mfjh8ir6) |
+| Let’s Play presents COLOUR + DOODLE | 2027-01-10 | London, GB | [↗](https://lu.ma/zunqpeaa) |
 | The Price of Quill & Ink | 2027-01-11 | London, GB | [↗](https://lu.ma/25d74k13) |
 | Reset & Recharge: Lunchtime practices for calm, energy and resilience with Nina Deerfield | 2027-01-11 | London, GB | [↗](https://lu.ma/qcvr9c8p) |
 | Campaign Lab Winter Hack Night! | 2027-01-11 | London, GB | [↗](https://lu.ma/0fthrg75) |
@@ -130,6 +118,7 @@
 | Charlie Bravo SOS Press Preview & Launch Party (Food🍕 & Drinks😉) | 2027-01-12 | London, GB | [↗](https://lu.ma/cejz67ne) |
 | The Next Generation with Sarah Bool | 2027-01-12 | London, GB | [↗](https://lu.ma/y1df414p) |
 | Michael Jackson Deep Listening Session | 2027-01-12 | London, GB | [↗](https://lu.ma/chz9s6mk) |
+| London Fund Industry January 2027 Mayfair (Tech Sector) Networking | 2027-01-12 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-fund-industry-january-2027-mayfair-tech-sector-networking-tickets-1999675466149) |
 | The London Network Event , Startup Founders, Tech Entrepreneurs, Investors | 2027-01-13 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-london-network-event-startup-founders-tech-entrepreneurs-investors-tickets-2001549917684) |
 | Peer Exchange Group Training | 2027-01-13 | London, GB | [↗](https://lu.ma/p95tt2yt) |
 | Debt or Equity? Funding Growth with Creative UK and un:hurd | 2027-01-13 | London, GB | [↗](https://lu.ma/mtuk-k1na) |
@@ -181,6 +170,7 @@
 | Backgammon Social x KINZ | 2027-01-17 | London, GB | [↗](https://lu.ma/backga-d2pj) |
 | Pilates, Sound & Pages | 2027-01-17 | London, GB | [↗](https://lu.ma/9j098eyg) |
 | The Sunday Lunch Club #01 — Around the World 🌍 | 2027-01-17 | London, GB | [↗](https://lu.ma/mkatwcfe) |
+| LEARN AND PLAY JAPANESE MAHJONG | 2027-01-17 | London, GB | [↗](https://lu.ma/julfgog3) |
 | Split the G - Happy Hour | 2027-01-18 | London, GB | [↗](https://lu.ma/byhzne6p) |
 | BB @ WeWork | 2027-01-18 | London, GB | [↗](https://lu.ma/yk5fchx5) |
 | Livery Wine Tasting | 2027-01-18 | London, GB | [↗](https://lu.ma/qse3enw3) |
@@ -190,6 +180,7 @@
 | January Meetup | 2027-01-18 | London, GB | [↗](https://lu.ma/wpitlp5d) |
 | SafetyWing Supper Club in London 🌟 | 2027-01-18 | London, GB | [↗](https://lu.ma/dmwy6ahz) |
 | PGC After Dark: AppsFlyer x Fluent x DT | 2027-01-18 | London, GB | [↗](https://lu.ma/g3ujth8o) |
+| TEiP ST PANCRAS • Season Finale: PRESENCE \| Thought Experiments in Public | 2027-01-18 | London, GB | [↗](https://lu.ma/37n14huf) |
 | Tech Startup Networking London- Series A / Venture Capital Networking Event | 2027-01-19 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/tech-startup-networking-london-series-a-venture-capital-networking-event-tickets-2001178630153) |
 | NEA x Spiko CFO Breakfast | 2027-01-19 | London, GB | [↗](https://lu.ma/gcnsltg1) |
 | Build your 2027 budget with AI. Pressure-test it with finance experts. | 2027-01-19 | London, GB | [↗](https://lu.ma/vf9t3l3s) |
@@ -210,9 +201,15 @@
 | Dream and Run London \| HelpBnk x Rox Queens - LONDON EVENT | 2027-01-19 | London, GB | [↗](https://lu.ma/8yc7xyo5) |
 | Sports, Fitness & Wellness Networking London \| Founders & Investors | 2027-01-19 | London, GB | [↗](https://lu.ma/ntl-355t) |
 | Startup & Innovation Networking London \| Founders & Entrepreneurs | 2027-01-19 | London, GB | [↗](https://lu.ma/ntl-ubxi) |
+| Clinical Product Panel: How to Break Into Clinical Product in 2027 | 2027-01-19 | London, GB | [↗](https://lu.ma/38ir04dw) |
+| Trial of the Space Invaders - Book Launch Party | 2027-01-19 | London, GB | [↗](https://lu.ma/q0lmrmau) |
+| Agnitio & Code Wizards PGC London MIXER | 2027-01-19 | London, GB | [↗](https://lu.ma/d4kaozt7) |
 | Bett Show UK 2027 | 2027-01-20 to 2027-01-22 | London | [↗](https://dev.events/conferences/bett-show-uk-2027-m4hosu6m) |
 | Tech and Business Networking \| Elevating Your Potential - London | 2027-01-20 | London, England, GB | [↗](https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-london-tickets-2004901925630) |
 | AI Assets Workshop at Tide HQ | 2027-01-20 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/ai-assets-workshop-at-tide-hq-tickets-2003764400261) |
+| Chief of Staff 2027 Kickoff \| with Attio & Robin | 2027-01-20 | London, GB | [↗](https://lu.ma/mksxf7t1) |
+| Retail Leaders' Breakfast: how to build AI agents for your business | 2027-01-20 | London, GB | [↗](https://lu.ma/sqt7smcf) |
+| AI & 2027 Enterprise Growth: Exec Breakfast | 2027-01-20 | London, GB | [↗](https://lu.ma/pa49ywpg) |
 | Founders & AI: How to Build an AI Startup That Big Tech Can’t K*ll | 2027-01-21 | London, EN, GB | [↗](https://allevents.in/london/founders-and-ai-how-to-build-an-ai-startup-that-big-tech-cant-kll/100002004722810893) |
 | AI and Tech Professionals Networking Event | 2027-01-21 | London, EN, GB | [↗](https://allevents.in/london/ai-and-tech-professionals-networking-event/100002004472146148) |
 | DevFest London 2026 | 2027-01-23 | London | [↗](https://dev.events/conferences/dev-fest-london-2026-zqmywqov) |
@@ -221,6 +218,7 @@
 | Trends in Defence Tech | 2027-01-27 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/trends-in-defence-tech-tickets-2005087200793) |
 | The City Tech & Startup Networking Lunch - January 2027 | 2027-01-27 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-city-tech-startup-networking-lunch-january-2027-tickets-2000849036329) |
 | #SheMeets - A Network for Women in Tech | 2027-01-27 | London, England, GB | [↗](https://www.eventbrite.com/e/shemeets-a-network-for-women-in-tech-tickets-1270500815139) |
+| London Venture Capital January Tech Sector The City Networking Lunch | 2027-01-27 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-venture-capital-january-tech-sector-the-city-networking-lunch-tickets-2000010706863) |
 | DevOps Dreamin’ London 2027 | 2027-01-28 | London | [↗](https://dev.events/conferences/dev-ops-dreamin-london-2027-rfja0u-o) |
 | Agentic AI with Google Cloud - Part 1 | 2027-01-28 | Manchester, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-manchester-presents-agentic-ai-with-google-cloud-part-1/) |
 | DevFest Birmingham 2027 | 2027-01-30 | Birmingham (UK) | [↗](https://app.advocu.com/events/6adb23252cc193a61d3372f3) |

@@ -1,11 +1,9 @@
 # Developer Events in Japan
 
-15 upcoming events. [Back to the full directory](../README.md)
+13 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| 第31回勉強会＠岡山 | 2026-12-19 | Okayama, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-okayama-presents-di-31hui-mian-qiang-hui-gang-shan/) |
-| ゼロから始める地図プログラミング | 2026-12-19 | Takamatsu, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-shikoku-presents-zerokarashi-merudi-tu-puroguramingu/) |
 | Google Cloud Mini Hackathon in Osaka | 2026-12-20 | Kobe, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-greater-kwansai-presents-google-cloud-mini-hackathon-in-osaka/) |
 | GDG on Campus Kyoto Univ. クリスマス＆ライトニングトーク会 | 2026-12-23 | Kioto, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-kyoto-university-kyoto-japan-presents-gdg-on-campus-kyoto-univ-kurisumasuraitoningutokuhui/) |
 | 【第1回】GDG Oita クリスマスパーティー ＆ Android XR お触り会 | 2026-12-23 | Oita, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-oita-presents-di-1hui-gdg-oita-kurisumasupatei-android-xr-ohong-rihui/) |

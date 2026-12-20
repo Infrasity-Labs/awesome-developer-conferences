@@ -1,7 +1,0 @@
-# Developer Events in Bangladesh
-
-1 upcoming events. [Back to the full directory](../README.md)
-
-| Event Name | Date | Location | Register |
-|------------|------|----------|----------|
-| DevFest 2026 Bangladesh | 2026-12-19 | Dhaka, Bangladesh | [↗](https://gdg.community.dev/events/details/google-gdg-sonargaon-presents-devfest-2026-bangladesh/) |
