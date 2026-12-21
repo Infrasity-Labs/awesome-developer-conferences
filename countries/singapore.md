@@ -1,15 +1,9 @@
 # Developer Events in Singapore
 
-183 upcoming events. [Back to the full directory](../README.md)
+182 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Physical AI Hackathon by Hebbian Robotics & OpenAI | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/8lkh4gy4) |
-| Tarot & Chill: Year-end Edition | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/o6nfzfvu) |
-| [Christmas Karaoke Social Mixer] Meet, Sing & Connect! Freeflow Drinks! | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/vmg31ddl) |
-| Free Workshop on Himalayan Samarpan Meditation | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/zwmi4x7i) |
-| Solotogether presents \| IN SESSION SERIES: Stories Of Evan | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/9gaz4ws3) |
-| [MIXER] Steady x Boulder Planet: Chalk & Chat | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/w4lpcn3x) |
 | Vibefam Studio Partner Awards 2026: Celebrating the studios that move Singapore | 2026-12-21 | Singapore, SG | [↗](https://lu.ma/6a5ztlej) |
 | Gemini at Work - Lunch and Learn | 2026-12-21 | Singapore, SG | [↗](https://lu.ma/13d14ga0) |
 | US Stock Market 23 Hour Trading: The Good, Bad and Ugly | 2026-12-21 | Singapore, SG | [↗](https://lu.ma/8f439ipc) |
@@ -62,6 +56,8 @@
 | THE NEXT ERA OF ENGINEERING: Meet the AI Agent Transforming 3D CAD and CAM Workflows | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/u2lz5w7d) |
 | French Tech Connect - January Edition | 2027-01-07 | Singapore, SG | [↗](https://www.eventbrite.sg/e/french-tech-connect-january-edition-tickets-2007052896241) |
 | Scape New Year Kickoff: Rooftop Churrasco | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/hoi566tb) |
+| 7 Jan: MGP 2027 Kickstart! | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/3h2wbwnv) |
+| hot girl jog @ marina bay | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/8z141zod) |
 | HFPG '27 Learning Journey: Thye Hua Kuan Family Service Centre | 2027-01-08 | Singapore, SG | [↗](https://lu.ma/x36lmnxj) |
 | Why are some tech stocks collapsing? | 2027-01-08 | Singapore, SG | [↗](https://www.eventbrite.sg/e/why-are-some-tech-stocks-collapsing-tickets-2006615167984) |
 | Seeds of Change: Contested Nature with 4D Mapping | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/5adiodpb) |
@@ -128,6 +124,7 @@
 | An Evening with Rafay's Partner Ecosystem | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/bporhnrm) |
 | AI Deployment Workshop: Securing AI in Healthcare | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/w8nwbbw2) |
 | The New Bar for Talent: Finding and Keeping High-Impact Hires in an AI Era | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/eweft40e) |
+| From Imagination to Screen — AI Video Generation (Your Story. Your Vision. Powered by AI.) | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/wwu5he88) |
 | National GRIP Run 2 Phase 3 — Graduation & Networking Dinner | 2027-01-22 | Singapore, SG | [↗](https://lu.ma/ge7dls39) |
 | Founder Park_AGI Playground Founder Show @Singapore | 2027-01-22 | Singapore, SG | [↗](https://lu.ma/unn3rz03) |
 | 3 of Us [Empathy Circles]: 2027 The year ahead | 2027-01-22 | Singapore, SG | [↗](https://lu.ma/rx6vt81u) |
@@ -135,6 +132,8 @@
 | AI-Powered Sales Workshop: Prospect, Engage & Win More Clients | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/xm8xyepg) |
 | [线下研讨会] 2027 财富新局：全球市场趋势与投资机遇 | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/96xhc2no) |
 | Community Intertidal Walk (23 Jan 2027) | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/adzog93x) |
+| Build with AI: Coding Workshops for SMEs | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/t4l8cdi3) |
+| Vibe Coding a Website in a day | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/0mg36faw) |
 | Mindstone Singapore January AI Meetup | 2027-01-26 | Singapore, SG | [↗](https://lu.ma/hasrwc13) |
 | Terra Goddesses \| Love, Written Down: Estate Planning as an Act of Care | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/flkgbdj6) |
 | Claude Impact Lab Singapore: Build Agentic AI for Greener Public Buildings | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/83a2sbfn) |

@@ -1,26 +1,9 @@
 # Developer Events in Canada
 
-198 upcoming events. [Back to the full directory](../README.md)
+189 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Exploring AI for Beginners | 2026-12-20 | Lethbridge, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-lethbridge-presents-exploring-ai-for-beginners/) |
-| Invite Only Bollywood Party | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/zae8z8i9) |
-| Civic Tech Toronto Holiday Party | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/civic-space-holiday-2026) |
-| Sacred Theatre at Pluto | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/nkojro9i) |
-| Winter Solstice Yoga | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/fyti6kj4) |
-| Toronto's Cutest Run Club (Dec 20) 🎄 | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/1alv9oij) |
-| Collage Night: Letter to Future Me w/ @heyitsclaire ft. Drinks by @atfiveohone | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/rmqmpnq7) |
-| Toronto Café Walk [Dufferin Edition] ☕ | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/xh149cdg) |
-| GDG Hamilton: 2026 Shipped, 2027 Loading... | 2026-12-20 | Hamilton, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-hamilton-presents-gdg-hamilton-2026-shipped-2027-loading/) |
-| Salaam Spaces goes Skating ⛸️ | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/4vfuw9di) |
-| fresh blood on the clocktower | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/happytown-meyl) |
-| Opera & Strings: A Candlelight Christmas Concert | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/0u3dtinl) |
-| 🔥Toronto Founder Coffee #2 - Casual chat for ambitious founders, builders & creators | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/758yoopn) |
-| Bouldering Sunday | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/blkrl6kl) |
-| Holiday Party! | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/68iqcm8a) |
-| Fairmont Royal York Hotel | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/k5yn3hyb) |
-| The Chalant Board Game Afternoon Vol. 2 | 2026-12-20 | Toronto, CA | [↗](https://lu.ma/zwom832w) |
 | Drink & Draw Toronto #111: Holiday Special 🎄☃️ | 2026-12-21 | Toronto, CA | [↗](https://lu.ma/s43zobs9) |
 | Pre-XMAS | 2026-12-21 | Toronto, CA | [↗](https://lu.ma/du52ry7u) |
 | Winter Solstice Supper Club | 2026-12-21 | Toronto, CA | [↗](https://lu.ma/9dk6crau) |
@@ -63,8 +46,10 @@
 | GRAZ: Holiday Social | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/h8yduvoh) |
 | Christmas Potluck & Photoshoot 🎄📸 | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/npmbgox9) |
 | 🔥Toronto Founder Coffee #3 - Casual chat for ambitious founders, builders & creators | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/96ndrgtc) |
+| Allan Gardens | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/2ayws2kf) |
 | 2027 Strategic Planning Workshop | 2026-12-28 | Toronto, CA | [↗](https://lu.ma/kkkbpul9) |
 | Compassionate Thai Yoga Massage Practice | 2026-12-29 | Toronto, CA | [↗](https://lu.ma/ddwyv06a) |
+| Social Reading Night #41 | 2026-12-29 | Toronto, CA | [↗](https://lu.ma/g6qu8sxj) |
 | Crafts & Hobbies in Progress | 2026-12-30 | Toronto, CA | [↗](https://lu.ma/wqj2m62r) |
 | New Year, New You, New Worlds ~ New Year's Resolutions for Creative Leaders | 2026-12-30 | Toronto, CA | [↗](https://lu.ma/27newyounewworlds) |
 | Toronto’s Sober New Year’s Dance Party \| Conscious Dance at Holy Trinity | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/sober-nye-toronto) |
@@ -78,6 +63,7 @@
 | Stillwater State \| Conscious Connected Breathwork | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/lywa4fq0) |
 | Soul Movement Recordings presents a LIVE Recording Lounge "Live At Poetry" w/ game.set.trap | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/vwocs5ez) |
 | Etobicoke - Dance with Selva | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/taykjplh) |
+| 🔥Toronto Founder Coffee #4 - Casual chat for ambitious founders, builders & creators | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/zw4403h5) |
 | WHIMSY ✦ EXCHANGE : Stickers Club | 2027-01-04 | Toronto, CA | [↗](https://lu.ma/8okctjlc) |
 | Social Reading Night #42 | 2027-01-05 | Toronto, CA | [↗](https://lu.ma/v1uz8xrs) |
 | Book Club: Reading Gathering Moss: A Natural and Cultural History of Mosses by Robin Wall Kimmerer | 2027-01-06 | Toronto, CA | [↗](https://lu.ma/046qw61n) |
@@ -102,6 +88,7 @@
 | Authors at Caversham: Vera Tarman on food addiction and what Ozempic can't fix | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/6wqfy786) |
 | (Silent) Reading Rendezvous, Vol V | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/n9nor9l6) |
 | LIMITLESS AI: Executive Round Table Breakfast | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/c9eqh3qn) |
+| Lego Printmaking w/ Sonia | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/6hmcykq8) |
 | Courage & Authentic Self-Expression ~ A Public Speaking Showcase | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/fullyus002showcase) |
 | Toronto Winter Weekend Wind Down | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/ju3w5xwo) |
 | Ecstatic Dance Toronto \| A Weekly Wellness Dance for Modern Life | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/ab89b9dr) |
@@ -112,6 +99,8 @@
 | Richmond Tech Community Coffee Meetup | 2027-01-16 | Richmond, BC, Canada | [↗](https://www.startupgrind.com/events/details/startup-grind-richmond-bc-presents-richmond-tech-community-coffee-meetup-9/) |
 | Toronto Tech Community Coffee Meetup | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/TorontoTechCoffee2027Jan16) |
 | Boundless : An AI Powered Case Competition | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/490bo3fj) |
+| VBB Turns 2: 2027 Vision Board & Party | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/xxq64iv6) |
+| 加拿大首次购房指南：市场趋势、选房决策、房贷申请与税务规划 | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/igg020gg) |
 | Balm | 2027-01-17 | Toronto, CA | [↗](https://lu.ma/hzjq7ezx) |
 | SABW Turns 4 : Vision Board and Lattes | 2027-01-17 | Toronto, CA | [↗](https://lu.ma/hzzra31l) |
 | CTO Craft Mixers: Toronto | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/1psau8sc) |
@@ -129,6 +118,8 @@
 | Business Acquisition Night: Meet Buyers, Owners & Lenders | 2027-01-21 | Toronto, CA | [↗](https://lu.ma/gp5j3l4g) |
 | Grok Bot Hackathon Toronto - January | 2027-01-21 | Toronto, CA | [↗](https://lu.ma/e9brshxg) |
 | Ecom North Social \| Pickleball | 2027-01-21 | Toronto, CA | [↗](https://lu.ma/ecomnorth-wohc) |
+| Toronto Inference Routing Summit | 2027-01-21 | Toronto, CA | [↗](https://lu.ma/c0i0urxs) |
+| Builder's Club: AI for Toronto Small Businesses: Community Meetup | 2027-01-21 | Toronto, CA | [↗](https://lu.ma/uyfoo6jo) |
 | Designing for 2030: Creating Products, Spaces, and Tech for Canada's Aging Population | 2027-01-22 | Toronto, CA | [↗](https://lu.ma/26ar1aey) |
 | The Musly Table \| Welcoming the New Year \| Toronto \| January 21st | 2027-01-22 | Toronto, CA | [↗](https://lu.ma/f8nf3lim) |
 | Touch Point launch exhibition | 2027-01-22 | Toronto, CA | [↗](https://lu.ma/docosb29) |

@@ -6,53 +6,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| BHARAT 2.0 Conclave: AI Edition Bharat and the Age of Intelligence | 2026-12-20 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/bharat-20-conclave-ai-edition-bharat-and-the-age-of-intelligence/200031059303609) |
-| DevFest Patna 2026 by GDG Patna | 2026-12-20 | Patna, India | [↗](https://gdg.community.dev/events/details/google-gdg-patna-presents-devfest-patna-2026-by-gdg-patna/) |
-| Internship Panel: Your Passport to Your First Internship | 2026-12-20 | Amman, Jordan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-internship-panel-your-passport-to-your-first-internship/) |
-| BHARAT 2.0 AI Summit & Leadership Excellence Awards 2026 | 2026-12-20 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/bharat-20-ai-summit-and-leadership-excellence-awards-2026-tickets/80007345756206) |
-| CyberSwaraj: Privacy for Small Business Owners | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/kas19tvr) |
-| US-India Corridor Brunch | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/xm7y1saa) |
-| Physical AI Hackathon by Hebbian Robotics & OpenAI | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/8lkh4gy4) |
-| Tarot & Chill: Year-end Edition | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/o6nfzfvu) |
-| Cloud DevFest 2026 | 2026-12-20 | Islamabad, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-islamabad-presents-cloud-devfest-2026/) |
-| Google Cloud Mini Hackathon in Osaka | 2026-12-20 | Kobe, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-greater-kwansai-presents-google-cloud-mini-hackathon-in-osaka/) |
-| The (Offline) Writers' Room #17 \| New Year Edition | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/kh7qy16f) |
-| AR Digital Fashion × Snapchat - Christmas Edition | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/24mtsc4u) |
-| Women's Research Paper Club | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/th5f6goj) |
-| To be discussed: The Correspondent by Virginia Evans | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/yddm7s76) |
-| Skill Boost Jam: Virtual Masterclass 01- Build Your First React Website | 2026-12-20 | Chandigarh, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chandigarh-university-chandigarh-india-presents-skill-boost-jam-virtual-masterclass-01-build-your-first-react-website/) |
-| The FOUNDERS CIRCLE ( Hyderabad's private founder problem-solving forum ) | 2026-12-20 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/the-founders-circle-hyderabads-private-founder-problem-solving-forum-tickets/80005522516939) |
-| [Christmas Karaoke Social Mixer] Meet, Sing & Connect! Freeflow Drinks! | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/vmg31ddl) |
-| Skill Boost Jams 2026: Virtual Masterclass 01- Build Your First React Website | 2026-12-20 | Chandigarh, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chandigarh-university-chandigarh-india-presents-skill-boost-jams-2026-virtual-masterclass-01-build-your-first-react-website/) |
-| The Little Food Lab with Riddhi Verma | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/tkm39c8a) |
-| Free Workshop on Himalayan Samarpan Meditation | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/zwmi4x7i) |
-| End of the Year 2026 Meet Up | 2026-12-20 | Vadodara, India | [↗](https://gdg.community.dev/events/details/google-gdg-baroda-presents-end-of-the-year-2026-meet-up/) |
-| The Hustle Band Christmas & Year End Jam and Open Mic | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/h72i285v) |
-| Solotogether presents \| IN SESSION SERIES: Stories Of Evan | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/9gaz4ws3) |
-| slow sunday photowalk · cubbon park | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/k94zsv0x) |
-| eChai's Startup Open House in Bengaluru | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/c806yv12) |
-| Christmas Games Social by AfterHours 🎄 | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/qiqqs0vg) |
-| An Evening of Books & Conversations | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/86d24xyk) |
-| [MIXER] Steady x Boulder Planet: Chalk & Chat | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/w4lpcn3x) |
-| Roadmap to GSoC Success: Insights from an Expert | 2026-12-20 | Navi Mumbai, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-anjuman-i-islams-kalsekar-technical-campus-navi-mumbai-india-presents-roadmap-to-gsoc-success-insights-from-an-expert/) |
-| Beyond the Model | 2026-12-20 | Delhi, India | [↗](https://gdg.community.dev/events/details/google-gdg-new-delhi-presents-beyond-the-model/) |
-| Google Cloud Community Days Udaipur 2026 | 2026-12-20 | Udaipur, India | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-udaipur-presents-google-cloud-community-days-udaipur-2026/) |
-| From LLM Fundamentals, Prompt Engineering to Autonomous AI Agents | 2026-12-20 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/from-llm-fundamentals-prompt-engineering-to-autonomous-ai-agents/100002006736126775) |
-| MUG Mumbai - Building Agentic AI Apps with MongoDB | 2026-12-20 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/mug-mumbai-building-agentic-ai-apps-with-mongodb/4700031244209358) |
-| OMC Marketers Meetup - Bangalore | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/kpsvntn9) |
-| Think N' Sync: Idea Exchange Meetup | 2026-12-20 | Hyderabad, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-cmr-institute-of-technology-hyderabad-india-presents-think-n-sync-idea-exchange-meetup/) |
-| MERRY MILES | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/2m9thjxu) |
-| Data & RL Meetup - Bangalore | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/uwszaqi8) |
-| International Board-gaming..by HSRMEETUPS | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/ionnn595) |
-| Info Session 2026 | 2026-12-20 | Zarqa, Jordan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-info-session-2026/) |
-| 100x Ambition Hackathon | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/m5rbtyjn) |
-| TLE & Chill  Contest | 2026-12-20 | Asansol, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-asansol-engineering-college-asansol-india-presents-tle-amp-chill-contest/) |
-| GDG info session and Kickoff Meetup | 2026-12-20 | Nagpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jd-college-of-engineering-management-nagpur-india-presents-gdg-info-session-and-kickoff-meetup/) |
-| Your First Cloud Linux Server: Spinning Up & Deploying a Live Web App | 2026-12-20 | Coimbatore, India, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sri-eshwar-college-of-engineering-coimbatore-india-presents-your-first-cloud-linux-server-spinning-up-amp-deploying-a-live-web-app/) |
-| Neuralarc KlaudePod 12 - Cybersecurity | 2026-12-20 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/neuralarc-klaudepod-12-cybersecurity/4700031226718049) |
-| Fail Club Session #2: Fail at Photography 📸 | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/5020ho6l) |
-| Future of Mobility: A Speculative Design Workshop | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/l2mtrsg5) |
-| Book Club by Third Space Readers | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/1z3cozye) |
 | AI Dev TLV '26 | 2026-12-21 | Tel Aviv | [↗](https://dev.events/conferences/ai-dev-tlv-26-130xgfj) |
 | Vibefam Studio Partner Awards 2026: Celebrating the studios that move Singapore | 2026-12-21 | Singapore, SG | [↗](https://lu.ma/6a5ztlej) |
 | Startup Stories by Bengaluru Founders | 2026-12-21 | Bengaluru, IN | [↗](https://lu.ma/5sun0k19) |
@@ -74,6 +27,9 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Winter School 2026 | 2026-12-21 | Kollam, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-tkm-college-of-engineering-kollam-india-presents-winter-school-2026/) |
 | Air Pollution in BLR - How Not to be Delhi? | 2026-12-21 | Bengaluru, IN | [↗](https://lu.ma/bdvij4zm) |
 | Data Scientists: Automate Your End-to-End Workflow with Coding Agents \| Live Course Demo | 2026-12-21 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-tickets/80004744732403) |
+| Info Session & Tech Community Launch | 2026-12-21 | Walipur, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-government-engineering-college-walipur-india-presents-info-session-amp-tech-community-launch/) |
+| GDG on Campus SECE – Leadership Installation Ceremony 2026–2027 | 2026-12-21 | Coimbatore, India, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sri-eshwar-college-of-engineering-coimbatore-india-presents-gdg-on-campus-sece-leadership-installation-ceremony-2026-2027/) |
+| Build Your Own AI Agent & Automate Your Work \| Master Demo for All IT Professionals | 2026-12-21 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/build-your-own-ai-agent-and-automate-your-work-master-demo-for-all-it-professionals-tickets/80002305942352) |
 | {div0-AISQ} Workshop — the builders' Christmas special | 2026-12-22 | Singapore, SG | [↗](https://lu.ma/qb8i6riw) |
 | AI Connect 2026 \| Tech Seekho Pakistan \| Google Developer Groups on Campus – Hazara University, Mansehra, Pakistan | 2026-12-22 | Mansehra kpk, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-hazara-university-mansehra-pakistan-presents-ai-connect-2026-tech-seekho-pakistan-google-developer-groups-on-campus-hazara-university-mansehra-pakistan/) |
 | Meet Buddy @ Happy Hour SG | 2026-12-22 | Singapore, SG | [↗](https://lu.ma/xriaubsh) |
@@ -84,6 +40,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Mappls World Builder Night: Build real world apps, games, experiences, solutions | 2026-12-22 | Bengaluru, IN | [↗](https://lu.ma/hs1ahssl) |
 | GDG on Campus HUFS Tuesday Live (GTL) - Weekly | 2026-12-22 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-hankuk-university-of-foreign-studies-seoul-south-korea-presents-gdg-on-campus-hufs-tuesday-live-gtl-weekly-36/) |
 | PromptQuest: AI and Prompt Engineering Workshop | 2026-12-22 | Pune, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sinhgad-college-of-engineering-pune-india-presents-promptquest-ai-and-prompt-engineering-workshop/) |
+| Studio Session — Let's Build Together | 2026-12-22 | Bengaluru, IN | [↗](https://lu.ma/rokhn9t0) |
 | Startup Ecosystem Meetup by CEDAT | 2026-12-23 | Bengaluru, IN | [↗](https://lu.ma/fagi1xjs) |
 | GDG on Campus Kyoto Univ. クリスマス＆ライトニングトーク会 | 2026-12-23 | Kioto, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-kyoto-university-kyoto-japan-presents-gdg-on-campus-kyoto-univ-kurisumasuraitoningutokuhui/) |
 | Dear 2026: A Female Friendship Audit & Journalling Workshop | 2026-12-23 | Singapore, SG | [↗](https://lu.ma/yvj6rc8n) |
@@ -107,6 +64,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | CAVA Christmas | 2026-12-24 | Singapore, SG | [↗](https://lu.ma/icaqr2ql) |
 | Campus Fund - Christmas Get Together 2026 | 2026-12-24 | Bengaluru, IN | [↗](https://lu.ma/z6cm2ull) |
 | Bangalore Founders Raising in San Francisco | 2026-12-24 | Bengaluru, IN | [↗](https://lu.ma/luzk43ru) |
+| Curiosity Build:A LaserCube Build Jam | 2026-12-24 | Bengaluru, IN | [↗](https://lu.ma/zojyqlj3) |
 | SantaCode 2026 聖誕交換程式碼 | 2026-12-25 | Kaohsiung, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-kaohsiung-presents-santacode-2026-sheng-dan-jiao-huan-cheng-shi-ma/) |
 | Christmas RALLY | 2026-12-25 | Singapore, SG | [↗](https://lu.ma/egmslcou) |
 | AI Solutions Online Meetup with FDE | 2026-12-25 | Nanning, China | [↗](https://www.startupgrind.com/events/details/startup-grind-nanning-presents-ai-solutions-online-meetup-with-fde-2026-12-25/) |
@@ -150,6 +108,11 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Shots by Taskies 4.0 | 2026-12-26 | Bengaluru, IN | [↗](https://lu.ma/dmzwtvqc) |
 | Let's Walk, Singapore - Gardens by the Bay 🌳 | 2026-12-26 | Singapore, SG | [↗](https://lu.ma/jo6np83i) |
 | eChai Startup Demo Day in Bengaluru : HSR Edition | 2026-12-26 | Bengaluru, IN | [↗](https://lu.ma/8biksnmo) |
+| Make Your First Project: Virtual Sensors & Local Automation | 2026-12-26 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-politeknik-elektronika-negeri-surabaya-surabaya-indonesia-presents-make-your-first-project-virtual-sensors-amp-local-automation/) |
+| Kickoff Workshop: Building Your First Web App Using AI Studio | 2026-12-26 | Phagwara, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-lovely-professional-university-phagwara-india-presents-kickoff-workshop-building-your-first-web-app-using-ai-studio/) |
+| eChai Startup Demo Day in Hyderabad | 2026-12-26 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/echai-startup-demo-day-in-hyderabad/4700031331748850) |
+| the armory pop-up | 2026-12-26 | Bengaluru, IN | [↗](https://lu.ma/do0pblu0) |
+| eChai Startup Demo Day in Bengaluru : Koramangala Edition | 2026-12-26 | Bengaluru, IN | [↗](https://lu.ma/va32ttxh) |
 | Devfest Jodhpur 2026 | 2026-12-27 | Jodhpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-jodhpur-presents-devfest-jodhpur-2026/) |
 | DevFest Jammu 2026: Build What Matters | 2026-12-27 | Jammu, India | [↗](https://gdg.community.dev/events/details/google-gdg-jammu-presents-devfest-jammu-2026-build-what-matters/) |
 | Stillness & Roots: A Year-End Walk & Reflection | 2026-12-27 | Singapore, SG | [↗](https://lu.ma/yyi9w73c) |
@@ -160,6 +123,11 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Grok Bot #Bengaluru | 2026-12-27 | Bengaluru, IN | [↗](https://lu.ma/fedvfkyn) |
 | GDG Cloud Bhopal: The Final Commit '26 🚀 | 2026-12-27 | Bhopal, India | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-bhopal-presents-gdg-cloud-bhopal-the-final-commit-26/) |
 | 读书会《芯片战争：世界最关键技术的争夺战》 | 2026-12-27 | Singapore, SG | [↗](https://lu.ma/v9luwjbx) |
+| Threat Modeling with STRIDE | 2026-12-27 | Abu Dhabi, United Arab Emirates | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-abu-dhabi-university-abu-dhabi-united-arab-emirates-presents-threat-modeling-with-stride/) |
+| Hello Flutter! Learn Once, Build for Every Platform | 2026-12-27 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-politeknik-elektronika-negeri-surabaya-surabaya-indonesia-presents-hello-flutter-learn-once-build-for-every-platform/) |
+| Founders Running Club :: Bengaluru | 2026-12-27 | Bengaluru, IN | [↗](https://lu.ma/r30ljhvc) |
+| NRI Connect @ GAVS -Global Indian Business Forum on Sunday, 27th Dec 2026 at 10.30 AM | 2026-12-27 | Bengaluru, IN | [↗](https://lu.ma/4wyv7xzg) |
+| [Reading Session] Bangalore History Circle Meetup 5 | 2026-12-27 | Bengaluru, IN | [↗](https://lu.ma/q33af85m) |
 | ABON Christmas Party 2026 \| ACS Christmas Feast | 2026-12-28 | Singapore, SG | [↗](https://lu.ma/v4p9e6zj) |
 | Alpha Vitality Christmas and New Year Party | 2026-12-28 | Singapore, SG | [↗](https://lu.ma/alpha-xmas) |
 | GDG on Campus SKHU AIOS: Growthon - Final Presentation | 2026-12-28 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sungkonghoe-university-seoul-south-korea-presents-gdg-on-campus-skhu-aios-growthon-final-presentation/) |
@@ -169,6 +137,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | DevFest 2026: Physical AI | 2026-12-29 | Rehovot, Israel | [↗](https://gdg.community.dev/events/details/google-gdg-rehovot-presents-devfest-2026-physical-ai/) |
 | Skill Boost Jams 2026: Virtual Masterclass 04 - Sense\|Connect\|Build (IoT Workshop) | 2026-12-29 | Chandigarh, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chandigarh-university-chandigarh-india-presents-skill-boost-jams-2026-virtual-masterclass-04-senseconnectbuild-iot-workshop/) |
 | Agents in 2026: What Actually Works (Online) | 2026-12-29 | Riyadh, Saudi Arabia | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-riyadh-presents-agents-in-2026-what-actually-works-online/) |
+| Flutter Meetup #41 | 2026-12-29 | Taipei, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-41/) |
 | FinanceLah AI Sharing | 2026-12-30 | Singapore, SG | [↗](https://lu.ma/84242v85) |
 | Crack with Us- MIND YOUR BUSINESS | 2026-12-30 | Bengaluru, IN | [↗](https://lu.ma/ct15a5eg) |
 | Grok Bot Live Demo: Delegate Your Admin to AI Teammates | 2026-12-30 | Singapore, SG | [↗](https://lu.ma/grokbot-demo-30dec) |
@@ -190,6 +159,8 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Gen AI & Agentic AI Course with Python | 2027-01-02 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/gen-ai-and-agentic-ai-course-with-python/80002803717870) |
 | Discover Yourself Workshop, Book Launch & Grand Felicitation | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/447sbowx) |
 | FRGMNTD Sessions | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/lj1cbgzx) |
+| Awards Ceremony of the SAGE RF, Microwave & Wireless Student Design Competition 2026 | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/34ynl5q7) |
+| New Year Launchpad · Join With Founders | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/irkyn5nv) |
 | DevFest Sri Lanka 2026 - Main Conference | 2027-01-03 | Colombo, Sri Lanka | [↗](https://gdg.community.dev/events/details/google-gdg-sri-lanka-presents-devfest-sri-lanka-2026-main-conference/) |
 | HACK THE SKY | 2027-01-03 | Kanpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-kanpur-presents-hack-the-sky/) |
 | The Curator: Software #1 | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/11kwhmu8) |
@@ -201,6 +172,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | HSBC Innovation Banking Quarterly Padel Social | 2027-01-06 | Singapore | [↗](https://lu.ma/jhwwfdzs) |
 | Workshop #1: Build with Antigravity: From IDE, CLI & 2.0 to Your First App - Software Development | 2027-01-06 | Manila, Philippines | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-polytechnic-university-of-the-philippines-manila-philippines-presents-workshop-1-build-with-antigravity-from-ide-cli-amp-20-to-your-first-app-software-development/) |
 | Modal Bangalore AI Engineering Night | 2027-01-06 | Bengaluru, IN | [↗](https://lu.ma/modal-bhbu) |
+| Agentic AI for LLM Software Development | 2027-01-06 | Kumarbagh, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-government-engineering-college-west-champaran-india-presents-agentic-ai-for-llm-software-development/) |
 | Roast My TechStack #12 | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/x2fog0xw) |
 | Establishing Singapore as a Leading Embodied AI Hub | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/qa7ifazz) |
 | Tech Talks & Drinks with Monty & Anna Widenius \| Bengaluru | 2027-01-07 | Bengaluru, IN | [↗](https://lu.ma/gi3bqj24) |
@@ -210,6 +182,9 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | AI Researchers Demo Night @ Sherlock.sh (Bangalore) | 2027-01-07 | Bengaluru, IN | [↗](https://lu.ma/lptuxeux) |
 | French Tech Connect - January Edition | 2027-01-07 | Singapore, SG | [↗](https://www.eventbrite.sg/e/french-tech-connect-january-edition-tickets-2007052896241) |
 | Scape New Year Kickoff: Rooftop Churrasco | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/hoi566tb) |
+| Startup Founders Meetup by CEDAT | 2027-01-07 | Bengaluru, IN | [↗](https://lu.ma/rdhpopsi) |
+| 7 Jan: MGP 2027 Kickstart! | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/3h2wbwnv) |
+| hot girl jog @ marina bay | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/8z141zod) |
 | Side Quest: Bengaluru's Top Founders & Builders — Reverse Network Meet | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/staaake-8hw0) |
 | HFPG '27 Learning Journey: Thye Hua Kuan Family Service Centre | 2027-01-08 | Singapore, SG | [↗](https://lu.ma/x36lmnxj) |
 | AI Builder Summit - BLR | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/r0fvd5xq) |
@@ -256,6 +231,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | From Red Flags to Reporting: Suspicious Transactions in Digital Assets | 2027-01-12 | Singapore, SG | [↗](https://lu.ma/35m0u6r2) |
 | The Brand Table Dinner in Bangalore | 2027-01-12 | Bengaluru, IN | [↗](https://lu.ma/5a2y989g) |
 | StaffAny Leaders Lounge - Singapore | 2027-01-12 | Singapore, SG | [↗](https://lu.ma/5ilwp5j5) |
+| Founder Talks by CEDAT | 2027-01-12 | Bengaluru, IN | [↗](https://lu.ma/zegs6ntx) |
 | JuniorDevSG - Code & Tell January 2027 | 2027-01-13 | Singapore, SG | [↗](https://lu.ma/fncchfze) |
 | TOKYO-SINGAPORE BUSINESS PARTNERSHIP SEMINAR 2027 | 2027-01-13 | Singapore, SG | [↗](https://lu.ma/ha2zbyg3) |
 | Build-A-Claw: Bangalore | 2027-01-13 | Bengaluru, IN | [↗](https://lu.ma/mysa6bo6) |
@@ -317,6 +293,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | An Evening with Rafay's Partner Ecosystem | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/bporhnrm) |
 | AI Deployment Workshop: Securing AI in Healthcare | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/w8nwbbw2) |
 | The New Bar for Talent: Finding and Keeping High-Impact Hires in an AI Era | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/eweft40e) |
+| From Imagination to Screen — AI Video Generation (Your Story. Your Vision. Powered by AI.) | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/wwu5he88) |
 | National GRIP Run 2 Phase 3 — Graduation & Networking Dinner | 2027-01-22 | Singapore, SG | [↗](https://lu.ma/ge7dls39) |
 | Founder Park_AGI Playground Founder Show @Singapore | 2027-01-22 | Singapore, SG | [↗](https://lu.ma/unn3rz03) |
 | 3 of Us [Empathy Circles]: 2027 The year ahead | 2027-01-22 | Singapore, SG | [↗](https://lu.ma/rx6vt81u) |
@@ -331,6 +308,8 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Bangalore Compute & Energy Meetup | 2027-01-23 | Bengaluru, IN | [↗](https://lu.ma/6kuc9a9w) |
 | GDGoC KIT 新年会 | 2027-01-23 | Ishikawa, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-kanazawa-institute-of-technology-ishikawa-japan-presents-gdgoc-kit-xin-nian-hui/) |
 | Search & Agents Meetup | 2027-01-23 | Bengaluru, IN | [↗](https://lu.ma/search-blr) |
+| Build with AI: Coding Workshops for SMEs | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/t4l8cdi3) |
+| Vibe Coding a Website in a day | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/0mg36faw) |
 | FUN OCaml 2027 | 2027-01-25 to 2027-01-26 | Bangalore | [↗](https://dev.events/conferences/fun-o-caml-2027-ik8lbmq7) |
 | World Health Expo Dubai 2027 | 2027-01-25 to 2027-01-28 | Dubai, United Arab Emirates | [↗](https://worldhealthexpo.com/events/healthcare/dubai/en/homepage-dubai2026.html) |
 | BlockDown Festival Dubai 2027 | 2027-01-26 to 2027-01-27 | Dubai | [↗](https://dev.events/conferences/block-down-festival-dubai-2027-hzy5kgik) |
@@ -406,6 +385,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Singapore 2027 Venture Capital World Summit | 2027-03-23 | Singapore, SG | [↗](https://lu.ma/dx3259wj) |
 | KCD Bangkok | 2027-03-25 | Bangkok (Thailand) | [↗](https://ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9) |
 | HACK Conference 2027 | 2027-03-31 | Seoul (South Korea) | [↗](https://dothack.io/) |
+| DataCraft 2027 | 2027-03-31 | Tel Aviv (Israel) | [↗](https://datacraft.build/) |
 | QonfX Bangalore 2027 | 2027-04-01 | Bangalore | [↗](https://dev.events/conferences/qonf-x-bangalore-2027-zbkus05y) |
 | Leaf Tech Expo | 2027-04-02 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/leaf-tech-expo/100001988466084587) |
 | ChurConf Seoul | 2027-04-03 | Seoul | [↗](https://dev.events/conferences/chur-conf-seoul-yevygxc0) |
@@ -453,6 +433,53 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | AGNTSummit Tokyo | 2027-11-09 | Tokyo (Japan) | [↗](https://events.linuxfoundation.org/agntsummit-tokyo/) |
 | Singapore AI & Robotics Demo Night (Nov 2027) | 2027-11-09 | Singapore, SG | [↗](https://lu.ma/ogv7unc5) |
 | FinNext Conference Singapore 2027 | 2027-11-24 | Singapore | [↗](https://dev.events/conferences/fin-next-conference-singapore-2027-elkxy2hz) |
+| BHARAT 2.0 Conclave: AI Edition Bharat and the Age of Intelligence | 2026-12-20 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/bharat-20-conclave-ai-edition-bharat-and-the-age-of-intelligence/200031059303609) |
+| DevFest Patna 2026 by GDG Patna | 2026-12-20 | Patna, India | [↗](https://gdg.community.dev/events/details/google-gdg-patna-presents-devfest-patna-2026-by-gdg-patna/) |
+| Internship Panel: Your Passport to Your First Internship | 2026-12-20 | Amman, Jordan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-internship-panel-your-passport-to-your-first-internship/) |
+| BHARAT 2.0 AI Summit & Leadership Excellence Awards 2026 | 2026-12-20 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/bharat-20-ai-summit-and-leadership-excellence-awards-2026-tickets/80007345756206) |
+| CyberSwaraj: Privacy for Small Business Owners | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/kas19tvr) |
+| US-India Corridor Brunch | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/xm7y1saa) |
+| Physical AI Hackathon by Hebbian Robotics & OpenAI | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/8lkh4gy4) |
+| Tarot & Chill: Year-end Edition | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/o6nfzfvu) |
+| Cloud DevFest 2026 | 2026-12-20 | Islamabad, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-islamabad-presents-cloud-devfest-2026/) |
+| Google Cloud Mini Hackathon in Osaka | 2026-12-20 | Kobe, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-greater-kwansai-presents-google-cloud-mini-hackathon-in-osaka/) |
+| The (Offline) Writers' Room #17 \| New Year Edition | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/kh7qy16f) |
+| AR Digital Fashion × Snapchat - Christmas Edition | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/24mtsc4u) |
+| Women's Research Paper Club | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/th5f6goj) |
+| To be discussed: The Correspondent by Virginia Evans | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/yddm7s76) |
+| Skill Boost Jam: Virtual Masterclass 01- Build Your First React Website | 2026-12-20 | Chandigarh, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chandigarh-university-chandigarh-india-presents-skill-boost-jam-virtual-masterclass-01-build-your-first-react-website/) |
+| The FOUNDERS CIRCLE ( Hyderabad's private founder problem-solving forum ) | 2026-12-20 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/the-founders-circle-hyderabads-private-founder-problem-solving-forum-tickets/80005522516939) |
+| [Christmas Karaoke Social Mixer] Meet, Sing & Connect! Freeflow Drinks! | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/vmg31ddl) |
+| Skill Boost Jams 2026: Virtual Masterclass 01- Build Your First React Website | 2026-12-20 | Chandigarh, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chandigarh-university-chandigarh-india-presents-skill-boost-jams-2026-virtual-masterclass-01-build-your-first-react-website/) |
+| The Little Food Lab with Riddhi Verma | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/tkm39c8a) |
+| Free Workshop on Himalayan Samarpan Meditation | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/zwmi4x7i) |
+| End of the Year 2026 Meet Up | 2026-12-20 | Vadodara, India | [↗](https://gdg.community.dev/events/details/google-gdg-baroda-presents-end-of-the-year-2026-meet-up/) |
+| The Hustle Band Christmas & Year End Jam and Open Mic | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/h72i285v) |
+| Solotogether presents \| IN SESSION SERIES: Stories Of Evan | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/9gaz4ws3) |
+| slow sunday photowalk · cubbon park | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/k94zsv0x) |
+| eChai's Startup Open House in Bengaluru | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/c806yv12) |
+| Christmas Games Social by AfterHours 🎄 | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/qiqqs0vg) |
+| An Evening of Books & Conversations | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/86d24xyk) |
+| [MIXER] Steady x Boulder Planet: Chalk & Chat | 2026-12-20 | Singapore, SG | [↗](https://lu.ma/w4lpcn3x) |
+| Roadmap to GSoC Success: Insights from an Expert | 2026-12-20 | Navi Mumbai, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-anjuman-i-islams-kalsekar-technical-campus-navi-mumbai-india-presents-roadmap-to-gsoc-success-insights-from-an-expert/) |
+| Beyond the Model | 2026-12-20 | Delhi, India | [↗](https://gdg.community.dev/events/details/google-gdg-new-delhi-presents-beyond-the-model/) |
+| Google Cloud Community Days Udaipur 2026 | 2026-12-20 | Udaipur, India | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-udaipur-presents-google-cloud-community-days-udaipur-2026/) |
+| From LLM Fundamentals, Prompt Engineering to Autonomous AI Agents | 2026-12-20 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/from-llm-fundamentals-prompt-engineering-to-autonomous-ai-agents/100002006736126775) |
+| MUG Mumbai - Building Agentic AI Apps with MongoDB | 2026-12-20 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/mug-mumbai-building-agentic-ai-apps-with-mongodb/4700031244209358) |
+| OMC Marketers Meetup - Bangalore | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/kpsvntn9) |
+| Think N' Sync: Idea Exchange Meetup | 2026-12-20 | Hyderabad, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-cmr-institute-of-technology-hyderabad-india-presents-think-n-sync-idea-exchange-meetup/) |
+| MERRY MILES | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/2m9thjxu) |
+| Data & RL Meetup - Bangalore | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/uwszaqi8) |
+| International Board-gaming..by HSRMEETUPS | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/ionnn595) |
+| Info Session 2026 | 2026-12-20 | Zarqa, Jordan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-hashemite-university-zarqa-jordan-presents-info-session-2026/) |
+| 100x Ambition Hackathon | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/m5rbtyjn) |
+| TLE & Chill  Contest | 2026-12-20 | Asansol, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-asansol-engineering-college-asansol-india-presents-tle-amp-chill-contest/) |
+| GDG info session and Kickoff Meetup | 2026-12-20 | Nagpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jd-college-of-engineering-management-nagpur-india-presents-gdg-info-session-and-kickoff-meetup/) |
+| Your First Cloud Linux Server: Spinning Up & Deploying a Live Web App | 2026-12-20 | Coimbatore, India, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sri-eshwar-college-of-engineering-coimbatore-india-presents-your-first-cloud-linux-server-spinning-up-amp-deploying-a-live-web-app/) |
+| Neuralarc KlaudePod 12 - Cybersecurity | 2026-12-20 | Mumbai, MH, IN | [↗](https://allevents.in/mumbai/neuralarc-klaudepod-12-cybersecurity/4700031226718049) |
+| Fail Club Session #2: Fail at Photography 📸 | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/5020ho6l) |
+| Future of Mobility: A Speculative Design Workshop | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/l2mtrsg5) |
+| Book Club by Third Space Readers | 2026-12-20 | Bengaluru, IN | [↗](https://lu.ma/1z3cozye) |
 | SciPy India | 2026-12-19 to 2026-12-20 | Chennai (India) | [↗](https://scipy.in/2026/) |
 | DevFest 2026：Recap of 2026 | 2026-12-19 | Tianjin, China | [↗](https://gdg.community.dev/events/details/google-gdg-tianjin-presents-devfest-2026recap-of-2026/) |
 | DevFest Nepal 2026 | 2026-12-19 | Kathmandu, Nepal | [↗](https://gdg.community.dev/events/details/google-gdg-kathmandu-presents-devfest-nepal-2026/) |
@@ -557,7 +584,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Vibe Coders Christmas Jam: feat. Base44 | 2026-12-18 | Singapore, SG | [↗](https://lu.ma/xmasbase44) |
 | TGIF Networking #47 | 2026-12-18 | Singapore, SG | [↗](https://lu.ma/55qi3i14) |
 | 2026 SSU DEVCON | 2026-12-18 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-soongsil-university-seoul-south-korea-presents-2026-ssu-devcon/) |
-| Startup Founders Meetup by CEDAT | 2026-12-18 | Bengaluru, IN | [↗](https://lu.ma/m88zjp19) |
 | Mama's Match: A Mummy Mixer | 2026-12-18 | Singapore, SG | [↗](https://lu.ma/juv04ikd) |
 | Cyber Chaupal - Bengaluru (4th Edition) | 2026-12-18 | Bengaluru, IN | [↗](https://lu.ma/fgndo8ks) |
 | MadeToBloom's 2nd Anniversary | 2026-12-18 | Singapore, SG | [↗](https://lu.ma/m98pry0g) |
@@ -722,50 +748,6 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | THE PRINCESSA SHOW — A White Royal Christmas 👑 | 2026-12-14 | Singapore, SG | [↗](https://lu.ma/lhfxdxqj) |
 | AI INSIDE OUT - BUILD WITH AI | 2026-12-14 | Razam, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-gmr-institute-of-technology-razam-india-presents-ai-inside-out-build-with-ai/) |
 | Beyond Chatbots: Your First Step into Agentic AI | 2026-12-14 | Bogor, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-politeknik-siber-dan-sandi-negara-bogor-indonesia-presents-beyond-chatbots-your-first-step-into-agentic-ai/) |
-| Greater Bay Developers, Building What’s Next | 2026-12-13 | Shenzhen, China | [↗](https://gdg.community.dev/events/details/google-gdg-shenzhen-presents-greater-bay-developers-building-whats-next/) |
-| DevFest Taipei 2026 | 2026-12-13 | Taipei, Taiwan | [↗](https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2026/) |
-| Devfest Pune 2026 | 2026-12-13 | Pune (India) | [↗](https://devfest.gdgpune.in/) |
-| DevFest oC Osaka: Beyond “Just Use AI” | 2026-12-13 | Osaka, Japan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-osaka-osaka-japan-presents-devfest-oc-osaka-beyond-just-use-ai/) |
-| DevFest Pune 2026: Agentic AI, Tokenization & Quantum — Start, Build & Grow | 2026-12-13 | Pune, India | [↗](https://gdg.community.dev/events/details/google-gdg-pune-presents-devfest-pune-2026-agentic-ai-tokenization-amp-quantum-start-build-amp-grow/) |
-| DevFest Pune 2026: Build, Secure, Scale — Agentic AI, Tokenization & Quantum | 2026-12-13 | Pune, India | [↗](https://gdg.community.dev/events/details/google-gdg-pune-presents-devfest-pune-2026-build-secure-scale-agentic-ai-tokenization-amp-quantum/) |
-| DevFest Cloud Da Nang 2026 | 2026-12-13 | Da Nang, Vietnam | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-da-nang-presents-devfest-cloud-da-nang-2026/) |
-| DevFest Peshawar 2026: Agents of Change | 2026-12-13 | Peshawar, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-peshawar-presents-devfest-peshawar-2026-agents-of-change/) |
-| DevFest Ho Chi Minh 2026: Unlock the Agentic Era | 2026-12-13 | Ho Chi Minh City, Vietnam | [↗](https://gdg.community.dev/events/details/google-gdg-ho-chi-minh-city-presents-devfest-ho-chi-minh-2026-unlock-the-agentic-era/) |
-| Dreaming in Blue - A Christmas Cyanotype Experience | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/it5smpnu) |
-| Google Developers Group Guwahati 2026 | 2026-12-13 | Guwahati, India | [↗](https://gdg.community.dev/events/details/google-gdg-guwahati-presents-google-developers-group-guwahati-2026/) |
-| SORÉA \| Private Launch Brunch 🥂 | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/i979rp9n) |
-| 新国大中文EMBA年度大师讲堂：长期利率下的地缘经济学 Geoeconomics in the Context of Long-Term Interest Rates | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/rzf3i6pb) |
-| Singapore Effective Giving Mixer 🎄 | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/5apohv4d) |
-| Saturday Builder's Walk (0 → 1 Edition) | 2026-12-13 | Bengaluru, IN | [↗](https://lu.ma/qc86qs7j) |
-| 2026 DevFest Golang Korea | 2026-12-13 | Seoul, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-golang-korea-presents-2026-devfest-golang-korea/) |
-| Make it count \| Stripe x The Product Folks | 2026-12-13 | Bengaluru, IN | [↗](https://lu.ma/wbf978ej) |
-| Breaking Into Tech in the AI Era with Adel Ghabboun | 2026-12-13 | Amman, Jordan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-princess-sumaya-university-for-technology-amman-jordan-presents-breaking-into-tech-in-the-ai-era-with-adel-ghabboun/) |
-| Synergy Online Meetup: Ignite Your Startup Journey | 2026-12-13 | Tabuk, Saudi Arabia | [↗](https://www.startupgrind.com/events/details/startup-grind-tabuk-presents-synergy-online-meetup-ignite-your-startup-journey/) |
-| System One Extraction Challenge | 2026-12-13 | Bengaluru, IN | [↗](https://lu.ma/7h3t1mnf) |
-| SENICIRCLE @ Sentient, Sentimental | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/vpz15loz) |
-| Know Your Business | 2026-12-13 | Bengaluru, IN | [↗](https://lu.ma/g5mxxef2) |
-| Bro's Workout | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/anqjr5lk) |
-| 《技术陷阱》：从工业革命到 AI 时代（下） | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/s10psejz) |
-| Fred Again Before....... (Matcha Rave BLR) | 2026-12-13 | Bengaluru, IN | [↗](https://lu.ma/0va7xsg0) |
-| Explanet Social · Bangalore Tech · Indiranagar Side (#12) | 2026-12-13 | Bengaluru, IN | [↗](https://lu.ma/ktg0m4ai) |
-| Women Changemakers Workshop in Singapore | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/fmoxbh1f) |
-| Run for Change! Bengaluru | 2026-12-13 | Bengaluru, IN | [↗](https://lu.ma/mchyrimq) |
-| [Reading Session] Bangalore History Circle Meetup 4 | 2026-12-13 | Bengaluru, IN | [↗](https://lu.ma/ukch0t3y) |
-| Introduction to Cloud Engineering: Linux Server, Security & Nginx | 2026-12-13 | Makassar, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-uin-alauddin-makassar-makassar-indonesia-presents-introduction-to-cloud-engineering-linux-server-security-amp-nginx/) |
-| Weekly Class #4 In-depth Backend Implementation | 2026-12-13 | Makassar, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-makassar-makassar-indonesia-presents-weekly-class-4-in-depth-backend-implementation/) |
-| Startup Grind Pune Holiday Mixer | 2026-12-13 | Pune, India | [↗](https://www.startupgrind.com/events/details/startup-grind-pune-presents-startup-grind-pune-holiday-mixer/) |
-| Kadamruns RUN 4!!!!! | 2026-12-13 | Bengaluru, IN | [↗](https://lu.ma/9axyi2x3) |
-| Alt Eff Watch Party (last day, last slot) | 2026-12-13 | Bengaluru, IN | [↗](https://lu.ma/zn0eoecb) |
-| Beyond the Campus – GDG on Campus VTU Belagavi Orientation 2026 | 2026-12-13 | Belgaum, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-visvesvaraya-technological-university-belgaum-india-presents-beyond-the-campus-gdg-on-campus-vtu-belagavi-orientation-2026/) |
-| Road to Devfest 2026 Day 8 | 2026-12-13 | Islamabad, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-islamabad-presents-road-to-devfest-2026-day-8/) |
-| Studio Sessions 04: Build & Collaborate | 2026-12-13 | Bengaluru, IN | [↗](https://lu.ma/53yl0jvd) |
-| Product showcase Day: Project Shipyard Season 4 | 2026-12-13 | Bengaluru, IN | [↗](https://lu.ma/nscqtyxu) |
-| Dunesday Sunday: Dune + Marvel Games + More \| Board Knight at Kent Ridge | 2026-12-13 | Singapore, SG | [↗](https://lu.ma/0aj10brf) |
-| WEB DEV 101 – CRAFTING THE WEB, TOGETHER! | 2026-12-13 | Kolkata, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-techno-india-university-kolkata-india-presents-web-dev-101-crafting-the-web-together/) |
-| What's Inside Modern Software Engineering: From Fundamentals to Real-World Tools | 2026-12-13 | Coimbatore, India, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sri-eshwar-college-of-engineering-coimbatore-india-presents-whats-inside-modern-software-engineering-from-fundamentals-to-real-world-tools/) |
-| Introduction Session & Hackathon Planning | 2026-12-13 | Ujjain, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ujjain-engineering-college-ujjain-india-presents-introduction-session-amp-hackathon-planning/) |
-| WordCamp Delhi 2026 | 2026-12-12 to 2026-12-13 | New Delhi | [↗](https://dev.events/conferences/word-camp-delhi-2026-j3idkspk) |
-| Want to start a career in Data Science, Data Analytics or Cyber Security-scholarship Test | 2026-12-08 to 2026-12-13 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/want-to-start-a-career-in-data-science-data-analytics-or-cyber-security-scholarship-test-tickets/80004536171407) |
 | Enterprise AI Agents with MCP, Tools and Human Approval | 2026-11-28 to 2027-08-28 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/enterprise-ai-agents-with-mcp-tools-and-human-approval/100002003559115248) |
 | Model-Based Systems Engineering with SysML | 2026-11-28 to 2027-08-28 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/model-based-systems-engineering-with-sysml/100002003559666898) |
 | OSINT for Cybersecurity and Threat Intelligence | 2026-11-28 to 2027-08-28 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/osint-for-cybersecurity-and-threat-intelligence/100002003559731090) |

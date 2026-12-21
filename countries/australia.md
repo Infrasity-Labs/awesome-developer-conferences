@@ -5,8 +5,6 @@
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |
-| Breakast at Vogue: Women in Business with Konnectile [5th Edition] | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/konnec-mhxe) |
-| AI Data Centres × Australia's Future Power Systems | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/0qg0mstw) |
 | HackerX - Sydney (AI) - Employer Ticket - 12/21 | 2026-12-21 | Sydney, NS, AU | [↗](https://allevents.in/sydney/hackerx-sydney-ai-employer-ticket-12-21/100001980430990404) |
 | Sydney Tech Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/9rky9wzo) |
 | Sydney Founders Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/dglcd16x) |
@@ -21,7 +19,9 @@
 | AI × Robotics: Hands-On Discovery Workshop with a University Expert | 2027-01-27 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-×-robotics-hands-on-discovery-workshop-with-a-university-expert/100002006811072941) |
 | Save the date as we kick off 2027 | 2027-02-03 | Sydney, AU | [↗](https://lu.ma/9y4hg4ae) |
 | I Have No Idea and I Must Code | 2027-02-04 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-i-have-no-idea-and-i-must-code/) |
+| Big Decisions, Big Transitions: a (Re)Writing your Working Life breakfast | 2027-02-04 | Sydney, AU | [↗](https://lu.ma/hfjauejj) |
 | Microsoft Ignite //localhost | 2027-02-09 | North Sydney, AU | [↗](https://lu.ma/znxbk33o) |
+| Launch Walk | 2027-02-09 | Sydney, AU | [↗](https://lu.ma/txx9ilm3) |
 | Grok Build Sydney | 2027-02-10 | Sydney, AU | [↗](https://lu.ma/gecedsr4) |
 | Australia NextGen Payments & RegTech Forum | 2027-02-11 | Sydney | [↗](https://dev.events/conferences/australia-next-gen-payments-and-reg-tech-forum-186zfp1f) |
 | GTM ANZ Kickoff Breakfast · Sydney · 12 Feb 2027 | 2027-02-11 | Sydney, AU | [↗](https://lu.ma/gtmanz-fkvb) |
