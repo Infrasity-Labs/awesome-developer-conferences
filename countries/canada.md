@@ -1,18 +1,9 @@
 # Developer Events in Canada
 
-189 upcoming events. [Back to the full directory](../README.md)
+193 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Drink & Draw Toronto #111: Holiday Special 🎄☃️ | 2026-12-21 | Toronto, CA | [↗](https://lu.ma/s43zobs9) |
-| Pre-XMAS | 2026-12-21 | Toronto, CA | [↗](https://lu.ma/du52ry7u) |
-| Winter Solstice Supper Club | 2026-12-21 | Toronto, CA | [↗](https://lu.ma/9dk6crau) |
-| TKS x NeuronicWorks Office Tour | 2026-12-21 | Toronto, CA | [↗](https://lu.ma/gra1obze) |
-| Cinema Ras presents: Mississippi Masala (1991) | 2026-12-21 | Toronto, CA | [↗](https://lu.ma/j99gaq3m) |
-| Holiday Breathwork & Winter Solstice | 2026-12-21 | Toronto, CA | [↗](https://lu.ma/nh1lhf2r) |
-| Melrose Training x Saje Natural Wellness: Strength Class & Holiday Shopping Party | 2026-12-21 | Toronto, CA | [↗](https://lu.ma/g5i5o3z1) |
-| Special ~ Hypnotic Solstice Wind Down for Creative Leaders ~ Earthset | 2026-12-21 | Toronto, CA | [↗](https://lu.ma/26q4earthsetpluto) |
-| Listening Evening: Songs That Move Us | 2026-12-21 | Toronto, CA | [↗](https://lu.ma/8b9k27vp) |
 | MahPoints mahjong league game night Dec 22 | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/eibgn7nw) |
 | DevFest Recap & Year-End Meetup: Google Tech, Recognition & Community | 2026-12-22 | Saint John, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-saint-john-presents-devfest-recap-amp-year-end-meetup-google-tech-recognition-amp-community/) |
 | Burly Babe Jingle & Mingle | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/vmjzimsf) |
@@ -23,6 +14,8 @@
 | Social Reading Night #40 | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/bkt4hpdr) |
 | Work Sesh Toronto MeetUp | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/98t1xyfe) |
 | Safe to Feel: Breathwork Circle @ Pluto | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/3vqou9hq) |
+| All Types Welcome · The Red Thread by 4 Corner Health | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/cxvitha2) |
+| Gingerbread Decorating Workshop | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/roujsv8l) |
 | Knightcap at Ace Hotel Toronto | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/k0znre98) |
 | Startup Pitch Events Toronto: 5 Founders on Stage | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/1u3du9qp) |
 | 🌕 Full Moon Ceremony (The Last Howl Of 2026!) 🐺 | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/iwe4quwd) |
@@ -31,11 +24,14 @@
 | Toronto Hoop Club | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/0hks3wzj) |
 | Twilight Walk: Yuletide Afternoon Super Moon Edition | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/z5h5xmnq) |
 | Grief, Be My Guest 🌕 - Toronto Grief Ritual | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/pk8yeqv4) |
+| growing at the greenhouse | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/ot457ddi) |
 | Christmas Eve, Spent Differently. | 2026-12-24 | Toronto, CA | [↗](https://lu.ma/3s289ljn) |
+| Thirsty Thursday No. 1 | 2026-12-25 | Toronto, CA | [↗](https://lu.ma/af9ioi51) |
 | Holiday & NYE Partayy! 🎊 [collab w/ partner meetup] - introvert friendly 😊 | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/vabeysr9) |
 | Contemporary Dance Co-Creation | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/7lont38s) |
 | Caregivers Community of Canada Holiday Party! | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/oza1uqnt) |
 | Can't Holidays: Far From Home | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/0jml1aqo) |
+| the mindful miles #130: WE'RE BACK IN THE PATH! | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/gxti40gl) |
 | Sunday Reset: A Gentle Closing | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/kebd9d0e) |
 | Journey into SOMAdi II \| A SOMA Breath Journey | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/9d62sajy) |
 | Dinner With Her Network | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/z9jw3bxx) |
@@ -47,6 +43,7 @@
 | Christmas Potluck & Photoshoot 🎄📸 | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/npmbgox9) |
 | 🔥Toronto Founder Coffee #3 - Casual chat for ambitious founders, builders & creators | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/96ndrgtc) |
 | Allan Gardens | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/2ayws2kf) |
+| Shut Up & Code - NORTH YORK (Finch and Yonge) | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/sl4ld2r9) |
 | 2027 Strategic Planning Workshop | 2026-12-28 | Toronto, CA | [↗](https://lu.ma/kkkbpul9) |
 | Compassionate Thai Yoga Massage Practice | 2026-12-29 | Toronto, CA | [↗](https://lu.ma/ddwyv06a) |
 | Social Reading Night #41 | 2026-12-29 | Toronto, CA | [↗](https://lu.ma/g6qu8sxj) |
@@ -71,6 +68,7 @@
 | Reading Rhythms Toronto: New Year Reading Party | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/reading-1efa) |
 | Side Project Social | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/1rg-6m0d) |
 | The Woman I'm Becoming: 2027 Vision Board Social | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/bl2i4r67) |
+| Super Intelligence Creators Circle Toronto (Online) | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/vn21oqvk) |
 | Startup Pitch & Networking in Toronto | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/fq89dxvw) |
 | Dragonfruit Warehouse: Launch Party | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/ufeildfw) |
 | 𓊍 Community Co-Work | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/community-cowork-16) |
@@ -81,14 +79,18 @@
 | The BGT Club: Manifest Vision Board Social | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/f5t6vbev) |
 | Sunday Creatives: Journal Declutter | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/0j83jdd7) |
 | Bonjour Girls in Toronto - 女性个人与家庭安全防卫讲座 | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/61d0kzds) |
+| 444 Wellness Morning | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/l75i7de4) |
+| Salaam Spaces Brothers BEACH Volleyball 🏐 | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/xi8c0xs4) |
 | Together Toronto | 2027-01-11 | Toronto, CA | [↗](https://lu.ma/together-toronto-jan-11-2027) |
 | Senior Tech Meetup #16 - New Year, New Roadmap | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/ccz2v877) |
 | Finance Foundations: Careers in Capital Markets | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/kaw5bw1x) |
 | Spicy Romance: Soul Sworn | 2027-01-13 | Toronto, CA | [↗](https://lu.ma/ovcy4jxs) |
+| A Day with BMO x WEB Private Wealth Management | 2027-01-13 | Toronto, CA | [↗](https://lu.ma/d03ky4yw) |
 | Authors at Caversham: Vera Tarman on food addiction and what Ozempic can't fix | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/6wqfy786) |
 | (Silent) Reading Rendezvous, Vol V | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/n9nor9l6) |
 | LIMITLESS AI: Executive Round Table Breakfast | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/c9eqh3qn) |
 | Lego Printmaking w/ Sonia | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/6hmcykq8) |
+| Chasing Antarctica \| A Special Homecoming Screening at SMCS | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/hy7bv9xw) |
 | Courage & Authentic Self-Expression ~ A Public Speaking Showcase | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/fullyus002showcase) |
 | Toronto Winter Weekend Wind Down | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/ju3w5xwo) |
 | Ecstatic Dance Toronto \| A Weekly Wellness Dance for Modern Life | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/ab89b9dr) |
@@ -112,6 +114,7 @@
 | Overheard in Finance: 2026 Edition | 2027-01-20 | Toronto, CA | [↗](https://lu.ma/8lka3yn4) |
 | Employer in the Hall: Your Inside Look at Geotab | 2027-01-20 | Toronto, CA | [↗](https://lu.ma/s6c4zvvu) |
 | Pitch Perfect | 2027-01-20 | Toronto, CA | [↗](https://lu.ma/cr9j6458) |
+| Fully Me in the Moment, Talking About Things That Matter | 2027-01-20 | Toronto, CA | [↗](https://lu.ma/8gzhwlg1) |
 | Claude Code & Coffee @ Chef's Hall ☕ | 2027-01-21 | Toronto, CA | [↗](https://lu.ma/a15bc09j) |
 | Fuckup Nights Toronto: January 21 | 2027-01-21 | Toronto, CA | [↗](https://lu.ma/FUNTOJAN21) |
 | How To Break The Rules | 2027-01-21 | Toronto, CA | [↗](https://lu.ma/aujh9mpo) |
@@ -145,6 +148,7 @@
 | Climate Coffee Toronto | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/jgvue913) |
 | Open Data - Creator Office Hours | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/nn9mpszp) |
 | First Time Buyer Trivia Night | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/fs9zk988) |
+| Pitch to the Chief - Semi Finals | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/rqoen9pu) |
 | Kizen Originals: Premiere Red Carpet | 2027-01-29 | Toronto, CA | [↗](https://lu.ma/atykd6c5) |
 | Audit World Tour - TOR | 2027-01-29 | Toronto, CA | [↗](https://lu.ma/hch7pl9e) |
 | DevFest St. John's 2026 | 2027-01-30 | St. John's, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-st-johns-presents-devfest-st-johns-2026/) |

@@ -1,13 +1,9 @@
 # Developer Events in France
 
-196 upcoming events. [Back to the full directory](../README.md)
+201 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Assemblée générale Team for the Planet | 2026-12-21 | Paris, FR | [↗](https://lu.ma/team-93qc) |
-| Dîner Machine, #13: Bye-bye 2026 (AI Safety) | 2026-12-21 | Paris, FR | [↗](https://lu.ma/drzfaoul) |
-| Back from the USA - A 4-month journey recap | 2026-12-21 | Paris, FR | [↗](https://lu.ma/hexa-30o5) |
-| ShiTang X Les Oeillets | 2026-12-21 | Paris, FR | [↗](https://lu.ma/kfttmavz) |
 | Celebrate 2026 avec Axel Ramponi + Projection de ma première vidéo Youtube 🥳 | 2026-12-22 | Paris, FR | [↗](https://lu.ma/4nmorv78) |
 | Founders' Aligot Night 🧀 Cantal dinner | 2026-12-22 | Paris, FR | [↗](https://lu.ma/f8tzxgot) |
 | Closing Bell 2026 - Money Talks Club | 2026-12-22 | Paris, FR | [↗](https://lu.ma/vvrhabsq) |
@@ -56,6 +52,7 @@
 | 🌍 Les mythes de l’adaptation climatique racontés par ceux qui la vivent | 2027-01-13 | Paris, FR | [↗](https://lu.ma/50-tmk6) |
 | RBC Paris — Rencontre avec Vermobil & Patrick Norguet | 2027-01-13 | Paris, FR | [↗](https://lu.ma/qyi57mxm) |
 | Rencontre Littéraire - Un Vécu De Prépa avec Yahya Achou Ouiy | 2027-01-13 | Paris, FR | [↗](https://lu.ma/3hkdm2qa) |
+| Back From CES 2027 - Focus Automobile et Mobilité | 2027-01-13 | Paris, FR | [↗](https://lu.ma/9qpf7bkd) |
 | SnowCamp 2027 | 2027-01-14 to 2027-01-16 | Grenoble (France) | [↗](https://snowcamp.io/) |
 | 🥐 De l'appel à projets au sourcing : comment les fondations réinventent leur sélection d'associations | 2027-01-14 | Paris, FR | [↗](https://lu.ma/1u4sfhdp) |
 | Invitation à : Nos Finances à l’heure de la Fintech | 2027-01-14 | Paris, FR | [↗](https://lu.ma/NosFinancesALheuredelaFintech) |
@@ -76,6 +73,7 @@
 | Matinée découverte @Climate House | 2027-01-15 | Paris, FR | [↗](https://lu.ma/kvr87an5) |
 | Welcome Back Celebration | 2027-01-15 | Paris, FR | [↗](https://lu.ma/a5hkhdzm) |
 | ShiTang x Epicérie HK 852 | 2027-01-15 | Paris, FR | [↗](https://lu.ma/7njqu78h) |
+| Matière en tension, quand le métal devient surface | 2027-01-15 | Paris, FR | [↗](https://lu.ma/4tidtmbg) |
 | Pilates & Dentelles - Nouvelle édition | 2027-01-16 | Paris, FR | [↗](https://lu.ma/5sg2t0bl) |
 | P*TAIN DE COLIBRI ! - Lancement du livre d'Emilie Proyart | 2027-01-18 | Paris, FR | [↗](https://lu.ma/3h6ny0vk) |
 | LES RENCONTRES DES MAISONS HÔTELIÈRES | 2027-01-18 | Paris, FR | [↗](https://lu.ma/w420f0nk) |
@@ -83,6 +81,8 @@
 | Dîner-conférence - Concilier IA et éthique : mode d'emploi | 2027-01-19 | Paris, FR | [↗](https://lu.ma/evenem-ucje) |
 | Les Dîners Confidentiels. Paris | 2027-01-19 | Paris, FR | [↗](https://lu.ma/marlne-rnnz) |
 | Lunch & Learn: Institut du Cerveau | 2027-01-19 | Paris, FR | [↗](https://lu.ma/w1hhlgjv) |
+| Table ronde : Paiements, digitalisation et data - les nouveaux leviers de l'assurance | 2027-01-20 | Paris, FR | [↗](https://lu.ma/s7yjyv0f) |
+| Physical AI Paris Meetup #4 | 2027-01-20 | Paris, FR | [↗](https://lu.ma/i1k86sf5) |
 | Fidéliser autrement : le don solidaire dans le programme client | 2027-01-21 | Paris, FR | [↗](https://lu.ma/qt08d3hu) |
 | Afterwork Communauté Le Club des RH x Lucca | 2027-01-21 | Paris, FR | [↗](https://lu.ma/fwua824m) |
 | Les Jeudis de L'immo avec Théa Gomez. à Paris. | 2027-01-21 | Paris, FR | [↗](https://lu.ma/marlne-xczj) |
@@ -95,12 +95,15 @@
 | 🪄 IA pour dirigeant.e : Gagnez 20% de temps sur vos taches et augmentez votre impact au quotidien | 2027-01-21 | Paris, FR | [↗](https://lu.ma/fvjjajb7) |
 | Healthtech AI Meetup Paris: Infra, SDLC & Compliance | 2027-01-21 | Paris, FR | [↗](https://lu.ma/1z8mucrt) |
 | Cocktail anniversaire du Club de l'arbitrage | 2027-01-21 | Paris, FR | [↗](https://lu.ma/z0o3lesb) |
+| Build it. Trace it. Ship it. a Demo Night with Langfuse | 2027-01-21 | Paris, FR | [↗](https://lu.ma/clickh-1tj5) |
+| Les Apéros de l’IA #16 — Soirée & rencontres chez Avalon | 2027-01-21 | Paris, FR | [↗](https://lu.ma/jhupbmap) |
 | Café-débat : le goût du lien #3 · Du livre au terrain | 2027-01-22 | Paris, FR | [↗](https://lu.ma/rc5lydy4) |
 | ☕ Le café de janvier | 2027-01-22 | Paris, FR | [↗](https://lu.ma/bxgj3nif) |
 | Build your GTM engine w/ Claude & Grok | 2027-01-22 | Paris, FR | [↗](https://lu.ma/dngxgcmv) |
 | MeTime Winter Urban Day Retreat - RESTORE · IMAGINE · BEGIN | 2027-01-23 | Paris, FR | [↗](https://lu.ma/mav70bfj) |
 | Hubvisory Run Club - 10K Montmartre | 2027-01-24 | Paris, FR | [↗](https://lu.ma/gazlk18w) |
 | Longevity Café #10 🧠 Un cerveau en pleine forme pour démarrer l'année : agir sur vos neurotransmetteurs | 2027-01-24 | Paris, FR | [↗](https://lu.ma/8y7hn4sl) |
+| Yoga janvier | 2027-01-24 | Paris, FR | [↗](https://lu.ma/giaczz4t) |
 | Buildathon Paris by MongoDB & HYPE | 2027-01-25 | Paris, FR | [↗](https://lu.ma/buildathonparis) |
 | Le Café de l’Agentique - Spécial NRF 2027 | 2027-01-26 | Paris, FR | [↗](https://lu.ma/m5q37kcf) |
 | RockFi & Taylor Wessing | 2027-01-26 | Paris, FR | [↗](https://lu.ma/y1e8hzqj) |
@@ -122,6 +125,7 @@
 | Devenir - Adaptation climatique : condition de notre résilience | 2027-01-28 | Paris, FR | [↗](https://lu.ma/j2nl7qio) |
 | ApéREP - win-loss : pourquoi vous perdez vraiment vos deals ? | 2027-01-28 | Paris, FR | [↗](https://lu.ma/aperep-winn-loss) |
 | MY STARTUP SHOW | 2027-01-28 | Paris, FR | [↗](https://lu.ma/nuvyulhe) |
+| Afterwork Cleantech Open France | 2027-01-28 | Paris, FR | [↗](https://lu.ma/yv9cnnii) |
 | EWiT Paris Awards Gala 2026 🇫🇷🥂 | 2027-01-29 | Paris, FR | [↗](https://lu.ma/g1hkt0v9) |
 | 💛 Members Only \| New Year Quiz Night 🎉 \| Sapiens \| Paris 12e | 2027-01-29 | Paris, FR | [↗](https://lu.ma/the-ebiz) |
 | THE BREAKFAST — Brunch & Vision to Action | 2027-01-31 | Paris, FR | [↗](https://lu.ma/guix7g37) |
@@ -145,6 +149,7 @@
 | Hacktelier - HETIC - 3 jours pour passer de l’idée au projet | 2027-02-16 | Paris, FR | [↗](https://lu.ma/hx1aj1zt) |
 | Touraine Tech 2027 | 2027-02-18 to 2027-02-19 | Tours (France) | [↗](https://touraine.tech/) |
 | À table avec Augustin Paluel-Marmont : Premier Dîner des membres ! | 2027-02-22 | Paris, FR | [↗](https://lu.ma/diner-membres-2027) |
+| Workshop Club DRH - Déployer une culture de la performance | 2027-02-22 | Paris, FR | [↗](https://lu.ma/izipudyr) |
 | Dîner-conférence - Faire gagner la RSE dans les COMEX | 2027-02-23 | Paris, FR | [↗](https://lu.ma/evenem-amsr) |
 | Data AI Sovereignty Summit | 2027-02-25 | Paris | [↗](https://dev.events/conferences/data-ai-sovereignty-summit-fndhc22o) |
 | Créer son premier agent IA sans coder · Build Your First AI Agent Without Coding | 2027-02-25 | Paris, FR | [↗](https://lu.ma/3wftn8z5) |

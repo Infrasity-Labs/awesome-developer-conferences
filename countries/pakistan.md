@@ -4,9 +4,9 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Beyond Code: App Development & Game Development | 2026-12-21 | Rawalpindi, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-fatima-jinnah-women-university-rawalpindi-pakistan-presents-beyond-code-app-development-amp-game-development/) |
 | AI Connect 2026 \| Tech Seekho Pakistan \| Google Developer Groups on Campus – Hazara University, Mansehra, Pakistan | 2026-12-22 | Mansehra kpk, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-hazara-university-mansehra-pakistan-presents-ai-connect-2026-tech-seekho-pakistan-google-developer-groups-on-campus-hazara-university-mansehra-pakistan/) |
 | Thinking Outside the AI Bubble | 2026-12-23 | Peshawar, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-engineering-and-technology-peshawar-pakistan-presents-thinking-outside-the-ai-bubble/) |
+| BuildSprint 2026: Build. Deply. Showcase | 2026-12-25 | Peshawar, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-peshawar-presents-buildsprint-2026-build-deply-showcase/) |
 | AWS Community Day Lahore 2026 | 2026-12-26 | Lahore (Pakistan) | [↗](https://awscommunity.pk/lahore) |
 | AFTER DEVFEST \| Build with AI: Hands-On Agentic Workshop X Your Work Studio - YWS | 2026-12-26 | Lahore, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-lahore-presents-after-devfest-build-with-ai-hands-on-agentic-workshop-x-your-work-studio-yws/) |
 | DevFest Pakistan 2026 - Demo Day @Sukkur | 2026-12-26 | Peshawar, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-live-pakistan-presents-devfest-pakistan-2026-demo-day-sukkur/) |

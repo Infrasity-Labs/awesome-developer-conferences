@@ -4,13 +4,13 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| GDG Venezia Christmas's Dinner | 2026-12-21 | Venice, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-venezia-presents-gdg-venezia-christmass-dinner/) |
 | Christmas Party - Secret Santa | 2026-12-23 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-christmas-party-secret-santa/) |
 | Christmas Party 2026 | 2026-12-23 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-christmas-party-2026/) |
 | Wintertech '27 | 2027-02-07 | Aosta (Italy) | [↗](https://wintertech.it) |
 | AI Festival 2027 | 2027-02-11 to 2027-02-12 | Milan, Italy | [↗](https://www.aifestival.it/) |
 | Winter Tech '27 | 2027-02-20 | Saint-Vincent, Italy | [↗](https://gdg.community.dev/events/details/google-gdg-valle-daosta-presents-winter-tech-27/) |
 | The Data Science and AI Summit | 2027-02-22 to 2027-02-23 | Rome | [↗](https://dev.events/conferences/the-data-science-and-ai-summit-arhok-vo) |
+| Startup Grind Global Pitch Battle Royale: Vicenza | 2027-02-24 | Vicenza, Italy | [↗](https://www.startupgrind.com/events/details/startup-grind-vicenza-presents-startup-grind-global-pitch-battle-royale-vicenza/) |
 | Startup Grind Pitch Battle Royale: Rome Chapter | 2027-02-25 | Rome, Italy | [↗](https://www.startupgrind.com/events/details/startup-grind-rome-presents-startup-grind-pitch-battle-royale-rome-chapter-2/) |
 | Startup Grind Global Pitch Battle Royale: Tuscany - Pisa-Lucca | 2027-02-25 | Pisa, Italy | [↗](https://www.startupgrind.com/events/details/startup-grind-pisa-lucca-presents-startup-grind-global-pitch-battle-royale-tuscany-pisa-lucca/) |
 | PyData Venice Day 2027 | 2027-02-27 | Mestre (Italy) | [↗](https://venice.pydata.org/pydata-venice-day-27/) |
