@@ -1,10 +1,9 @@
 # Developer Events in Pakistan
 
-12 upcoming events. [Back to the full directory](../README.md)
+11 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| AI Connect 2026 \| Tech Seekho Pakistan \| Google Developer Groups on Campus – Hazara University, Mansehra, Pakistan | 2026-12-22 | Mansehra kpk, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-hazara-university-mansehra-pakistan-presents-ai-connect-2026-tech-seekho-pakistan-google-developer-groups-on-campus-hazara-university-mansehra-pakistan/) |
 | Thinking Outside the AI Bubble | 2026-12-23 | Peshawar, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-engineering-and-technology-peshawar-pakistan-presents-thinking-outside-the-ai-bubble/) |
 | BuildSprint 2026: Build. Deply. Showcase | 2026-12-25 | Peshawar, Pakistan | [↗](https://gdg.community.dev/events/details/google-gdg-peshawar-presents-buildsprint-2026-build-deply-showcase/) |
 | AWS Community Day Lahore 2026 | 2026-12-26 | Lahore (Pakistan) | [↗](https://awscommunity.pk/lahore) |

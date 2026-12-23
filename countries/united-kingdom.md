@@ -1,13 +1,9 @@
 # Developer Events in United Kingdom
 
-294 upcoming events. [Back to the full directory](../README.md)
+303 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| EaCES Christmas Dinner | 2026-12-22 | London, GB | [↗](https://lu.ma/ddz9ft8s) |
-| build night #4 | 2026-12-22 | London, GB | [↗](https://lu.ma/buildnight4) |
-| Afterglow with Chemené: Under The Mistletoe | 2026-12-22 | London, GB | [↗](https://lu.ma/pstue07w) |
-| PauseAI Study Circle | 2026-12-22 | London, GB | [↗](https://lu.ma/m7vscd7k) |
 | London Tech Night for Startups, Funding, Investors & Innovation | 2026-12-23 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-tech-night-for-startups-funding-investors-innovation-tickets-2005076548933) |
 | London AI Networking Event \| Fintech, Digital & Tech Innovation Meetup | 2026-12-23 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-ai-networking-event-fintech-digital-tech-innovation-meetup-tickets-2004074144715) |
 | Elite Networking for Tech Entrepreneurs, Directors & Business Leaders | 2026-12-23 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/elite-networking-for-tech-entrepreneurs-directors-business-leaders-tickets-2005083613062) |
@@ -19,6 +15,7 @@
 | Julio Ade Live at Prodigy Lounge - Boxing Day (Free Entry) | 2026-12-26 | London, GB | [↗](https://lu.ma/rqe7cjgq) |
 | Fever Meets 88 | 2026-12-26 | London, GB | [↗](https://lu.ma/ohnb0xzs) |
 | Boxing Day Park Walk for Southeast Asian Professionals & Friends of SEA | 2026-12-26 | London, GB | [↗](https://lu.ma/apdf6zsd) |
+| Antigravity Builder Club: Vibe Code Apps People Pay For | 2026-12-26 | Oxford, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-oxford-presents-antigravity-builder-club-vibe-code-apps-people-pay-for-2026-12-26/) |
 | 🥀Offline Women Discuss Loneliness | 2026-12-27 | London, GB | [↗](https://lu.ma/8nfd2nuu) |
 | Pick-Up London Movie Night | 2026-12-27 | London, GB | [↗](https://lu.ma/vrpoxdzq) |
 | Movie Meet up - KING | 2026-12-28 | London, GB | [↗](https://lu.ma/gocbiuym) |
@@ -113,6 +110,7 @@
 | The Next Generation with Sarah Bool | 2027-01-12 | London, GB | [↗](https://lu.ma/y1df414p) |
 | Michael Jackson Deep Listening Session | 2027-01-12 | London, GB | [↗](https://lu.ma/chz9s6mk) |
 | London Fund Industry January 2027 Mayfair (Tech Sector) Networking | 2027-01-12 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-fund-industry-january-2027-mayfair-tech-sector-networking-tickets-1999675466149) |
+| New Media Dinner with Passionfroot | 2027-01-12 | London, GB | [↗](https://lu.ma/r750g3n3) |
 | The London Network Event , Startup Founders, Tech Entrepreneurs, Investors | 2027-01-13 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-london-network-event-startup-founders-tech-entrepreneurs-investors-tickets-2001549917684) |
 | Peer Exchange Group Training | 2027-01-13 | London, GB | [↗](https://lu.ma/p95tt2yt) |
 | Debt or Equity? Funding Growth with Creative UK and un:hurd | 2027-01-13 | London, GB | [↗](https://lu.ma/mtuk-k1na) |
@@ -130,6 +128,8 @@
 | AI AFTER: London Founders & Entrepreneurs Hangout #3 | 2027-01-13 | London, GB | [↗](https://lu.ma/espclihu) |
 | PauseAI London Meetup | 2027-01-13 | London, GB | [↗](https://lu.ma/bxyjnhel) |
 | Village Chess Club at Cöödie | 2027-01-13 | London, GB | [↗](https://lu.ma/tw0nx47k) |
+| Lunch & Learn: Specialists and Entrepreneurs in Residence - Panel Discussion | 2027-01-13 | London, GB | [↗](https://lu.ma/tsqf2let) |
+| London Nix User Group | 2027-01-13 | London, GB | [↗](https://lu.ma/r87xh7bf) |
 | AI, Automation & The Future of Finance & HR | 2027-01-14 | London, GB | [↗](https://lu.ma/uw41lbk1) |
 | GTN // Offline | 2027-01-14 | London, GB | [↗](https://lu.ma/gcitmsbg) |
 | Save The Date - Curating Our Next Conversation: Humanising the AI-Native World | 2027-01-14 | London, GB | [↗](https://lu.ma/04ez9gzw) |
@@ -146,6 +146,8 @@
 | The Third Space by 252 The Room | 2027-01-14 | London, GB | [↗](https://lu.ma/q3vq5f0q) |
 | Equator party | 2027-01-14 | London, GB | [↗](https://lu.ma/k3igd4a1) |
 | Sustainable Ventures - Investor & Founder Drinks | 2027-01-14 | London, GB | [↗](https://lu.ma/hmwjcb04) |
+| START Student Breakfast with Earlybird VC | 2027-01-14 | London, GB | [↗](https://lu.ma/c541g3hp) |
+| Writing to your Future self, in Notting Hill | 2027-01-14 | London, GB | [↗](https://lu.ma/p6ynh7vz) |
 | Dev Grind | 2027-01-15 | London, GB | [↗](https://lu.ma/rare-3tm6) |
 | London Biotech Boulderers | 2027-01-15 | London, GB | [↗](https://lu.ma/zgz4xrwe) |
 | The Dental Interface · Session 1: The Patient Who Didn't Need Veneers | 2027-01-15 | London, GB | [↗](https://lu.ma/g11xo32f) |
@@ -153,6 +155,7 @@
 | Unchrtd & friends: Denim Upcycling Workshop 🧵 | 2027-01-15 | London, GB | [↗](https://lu.ma/vr33hz1s) |
 | AWS AgentCore Hands-on Workshop - Shall We Shift Agents? | 2027-01-15 | London, GB | [↗](https://lu.ma/y6u7avw9) |
 | Founder x Investor: Fundraising for Consumer Hardware | 2027-01-15 | London, GB | [↗](https://lu.ma/2927worq) |
+| Grant-ready over matcha: a breakfast workshop | 2027-01-15 | London, GB | [↗](https://lu.ma/9axu096e) |
 | House London! #4 \| Data Hackathon | 2027-01-16 | London, GB | [↗](https://lu.ma/47pikxpr) |
 | AI For AHPs Career Workshops | 2027-01-16 | London, GB | [↗](https://lu.ma/oi66dhba) |
 | Vision Board 2027 & Coffee | 2027-01-16 | London, GB | [↗](https://lu.ma/dwznwke2) |
@@ -163,6 +166,8 @@
 | SIAH AI & Coffee Chat | 2027-01-16 | London, GB | [↗](https://lu.ma/odo39ete) |
 | Builders Hackathon | 2027-01-16 | London, GB | [↗](https://lu.ma/f44v2zsw) |
 | COMMONING ACROSS OTHERWISE: a collective letter-writing workshop 🌍💌 PART 2 | 2027-01-16 | London, GB | [↗](https://lu.ma/s8llb807) |
+| Off The Rail | 2027-01-16 | London, GB | [↗](https://lu.ma/fgwvlizm) |
+| Good Fingers v1 | 2027-01-16 | London, GB | [↗](https://lu.ma/szgry230) |
 | 3k Walk & 5k Run \| SARC \| Bae HQ | 2027-01-17 | London, GB | [↗](https://lu.ma/baesarc5) |
 | AI Safety Walk #2: Kensington Gardens | 2027-01-17 | London, GB | [↗](https://lu.ma/59m902bq) |
 | Make Your Mark: An Introspective 3D Design Workshop ✨ | 2027-01-17 | London, GB | [↗](https://lu.ma/86dqsuh0) |
@@ -170,6 +175,7 @@
 | Pilates, Sound & Pages | 2027-01-17 | London, GB | [↗](https://lu.ma/9j098eyg) |
 | The Sunday Lunch Club #01 — Around the World 🌍 | 2027-01-17 | London, GB | [↗](https://lu.ma/mkatwcfe) |
 | LEARN AND PLAY JAPANESE MAHJONG | 2027-01-17 | London, GB | [↗](https://lu.ma/julfgog3) |
+| Lana Citron : A Creative Writing Workshop | 2027-01-17 | London, GB | [↗](https://lu.ma/kya0akc7) |
 | Split the G - Happy Hour | 2027-01-18 | London, GB | [↗](https://lu.ma/byhzne6p) |
 | BB @ WeWork | 2027-01-18 | London, GB | [↗](https://lu.ma/yk5fchx5) |
 | Livery Wine Tasting | 2027-01-18 | London, GB | [↗](https://lu.ma/qse3enw3) |
@@ -206,6 +212,8 @@
 | Agnitio & Code Wizards PGC London MIXER | 2027-01-19 | London, GB | [↗](https://lu.ma/d4kaozt7) |
 | Female Founder Pitch Night | 2027-01-19 | London, GB | [↗](https://lu.ma/yxm8a8n5) |
 | Lights Out, London with Neon \| F1 Arcade Night at PGC London 2027 | 2027-01-19 | London, GB | [↗](https://lu.ma/r6y95rmx) |
+| Game of Tones III: A Storm of Songs | 2027-01-19 | London, GB | [↗](https://lu.ma/ze4b153i) |
+| What Makes Customers Connect With Your Brand | 2027-01-19 | London, GB | [↗](https://lu.ma/drzdtrw8) |
 | Bett Show UK 2027 | 2027-01-20 to 2027-01-22 | London | [↗](https://dev.events/conferences/bett-show-uk-2027-m4hosu6m) |
 | Tech and Business Networking \| Elevating Your Potential - London | 2027-01-20 | London, England, GB | [↗](https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-london-tickets-2004901925630) |
 | AI Assets Workshop at Tide HQ | 2027-01-20 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/ai-assets-workshop-at-tide-hq-tickets-2003764400261) |
@@ -250,6 +258,7 @@
 | CDAO UK 2027 | 2027-02-23 to 2027-02-24 | London, United Kingdom | [↗](https://cdao-uk.coriniumintelligence.com/) |
 | Norfolk Developers Conference 2027 | 2027-02-24 to 2027-02-26 | Norwich (UK) | [↗](https://nordevcon.com/) |
 | Elastic{ON} | 2027-02-25 | London (UK) | [↗](https://www.elastic.co/events/elasticon) |
+| Startup Grind Global Pitch Battle Royale: London | 2027-02-25 | London, United Kingdom | [↗](https://www.startupgrind.com/events/details/startup-grind-london-presents-startup-grind-global-pitch-battle-royale-london/) |
 | DDD North 2027 | 2027-02-27 | Hull (UK) | [↗](https://www.dddnorth.co.uk) |
 | Agents & APIs Hackathon London - Postman x Claude | 2027-02-27 | London, United Kingdom | [↗](https://luma.com/anthropic-postman-LDN-hack) |
 | Big Data & AI World London 2027 | 2027-03-10 to 2027-03-11 | London, United Kingdom | [↗](https://www.techshowlondon.co.uk/big-data-ai-world) |

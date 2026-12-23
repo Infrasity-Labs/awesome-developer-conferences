@@ -1,10 +1,9 @@
 # Developer Events in Greece
 
-9 upcoming events. [Back to the full directory](../README.md)
+8 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| BIOHackathon 2027 · Hands-on AI Workshop · Session 1 · 22 Dec | 2026-12-22 | Athens, Greece | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-and-kapodistrian-university-of-athens-athens-greece-presents-biohackathon-2027-hands-on-ai-workshop-session-1-22-dec/) |
 | BIOHackathon 2027 · Hands-on AI Workshop · Session 2 · 11 Jan | 2027-01-11 | Athens, Greece | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-and-kapodistrian-university-of-athens-athens-greece-presents-biohackathon-2027-hands-on-ai-workshop-session-2-11-jan/) |
 | BIOHackathon 2027 · Hands-on AI Workshop · Session 3 · 15 Jan | 2027-01-15 | Athens, Greece | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-and-kapodistrian-university-of-athens-athens-greece-presents-biohackathon-2027-hands-on-ai-workshop-session-3-15-jan/) |
 | DevFest Heraklion - For the Love of Code | 2027-02-13 | Heraklion, Greece | [↗](https://gdg.community.dev/events/details/google-gdg-heraklion-presents-devfest-heraklion-for-the-love-of-code/) |

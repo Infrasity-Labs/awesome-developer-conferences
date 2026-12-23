@@ -1,19 +1,17 @@
 # Developer Events in Australia
 
-62 upcoming events. [Back to the full directory](../README.md)
+60 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |
-| Sydney Tech Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/9rky9wzo) |
-| Sydney Founders Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/dglcd16x) |
-| Weekly Wednesday She Run Fun | 2026-12-22 | Sydney | [↗](https://lu.ma/ooc8u789) |
 | Startup Coffee Social #40 | 2027-01-07 | Sydney, AU | [↗](https://lu.ma/z0j7kmle) |
 | Founders Outside: Harbour Bridge Walk & Drinks | 2027-01-08 | Sydney, AU | [↗](https://lu.ma/xztblvmf) |
 | 🧩 Cowork Day with the Impact Fam (Sydney / Gadigal) | 2027-01-14 | Sydney, AU | [↗](https://lu.ma/8j94av7j) |
 | Learn to Create AI 3D Animation (Free Online) Sydney | 2027-01-14 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/learn-to-create-ai-3d-animation-free-online-sydney-tickets-2005553643937) |
 | Everything Open 2027 | 2027-01-20 to 2027-01-22 | Brisbane | [↗](https://dev.events/conferences/everything-open-2027-fqdbc0md) |
 | Sydney AI meetup - Emerging Technologies and Market Trends | 2027-01-21 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/sydney-ai-meetup-emerging-technologies-and-market-trends-tickets-2004870644066) |
+| Vibe Coding Builders Night | 2027-01-21 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-sydney-presents-vibe-coding-builders-night/) |
 | HAPPY STARTUP™ – Connecting Startups, Investors & Universities \| Sydney | 2027-01-22 to 2027-01-24 | Sydney, NS, AU | [↗](https://allevents.in/sydney/happy-startup-connecting-startups-investors-and-universities-sydney/100001994916896138) |
 | Omarchy Sydney | 2027-01-27 | Sydney, AU | [↗](https://lu.ma/rd7k3of1) |
 | AI × Robotics: Hands-On Discovery Workshop with a University Expert | 2027-01-27 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-×-robotics-hands-on-discovery-workshop-with-a-university-expert/100002006811072941) |

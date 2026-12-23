@@ -6,7 +6,6 @@ Developer conferences and community events across South America. [Back to the di
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Thinking Days #2: De la pizarra al código | 2026-12-22 | Quito, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-quito-presents-thinking-days-2-de-la-pizarra-al-codigo/) |
 | Informal Meetup - Virtual | 2026-12-24 | Sincelejo, Colombia | [↗](https://gdg.community.dev/events/details/google-gdg-sincelejo-presents-informal-meetup-virtual-2026-12-24/) |
 | Bate-Papo: O Futuro da IA | 2026-12-25 | Barueri, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-barueri-presents-bate-papo-o-futuro-da-ia/) |
 | DevFest Chimbote 2026 | 2026-12-26 | Chimbote, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-chimbote-presents-devfest-chimbote-2026/) |
@@ -20,6 +19,7 @@ Developer conferences and community events across South America. [Back to the di
 | Devopsdays Curitiba | 2027-08-21 | Curitiba (Brazil) | [↗](https://devopsdays.org/events/2027-curitiba) |
 | Devopsdays Feira de Santana | 2027-09-04 | Feira de Santana (Brazil) | [↗](https://devopsdays.org/events/2027-feira-de-santana) |
 | DevFest Belo Horizonte | 2027-11-27 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-devfest-belo-horizonte-3/) |
+| Thinking Days #2: De la pizarra al código | 2026-12-22 | Quito, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-quito-presents-thinking-days-2-de-la-pizarra-al-codigo/) |
 | DevFest Caracas 2026 \| Computación acelerada para IA: introducción a las TPUs | 2026-12-21 | Caracas, Venezuela | [↗](https://gdg.community.dev/events/details/google-gdg-caracas-presents-devfest-caracas-2026-computacion-acelerada-para-ia-introduccion-a-las-tpus/) |
 | Do Zero ao Deploy: Desenvolvimento do App do DevFest com Gemini 4 Neon no Google AI Studio | 2026-12-21 | São José dos Campos, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-sao-jose-dos-campos-presents-do-zero-ao-deploy-desenvolvimento-do-app-do-devfest-com-gemini-4-neon-no-google-ai-studio/) |
 | DevFest Caracas 2026 \| Sesión especial virtual: Gemma 4 y TPUs | 2026-12-21 | Caracas, Venezuela | [↗](https://gdg.community.dev/events/details/google-gdg-caracas-presents-devfest-caracas-2026-sesion-especial-virtual-gemma-4-y-tpus/) |
@@ -33,7 +33,3 @@ Developer conferences and community events across South America. [Back to the di
 | Hackathon São Paulo - Hub de Inovação Climática | 2026-12-16 to 2026-12-18 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/hackathon-são-paulo-hub-de-inovação-climática/4700031116686000) |
 | Workshop IA no Desenvolvimento Profissional | 2026-12-16 | Passo Fundo, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-passo-fundo-presents-workshop-ia-no-desenvolvimento-profissional/) |
 | Meetup OpenAI Codex \| Quarta na AI House nº 067 | 2026-12-16 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/meetup-openai-codex-quarta-na-ai-house-nº-067/4700031289014156) |
-| TDC Tech Talk São Paulo | 2026-12-15 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/tdc-tech-talk-são-paulo/4700031150537625) |
-| Workshop: Construindo Inteligência Editorial em Escala no Google Cloud | 2026-12-15 | Uberlandia, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-uberlandia-presents-workshop-construindo-inteligencia-editorial-em-escala-no-google-cloud/) |
-| Cloud Lab BH #04 | 2026-12-15 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-04/) |
-| There Are No Strings on Me: Autonomous Mobile Agents with Direct Silicon Control | 2026-12-15 | Sucre, Bolivia | [↗](https://gdg.community.dev/events/details/google-gdg-sucre-presents-there-are-no-strings-on-me-autonomous-mobile-agents-with-direct-silicon-control/) |

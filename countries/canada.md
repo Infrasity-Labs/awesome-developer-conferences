@@ -1,21 +1,9 @@
 # Developer Events in Canada
 
-193 upcoming events. [Back to the full directory](../README.md)
+191 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| MahPoints mahjong league game night Dec 22 | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/eibgn7nw) |
-| DevFest Recap & Year-End Meetup: Google Tech, Recognition & Community | 2026-12-22 | Saint John, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-saint-john-presents-devfest-recap-amp-year-end-meetup-google-tech-recognition-amp-community/) |
-| Burly Babe Jingle & Mingle | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/vmjzimsf) |
-| INNOVATE Toronto | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/innovate-eu5g) |
-| DevFest Recap & Year-End Holiday Meetup | 2026-12-22 | Saint John, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-saint-john-presents-devfest-recap-amp-year-end-holiday-meetup/) |
-| 🎱 Networking Night: Pool & Arcade w AI Enthusiasts \| Toronto Founders Club | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/li1a7y0w) |
-| Legal Layer x TFE Christmas Party | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/23g99kk1) |
-| Social Reading Night #40 | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/bkt4hpdr) |
-| Work Sesh Toronto MeetUp | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/98t1xyfe) |
-| Safe to Feel: Breathwork Circle @ Pluto | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/3vqou9hq) |
-| All Types Welcome · The Red Thread by 4 Corner Health | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/cxvitha2) |
-| Gingerbread Decorating Workshop | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/roujsv8l) |
 | Knightcap at Ace Hotel Toronto | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/k0znre98) |
 | Startup Pitch Events Toronto: 5 Founders on Stage | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/1u3du9qp) |
 | 🌕 Full Moon Ceremony (The Last Howl Of 2026!) 🐺 | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/iwe4quwd) |
@@ -25,6 +13,8 @@
 | Twilight Walk: Yuletide Afternoon Super Moon Edition | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/z5h5xmnq) |
 | Grief, Be My Guest 🌕 - Toronto Grief Ritual | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/pk8yeqv4) |
 | growing at the greenhouse | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/ot457ddi) |
+| GTM workshop & book launch 🇨🇦 | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/bxh18jn7) |
+| Full Moon in Cancer: A Funeral to the Former Self | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/hugumh01) |
 | Christmas Eve, Spent Differently. | 2026-12-24 | Toronto, CA | [↗](https://lu.ma/3s289ljn) |
 | Thirsty Thursday No. 1 | 2026-12-25 | Toronto, CA | [↗](https://lu.ma/af9ioi51) |
 | Holiday & NYE Partayy! 🎊 [collab w/ partner meetup] - introvert friendly 😊 | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/vabeysr9) |
@@ -56,6 +46,7 @@
 | Bonjour Girls in Toronto - RESET 2027｜跨年能量重启计划 | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/ffx7pwqm) |
 | The Sound Garden Experience: Into 2027 | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/pluto-k96d) |
 | NEW YEARS EVE 🪩✨ | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/f4tzfc8w) |
+| blueprint: a founder sprint | 2027-01-02 | Toronto, CA | [↗](https://lu.ma/xgpi5lne) |
 | Between The Lines Book Club Meeting: Jan 3rd 1 PM Female Rage and Transgression | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/cen3xerw) |
 | Stillwater State \| Conscious Connected Breathwork | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/lywa4fq0) |
 | Soul Movement Recordings presents a LIVE Recording Lounge "Live At Poetry" w/ game.set.trap | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/vwocs5ez) |
@@ -81,6 +72,7 @@
 | Bonjour Girls in Toronto - 女性个人与家庭安全防卫讲座 | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/61d0kzds) |
 | 444 Wellness Morning | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/l75i7de4) |
 | Salaam Spaces Brothers BEACH Volleyball 🏐 | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/xi8c0xs4) |
+| Vision Board Sunday: For You & Your Business | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/l8s8x0i5) |
 | Together Toronto | 2027-01-11 | Toronto, CA | [↗](https://lu.ma/together-toronto-jan-11-2027) |
 | Senior Tech Meetup #16 - New Year, New Roadmap | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/ccz2v877) |
 | Finance Foundations: Careers in Capital Markets | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/kaw5bw1x) |
@@ -91,6 +83,7 @@
 | LIMITLESS AI: Executive Round Table Breakfast | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/c9eqh3qn) |
 | Lego Printmaking w/ Sonia | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/6hmcykq8) |
 | Chasing Antarctica \| A Special Homecoming Screening at SMCS | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/hy7bv9xw) |
+| Skin From The Inside Out: Dr. Natasha, ND x Formula Fig | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/2hzml1uo) |
 | Courage & Authentic Self-Expression ~ A Public Speaking Showcase | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/fullyus002showcase) |
 | Toronto Winter Weekend Wind Down | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/ju3w5xwo) |
 | Ecstatic Dance Toronto \| A Weekly Wellness Dance for Modern Life | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/ab89b9dr) |
@@ -149,10 +142,13 @@
 | Open Data - Creator Office Hours | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/nn9mpszp) |
 | First Time Buyer Trivia Night | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/fs9zk988) |
 | Pitch to the Chief - Semi Finals | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/rqoen9pu) |
+| Magma Math Toronto Party | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/i8yrcy7w) |
 | Kizen Originals: Premiere Red Carpet | 2027-01-29 | Toronto, CA | [↗](https://lu.ma/atykd6c5) |
 | Audit World Tour - TOR | 2027-01-29 | Toronto, CA | [↗](https://lu.ma/hch7pl9e) |
 | DevFest St. John's 2026 | 2027-01-30 | St. John's, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-st-johns-presents-devfest-st-johns-2026/) |
 | VisionHacks: Computer Vision Hackathon by Inference Labs at Sheridan College | 2027-01-30 | Oakville, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sheridan-college-trafalgar-road-campus-oakville-canada-presents-visionhacks-computer-vision-hackathon-by-inference-labs-at-sheridan-college/) |
+| Toronto Physical AI Hackathon | 2027-01-30 | Toronto, CA | [↗](https://lu.ma/9evwpvio) |
+| Together Toronto and YC Spring 2027 (P27) Application Session | 2027-02-01 | Toronto, CA | [↗](https://lu.ma/together-toronto-feb-1-2027) |
 | Casino Royale Networking Social/Mixer | 2027-02-03 | Toronto, CA | [↗](https://lu.ma/0jpist66) |
 | MTH x CFA: Early Interest Form | 2027-02-03 | Toronto, CA | [↗](https://lu.ma/6bto828m) |
 | Pilates & Movie Night: Galentines Edition ❤️ | 2027-02-06 | Toronto, CA | [↗](https://lu.ma/2zr832wi) |
@@ -184,6 +180,7 @@
 | Women in Tech Conference 2027 | 2027-03-27 | Mississauga, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-women-in-tech-conference-2027/) |
 | Touch.Tend.Transform. Sobada & Mesoamerican Ancestral Wisdom 4- day Retreat | 2027-04-02 | Toronto, CA | [↗](https://lu.ma/i1kdz3im) |
 | AtlSecCon 2027 | 2027-04-08 to 2027-04-09 | Halifax, NS (Canada) | [↗](https://www.atlseccon.com) |
+| Software Quality Summit Toronto 2027 | 2027-04-08 | Toronto (Canada) | [↗](https://www.testingmind.com/event/software-quality-summit-toronto/) |
 | HPSF Conference | 2027-04-12 to 2027-04-16 | Montreal | [↗](https://dev.events/conferences/hpsf-conference-viokqts) |
 | Data Sciences Institute - Industry Speaker Series | 2027-04-12 | Toronto, CA | [↗](https://lu.ma/nqho7ilh) |
 | True North Spatial 2027 | 2027-04-27 | Toronto, CA | [↗](https://lu.ma/tns2027) |
@@ -191,6 +188,7 @@
 | Open Source Summit North America | 2027-05-17 to 2027-05-19 | Vancouver | [↗](https://dev.events/conferences/open-source-summit-north-america-3m0d37-n) |
 | Web Summit Vancouver | 2027-05-25 to 2027-05-28 | Vancouver | [↗](https://dev.events/conferences/web-summit-vancouver-ukaelw1j) |
 | ENABLE Canada MPPs Reception — Building a Barrier-Free Ontario Together | 2027-05-31 | Toronto, CA | [↗](https://lu.ma/4ziusvvr) |
+| Ecom North \| Toronto Summit | 2027-06-07 | Toronto, CA | [↗](https://lu.ma/ihogezc9) |
 | AI & Defence Innovation Summit Part II: From Concept to Capability | 2027-06-08 | Toronto, CA | [↗](https://lu.ma/0on8ty22) |
 | Ai Growth Summit Toronto 2027 | 2027-06-10 | Toronto, CA | [↗](https://lu.ma/ko228lw6) |
 | Nepali Professionals Mixer - Toronto | 2027-06-12 | Toronto, CA | [↗](https://lu.ma/cjzik8iq) |

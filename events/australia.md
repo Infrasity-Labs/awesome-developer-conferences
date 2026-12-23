@@ -6,15 +6,13 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Sydney Tech Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/9rky9wzo) |
-| Sydney Founders Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/dglcd16x) |
-| Weekly Wednesday She Run Fun | 2026-12-22 | Sydney | [↗](https://lu.ma/ooc8u789) |
 | Startup Coffee Social #40 | 2027-01-07 | Sydney, AU | [↗](https://lu.ma/z0j7kmle) |
 | Founders Outside: Harbour Bridge Walk & Drinks | 2027-01-08 | Sydney, AU | [↗](https://lu.ma/xztblvmf) |
 | 🧩 Cowork Day with the Impact Fam (Sydney / Gadigal) | 2027-01-14 | Sydney, AU | [↗](https://lu.ma/8j94av7j) |
 | Learn to Create AI 3D Animation (Free Online) Sydney | 2027-01-14 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/learn-to-create-ai-3d-animation-free-online-sydney-tickets-2005553643937) |
 | Everything Open 2027 | 2027-01-20 to 2027-01-22 | Brisbane | [↗](https://dev.events/conferences/everything-open-2027-fqdbc0md) |
 | Sydney AI meetup - Emerging Technologies and Market Trends | 2027-01-21 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/sydney-ai-meetup-emerging-technologies-and-market-trends-tickets-2004870644066) |
+| Vibe Coding Builders Night | 2027-01-21 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-sydney-presents-vibe-coding-builders-night/) |
 | HAPPY STARTUP™ – Connecting Startups, Investors & Universities \| Sydney | 2027-01-22 to 2027-01-24 | Sydney, NS, AU | [↗](https://allevents.in/sydney/happy-startup-connecting-startups-investors-and-universities-sydney/100001994916896138) |
 | Omarchy Sydney | 2027-01-27 | Sydney, AU | [↗](https://lu.ma/rd7k3of1) |
 | AI × Robotics: Hands-On Discovery Workshop with a University Expert | 2027-01-27 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-×-robotics-hands-on-discovery-workshop-with-a-university-expert/100002006811072941) |
@@ -67,6 +65,9 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | The Enterprise Tech, Cloud & AI Expo | 2027-11-09 to 2027-11-10 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/the-enterprise-tech-cloud-ai-expo-tickets-2002390864980) |
 | Sydney Tech Expo | 2027-11-09 to 2027-11-10 | Sydney, NS, AU | [↗](https://allevents.in/sydney/sydney-tech-expo/80002110594497) |
 | GopherConAU 2027 | 2027-11-10 to 2027-11-12 | Sydney (Australia) | [↗](https://gophercon.com.au/) |
+| Sydney Tech Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/9rky9wzo) |
+| Sydney Founders Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/dglcd16x) |
+| Weekly Wednesday She Run Fun | 2026-12-22 | Sydney | [↗](https://lu.ma/ooc8u789) |
 | HackerX - Sydney (AI) - Employer Ticket - 12/21 | 2026-12-21 | Sydney, NS, AU | [↗](https://allevents.in/sydney/hackerx-sydney-ai-employer-ticket-12-21/100001980430990404) |
 | Breakast at Vogue: Women in Business with Konnectile [5th Edition] | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/konnec-mhxe) |
 | AI Data Centres × Australia's Future Power Systems | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/0qg0mstw) |
@@ -83,8 +84,4 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | AI & Tech Networking Event in Sydney by Startup Valley | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/ai-tech-networking-event-in-sydney-by-startup-valley-tickets-2003764252820) |
 | NSWCLS End-of-Year Christmas Drinks \| Wednesday, 16 December \| You're Invited! | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/az9xx6oh) |
 | Startup Pitch & Networking Sydney | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/startup-pitch-networking-sydney-tickets-2002219194509) |
-| Harness²: Recursive Agent Harnessing for an Open World | 2026-12-15 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-harness2-recursive-agent-harnessing-for-an-open-world/) |
-| Blockchain Sydney Bitmas Party | 2026-12-15 | Sydney, AU | [↗](https://lu.ma/ila13qmx) |
-| Kith Climate \| Sydney Sustainability Holiday Happy Hour | 2026-12-15 | Sydney, AU | [↗](https://lu.ma/ycxsx4xk) |
-| She Runs Weekly Wednesday City Run | 2026-12-15 | Sydney | [↗](https://lu.ma/5fl8ngqt) |
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |

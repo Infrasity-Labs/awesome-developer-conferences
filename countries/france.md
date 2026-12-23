@@ -1,17 +1,15 @@
 # Developer Events in France
 
-201 upcoming events. [Back to the full directory](../README.md)
+208 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Celebrate 2026 avec Axel Ramponi + Projection de ma première vidéo Youtube 🥳 | 2026-12-22 | Paris, FR | [↗](https://lu.ma/4nmorv78) |
-| Founders' Aligot Night 🧀 Cantal dinner | 2026-12-22 | Paris, FR | [↗](https://lu.ma/f8tzxgot) |
-| Closing Bell 2026 - Money Talks Club | 2026-12-22 | Paris, FR | [↗](https://lu.ma/vvrhabsq) |
-| Paris \| Claude Meetup | 2026-12-22 | Paris, FR | [↗](https://lu.ma/claude-3ard) |
 | Startup Pitch & Networking in Paris | 2026-12-23 | Paris, FR | [↗](https://lu.ma/buv0u2qs) |
 | 💛 Members Only Wednesdays \| #4 Special Party: Journaling & Chocolate Tasting with Ben Tseitlin \| Froufrou \| Paris 17th arr. | 2026-12-23 | Paris, FR | [↗](https://lu.ma/the-7x5h) |
 | founders + startup ecosystem builders in Paris #9 | 2026-12-23 | Paris, FR | [↗](https://lu.ma/iop088ke) |
+| A Spaceship That Never Took Off: A Slow Walk Through the French Communist Party HQ | 2026-12-23 | Paris, FR | [↗](https://lu.ma/pg5699c9) |
 | Ugly Christmas Sweater Karaoke | 2026-12-26 | Paris, FR | [↗](https://lu.ma/4gdrxyzs) |
+| VibeEurope｜从vibe coding想法，到真实落地产品 | 2026-12-26 | Paris, FR | [↗](https://lu.ma/invv0vg6) |
 | 💄🫖 MAKE-UP TEA TIME ☕ : Redécouvre les trésors de ta trousse beauté 🪞 | 2026-12-27 | Paris, FR | [↗](https://lu.ma/57a48b4f) |
 | World Models Europe: Paris Night | 2026-12-29 | Paris, FR | [↗](https://lu.ma/hckpmckj) |
 | Défilé chez Castel | 2026-12-29 | Paris, FR | [↗](https://lu.ma/ut27oexn) |
@@ -23,12 +21,14 @@
 | Inclusive Hour SISTA x XAnge | 2027-01-06 | Paris, FR | [↗](https://lu.ma/qcerfq0h) |
 | Gasette Club LIVE @Théâtre De Dix Heures | 2027-01-06 | Paris, FR | [↗](https://lu.ma/fwxf91uq) |
 | Conférence-Experience (Paris) : CONSCIENCE : la nouvelle frontière de l'exploration humaine | 2027-01-06 | Paris, FR | [↗](https://lu.ma/wqkb28xg) |
+| Apéro Sloworker Paris | 2027-01-06 | Paris, FR | [↗](https://lu.ma/hm77zaxg) |
 | Défilé Créateurs | 2027-01-07 | Paris, FR | [↗](https://lu.ma/675w1p8t) |
 | BloomParty | 2027-01-07 | Paris, FR | [↗](https://lu.ma/gspvbhi3) |
 | Friends of Screate Labs — Paris 🇫🇷 · Thursday walk | 2027-01-07 | Paris, FR | [↗](https://lu.ma/fq8xod9v) |
 | RAVITO - Run club spécial (place non-membre) | 2027-01-07 | Paris, FR | [↗](https://lu.ma/vt3bcbs3) |
 | Super Intelligence Creators Circle Paris (Online) | 2027-01-07 | Paris, FR | [↗](https://lu.ma/kbpve01f) |
 | Paris Minuit | 2027-01-07 | Paris, FR | [↗](https://lu.ma/kapbzwwp) |
+| Marketing Night #13 | 2027-01-07 | Paris, FR | [↗](https://lu.ma/dust-dk17) |
 | Kore New Year Party 2027 : jeux, speed friending & fête 🥂 2027 신년 파티 : 게임 & 스피드 프렌딩 🥂 | 2027-01-08 | Paris, FR | [↗](https://lu.ma/kore-j7hk) |
 | La Danse des faibles : soirée de lancement | 2027-01-08 | Paris, FR | [↗](https://lu.ma/5bc7ekol) |
 | ☕️🌎 Open Café des Gaïas (Femmes et Climat) | 2027-01-08 | Paris, FR | [↗](https://lu.ma/badzyh2o) |
@@ -53,6 +53,7 @@
 | RBC Paris — Rencontre avec Vermobil & Patrick Norguet | 2027-01-13 | Paris, FR | [↗](https://lu.ma/qyi57mxm) |
 | Rencontre Littéraire - Un Vécu De Prépa avec Yahya Achou Ouiy | 2027-01-13 | Paris, FR | [↗](https://lu.ma/3hkdm2qa) |
 | Back From CES 2027 - Focus Automobile et Mobilité | 2027-01-13 | Paris, FR | [↗](https://lu.ma/9qpf7bkd) |
+| La Nuit incalculable | 2027-01-13 | Paris, FR | [↗](https://lu.ma/argmhpqp) |
 | SnowCamp 2027 | 2027-01-14 to 2027-01-16 | Grenoble (France) | [↗](https://snowcamp.io/) |
 | 🥐 De l'appel à projets au sourcing : comment les fondations réinventent leur sélection d'associations | 2027-01-14 | Paris, FR | [↗](https://lu.ma/1u4sfhdp) |
 | Invitation à : Nos Finances à l’heure de la Fintech | 2027-01-14 | Paris, FR | [↗](https://lu.ma/NosFinancesALheuredelaFintech) |
@@ -81,6 +82,7 @@
 | Dîner-conférence - Concilier IA et éthique : mode d'emploi | 2027-01-19 | Paris, FR | [↗](https://lu.ma/evenem-ucje) |
 | Les Dîners Confidentiels. Paris | 2027-01-19 | Paris, FR | [↗](https://lu.ma/marlne-rnnz) |
 | Lunch & Learn: Institut du Cerveau | 2027-01-19 | Paris, FR | [↗](https://lu.ma/w1hhlgjv) |
+| Marketing x IA : les bonnes résolutions 2027 | 2027-01-19 | Paris, FR | [↗](https://lu.ma/o1ws7h7j) |
 | Table ronde : Paiements, digitalisation et data - les nouveaux leviers de l'assurance | 2027-01-20 | Paris, FR | [↗](https://lu.ma/s7yjyv0f) |
 | Physical AI Paris Meetup #4 | 2027-01-20 | Paris, FR | [↗](https://lu.ma/i1k86sf5) |
 | Fidéliser autrement : le don solidaire dans le programme client | 2027-01-21 | Paris, FR | [↗](https://lu.ma/qt08d3hu) |
@@ -97,6 +99,7 @@
 | Cocktail anniversaire du Club de l'arbitrage | 2027-01-21 | Paris, FR | [↗](https://lu.ma/z0o3lesb) |
 | Build it. Trace it. Ship it. a Demo Night with Langfuse | 2027-01-21 | Paris, FR | [↗](https://lu.ma/clickh-1tj5) |
 | Les Apéros de l’IA #16 — Soirée & rencontres chez Avalon | 2027-01-21 | Paris, FR | [↗](https://lu.ma/jhupbmap) |
+| Paradoxes pour un monde habitable · Opération Habitabilité #1 | 2027-01-21 | Paris, FR | [↗](https://lu.ma/nled9ydc) |
 | Café-débat : le goût du lien #3 · Du livre au terrain | 2027-01-22 | Paris, FR | [↗](https://lu.ma/rc5lydy4) |
 | ☕ Le café de janvier | 2027-01-22 | Paris, FR | [↗](https://lu.ma/bxgj3nif) |
 | Build your GTM engine w/ Claude & Grok | 2027-01-22 | Paris, FR | [↗](https://lu.ma/dngxgcmv) |
@@ -113,6 +116,7 @@
 | UNFOLD #6 - Banking Edition | 2027-01-26 | Paris, FR | [↗](https://lu.ma/jkjoqy2o) |
 | Inclusive Hour - SISTA x Serena | 2027-01-26 | Paris, FR | [↗](https://lu.ma/3itux3yl) |
 | An Evening in Paris with Angelini Ventures | 2027-01-26 | Paris, FR | [↗](https://lu.ma/n196fa4m) |
+| La grande soirée Stairling 2027 | 2027-01-26 | Paris, FR | [↗](https://lu.ma/d3hcdyy3) |
 | Pharmapack Europe 2027 | 2027-01-27 to 2027-01-28 | Paris, France | [↗](https://www.pharmapackeurope.com) |
 | Quel avenir pour l'éducation à l'ère de l'IA ? | 2027-01-27 | Paris, FR | [↗](https://lu.ma/bdzv5oqf) |
 | Pioneers Investor Meetup - 2027 Kick-off | 2027-01-27 | Paris, FR | [↗](https://lu.ma/0g9myavl) |
@@ -128,6 +132,7 @@
 | Afterwork Cleantech Open France | 2027-01-28 | Paris, FR | [↗](https://lu.ma/yv9cnnii) |
 | EWiT Paris Awards Gala 2026 🇫🇷🥂 | 2027-01-29 | Paris, FR | [↗](https://lu.ma/g1hkt0v9) |
 | 💛 Members Only \| New Year Quiz Night 🎉 \| Sapiens \| Paris 12e | 2027-01-29 | Paris, FR | [↗](https://lu.ma/the-ebiz) |
+| Put AI to Work: aivancity AI Hackathon | 2027-01-30 | Villejuif, France | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-aivancity-villejuif-france-presents-put-ai-to-work-aivancity-ai-hackathon/) |
 | THE BREAKFAST — Brunch & Vision to Action | 2027-01-31 | Paris, FR | [↗](https://lu.ma/guix7g37) |
 | Indigné.e.s et heureu.x.ses | 2027-02-01 | Paris, FR | [↗](https://lu.ma/showference-01-02-27) |
 | GDG Marseille x Epitech Summit - IA, Cloud & Cyber 🚀 | 2027-02-02 | Marseille, France | [↗](https://gdg.community.dev/events/details/google-gdg-marseille-presents-gdg-marseille-x-epitech-summit-ia-cloud-amp-cyber/) |
@@ -137,6 +142,7 @@
 | ATELIER : Définir son projet professionnel - Jules Ferry (78) | 2027-02-02 | Paris, FR | [↗](https://lu.ma/7zvk21kc) |
 | Nouvelle année des patronnes | 2027-02-02 | Paris, FR | [↗](https://lu.ma/zntb66lt) |
 | Les Voix Libres - Mathilde Boulay | 2027-02-02 | Paris, FR | [↗](https://lu.ma/evenem-9b1n) |
+| IA embarquée et véhicules autonomes : du civil aux applications de défense | 2027-02-02 | Paris, FR | [↗](https://lu.ma/dk6zcg7l) |
 | tech&fest 2027 | 2027-02-03 to 2027-02-04 | Grenoble, France | [↗](https://www.tech-fest.fr/) |
 | Rcube Crypto Alpha Talk #3 \| The Next Frontier of Alpha | 2027-02-03 | Paris, FR | [↗](https://lu.ma/gkyp1ub8) |
 | TDAH adulte : perspectives de diagnostic et de prise en charge | 2027-02-03 | Paris, FR | [↗](https://lu.ma/ramfsmrf) |
@@ -203,5 +209,6 @@
 | Normandie.ai 2026 | 2027-07-02 | Rouen (France) | [↗](https://normandie.ai) |
 | Riviera DEV | 2027-07-05 to 2027-07-07 | Sophia Antipolis (France) | [↗](https://rivieradev.fr/) |
 | Signal Week | 2027-07-06 to 2027-07-07 | Paris | [↗](https://dev.events/conferences/signal-week-vl7ev2oy) |
+| QRS 2027 - Software Quality, Reliability, and Security | 2027-07-20 to 2027-07-22 | Paris (France) | [↗](https://qrs27.techconf.org/) |
 | Big Data & AI Paris | 2027-09-29 to 2027-09-30 | Paris, France | [↗](https://myconnectivity.lu/en/event/big-data-ai-paris/) |
 | dotAI | 2027-10-21 | Paris (France) | [↗](https://www.dotai.io/) |

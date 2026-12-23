@@ -1,6 +1,6 @@
 # Developer Events in Spain
 
-53 upcoming events. [Back to the full directory](../README.md)
+54 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -50,6 +50,7 @@
 | Nerdearla España 2027 | 2027-04-01 to 2027-04-03 | Madrid | [↗](https://dev.events/conferences/nerdearla-espana-2027-pwmrii7p) |
 | Energy Tech Summit 2027 | 2027-04-07 to 2027-04-08 | Bilbao, Spain | [↗](https://www.sesamers.com/event/energy-tech-summit-2027/) |
 | SUGCON Europe 2027 | 2027-04-15 to 2027-04-16 | Alicante (Spain) | [↗](https://europe.sugcon.events) |
+| QA&TEST Safety & Cybersecurity 2027 | 2027-04-21 to 2027-04-22 | Madrid (Spain) | [↗](https://safety.qatest.org/?lang=en) |
 | Women in Tech Conference 2027 | 2027-04-22 | Málaga (Spain) | [↗](https://womenintechmalaga.com/) |
 | PIVOTcon 2027 | 2027-05-05 to 2027-05-07 | Malaga (Spain) | [↗](https://pivotcon.org/) |
 | NextGen Payments & RegTech Forum | 2027-05-06 | Barcelona | [↗](https://dev.events/conferences/next-gen-payments-and-reg-tech-forum-v-rcxbvw) |
