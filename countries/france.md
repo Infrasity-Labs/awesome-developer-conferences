@@ -1,16 +1,13 @@
 # Developer Events in France
 
-208 upcoming events. [Back to the full directory](../README.md)
+216 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Startup Pitch & Networking in Paris | 2026-12-23 | Paris, FR | [↗](https://lu.ma/buv0u2qs) |
-| 💛 Members Only Wednesdays \| #4 Special Party: Journaling & Chocolate Tasting with Ben Tseitlin \| Froufrou \| Paris 17th arr. | 2026-12-23 | Paris, FR | [↗](https://lu.ma/the-7x5h) |
-| founders + startup ecosystem builders in Paris #9 | 2026-12-23 | Paris, FR | [↗](https://lu.ma/iop088ke) |
-| A Spaceship That Never Took Off: A Slow Walk Through the French Communist Party HQ | 2026-12-23 | Paris, FR | [↗](https://lu.ma/pg5699c9) |
 | Ugly Christmas Sweater Karaoke | 2026-12-26 | Paris, FR | [↗](https://lu.ma/4gdrxyzs) |
 | VibeEurope｜从vibe coding想法，到真实落地产品 | 2026-12-26 | Paris, FR | [↗](https://lu.ma/invv0vg6) |
 | 💄🫖 MAKE-UP TEA TIME ☕ : Redécouvre les trésors de ta trousse beauté 🪞 | 2026-12-27 | Paris, FR | [↗](https://lu.ma/57a48b4f) |
+| 🕵️‍♂️ OPÉRATION 1792 : Jeu de piste historique à Odéon (Session 6 – Édition enrichie) | 2026-12-27 | Paris, FR | [↗](https://lu.ma/hfb126bq) |
 | World Models Europe: Paris Night | 2026-12-29 | Paris, FR | [↗](https://lu.ma/hckpmckj) |
 | Défilé chez Castel | 2026-12-29 | Paris, FR | [↗](https://lu.ma/ut27oexn) |
 | 🌺 THE LAST NETWORKING – La dernière de l'année ! | 2026-12-30 | Paris, FR | [↗](https://lu.ma/569u5uch) |
@@ -22,6 +19,7 @@
 | Gasette Club LIVE @Théâtre De Dix Heures | 2027-01-06 | Paris, FR | [↗](https://lu.ma/fwxf91uq) |
 | Conférence-Experience (Paris) : CONSCIENCE : la nouvelle frontière de l'exploration humaine | 2027-01-06 | Paris, FR | [↗](https://lu.ma/wqkb28xg) |
 | Apéro Sloworker Paris | 2027-01-06 | Paris, FR | [↗](https://lu.ma/hm77zaxg) |
+| NEW YEAR Supper founders + startup ecosystem builders in Paris #9 | 2027-01-06 | Paris, FR | [↗](https://lu.ma/iop088ke) |
 | Défilé Créateurs | 2027-01-07 | Paris, FR | [↗](https://lu.ma/675w1p8t) |
 | BloomParty | 2027-01-07 | Paris, FR | [↗](https://lu.ma/gspvbhi3) |
 | Friends of Screate Labs — Paris 🇫🇷 · Thursday walk | 2027-01-07 | Paris, FR | [↗](https://lu.ma/fq8xod9v) |
@@ -35,6 +33,7 @@
 | Creator Night Paris - Compound x Swanbase | 2027-01-08 | Paris, FR | [↗](https://lu.ma/o9ynfr9u) |
 | How to Make Content People Want, with Adil Mania & Simon Lorenzo | 2027-01-08 | Paris, FR | [↗](https://lu.ma/qqb77cu4) |
 | Generathon #5 · New Year, New You | 2027-01-09 | Paris, FR | [↗](https://lu.ma/rixify8p) |
+| 🎄 SPARK RUN & RECOVER : 2027 #1 | 2027-01-09 | Paris, FR | [↗](https://lu.ma/gexzynrs) |
 | La Magicienne D'Ose est de retour @La Climate House Silent Disco expérience | 2027-01-10 | Paris, FR | [↗](https://lu.ma/arnmpk3x) |
 | Conférence Sans Frontière avec Camille Etienne | 2027-01-11 | Paris, FR | [↗](https://lu.ma/fpa0dnh3) |
 | FlexUp Startup Networking Workshop #53, Station F (Boardroom Open AI), Paris • Monday 11th January 2027, 6pm (CET) | 2027-01-11 | Paris, FR | [↗](https://lu.ma/esrmncfl) |
@@ -48,12 +47,15 @@
 | Piloter l'adoption de l'IA à l'échelle - Témoignage Sicame | 2027-01-12 | Paris, FR | [↗](https://lu.ma/qtc401r6) |
 | Rialety : des retours utilisateurs aux décisions business | 2027-01-12 | Paris, FR | [↗](https://lu.ma/weglkuhm) |
 | Serena Run Club - 2027 Kick Off | 2027-01-12 | Paris, FR | [↗](https://lu.ma/qinwiv5y) |
+| Bacon face à Picasso | 2027-01-12 | Paris, FR | [↗](https://lu.ma/w4bb5mxv) |
+| Startup Pitch & Networking in Paris | 2027-01-12 | Paris, FR | [↗](https://lu.ma/0ej4x53e) |
 | COO Paris - Atelier de co-développement | 2027-01-13 | Paris, FR | [↗](https://lu.ma/gjdzz49n) |
 | 🌍 Les mythes de l’adaptation climatique racontés par ceux qui la vivent | 2027-01-13 | Paris, FR | [↗](https://lu.ma/50-tmk6) |
 | RBC Paris — Rencontre avec Vermobil & Patrick Norguet | 2027-01-13 | Paris, FR | [↗](https://lu.ma/qyi57mxm) |
 | Rencontre Littéraire - Un Vécu De Prépa avec Yahya Achou Ouiy | 2027-01-13 | Paris, FR | [↗](https://lu.ma/3hkdm2qa) |
 | Back From CES 2027 - Focus Automobile et Mobilité | 2027-01-13 | Paris, FR | [↗](https://lu.ma/9qpf7bkd) |
 | La Nuit incalculable | 2027-01-13 | Paris, FR | [↗](https://lu.ma/argmhpqp) |
+| Paris Bitcoin Meetup - Le N'Importe Quoi | 2027-01-13 | Paris, FR | [↗](https://lu.ma/ey8rd97w) |
 | SnowCamp 2027 | 2027-01-14 to 2027-01-16 | Grenoble (France) | [↗](https://snowcamp.io/) |
 | 🥐 De l'appel à projets au sourcing : comment les fondations réinventent leur sélection d'associations | 2027-01-14 | Paris, FR | [↗](https://lu.ma/1u4sfhdp) |
 | Invitation à : Nos Finances à l’heure de la Fintech | 2027-01-14 | Paris, FR | [↗](https://lu.ma/NosFinancesALheuredelaFintech) |
@@ -76,6 +78,7 @@
 | ShiTang x Epicérie HK 852 | 2027-01-15 | Paris, FR | [↗](https://lu.ma/7njqu78h) |
 | Matière en tension, quand le métal devient surface | 2027-01-15 | Paris, FR | [↗](https://lu.ma/4tidtmbg) |
 | Pilates & Dentelles - Nouvelle édition | 2027-01-16 | Paris, FR | [↗](https://lu.ma/5sg2t0bl) |
+| Pilates Reformer | 2027-01-16 | Paris, FR | [↗](https://lu.ma/86g6zx1q) |
 | P*TAIN DE COLIBRI ! - Lancement du livre d'Emilie Proyart | 2027-01-18 | Paris, FR | [↗](https://lu.ma/3h6ny0vk) |
 | LES RENCONTRES DES MAISONS HÔTELIÈRES | 2027-01-18 | Paris, FR | [↗](https://lu.ma/w420f0nk) |
 | Test Forward 2027 - Software Quality in the Age of AI | 2027-01-19 | Paris, FR | [↗](https://lu.ma/p7en2ff5) |
@@ -83,8 +86,10 @@
 | Les Dîners Confidentiels. Paris | 2027-01-19 | Paris, FR | [↗](https://lu.ma/marlne-rnnz) |
 | Lunch & Learn: Institut du Cerveau | 2027-01-19 | Paris, FR | [↗](https://lu.ma/w1hhlgjv) |
 | Marketing x IA : les bonnes résolutions 2027 | 2027-01-19 | Paris, FR | [↗](https://lu.ma/o1ws7h7j) |
+| Conversation Epop& - Le voyageur d'Histoire avec Bruno Solo et Mathieu Baudin | 2027-01-19 | Paris, FR | [↗](https://lu.ma/0umsk62h) |
 | Table ronde : Paiements, digitalisation et data - les nouveaux leviers de l'assurance | 2027-01-20 | Paris, FR | [↗](https://lu.ma/s7yjyv0f) |
 | Physical AI Paris Meetup #4 | 2027-01-20 | Paris, FR | [↗](https://lu.ma/i1k86sf5) |
+| Bitcoin Actu à Paris | 2027-01-20 | Paris, FR | [↗](https://lu.ma/klq6mdv3) |
 | Fidéliser autrement : le don solidaire dans le programme client | 2027-01-21 | Paris, FR | [↗](https://lu.ma/qt08d3hu) |
 | Afterwork Communauté Le Club des RH x Lucca | 2027-01-21 | Paris, FR | [↗](https://lu.ma/fwua824m) |
 | Les Jeudis de L'immo avec Théa Gomez. à Paris. | 2027-01-21 | Paris, FR | [↗](https://lu.ma/marlne-xczj) |
@@ -103,6 +108,7 @@
 | Café-débat : le goût du lien #3 · Du livre au terrain | 2027-01-22 | Paris, FR | [↗](https://lu.ma/rc5lydy4) |
 | ☕ Le café de janvier | 2027-01-22 | Paris, FR | [↗](https://lu.ma/bxgj3nif) |
 | Build your GTM engine w/ Claude & Grok | 2027-01-22 | Paris, FR | [↗](https://lu.ma/dngxgcmv) |
+| Cycle-conférence : l’écologie à l’épreuve de 2027 | 2027-01-22 | Paris, FR | [↗](https://lu.ma/nape8ncr) |
 | MeTime Winter Urban Day Retreat - RESTORE · IMAGINE · BEGIN | 2027-01-23 | Paris, FR | [↗](https://lu.ma/mav70bfj) |
 | Hubvisory Run Club - 10K Montmartre | 2027-01-24 | Paris, FR | [↗](https://lu.ma/gazlk18w) |
 | Longevity Café #10 🧠 Un cerveau en pleine forme pour démarrer l'année : agir sur vos neurotransmetteurs | 2027-01-24 | Paris, FR | [↗](https://lu.ma/8y7hn4sl) |
@@ -117,6 +123,7 @@
 | Inclusive Hour - SISTA x Serena | 2027-01-26 | Paris, FR | [↗](https://lu.ma/3itux3yl) |
 | An Evening in Paris with Angelini Ventures | 2027-01-26 | Paris, FR | [↗](https://lu.ma/n196fa4m) |
 | La grande soirée Stairling 2027 | 2027-01-26 | Paris, FR | [↗](https://lu.ma/d3hcdyy3) |
+| Daytona AI Builders - Paris, January 2027 | 2027-01-26 | Paris, FR | [↗](https://lu.ma/ai-builders-paris-jan) |
 | Pharmapack Europe 2027 | 2027-01-27 to 2027-01-28 | Paris, France | [↗](https://www.pharmapackeurope.com) |
 | Quel avenir pour l'éducation à l'ère de l'IA ? | 2027-01-27 | Paris, FR | [↗](https://lu.ma/bdzv5oqf) |
 | Pioneers Investor Meetup - 2027 Kick-off | 2027-01-27 | Paris, FR | [↗](https://lu.ma/0g9myavl) |
@@ -130,6 +137,7 @@
 | ApéREP - win-loss : pourquoi vous perdez vraiment vos deals ? | 2027-01-28 | Paris, FR | [↗](https://lu.ma/aperep-winn-loss) |
 | MY STARTUP SHOW | 2027-01-28 | Paris, FR | [↗](https://lu.ma/nuvyulhe) |
 | Afterwork Cleantech Open France | 2027-01-28 | Paris, FR | [↗](https://lu.ma/yv9cnnii) |
+| X-Space - petit déjeuner NewSpace - Spacefounders | 2027-01-28 | Paris, FR | [↗](https://lu.ma/0s1rbkc5) |
 | EWiT Paris Awards Gala 2026 🇫🇷🥂 | 2027-01-29 | Paris, FR | [↗](https://lu.ma/g1hkt0v9) |
 | 💛 Members Only \| New Year Quiz Night 🎉 \| Sapiens \| Paris 12e | 2027-01-29 | Paris, FR | [↗](https://lu.ma/the-ebiz) |
 | Put AI to Work: aivancity AI Hackathon | 2027-01-30 | Villejuif, France | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-aivancity-villejuif-france-presents-put-ai-to-work-aivancity-ai-hackathon/) |

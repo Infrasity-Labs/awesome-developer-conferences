@@ -1,10 +1,9 @@
 # Developer Events in Nigeria
 
-9 upcoming events. [Back to the full directory](../README.md)
+8 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| GDGoC Info Session: What Changed, What Stayed, and What’s Next | 2026-12-23 | Uyo, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-uyo-uyo-nigeria-presents-gdgoc-info-session-what-changed-what-stayed-and-whats-next/) |
 | Startup Grind Owerri: Coffee, Conversations & Closing Out 2026 | 2026-12-24 | Owerri, Nigeria | [↗](https://www.startupgrind.com/events/details/startup-grind-owerri-presents-startup-grind-owerri-coffee-conversations-amp-closing-out-2026/) |
 | Data Science-AI-Cloud Sundays | 2026-12-27 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-data-science-ai-cloud-sundays-2026-12-27/) |
 | Mentorship Session | 2026-12-30 | Abeokuta, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-agriculture-abeokuta-nigeria-presents-mentorship-session-2026-12-30/) |

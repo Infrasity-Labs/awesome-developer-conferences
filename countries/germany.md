@@ -1,12 +1,10 @@
 # Developer Events in Germany
 
-280 upcoming events. [Back to the full directory](../README.md)
+294 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | Let's Save Each Other: Community and Solidarity Through Art & Tech | 2026-11-09 to 2027-01-31 | Berlin, Berlin, DE | [↗](https://www.eventbrite.de/e/lets-save-each-other-community-and-solidarity-through-art-tech-tickets-2004219726153) |
-| The Pre-Holiday Deep Reset \| For Founders, Freelancers & Solopreneurs | 2026-12-23 | Berlin, DE | [↗](https://lu.ma/3lhljkwf) |
-| CANAL SOCIAL RUN @ FUTURA HOUSE | 2026-12-23 | Berlin, DE | [↗](https://lu.ma/il4vcd3p) |
 | Films for Foodies - New York Style Christmas Edition - Chinese Food & Movie Night 🎄🇨🇳🗽 | 2026-12-24 | Berlin, DE | [↗](https://lu.ma/jklgm5j0) |
 | Christmas Eve Banya 🌿🔥✨ with Rita | 2026-12-24 | Berlin, DE | [↗](https://lu.ma/1bwb5t6z) |
 | 🎄 CHRISTMAS EDITION – 8AM START! RUN-N-RAVE at CIC | 2026-12-24 | Berlin, DE | [↗](https://lu.ma/runrave-33z3) |
@@ -18,6 +16,7 @@
 | Christmas Special: Carol by Patricia Highsmith | 2026-12-26 | Berlin, DE | [↗](https://lu.ma/m99cvpkk) |
 | End of year reflections at MindSpace | 2026-12-26 | Berlin, DE | [↗](https://lu.ma/0vd1evjx) |
 | Annual Glühwein Boxing Day Hike - Köpenick 16km | 2026-12-26 | Berlin, DE | [↗](https://lu.ma/2ujbyvtz) |
+| Christmas Jazz at ART.CITY.PEOPLE. | 2026-12-26 | Berlin, DE | [↗](https://lu.ma/sd3fkpkl) |
 | 40C3 Chaos Communication Congress 2026 | 2026-12-27 to 2026-12-30 | Hamburg, Germany | [↗](https://events.ccc.de/en/congress/) |
 | Architecture Sketching 🖌️☕ For All Levels | 2026-12-27 | Berlin, DE | [↗](https://lu.ma/qgzuoxwd) |
 | Microrrelatos ✦ Futuras Ficciones | 2026-12-27 | Berlin, DE | [↗](https://lu.ma/igv76aem) |
@@ -27,6 +26,7 @@
 | The Year-End Burn 🔥 Designer Coworking in Berlin | 2026-12-29 | Berlin, DE | [↗](https://lu.ma/rrq8lrrn) |
 | Pink - A Pub Quiz By André Augustus | 2026-12-29 | Berlin, DE | [↗](https://lu.ma/c2mhojym) |
 | Vision Board Night | 2026-12-29 | Berlin, DE | [↗](https://lu.ma/hwhn9005) |
+| YOU VS YOU — 10K RACE | 2026-12-29 | Berlin, DE | [↗](https://lu.ma/4q8c0nka) |
 | Between the Years – Candlelight Night & Vinyl | 2026-12-30 | Berlin, DE | [↗](https://lu.ma/szm727ky) |
 | School of Witches - Let‘s Hex the Year Away: A Ritual of Release & Rebellion | 2026-12-30 | Berlin, DE | [↗](https://lu.ma/4pqjcfzd) |
 | NEW YEARS JOURNALING | 2026-12-30 | Berlin, DE | [↗](https://lu.ma/qlrsjz6b) |
@@ -48,6 +48,7 @@
 | How To Dissolve Procrastination: Microdosing Journey | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/fsalci7q) |
 | Run & Dip #2 | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/ltgqvqgp) |
 | First Event: 5k Run | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/o7ak5f6o) |
+| Comunity HEY.YOLA Running Club Event | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/ansabdbk) |
 | Berlin Non-Alc Industry Night @ Schwips Bar | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/9u3tatwe) |
 | FLINTAs in Tech Hangout | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/gf2xrw89) |
 | Real-Time VFX Berlin | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/0jyyca2n) |
@@ -62,6 +63,7 @@
 | POOR[arzhan]GY FEMALE OPEN CASTING | 2027-01-08 | Berlin, DE | [↗](https://lu.ma/t8bylm62) |
 | B-Movie Night: BLACK TANKTOP/DINOS MARATHON (2027) | 2027-01-08 | Berlin, DE | [↗](https://lu.ma/21jdv1oz) |
 | Elsewhere | 2027-01-08 | Berlin, DE | [↗](https://lu.ma/xzlnqdj3) |
+| *Less Digital Club* · Weniger Zeit am Handy (Expert Panel & Community Challenge) | 2027-01-08 | Berlin, DE | [↗](https://lu.ma/i2o0rkdm) |
 | Build with AI: TPU Learning Club \| Week 4: AI Frameworks & OpenXLA on Cloud TPU | 2027-01-09 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-4-ai-frameworks-amp-openxla-on-cloud-tpu/) |
 | AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps \| Week 4 | 2027-01-09 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/) |
 | Women's Book Club: The Colony by Audrey Magee | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/ww7n7zoc) |
@@ -69,6 +71,7 @@
 | Improv Games with Saman & Matteo (indoor & in English) | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/i2726318) |
 | Neu Atelier · Finissage | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/j2cid0c7) |
 | The Walls Are Ours – Closing Party | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/shb5xnco) |
+| 3. Karaoke Session | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/ji1oxibq) |
 | Queer Volleyball Club | 2027-01-10 | Berlin, DE | [↗](https://lu.ma/5he7k6ia) |
 | Embracing Analog Time: Boredom, flow, and the lost art of doing nothing in the age of AI | 2027-01-10 | Berlin, DE | [↗](https://lu.ma/b8iw0kpo) |
 | Catalyst Co-Creation Community Circle #2 | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/u59r2zfh) |
@@ -77,6 +80,7 @@
 | BLISS AI Speaker Series: The Importance of Model Specs and Constitutions for AI Safety - Robert McCarthy | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/u07yyszx) |
 | desirelines book club: episode 7 | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/eggu16et) |
 | Piano Sound Healing & The Science of Sound – An Immersive Evening with Dr. Marcin Bela | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/1chwqfg6) |
+| Building Your Personal Brand As A Founder | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/xki7l2ka) |
 | *Dad´s can do hair / Flechtende Väter* hosted by Family Skills Club | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/9r9kttan) |
 | Latitude Book Club | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/xhe6p1m5) |
 | Launch Day: Marketing Engineering Berlin | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/0tz2rjpm) |
@@ -89,8 +93,11 @@
 | Silent Book Club Session n. 54 - Schöneberg! | 2027-01-14 | Berlin, DE | [↗](https://lu.ma/br3nrnp7) |
 | Wachstum mit Substanz S01E01 · Unlocking Valuation | 2027-01-14 | Berlin, DE | [↗](https://lu.ma/6r31wm29) |
 | Queer Badminton Club | 2027-01-14 | Berlin, DE | [↗](https://lu.ma/ucxfxtxo) |
+| Roast & Ship Volume I | 2027-01-14 | Berlin, DE | [↗](https://lu.ma/2wstx68k) |
 | BUNTE AUGEN | 2027-01-15 | Berlin, DE | [↗](https://lu.ma/uswu6b0i) |
 | Female Business Dinner: Founders Court x Berlin Capital Club; powered by Michelle Calios | 2027-01-15 | Berlin, DE | [↗](https://lu.ma/founders-zs65) |
+| commIT Berlin Big Edition | 2027-01-15 | Berlin, DE | [↗](https://lu.ma/ipkg0j2y) |
+| RIP C27 // Last Party (but make it epic) | 2027-01-15 | Berlin, DE | [↗](https://lu.ma/d6ca82t9) |
 | Build with AI: TPU Learning Club \| Week 5: PyTorch & Keras 3 on Cloud TPUs | 2027-01-16 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-5-pytorch-amp-keras-3-on-cloud-tpus/) |
 | LEISTUNGSSTEIGERUNG DER KRAFT DURCH BIOMECHANISCHES KNOW-HOW: OPTIMIERTE TRAININGSPLANUNG IN DER PHYSIOTHERAPIE VON & MIT ALEXANDER PÜRZEL | 2027-01-16 | Berlin, DE | [↗](https://lu.ma/0dr3qnie) |
 | AI for Ethiopia: Skills, Society and Responsible Use (Berlin, in person) | 2027-01-16 | Berlin, DE | [↗](https://lu.ma/fow24zgk) |
@@ -112,6 +119,8 @@
 | Alysia Tofflemire: Finding love in Berlin | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/tuq1cp4b) |
 | Quantum Watch Party Berlin (1/6) | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/q4jkmpdd) |
 | All Jokes A Slide 2 | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/g9jam95p) |
+| AI Builders Berlin Meetup - Jan 19 | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/ber-jan19) |
+| Need for Speed(Networking) | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/ataashe0) |
 | Your (un)typical Working Lunch 🪩 | 2027-01-20 | Berlin, DE | [↗](https://lu.ma/a04ophe6) |
 | Catalyser Series Berlin: Health Technology Assessment (HTA) Workshop hosted by BIH-CLIC | 2027-01-20 | Berlin, DE | [↗](https://lu.ma/0eeajujh) |
 | 2027 Talent Acquisition Predictions: The Grand Debate in Berlin - Talent Crunch x Ashby | 2027-01-20 | Berlin, DE | [↗](https://lu.ma/2027-ta-predictions-berlin) |
@@ -131,6 +140,7 @@
 | Echoes of the Hills: A journey to Darjeeling through tea tasting | 2027-01-23 | Berlin, DE | [↗](https://lu.ma/c8u4bz8w) |
 | Mein Strauß – Workshop | 2027-01-23 | Berlin | [↗](https://lu.ma/45u5cgaf) |
 | Artist talk and listening session | 2027-01-23 | Berlin, DE | [↗](https://lu.ma/i22l2axt) |
+| Stylo - GOYA EP Release | 2027-01-23 | Berlin, DE | [↗](https://lu.ma/iu5nzglf) |
 | Fitness First Run Club x Hybrid Athletes Club x Clay | 2027-01-24 | Berlin, DE | [↗](https://lu.ma/5zp50a7o) |
 | KINDER RAVE: D IS FOR DOPAMINE | 2027-01-24 | Berlin, DE | [↗](https://lu.ma/l1xsahif) |
 | The World of Yesterday - a Musical Reading | 2027-01-24 | Berlin, DE | [↗](https://lu.ma/puixxfqn) |
@@ -162,17 +172,20 @@
 | Social Media Creators & Influencers Meetup Berlin #34 at Adler & Moriaty | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/712ms25z) |
 | Silent Book Club Session n. 55 - Schöneberg! | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/6d427gnv) |
 | Candis Praxistag Berlin: Die 20 besten Tipps für deine Arbeit | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/ycjm7zar) |
+| Clay Devis in Berlin: Getting started in GTM with Clay | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/6elwln9h) |
 | THE SHIFT - Ideas that changes what comes next | 2027-01-29 | Berlin, DE | [↗](https://lu.ma/9rm3tf9t) |
 | Kitchentalks (community food industry) | 2027-01-29 | Berlin, DE | [↗](https://lu.ma/qd0xur40) |
 | Call of New Orleans | 2027-01-29 | Berlin, DE | [↗](https://lu.ma/2wvz35fn) |
 | Build with AI: TPU Learning Club \| Week 7: Getting Started with Gemma on TPUs | 2027-01-30 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-7-getting-started-with-gemma-on-tpus/) |
 | Berlin Fashion Week - New Names. Independent Voices. | 2027-01-30 | Berlin, DE | [↗](https://lu.ma/axc4pvpa) |
 | Roller Disco | 2027-01-30 | Berlin, DE | [↗](https://lu.ma/19juj8yk) |
+| Coding Club: Make Music with Strudel | 2027-01-30 | Berlin, DE | [↗](https://lu.ma/kq14zm85) |
 | BLISS AI Speaker Series: Understanding Reasoning from Pretraining to Post-Training - Pavel Izmailov | 2027-02-02 | Berlin, DE | [↗](https://lu.ma/xg3pn866) |
 | desirelines book club: episode 8 | 2027-02-02 | Berlin, DE | [↗](https://lu.ma/74rox7yl) |
 | Cake & Commit sponsored by Lovable (for women) | 2027-02-04 | Berlin, DE | [↗](https://lu.ma/3kisfxsl) |
 | Build with AI: TPU Learning Club \| Week 1: Why TPU? (CPU vs. GPU vs. TPU) | 2027-02-06 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-1-why-tpu-cpu-vs-gpu-vs-tpu/) |
 | Women's Book Club: Near to the Wild Heart by Clarice Lispector | 2027-02-06 | Berlin, DE | [↗](https://lu.ma/99zyo7gz) |
+| Wearables Hackathon | 2027-02-06 | Berlin, DE | [↗](https://lu.ma/egrsmmq0) |
 | What Do You See? A teamscape® lab at Adler & Moriarty | 2027-02-08 | Berlin, DE | [↗](https://lu.ma/6tt209nt) |
 | TLE Community Meetup | 2027-02-08 | Berlin, DE | [↗](https://lu.ma/t26h1qtp) |
 | SITUATIONSHIP Vol.1: Reyna x Berlin (A Winter Two-Night Stand with Chef Erica Paredes) | 2027-02-08 | Berlin, DE | [↗](https://lu.ma/93t8trzi) |
@@ -188,6 +201,7 @@
 | E-commerce Berlin Expo 2027 | 2027-02-17 to 2027-02-18 | Berlin | [↗](https://dev.events/conferences/e-commerce-berlin-expo-2027-nw2zekpl) |
 | Build your first app with AI in one morning | 2027-02-17 | Berlin, DE | [↗](https://lu.ma/ai-workshop-2027-02-17-morning) |
 | Infrastructure to keep AI running #6 - From Weights to Watts | 2027-02-17 | Berlin, DE | [↗](https://lu.ma/ucpkys2u) |
+| Builders & Brews: Hack Edition Berlin | 2027-02-17 | Berlin, DE | [↗](https://lu.ma/builders-ub7l) |
 | Women in Tech Berlin - OutGeekWomen | 2027-02-18 | Berlin, DE | [↗](https://www.eventbrite.com/e/women-in-tech-berlin-outgeekwomen-tickets-2004783890584) |
 | Women in Tech x Berlin Employer Ticket | 2027-02-18 | Berlin, DE | [↗](https://www.eventbrite.com/e/women-in-tech-x-berlin-employer-ticket-tickets-2002920539250) |
 | Vol. 2 \| "The 30": Creator & Marketing Leaders Berlin. | 2027-02-18 | Berlin, DE | [↗](https://lu.ma/bhbs4krd) |

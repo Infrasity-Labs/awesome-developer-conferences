@@ -4,11 +4,6 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Dear 2026: A Female Friendship Audit & Journalling Workshop | 2026-12-23 | Singapore, SG | [↗](https://lu.ma/yvj6rc8n) |
-| Single Malt Freeflow Christmas Party | 2026-12-23 | Singapore, SG | [↗](https://lu.ma/ikvmiuf6) |
-| FINAL GAJA | 2026-12-23 | Singapore, SG | [↗](https://lu.ma/2klx0g0t) |
-| Bidacommunity Christmas Celebidation | 2026-12-23 | Singapore, SG | [↗](https://lu.ma/n3e28zmx) |
-| Female Founders Reset: Morning Yoga & Connection (Christmas Edition) 🎄 | 2026-12-23 | Singapore, SG | [↗](https://lu.ma/5kqs6tlg) |
 | Panic! At The Cafe | 2026-12-24 | Singapore, SG | [↗](https://lu.ma/25dcqvqb) |
 | CAVA Christmas | 2026-12-24 | Singapore, SG | [↗](https://lu.ma/icaqr2ql) |
 | Christmas RALLY | 2026-12-25 | Singapore, SG | [↗](https://lu.ma/egmslcou) |
@@ -41,6 +36,8 @@
 | FRGMNTD Sessions | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/lj1cbgzx) |
 | BAD BOY | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/f109yhjk) |
 | 若是月亮还没来 Foundation | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/p4ns9xk4) |
+| Gillman Forest & Southern Ridge Discovery Walk | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/1yyuyb5e) |
+| Chapters turns 2! | 2027-01-03 | Singapore, SG | [↗](https://lu.ma/z4y44qbo) |
 | HFPG '27 Learning Journey: SGH (Radiography x Dementia Care x Acupuncture) | 2027-01-05 | Singapore, SG | [↗](https://lu.ma/ljpol1tc) |
 | BRAVE Community Night | 2027-01-05 | Singapore, SG | [↗](https://lu.ma/m2732r7y) |
 | HSBC Innovation Banking Quarterly Padel Social | 2027-01-06 | Singapore | [↗](https://lu.ma/jhwwfdzs) |
@@ -66,6 +63,7 @@
 | Thorns & Stems: a Her Flowers Collective session | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/jclmol69) |
 | AI for Good Hackathon 2026/27 – Finals | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/qq1ekqto) |
 | Occra's Open House <33 | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/jhszgngz) |
+| Roll Into 2027: A Popiah Breakfast | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/gm495nuz) |
 | The New Rules of AI Discovery: AEO & ChatGPT Ads (for Product Owners and Marketers) | 2027-01-11 | Singapore, SG | [↗](https://lu.ma/u7hq2iaj) |
 | n8n Asia Tour: Meet the n8n Team & Singapore Community Event | 2027-01-11 | Singapore, SG | [↗](https://lu.ma/n8n-chj4) |
 | Qoder Beyond Coding AI Hackathon | 2027-01-12 | Singapore, SG | [↗](https://lu.ma/Qoderhack) |
@@ -139,6 +137,7 @@
 | Build with AI: Coding Workshops for SMEs | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/t4l8cdi3) |
 | Vibe Coding a Website in a day | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/0mg36faw) |
 | Ghazal aur Guftagu | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/4bj7l3ol) |
+| Creating the Life You Want | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/1pmnb4sj) |
 | Mindstone Singapore January AI Meetup | 2027-01-26 | Singapore, SG | [↗](https://lu.ma/hasrwc13) |
 | Ecom North \| D2C Bootcamp | 2027-01-26 | Singapore, SG | [↗](https://lu.ma/is32kc45) |
 | The Planet of the Microbes \| A Lecture on Microbiomes, over Drinks | 2027-01-27 | Singapore, SG | [↗](https://lu.ma/kv1mubwh) |
@@ -163,6 +162,7 @@
 | TRIREC CNY Dinner 2027 | 2027-02-18 | Singapore, SG | [↗](https://lu.ma/bctl7v9p) |
 | Terra Goddesses Presents: The Body Knows with Daphne Picq - Exploring Emotions Through Kinesiology | 2027-02-19 | Singapore, SG | [↗](https://lu.ma/r5o08sra) |
 | ASM Turnier Singapur | 2027-02-20 | Singapore, SG | [↗](https://lu.ma/enhiuygz) |
+| Builders & Brews: Hack Edition Singapore | 2027-02-20 | Singapore, SG | [↗](https://lu.ma/builders-pg9l) |
 | Community Intertidal Walk (21 Feb 2027) | 2027-02-21 | Singapore, SG | [↗](https://lu.ma/8797anms) |
 | AI Revolution Summit - Singapore | 2027-02-23 | Singapore, SG | [↗](https://www.eventbrite.com/e/ai-revolution-summit-singapore-tickets-2006236969783) |
 | International Space Challenge 20th Anniversary: Awards & Showcase | 2027-02-26 | Singapore, SG | [↗](https://lu.ma/wdvjhtqp) |

@@ -31,5 +31,3 @@ Developer conferences and community events across South America. [Back to the di
 | Minicurso: Criando Agentes de IA com Google ADK | 2026-12-17 | Petrolina, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-petrolina-presents-minicurso-criando-agentes-de-ia-com-google-adk/) |
 | Taller: Construyendo IA desde Cero | 2026-12-17 | La Paz, Bolivia | [↗](https://gdg.community.dev/events/details/google-gdg-la-paz-presents-taller-construyendo-ia-desde-cero/) |
 | Hackathon São Paulo - Hub de Inovação Climática | 2026-12-16 to 2026-12-18 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/hackathon-são-paulo-hub-de-inovação-climática/4700031116686000) |
-| Workshop IA no Desenvolvimento Profissional | 2026-12-16 | Passo Fundo, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-passo-fundo-presents-workshop-ia-no-desenvolvimento-profissional/) |
-| Meetup OpenAI Codex \| Quarta na AI House nº 067 | 2026-12-16 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/meetup-openai-codex-quarta-na-ai-house-nº-067/4700031289014156) |

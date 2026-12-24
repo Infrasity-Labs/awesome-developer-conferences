@@ -16,6 +16,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | HAPPY STARTUP™ – Connecting Startups, Investors & Universities \| Sydney | 2027-01-22 to 2027-01-24 | Sydney, NS, AU | [↗](https://allevents.in/sydney/happy-startup-connecting-startups-investors-and-universities-sydney/100001994916896138) |
 | Omarchy Sydney | 2027-01-27 | Sydney, AU | [↗](https://lu.ma/rd7k3of1) |
 | AI × Robotics: Hands-On Discovery Workshop with a University Expert | 2027-01-27 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-×-robotics-hands-on-discovery-workshop-with-a-university-expert/100002006811072941) |
+| Death by a Thousand Cups \| Art Exhibition | 2027-01-28 | Sydney, AU | [↗](https://lu.ma/deathbyathousandcups) |
 | Save the date as we kick off 2027 | 2027-02-03 | Sydney, AU | [↗](https://lu.ma/9y4hg4ae) |
 | I Have No Idea and I Must Code | 2027-02-04 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-i-have-no-idea-and-i-must-code/) |
 | Big Decisions, Big Transitions: a (Re)Writing your Working Life breakfast | 2027-02-04 | Sydney, AU | [↗](https://lu.ma/hfjauejj) |
@@ -78,10 +79,4 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | AI Salon Sydney & AWS - End of year Gathering | 2026-12-17 | Sydney, AU | [↗](https://lu.ma/AI-Salon-Sydney-December-2026) |
 | Sydney \| Claude for Developers Meetup | 2026-12-17 | Sydney, AU | [↗](https://lu.ma/claude-2scy) |
 | KSUG.AI Australia #73 – Melbourne Meetup – 2 Dec 2026 | 2026-12-17 to 2026-12-18 | Melbourne | [↗](https://au.ksug.ai) |
-| Christmas Networking Drinks | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/9judywon) |
-| Junior Christmas Drinks | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/dnh467bi) |
-| Tech & Business Networking in Sydney | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/tech-business-networking-in-sydney-tickets-2002219115272) |
-| AI & Tech Networking Event in Sydney by Startup Valley | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/ai-tech-networking-event-in-sydney-by-startup-valley-tickets-2003764252820) |
-| NSWCLS End-of-Year Christmas Drinks \| Wednesday, 16 December \| You're Invited! | 2026-12-16 | Sydney, AU | [↗](https://lu.ma/az9xx6oh) |
-| Startup Pitch & Networking Sydney | 2026-12-16 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/startup-pitch-networking-sydney-tickets-2002219194509) |
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |

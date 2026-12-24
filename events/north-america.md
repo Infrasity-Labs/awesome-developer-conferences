@@ -6,28 +6,6 @@ Developer conferences, summits and meetups across the United States, Canada and 
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Knightcap at Ace Hotel Toronto | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/k0znre98) |
-| Startup Pitch Events Toronto: 5 Founders on Stage | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/1u3du9qp) |
-| 🌕 Full Moon Ceremony (The Last Howl Of 2026!) 🐺 | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/iwe4quwd) |
-| snacks and games w/ designers | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/kp26mqv0) |
-| AI & Tech Networking Event in NYC by Ascent Valley | 2026-12-23 | New York, NY, US | [↗](https://allevents.in/new-york/ai-and-tech-networking-event-in-nyc-by-ascent-valley/100002004812355724) |
-| Short Timelines Impact Night: Reach-out-athon to Frontier Lab Friends | 2026-12-23 | San Francisco, US | [↗](https://lu.ma/aisafety-j26o) |
-| Android AppFunctions: Exposing Your App to AI Agents | 2026-12-23 | Saint John, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-saint-john-presents-android-appfunctions-exposing-your-app-to-ai-agents/) |
-| Toronto Hoop Club | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/0hks3wzj) |
-| Twilight Walk: Yuletide Afternoon Super Moon Edition | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/z5h5xmnq) |
-| Grief, Be My Guest 🌕 - Toronto Grief Ritual | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/pk8yeqv4) |
-| AI Native Founders’ Holiday Party | 2026-12-23 | New York, US | [↗](https://lu.ma/xf8gzed0) |
-| Familiar Strangers | 2026-12-23 | New York, US | [↗](https://lu.ma/AnchorFamiliarStrangers) |
-| NYC Tech Holiday Party | 2026-12-23 | New York, US | [↗](https://lu.ma/cp1c76e4) |
-| Chrismas AI Demo Night | 2026-12-23 | New York, US | [↗](https://lu.ma/9xpwpruz) |
-| New York Venture Society: Year-End Founder/VC Investor Dinner & Holiday Mixer | 2026-12-23 | New York, US | [↗](https://lu.ma/9qnj21n7) |
-| Startup Pitch Events NYC: 5 Founders on Stage | 2026-12-23 | New York, US | [↗](https://lu.ma/q30ow2q2) |
-| Boston Engineering, Energy & Transportation Networking Event | 2026-12-23 | Boston, MA, US | [↗](https://www.eventbrite.ca/e/boston-engineering-energy-transportation-networking-event-tickets-2004893147374) |
-| ARENA (Technical AI Safety) Study Group | 2026-12-23 | San Francisco, US | [↗](https://lu.ma/wn0cvtvh) |
-| Vocal Energy Community Choir | 2026-12-23 | New York, US | [↗](https://lu.ma/87xq3ebw) |
-| growing at the greenhouse | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/ot457ddi) |
-| GTM workshop & book launch 🇨🇦 | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/bxh18jn7) |
-| Full Moon in Cancer: A Funeral to the Former Self | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/hugumh01) |
 | A Very Merry Shipmas: SF Tech Holiday Party | 2026-12-24 | San Francisco, US | [↗](https://lu.ma/eofnql7c) |
 | Personal AI Agents Builders Meetup # 8 | 2026-12-24 | San Francisco, US | [↗](https://lu.ma/gj3ji3ow) |
 | Startup Pitch Events San Francisco: 5 Founders on Stage | 2026-12-24 | San Francisco, US | [↗](https://lu.ma/1bdcgki1) |
@@ -40,6 +18,7 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | White Elephant/Mafia night | 2026-12-24 | San Francisco, US | [↗](https://lu.ma/hg5i0spb) |
 | Poker. | 2026-12-24 | San Francisco, US | [↗](https://lu.ma/jj8darbh) |
 | Open House at Fat Cat Fab Lab | 2026-12-24 | New York, US | [↗](https://lu.ma/wwm7f1v8) |
+| Christmas Eve Cowork & Chill (Toronto) | 2026-12-24 | Toronto, CA | [↗](https://lu.ma/rwi6va6t) |
 | GDG Columbus: Shots On Goal | 2026-12-25 | Columbus, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-columbus-presents-gdg-columbus-shots-on-goal-2026-12-25/) |
 | Toronto Tech Mixer and Social (Tech / AI / Data / IT) ✨ | 2026-12-25 | Toronto, ON, CA | [↗](https://allevents.in/toronto/toronto-tech-mixer-and-social-tech-ai-data-it/100001986019177823) |
 | NYC IT & Tech Social Mixer – Every Friday @ 7PM | 2026-12-25 | New York, NY, US | [↗](https://www.eventbrite.com/e/nyc-it-tech-social-mixer-every-friday-7pm-tickets-1507566354549) |
@@ -47,6 +26,8 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Bonjour Girls in NYC - Christmas Chaos｜圣诞欢乐大乱斗 | 2026-12-25 | New York, US | [↗](https://lu.ma/bonjour-9kbm) |
 | Founders' Christmas Eve Social 🎄✨ | 2026-12-25 | San Francisco, US | [↗](https://lu.ma/54ti412y) |
 | Thirsty Thursday No. 1 | 2026-12-25 | Toronto, CA | [↗](https://lu.ma/af9ioi51) |
+| DINNER 25｜盲盒饭局 · 圣诞前夜🍎 | 2026-12-25 | New York, US | [↗](https://lu.ma/mc0zexi0) |
+| holiday stroll through the PATH (Dec 25th) | 2026-12-25 | Toronto, CA | [↗](https://lu.ma/spwybko2) |
 | Holiday & NYE Partayy! 🎊 [collab w/ partner meetup] - introvert friendly 😊 | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/vabeysr9) |
 | Contemporary Dance Co-Creation | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/7lont38s) |
 | Caregivers Community of Canada Holiday Party! | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/oza1uqnt) |
@@ -55,6 +36,7 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Founders Running Club: SF | 2026-12-26 | San Francisco, US | [↗](https://lu.ma/founders-lnkl) |
 | the mindful miles #130: WE'RE BACK IN THE PATH! | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/gxti40gl) |
 | Ice-breaking game and donuts - powered by Pilgrims of Life | 2026-12-26 | New York, US | [↗](https://lu.ma/muslim-3ugc) |
+| Members Only Bottomless Brunch at Talavera 🥂 | 2026-12-26 | New York, US | [↗](https://lu.ma/girlswho-0jkh) |
 | GDG Merced Study Jam: Google Cloud ML Certification | 2026-12-27 | Merced, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-merced-presents-gdg-merced-study-jam-google-cloud-ml-certification-2026-12-27/) |
 | Sunday Reset: A Gentle Closing | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/kebd9d0e) |
 | Journey into SOMAdi II \| A SOMA Breath Journey | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/9d62sajy) |
@@ -77,6 +59,9 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Informationbanker Fintech & AI networking walk | 2026-12-27 | New York, US | [↗](https://lu.ma/attqk9dy) |
 | Shut Up & Code - NORTH YORK (Finch and Yonge) | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/sl4ld2r9) |
 | JFounders Lunch | 2026-12-27 | New York, US | [↗](https://lu.ma/gw8y9ppf) |
+| Adelante | 2026-12-27 | San Francisco, US | [↗](https://lu.ma/6y3g264y) |
+| The 2nd Night Walk for Night People! | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/08b6pvdi) |
+| Wintery Board Game Day | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/l5uh30xz) |
 | 2027 Strategic Planning Workshop | 2026-12-28 | Toronto, CA | [↗](https://lu.ma/kkkbpul9) |
 | Merrry Christmas & Happy New Year 美国亚美联合总会 圣诞快乐及新年晚会 | 2026-12-28 | South San Francisco, US | [↗](https://lu.ma/da7m7ska) |
 | 3-Day Raja Yoga Meditation Course: Turning a New Leaf | 2026-12-28 | New York, US | [↗](https://lu.ma/esbnqimn) |
@@ -91,6 +76,8 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | FEYZA ALTUN in New York \| Book Talk & Signing | 2026-12-29 | New York, US | [↗](https://lu.ma/ae6q8k6b) |
 | Reading Rhythms Harlem: December 29th | 2026-12-29 | New York, US | [↗](https://lu.ma/reading-kiuv) |
 | Social Reading Night #41 | 2026-12-29 | Toronto, CA | [↗](https://lu.ma/g6qu8sxj) |
+| WIP SF End of year picnic | 2026-12-29 | San Francisco, US | [↗](https://lu.ma/15voljry) |
+| Guided Meditation | 2026-12-29 | New York, US | [↗](https://lu.ma/6ilsgsue) |
 | Ghana Tech Summit - 2026 Ai Edition | 2026-12-30 | New York, NY, US | [↗](https://allevents.in/new-york/ghana-tech-summit-2026-ai-edition/100001362903052719) |
 | Crafts & Hobbies in Progress | 2026-12-30 | Toronto, CA | [↗](https://lu.ma/wqj2m62r) |
 | Tech and Business Networking \| Elevating Your Potential - Toronto | 2026-12-30 | Toronto, ON, CA | [↗](https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-toronto-tickets-2002471404877) |
@@ -104,6 +91,7 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Engineering and Business Networking \| Elevating Your Potential - Toronto | 2026-12-30 | Toronto, ON, CA | [↗](https://www.eventbrite.com/e/engineering-and-business-networking-elevating-your-potential-toronto-tickets-2002471454024) |
 | Modify Murder: A DND Murder Mystery | 2026-12-30 | New York, US | [↗](https://lu.ma/dy2de6zk) |
 | Beyond Chatbots: Building AI Agents with Long-Term Memory | 2026-12-30 | San Francisco, US | [↗](https://lu.ma/xvwjvovv) |
+| Typewriter Poetry Experience | 2026-12-30 | San Francisco, US | [↗](https://lu.ma/unbound-rjir) |
 | Small Business AI Clinic: Prompting & Automation Lab (Virtual) | 2026-12-31 | Baltimore, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-baltimore-presents-small-business-ai-clinic-prompting-amp-automation-lab-virtual-2026-12-31/) |
 | Toronto’s Sober New Year’s Dance Party \| Conscious Dance at Holy Trinity | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/sober-nye-toronto) |
 | Grok Bot Hackathon Toronto - December | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/764wucsf) |
@@ -129,10 +117,13 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Ikebana (floral arrangement) Meditation | 2027-01-01 | New York, US | [↗](https://lu.ma/dzyiswzq) |
 | Midnight Sesh ✨💨 | 2027-01-01 | New York, US | [↗](https://lu.ma/rvoyjxvk) |
 | New Year's Eve @ Madame X \| OPEN BAR | 2027-01-01 | New York, US | [↗](https://lu.ma/gxhqt5p5) |
+| Lock-In \| New Year's Day Coworking | 2027-01-01 | New York, US | [↗](https://lu.ma/corginyc-0iyr) |
+| The PELORAA Premiere | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/vo46ejuq) |
 | Bouquet Making Workshop | 2027-01-02 | New York, US | [↗](https://lu.ma/4ui8quar) |
 | 2026 in Review: What Google Shipped in AI, and What We Built with It | 2027-01-02 | Providence, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-providence-presents-2026-in-review-what-google-shipped-in-ai-and-what-we-built-with-it/) |
 | Peace Out: A New Year’s Reset | 2027-01-02 | San Francisco, US | [↗](https://lu.ma/the-b7z0) |
 | blueprint: a founder sprint | 2027-01-02 | Toronto, CA | [↗](https://lu.ma/xgpi5lne) |
+| Critique of Violence by Walter Benjamin | 2027-01-02 | New York, US | [↗](https://lu.ma/3oeecoyx) |
 | Between The Lines Book Club Meeting: Jan 3rd 1 PM Female Rage and Transgression | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/cen3xerw) |
 | Stillwater State \| Conscious Connected Breathwork | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/lywa4fq0) |
 | Soul Movement Recordings presents a LIVE Recording Lounge "Live At Poetry" w/ game.set.trap | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/vwocs5ez) |
@@ -143,12 +134,15 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | 🔥Toronto Founder Coffee #4 - Casual chat for ambitious founders, builders & creators | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/zw4403h5) |
 | Above the Fog Salon No. 04 · AI Builders | 2027-01-03 | San Francisco, US | [↗](https://lu.ma/ptiklnv4) |
 | Fintech Run & Coffee With MPR NYC! | 2027-01-03 | New York, US | [↗](https://lu.ma/peeryknt) |
+| Nob Hill Stitchers @Better Half Cafe | 2027-01-03 | San Francisco, US | [↗](https://lu.ma/65rp4xzb) |
 | WHIMSY ✦ EXCHANGE : Stickers Club | 2027-01-04 | Toronto, CA | [↗](https://lu.ma/8okctjlc) |
 | YC W27 Welcome Party | 2027-01-04 | San Francisco, US | [↗](https://lu.ma/3p1ez3sw) |
 | NYC Backgammon Tournament - read details | 2027-01-04 | New York, US | [↗](https://lu.ma/xhb8qcay) |
 | Craft Night - Garden of Memory | 2027-01-04 | New York, US | [↗](https://lu.ma/8h85atg4) |
 | media theory reading circle | 2027-01-04 | San Francisco, US | [↗](https://lu.ma/coapydam) |
 | Imagine Space #1: Free Office Day at ImagineArt SF | 2027-01-04 | San Francisco, US | [↗](https://lu.ma/imagin-53ke) |
+| Monday Founders Coworking | 2027-01-04 | New York, US | [↗](https://lu.ma/7jc43lob) |
+| New Year Cowork Meetup | 2027-01-04 | New York, US | [↗](https://lu.ma/q4clhosg) |
 | FC SF • Founders Run & Coffee! | 2027-01-05 | San Francisco, US | [↗](https://lu.ma/2opylbqn) |
 | Invest in Your Future, Invest in Suwon \| San Francisco | 2027-01-05 | San Francisco, US | [↗](https://lu.ma/z92mzkqm) |
 | Social Reading Night #42 | 2027-01-05 | Toronto, CA | [↗](https://lu.ma/v1uz8xrs) |
@@ -164,6 +158,7 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Rethink the Deal: A Conversation in New York | 2027-01-05 | New York, US | [↗](https://lu.ma/eb4pludv) |
 | AI & Tech Networking Event in Toronto by Ascent Valley | 2027-01-05 | Toronto, ON, CA | [↗](https://allevents.in/toronto/ai-and-tech-networking-event-in-toronto-by-ascent-valley/100002004810764966) |
 | YC W27 Welcome Dinner | 2027-01-05 | San Francisco, US | [↗](https://lu.ma/ohje4slx) |
+| CPG & Consumer Coworking Day 1/5/27 | 2027-01-05 | New York, US | [↗](https://lu.ma/d94nrcg0) |
 | CES 2027 | 2027-01-06 to 2027-01-09 | Las Vegas | [↗](https://dev.events/conferences/ces-2027-mc0vtou1) |
 | Book Club: Reading Gathering Moss: A Natural and Cultural History of Mosses by Robin Wall Kimmerer | 2027-01-06 | Toronto, CA | [↗](https://lu.ma/046qw61n) |
 | Founders Night: Build the MVP | 2027-01-06 | Phoenix, US | [↗](https://www.meetup.com/shipai/events/317432282/) |
@@ -182,6 +177,10 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Co-work at Homebrew Club – Open House New Year Edition! | 2027-01-06 | San Francisco, US | [↗](https://lu.ma/71rj2ya1) |
 | Optimal New Congress / Tech Regulatory Impact Lunch | 2027-01-06 | New York, US | [↗](https://lu.ma/hlsqs1dr) |
 | Inside the Autonomous Economy: A Private Investor Evening | 2027-01-06 | New York, US | [↗](https://lu.ma/8678jjs7) |
+| Concert for a More Connected San Francisco: Community Resilience Jam Night | 2027-01-06 | San Francisco, US | [↗](https://lu.ma/r2nelwft) |
+| New Year, New Book Club | 2027-01-06 | San Francisco, US | [↗](https://lu.ma/rt02sj2n) |
+| Startup Pitch Events NYC: 5 Founders on Stage | 2027-01-06 | New York, US | [↗](https://lu.ma/7kbrsnea) |
+| Startup Pitch Events Toronto: 5 Founders on Stage | 2027-01-06 | Toronto, CA | [↗](https://lu.ma/5tyyvbkh) |
 | Utah Flutter Meetup | 2027-01-07 | Lindon, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-lindon-presents-utah-flutter-meetup-2027-01-07/) |
 | Reading Rhythms Toronto: New Year Reading Party | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/reading-1efa) |
 | Side Project Social | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/1rg-6m0d) |
@@ -211,6 +210,8 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Destiny Romelia Wellness X Muse Medicine Presents : Sculpt & Seed | 2027-01-07 | New York, US | [↗](https://lu.ma/qiropj1b) |
 | Personal AI Agents Builders Meetup # 10 | 2027-01-07 | San Francisco, US | [↗](https://lu.ma/jgwbs29d) |
 | Super Intelligence Creators Circle Toronto (Online) | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/vn21oqvk) |
+| FITDANCE CLASS NYC | 2027-01-07 | New York, US | [↗](https://lu.ma/9nmuem0i) |
+| CPG & Consumer Coworking Day 1/7/27 | 2027-01-07 | New York, US | [↗](https://lu.ma/yqvgjfyc) |
 | Secure Your Code with AI: Automating Security Testing with Pytest, Semgrep & Google Antigravity | 2027-01-08 | Bethesda, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-bethesda-presents-secure-your-code-with-ai-automating-security-testing-with-pytest-semgrep-amp-google-antigravity/) |
 | Startup Pitch & Networking in Toronto | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/fq89dxvw) |
 | Dragonfruit Warehouse: Launch Party | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/ufeildfw) |
@@ -242,6 +243,9 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | New Year, New Players | 2027-01-08 | New York, US | [↗](https://lu.ma/968fh3gm) |
 | Growth Stack Lunch: Produce Row! | 2027-01-08 | Portland, us | [↗](https://www.meetup.com/the-growth-stack-lunch/events/317572526/) |
 | January Orange Whip | 2027-01-08 | San Francisco, US | [↗](https://lu.ma/wv232duz) |
+| GDG CDMX + Devin Community CDMX Meetup de Enero | 2027-01-08 | Mexico City, Mexico | [↗](https://gdg.community.dev/events/details/google-gdg-cdmx-presents-gdg-cdmx-devin-community-cdmx-meetup-de-enero/) |
+| Community Hoops: New & Rusty Welcome 🏀 | 2027-01-08 | New York, US | [↗](https://lu.ma/uu0oxezc) |
+| CHILL: Sweat at Barry's! | 2027-01-08 | New York, US | [↗](https://lu.ma/gvs0nmcr) |
 | Myelin Hub Launch Event: Project Showcase | 2027-01-09 | Toronto, CA | [↗](https://lu.ma/jfz4f94q) |
 | Toronto Midtown (Yonge and Eglinton) - Dance with Selva | 2027-01-09 | Toronto, CA | [↗](https://lu.ma/983l8tbq) |
 | Beyond Pixels Digital Product Designers Meetup | 2027-01-09 | Toronto, CA | [↗](https://lu.ma/2s3s94cn) |
@@ -280,6 +284,7 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Software Factories: Who Still Writes the Code? (Drinks & Debate #2) | 2027-01-09 | San Francisco, US | [↗](https://lu.ma/1cq2y6h6) |
 | Patient Advocates Connect @ JPM | 2027-01-09 | San Francisco, US | [↗](https://lu.ma/yljtijuo) |
 | Magic Patterns Meetup - San Francisco | 2027-01-09 | San Francisco, US | [↗](https://lu.ma/knxn8otr) |
+| NRF Executive Dinner With Retail AI Leaders | 2027-01-09 | New York, US | [↗](https://lu.ma/idddlkx5) |
 | Singularity Sundays: AI Happy Hour | 2027-01-10 | Lansing, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-lansing-presents-singularity-sundays-ai-happy-hour-2/) |
 | The BGT Club: Manifest Vision Board Social | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/f5t6vbev) |
 | Innovation X Health: The Last Mile of AI Transformation | 2027-01-10 | San Francisco, CA, US | [↗](https://allevents.in/san-francisco/innovation-x-health-the-last-mile-of-ai-transformation/4700031302687546) |
@@ -352,6 +357,8 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Bougie Bingo | 2027-01-11 | New York, US | [↗](https://lu.ma/kwvh5ddr) |
 | Pasta, Not Pitches | 2027-01-11 | New York, US | [↗](https://lu.ma/y3gtf8mq) |
 | Soirée Monologue | 2027-01-11 | New York, US | [↗](https://lu.ma/bbnk7mvl) |
+| Lisa Says Gah SF x Paddingtum: Zine-Making! | 2027-01-11 | San Francisco, US | [↗](https://lu.ma/1g2wt265) |
+| Healthcare JPM Breakfast by Alterra Labs | 2027-01-11 | San Francisco, US | [↗](https://lu.ma/thccoh1f) |
 | CodeMash 2027 | 2027-01-12 | Sandusky, United States | [↗](https://codemash.org/) |
 | Cambridge GDG Study Group: Agentic AI & Tools | 2027-01-12 | Cambridge, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-cambridge-presents-cambridge-gdg-study-group-agentic-ai-amp-tools/) |
 | Senior Tech Meetup #16 - New Year, New Roadmap | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/ccz2v877) |
@@ -391,6 +398,8 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Hack Night | 2027-01-12 | San Francisco, US | [↗](https://lu.ma/mg5hhox3) |
 | What's Brewing in Tissue AI? Breakfast at Boom House at The American Bookbinders Museum | 2027-01-12 | San Francisco, US | [↗](https://lu.ma/7zgezwsy) |
 | Catalyzing Health Innovation: 4th Annual JPM Sushi Luncheon | 2027-01-12 | San Francisco, US | [↗](https://lu.ma/vdddwsi2) |
+| LEGALYTI Launch Party: Indian Food + Giveaways | 2027-01-12 | San Francisco, US | [↗](https://lu.ma/legalytilaunch) |
+| Muse Bio: A JPM Week Announcement & Celebration | 2027-01-12 | San Francisco, US | [↗](https://lu.ma/6y4b7rmb) |
 | Spicy Romance: Soul Sworn | 2027-01-13 | Toronto, CA | [↗](https://lu.ma/ovcy4jxs) |
 | JDIX x Q2BI \| JPM 2027 Clinical AI & Data Forum | 2027-01-13 | San Francisco, CA, US | [↗](https://allevents.in/san-francisco/jdix-x-q2bi-jpm-2027-clinical-ai-and-data-forum/4700031282150818) |
 | Tech Networking Event In Toronto | 2027-01-13 | Toronto, ON, CA | [↗](https://www.eventbrite.com/e/tech-networking-event-in-toronto-tickets-2006041371744) |
@@ -431,6 +440,10 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Healthcare Founders Dinner at J.P Morgan Healthcare Conference Week | 2027-01-13 | San Francisco, US | [↗](https://lu.ma/9w9vhgoa) |
 | AI, Drug Discovery🧬, Precision Med 💊 , French 🥐 Breakfast Startup Pitch Session 🎤 | 2027-01-13 | San Francisco, US | [↗](https://lu.ma/4we07wix) |
 | A Day with BMO x WEB Private Wealth Management | 2027-01-13 | Toronto, CA | [↗](https://lu.ma/d03ky4yw) |
+| Build for Impact Startup Showcase + Reception at JPM27 | 2027-01-13 | San Francisco, US | [↗](https://lu.ma/q3437hjq) |
+| Interactive Leaders Salon: The Future of Entactogen Healthcare | 2027-01-13 | San Francisco, US | [↗](https://lu.ma/whcug9cb) |
+| Robots on the surgical team | 2027-01-13 | San Francisco, US | [↗](https://lu.ma/k91k964b) |
+| Indy Resume Hack X Networking | 2027-01-13 | Toronto, CA | [↗](https://lu.ma/vn2lf2rs) |
 | Upstream 2027 | 2027-01-14 to 2027-01-16 | San Francisco | [↗](https://dev.events/conferences/upstream-2027-btehj8x3) |
 | Minimum Viable Pitch @ the NJ AI Hub | 2027-01-14 | Princeton, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-princeton-presents-minimum-viable-pitch-the-nj-ai-hub/) |
 | HVTech Virtual: Building with ADK for Java and Gemini | 2027-01-14 | Hudson, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-hudson-presents-hvtech-virtual-building-with-adk-for-java-and-gemini/) |
@@ -446,6 +459,7 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Lego Printmaking w/ Sonia | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/6hmcykq8) |
 | Chasing Antarctica \| A Special Homecoming Screening at SMCS | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/hy7bv9xw) |
 | Skin From The Inside Out: Dr. Natasha, ND x Formula Fig | 2027-01-14 | Toronto, CA | [↗](https://lu.ma/2hzml1uo) |
+| HackerX - Toronto (AI) - Employer Ticket - 1/14 | 2027-01-14 | Toronto, ON, CA | [↗](https://allevents.in/toronto/hackerx-toronto-ai-employer-ticket-1-14/100002004776754239) |
 | Courage & Authentic Self-Expression ~ A Public Speaking Showcase | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/fullyus002showcase) |
 | Toronto Winter Weekend Wind Down | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/ju3w5xwo) |
 | Ecstatic Dance Toronto \| A Weekly Wellness Dance for Modern Life | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/ab89b9dr) |
@@ -470,6 +484,7 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Founder Basketball | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/toolsfor-vw4m) |
 | Multi-agent systems using Google's Agent Development Kit (ADK) | 2027-01-19 | Toronto, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-toronto-presents-multi-agent-systems-using-googles-agent-development-kit-adk/) |
 | GDG Monthly Build Night! | 2027-01-19 | Ocala, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-ocala-presents-gdg-monthly-build-night-2027-01-19/) |
+| out of the blue: a blue monday mat class reset with jaybird in support of stella's house | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/gyii256g) |
 | Feminist Documentary Night - Part 1 of a 2 part series | 2027-01-20 | Toronto, CA | [↗](https://lu.ma/bhckq6wx) |
 | Overheard in Finance: 2026 Edition | 2027-01-20 | Toronto, CA | [↗](https://lu.ma/8lka3yn4) |
 | New York AI, Tech & Finance Networking Event | 2027-01-20 | New York, NY, US | [↗](https://allevents.in/new-york/new-york-ai-tech-and-finance-networking-event/100002004586028774) |
@@ -492,6 +507,8 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Ecom North Social \| Pickleball | 2027-01-21 | Toronto, CA | [↗](https://lu.ma/ecomnorth-wohc) |
 | Toronto Inference Routing Summit | 2027-01-21 | Toronto, CA | [↗](https://lu.ma/c0i0urxs) |
 | Builder's Club: AI for Toronto Small Businesses: Community Meetup | 2027-01-21 | Toronto, CA | [↗](https://lu.ma/uyfoo6jo) |
+| AI ,Tech, Startup, Builders & Investors Networking Mixer | 2027-01-21 | Toronto, ON, CA | [↗](https://allevents.in/toronto/ai-tech-startup-builders-and-investors-networking-mixer/100002007684023961) |
+| OVIN Technology Pilot Zones Showcase | 2027-01-21 | Toronto, CA | [↗](https://lu.ma/t6k0ui15) |
 | KCD Panama 2026 | 2027-01-22 | Panama City, Panama | [↗](https://community2.cncf.io/events/details/cncf-kcd-panama-presents-kcd-panama-2026/) |
 | Designing for 2030: Creating Products, Spaces, and Tech for Canada's Aging Population | 2027-01-22 | Toronto, CA | [↗](https://lu.ma/26ar1aey) |
 | Building Smart Data Agents with Google's ADK | 2027-01-22 | Grand Rapids, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-grand-rapids-presents-building-smart-data-agents-with-googles-adk/) |
@@ -596,6 +613,7 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | SREday NYC 2027 Q1 | 2027-02-26 | New York, NY (USA) | [↗](https://sreday.com/2027-nyc-q1/) |
 | Detroit Black History Month Innovation Summit 2027 | 2027-02-27 | Detroit, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-detroit-presents-detroit-black-history-month-innovation-summit-2027/) |
 | BSides Monterrey 2027 | 2027-02-27 | Monterrey (Mexico) | [↗](https://bsidesmty.com) |
+| Startup Grind Global Pitch Battle Royale: Washington DC | 2027-02-27 | Washington, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-washington-dc-presents-startup-grind-global-pitch-battle-royale-washington-dc/) |
 | Build with Gemma: 305 EmpowHER Hackathon Edition March 2027 (Session A In-Person @ FIU - Date & Room TBD / Session B - Mar 1-31, 2027 - Virtual Asynchronous) \| Build W AI | 2027-03-01 | Miami, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-florida-international-university-presents-build-with-gemma-305-empowher-hackathon-edition-march-2027-session-a-in-person-fiu-date-amp-room-tbd-session-b-mar-1-31-2027-virtual-asynchronous-build-w-ai/) |
 | DISTRIBUTECH International 2027 | 2027-03-01 to 2027-03-04 | Atlanta, United States | [↗](https://www.distributech.com/) |
 | Global Goals Jam Canada Winter 2027 | 2027-03-01 | Toronto, CA | [↗](https://lu.ma/7vd94o7u) |
@@ -765,6 +783,25 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | From Demo to Deployment 2: AI That Actually Ships \| GEW SoFlo x Boston Showcase | 2027-11-19 | Ft. Lauderdale, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-ft-lauderdale-presents-from-demo-to-deployment-2-ai-that-actually-ships-gew-soflo-x-boston-showcase/) |
 | Build with Gemma: 305 CodeFest Hackathon Edition December 2027 (Session A - Virtual - Date TBD / Session B - Dec 1-31, 2027 - Virtual Asynchronous) \| Build W AI | 2027-12-01 | Miami, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-florida-international-university-presents-build-with-gemma-305-codefest-hackathon-edition-december-2027-session-a-virtual-date-tbd-session-b-dec-1-31-2027-virtual-asynchronous-build-w-ai/) |
 | Join BroCode Canada WhatsApp Community | 2030-01-02 | Toronto, CA | [↗](https://lu.ma/hks01zra) |
+| Knightcap at Ace Hotel Toronto | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/k0znre98) |
+| 🌕 Full Moon Ceremony (The Last Howl Of 2026!) 🐺 | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/iwe4quwd) |
+| snacks and games w/ designers | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/kp26mqv0) |
+| Short Timelines Impact Night: Reach-out-athon to Frontier Lab Friends | 2026-12-23 | San Francisco, US | [↗](https://lu.ma/aisafety-j26o) |
+| Android AppFunctions: Exposing Your App to AI Agents | 2026-12-23 | Saint John, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-saint-john-presents-android-appfunctions-exposing-your-app-to-ai-agents/) |
+| Toronto Hoop Club | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/0hks3wzj) |
+| Twilight Walk: Yuletide Afternoon Super Moon Edition | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/z5h5xmnq) |
+| Grief, Be My Guest 🌕 - Toronto Grief Ritual | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/pk8yeqv4) |
+| AI Native Founders’ Holiday Party | 2026-12-23 | New York, US | [↗](https://lu.ma/xf8gzed0) |
+| Familiar Strangers | 2026-12-23 | New York, US | [↗](https://lu.ma/AnchorFamiliarStrangers) |
+| NYC Tech Holiday Party | 2026-12-23 | New York, US | [↗](https://lu.ma/cp1c76e4) |
+| Chrismas AI Demo Night | 2026-12-23 | New York, US | [↗](https://lu.ma/9xpwpruz) |
+| New York Venture Society: Year-End Founder/VC Investor Dinner & Holiday Mixer | 2026-12-23 | New York, US | [↗](https://lu.ma/9qnj21n7) |
+| Boston Engineering, Energy & Transportation Networking Event | 2026-12-23 | Boston, MA, US | [↗](https://www.eventbrite.ca/e/boston-engineering-energy-transportation-networking-event-tickets-2004893147374) |
+| ARENA (Technical AI Safety) Study Group | 2026-12-23 | San Francisco, US | [↗](https://lu.ma/wn0cvtvh) |
+| Vocal Energy Community Choir | 2026-12-23 | New York, US | [↗](https://lu.ma/87xq3ebw) |
+| growing at the greenhouse | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/ot457ddi) |
+| GTM workshop & book launch 🇨🇦 | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/bxh18jn7) |
+| Full Moon in Cancer: A Funeral to the Former Self | 2026-12-23 | Toronto, CA | [↗](https://lu.ma/hugumh01) |
 | DevFest 2026 | 2026-12-22 | San Diego, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-san-diego-presents-devfest-2026/) |
 | Build with AI: Building a Personal Gemini Live Socratic Tutor with Antigravity | 2026-12-22 | Fort Collins, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-northern-colorado-androidchrome-presents-build-with-ai-building-a-personal-gemini-live-socratic-tutor-with-antigravity/) |
 | MahPoints mahjong league game night Dec 22 | 2026-12-22 | Toronto, CA | [↗](https://lu.ma/eibgn7nw) |
@@ -819,7 +856,6 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Where is AI in 2026 and Where is it Going? | 2026-12-21 | San Francisco, US | [↗](https://lu.ma/1wia0g9l) |
 | DREAM DINNER PARTY + SPEAK-EASY "The Chinese Jewish Holiday Party" An NYC Tradition, Reimagined. | 2026-12-21 | New York, US | [↗](https://lu.ma/mouth5) |
 | Olive Tree Writing Club End of Year Party and Open Mic | 2026-12-21 | New York, US | [↗](https://lu.ma/otwc-6qkz) |
-| Monday Founders Coworking | 2026-12-21 | New York, US | [↗](https://lu.ma/da76ecij) |
 | Safety in Solidarity Dec 21 | 2026-12-21 | New York, US | [↗](https://lu.ma/e4nblf10) |
 | Rest and Read | 2026-12-21 | New York, US | [↗](https://lu.ma/c5mizj9r) |
 | Year-End Claude RWD Quant Celebration | 2026-12-21 | New York, US | [↗](https://lu.ma/claude-9b23) |
@@ -1286,135 +1322,6 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Boardgame Night ! 桌游之夜 with 老赵 | 2026-12-17 | New York, US | [↗](https://lu.ma/yzi1m7i5) |
 | Thursday Trivia Night! | 2026-12-17 | New York, US | [↗](https://lu.ma/4u96doh8) |
 | Hacking WLED: Live AI Light Shows with Gemini | 2026-12-17 | Phoenix, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-phoenix-presents-hacking-wled-live-ai-light-shows-with-gemini/) |
-| Cloud Security- Cyber Security Summit | 2026-12-16 | Boston, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-boston-presents-cloud-security-cyber-security-summit/) |
-| PhDs & Pints: How AI Can Turn An Idea Into A Successful Business | 2026-12-16 | New York, NY, US | [↗](https://allevents.in/new-york/phds-and-pints-how-ai-can-turn-an-idea-into-a-successful-business/100002003828666483) |
-| 12 Hour Virtual DevFest | 2026-12-16 | Global, Canada | [↗](https://gdg.community.dev/events/details/google-google-developer-community-online-presents-12-hour-virtual-devfest/) |
-| Atolio's Holiday Passport: An Evening in Toronto's Distillery District | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/itmsnyh9) |
-| Slide Deck The Halls: Your 2026 in Slides | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/techtank-gamma-ai-holiday-event) |
-| Episode 3: December Vibes | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/3c3k13aj) |
-| Intel Developers' Meetup Toronto: Agents in Production | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/8g2zoue5) |
-| Resonance: A Breath Immersion & Live Ambient Experience | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/lsh3ljy0) |
-| Founders Night: Find the Customer | 2026-12-16 | Phoenix, US | [↗](https://www.meetup.com/shipai/events/317558876/) |
-| Uber Eats Commercial Hiring Mixer | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/c178ll33) |
-| FaithTech Toronto Christmas Social ✝️🎄🎮 | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/7lkdxfcz) |
-| Cyanotype Tote Bags hosted by @aikenbacons | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/dxb29tq5) |
-| thursdays: 5 slides, 1 journey for toronto's creatives and founders | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/v43gw49a) |
-| YPC Ontario Holiday Get-Together | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/xqo8g5v8) |
-| 🎉 End of Year Social 🎉 | 2026-12-16 | Cincinnati, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-cincinnati-presents-end-of-year-social/) |
-| From Open Models to Production Agents: Build with NVIDIA and Google Cloud | 2026-12-16 | Global, Canada | [↗](https://gdg.community.dev/events/details/google-google-developer-community-online-presents-from-open-models-to-production-agents-build-with-nvidia-and-google-cloud/) |
-| Stop Re-Prompting: Turning Daily Work into Reusable Skills & Governed Agents in Gemini | 2026-12-16 | Global, Canada | [↗](https://gdg.community.dev/events/details/google-google-developer-community-online-presents-stop-re-prompting-turning-daily-work-into-reusable-skills-amp-governed-agents-in-gemini/) |
-| Graph Engineering and Harness Design for Multimodal Agents | 2026-12-16 | Global, Canada | [↗](https://gdg.community.dev/events/details/google-google-developer-community-online-presents-graph-engineering-and-harness-design-for-multimodal-agents/) |
-| Build Wednesdays with GDG St. Louis | 2026-12-16 | Saint Louis, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-st-louis-presents-build-wednesdays-with-gdg-st-louis-1/) |
-| Agent Improv: You Name It, We Build It | 2026-12-16 | Global, Canada | [↗](https://gdg.community.dev/events/details/google-google-developer-community-online-presents-agent-improv-you-name-it-we-build-it/) |
-| Routing Models with the Gemini Decisions API and Cloud API Gateway | 2026-12-16 | Global, Canada | [↗](https://gdg.community.dev/events/details/google-google-developer-community-online-presents-routing-models-with-the-gemini-decisions-api-and-cloud-api-gateway/) |
-| Agentic AI and Enterprise Software + A Software Factory Build Report | 2026-12-16 | New York, NY, US | [↗](https://www.eventbrite.com/e/agentic-ai-and-enterprise-software-a-software-factory-build-report-tickets-2005665750250) |
-| Tech and Business Networking \| Elevating Your Potential - Old Toronto | 2026-12-16 | Toronto, ON, CA | [↗](https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-old-toronto-tickets-2001007496287) |
-| Build for Animals · AI Maker Night | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/sdjgfj51) |
-| Kundalini Activation Journey with Anat & Atavia | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/4qgy4zmc) |
-| Exclusive Practice Event ~ Courage & Authentic Self-Expression ~ A Public Speaking Showcase | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/fullyus002practice) |
-| Lunch Bytes: Gemini API in 30 Minutes | 2026-12-16 | Lehi, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-silicon-slopes-presents-lunch-bytes-gemini-api-in-30-minutes/) |
-| Researcher Evening with OpenAI | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/z4j09m3b) |
-| SF Ruby Meetup, December @ Sentry | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/93hbensb) |
-| Top 7 GTM Plays for 2027 | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/wyagw0v9) |
-| AI Hackathon: Ship an Agent | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/SalesCopilotAI) |
-| Frontier Research Club #34 \| AI x Bio (dinner + research discussion at Amplify Partners) | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/the-3n7m) |
-| Hand Coding Meetup | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/convex-18hh) |
-| Physical AI Deployers Night: How CVCs Invest and Partner in 2027 | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/mb5wmp9w) |
-| THE SF SOFTWARE FACTORY MEETUP: DECEMBER 2026 | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/iqahb2ev) |
-| Winter Freeze with PagerDuty | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/v4mn3d3d) |
-| What Stays Human: The Decisions Builder Teams Must Make Now (w/Steve Yegge and Ajit Banerjee) | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/q84vyxqw) |
-| AI Native Holiday Social with MongoDB x Temporal | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/mongodb-8vt1) |
-| Consumer Founder Poker World Cup \| Valid × Slash | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/9li224le) |
-| Growth Tuesday \| Breaking Through Barriers to Growth | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/growth-tuesday) |
-| Human Design Your 2027 | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/diazt353) |
-| San Francisco Cloud Native Holiday Party 2026 | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/z0nvev0x) |
-| Voice AI Night with G2, Bluejay, & Obvious Ventures | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/harf39g6) |
-| What Does a Ghostwriter Actually Do? Amy Suto on Let Me Be Your Ghost | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/l193jez7) |
-| Avalanche Team1 Holiday Social Toronto | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/ksuk0fy4) |
-| Women in Robotics x Deepgram | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/xzsffrdw) |
-| A Very Modal Holiday Party | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/modal-holiday-party) |
-| Dinner with Rox | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/0sk0vejp) |
-| DWeb Weaving & Tooling, December 2026 | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/g37wu9ar) |
-| Fish Audio Christmas Party | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/y7n6h73c) |
-| President's Club: Holiday Edition | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/monaco-presidents-club) |
-| El Niño, Explained | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/t21wh34u) |
-| Bay Area Biosecurity Holiday Happy Hour | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/r0kjm55e) |
-| Inferact (vLLM) RL Christmas Party | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/aivalley-hncs) |
-| Milk Club Annual Holigay Party | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/i04arzzo) |
-| Holiday Cocktails & Cards | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/judgment-holiday) |
-| Night Shift: Late Night Coworking at Homebrew | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/wpm05rl0) |
-| AI Infra & Developer Tools Dinner | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/246mrjj3) |
-| Antigravity Pit Stop | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/5dg2l4wu) |
-| AI Workshop: Build an Open Source App + Agent with your own Coding Agent | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/dec-workshop) |
-| South San Francisco Holiday Happy Hour | 2026-12-16 | South San Francisco, US | [↗](https://lu.ma/bvlholidayhappyhour2026) |
-| Beyond the Node at IEDM 2026 | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/5jxjq7ja) |
-| Back of House Ball: Concrete Pour Party | 2026-12-16 | New York, US | [↗](https://lu.ma/1kc75xpg) |
-| Hybrid Boys 9th Station Supper Club #4 -by Sean | 2026-12-16 | New York, US | [↗](https://lu.ma/5mlep6ne) |
-| NYC Holiday Celebration 2026: Community, Connection & Impact | 2026-12-16 | New York, US | [↗](https://lu.ma/sl8mpkps) |
-| Reading of "Much Bigger Than Pretend" | 2026-12-16 | New York, US | [↗](https://lu.ma/2n9l0g9d) |
-| Upside Invest Launch Party (NYC) | 2026-12-16 | New York, US | [↗](https://lu.ma/upsidelaunch) |
-| M31 Capital x Reign present: Heretical Science Speaker Series (Tim Gallaudet) | 2026-12-16 | New York, US | [↗](https://lu.ma/wbt85i83) |
-| Snatched for Santa | 2026-12-16 | New York, US | [↗](https://lu.ma/guvw0hu5) |
-| BTEA Safety Committee Holiday Breakfast | 2026-12-16 | New York, US | [↗](https://lu.ma/r25esmnt) |
-| December Brewing Connections - Coffee Tasting Meetup | 2026-12-16 | New York, US | [↗](https://lu.ma/s70qkzxw) |
-| NYC 1 Million Cups | 2026-12-16 | New York, US | [↗](https://lu.ma/ko81wrcc) |
-| Together Hospitality Roundtable @ Big Trouble | 2026-12-16 | New York, US | [↗](https://lu.ma/991xxwvy) |
-| Wednesday Coworking - Founders, Builders, Creatives, Researchers, and Supporters | 2026-12-16 | New York, US | [↗](https://lu.ma/ubl0u3ny) |
-| Soft Launch Afternoon 2026 with Cooley, Starcycle, and Mercury | 2026-12-16 | New York, US | [↗](https://lu.ma/rnflf3fi) |
-| Brokers Open Lunch at Resident Union Square | 2026-12-16 | New York, US | [↗](https://lu.ma/nxfnqoqq) |
-| Next Gen Creators | 2026-12-16 | New York, US | [↗](https://lu.ma/ljn3jhnk) |
-| Tacky holiday sweater DECEMBER SALES MEETING! | 2026-12-16 | New York, US | [↗](https://lu.ma/bhiagnq5) |
-| Columbia × Sunshine Lake: How to Get Funded Before You Graduate | 2026-12-16 | New York, US | [↗](https://lu.ma/bxehdcxr) |
-| Save the Date - Calendar Making Night | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/n2q7i2au) |
-| Self-Healing Agents LAB with Google ADK & BigQuery | 2026-12-16 | Dallas, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-dallas-presents-self-healing-agents-lab-with-google-adk-amp-bigquery/) |
-| Learning Layer Paper Reading Club - Week 44 - Freehand: Bitter Lesson for Agent Harnesses | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/learning-zjj4) |
-| Funded Founders Dinner | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/millionairedinner) |
-| TMAC Holiday Social | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/mission-d7em) |
-| Building in the Berkshires and Hudson Valley | 2026-12-16 | New York, US | [↗](https://lu.ma/kq8g51m4) |
-| Dream Design Lab Presents: On Being Human Workshop | 2026-12-16 | New York, US | [↗](https://lu.ma/9qptfkzx) |
-| The Studio Fireside Chat: Jesper Kristensen (Co-founder of Direct, founder of PsiFi) and Steven McPherson (Direct) | 2026-12-16 | New York, US | [↗](https://lu.ma/d41t2q78) |
-| Women in UA & Growth Happy Hour | 2026-12-16 | New York, US | [↗](https://lu.ma/c4iae70r) |
-| Clay Holiday Happy Hour at The Skylark | 2026-12-16 | New York, US | [↗](https://lu.ma/z3r0rm8i) |
-| Clay in NYC: Mad Skills - Productize Your Craft, with Brandon Lennon | 2026-12-16 | New York, US | [↗](https://lu.ma/h9vyipnc) |
-| CREATOR MIND – A Private Holiday Event | 2026-12-16 | New York, US | [↗](https://lu.ma/t9hj68ws) |
-| NY Holiday Party | 2026-12-16 | New York, US | [↗](https://lu.ma/rk44ad0v) |
-| RL Meetup- NYC | 2026-12-16 | New York, US | [↗](https://lu.ma/anyscale-zykf) |
-| WICIF Holiday Drinks! | 2026-12-16 | New York, US | [↗](https://lu.ma/0inm1stc) |
-| Agents After Hours: A Healthtech Holiday Happy Hour | 2026-12-16 | New York, US | [↗](https://lu.ma/eic6lif8) |
-| AI TECH & Startup Night — Manhattan, New York | 2026-12-16 | New York, US | [↗](https://lu.ma/prakfv3f) |
-| Beyond the Breakthrough | 2026-12-16 | New York, US | [↗](https://lu.ma/charsub8) |
-| Blank Canvas. \| Hauser & Wirth Walkthrough + Founder Dinner @ Manuela | 2026-12-16 | New York, US | [↗](https://lu.ma/9ti550y7) |
-| Chelsea Community Ugly Sweater Game Night | 2026-12-16 | New York, US | [↗](https://lu.ma/dxm99w7i) |
-| CS Karaoke Meetup | 2026-12-16 | New York, US | [↗](https://lu.ma/pwa0fawd) |
-| Five Iron Golf Simulator Night | 2026-12-16 | New York, US | [↗](https://lu.ma/q3ka7jxi) |
-| La Barra de Elcielo | 2026-12-16 | New York, US | [↗](https://lu.ma/gm7zr6q4) |
-| Live Podcast: How to Grow Your Audience in 2027 | 2026-12-16 | New York, US | [↗](https://lu.ma/kit-zi2v) |
-| Manhattan Climate Changemakers Hour of Action | 2026-12-16 | New York, US | [↗](https://lu.ma/qmmr35id) |
-| Matcha Mahjong Cocktail Evening | 2026-12-16 | New York, US | [↗](https://lu.ma/ulzfern0) |
-| NYC Annual Holiday Soiree with OneSixOne & Base44 | 2026-12-16 | New York, US | [↗](https://lu.ma/onesixone-lz8j) |
-| Pitch Roast Live Dune | 2026-12-16 | New York, US | [↗](https://lu.ma/pitchroastdec) |
-| Startup Pitch & Networking in NYC Manhattan | 2026-12-16 | New York, US | [↗](https://lu.ma/aaue6osv) |
-| For The Firsts: Year Two Celebration & Holiday Mixer | 2026-12-16 | New York, US | [↗](https://lu.ma/sajy3oul) |
-| Plural x Kubernetes December Meetup, with speakers Nathaniel Endick (CI/CD Pipeline Design) & Cedric Clyburn (Distributed AI Inference) | 2026-12-16 | New York, US | [↗](https://lu.ma/sohhwgrt) |
-| The Art of Impact | 2026-12-16 | New York, US | [↗](https://lu.ma/xdfi87sj) |
-| AI 2027 Predictions | 2026-12-16 | New York, US | [↗](https://lu.ma/ai-december) |
-| Beyond the Wild: Kyle Obermann + the Adventure Society 🏕️ Year-End Party | 2026-12-16 | New York, US | [↗](https://lu.ma/yd299a92) |
-| From GAZA with LOVE | 2026-12-16 | New York, US | [↗](https://lu.ma/fw3d79qp) |
-| Girls Who Meet Annual Holiday Party 🎁💜 | 2026-12-16 | New York, US | [↗](https://lu.ma/girlswho-2bdy) |
-| Sweater Weather GTM 🎄 | 2026-12-16 | New York, US | [↗](https://lu.ma/dkrwh60a) |
-| Upscale Game Night by Joust & The Op Games! | 2026-12-16 | New York, US | [↗](https://lu.ma/vf106hmu) |
-| wednesdays: a watercolor + art swap night for nyc's creatives and founders | 2026-12-16 | New York, US | [↗](https://lu.ma/mqj3qvry) |
-| Welcome to Chinatown Runs (December) | 2026-12-16 | New York, US | [↗](https://lu.ma/0cal94ra) |
-| d_model Tuesday Social | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/mukmp80x) |
-| How to Explain Post-Labor Economics to Your Family (Holiday Edition) | 2026-12-16 | San Francisco, US | [↗](https://lu.ma/4z3q59eo) |
-| SS&C Intralinks Private Equity Social - Wreath-Making Class | 2026-12-16 | New York, US | [↗](https://lu.ma/chyzsgy6) |
-| PERCHWELL TRAINING & OFFICE HOURS | 2026-12-16 | New York, US | [↗](https://lu.ma/zavui5ra) |
-| Checkwriters Lunch | 2026-12-16 | New York, US | [↗](https://lu.ma/checkwriters-lunch-december-2026) |
-| Toronto Coffee Club \| Early-Stage B2B Founders & Funders | 2026-12-16 | Toronto, CA | [↗](https://lu.ma/zbl9phai) |
-| AI & Tech Networking NYC: Built With AI, Sharpened by Humans | 2026-12-16 | New York, NY, US | [↗](https://allevents.in/new-york/ai-and-tech-networking-nyc-built-with-ai-sharpened-by-humans/100002003747464606) |
-| Startup Networking San Francisco: Founders, Investors & Talent Mixer | 2026-12-16 | San Francisco, CA, US | [↗](https://allevents.in/san-francisco/startup-networking-san-francisco-founders-investors-and-talent-mixer/100001987627020925) |
-| QCon AI New York | 2026-12-15 to 2026-12-16 | New York | [↗](https://dev.events/conferences/q-con-ai-new-york-dtrd-ivv) |
-| QCon AI New York 2026 | 2026-12-15 to 2026-12-16 | Jersey City, NJ (USA) | [↗](https://newyork.qcon.ai/?utm_source=eventlisting&utm_medium=referral&utm_campaign=medialisting_qainy26) |
 | Ignite Your Network: Tech & AI Social | 2026-11-18 to 2026-12-18 | San Francisco, CA, US | [↗](https://allevents.in/san-francisco/ignite-your-network-tech-and-ai-social/100002004566997852) |
 | S.F. Tech and AI Social | 2026-11-18 to 2026-12-18 | San Francisco, CA, US | [↗](https://allevents.in/san-francisco/sf-tech-and-ai-social/200031064521852) |
 | Google Cloud Next | April 13–15, 2027 | Las Vegas, USA | [↗](https://cloud.withgoogle.com/next) |

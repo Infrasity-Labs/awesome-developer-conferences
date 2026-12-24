@@ -1,6 +1,6 @@
 # Developer Events in Spain
 
-54 upcoming events. [Back to the full directory](../README.md)
+55 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -47,6 +47,7 @@
 | OpenShellCon Europe | 2027-03-15 | Barcelona (Spain) | [↗](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/openshellcon/) |
 | AIML 2027 | 2027-03-20 to 2027-03-21 | Barcelona | [↗](https://dev.events/conferences/aiml-2027-ubnlxhkf) |
 | International Conference on Artificial Intelligence and Machine Learning | 2027-03-20 to 2027-03-21 | Barcelona (Spain) | [↗](https://aiml.scientificmeditech.com) |
+| Taller de Telecomunicaciones con el COITT: Antenas y Despliegue de Fibra Óptica 📡📶 | 2027-03-30 | Barcelona, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-uab-barcelona-spain-presents-taller-de-telecomunicaciones-con-el-coitt-antenas-y-despliegue-de-fibra-optica/) |
 | Nerdearla España 2027 | 2027-04-01 to 2027-04-03 | Madrid | [↗](https://dev.events/conferences/nerdearla-espana-2027-pwmrii7p) |
 | Energy Tech Summit 2027 | 2027-04-07 to 2027-04-08 | Bilbao, Spain | [↗](https://www.sesamers.com/event/energy-tech-summit-2027/) |
 | SUGCON Europe 2027 | 2027-04-15 to 2027-04-16 | Alicante (Spain) | [↗](https://europe.sugcon.events) |

@@ -1,9 +1,10 @@
 # Developer Events in Thailand
 
-4 upcoming events. [Back to the full directory](../README.md)
+5 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
+| AI-Powered Builders: Zero to First App | 2027-01-15 | Bangkok, Thailand | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-king-mongkuts-university-of-technology-thonburi-bangkok-thailand-presents-ai-powered-builders-zero-to-first-app/) |
 | Startup Grind Bangkok Pitch Battle 2027 | 2027-02-25 | Bangkok, Thailand | [↗](https://www.startupgrind.com/events/details/startup-grind-bangkok-presents-startup-grind-bangkok-pitch-battle-2027/) |
 | FOSSASIA Summit 2027  | 2027-03-08 to 2027-03-09 | Bangkok (Thailand) | [↗](https://eventyay.com/fossasia/summit2027/) |
 | KCD Bangkok | 2027-03-25 | Bangkok (Thailand) | [↗](https://ocgroups.dev/cncf/group/cncg-bkk/event/x8uc6r9) |
