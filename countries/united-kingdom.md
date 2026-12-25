@@ -1,10 +1,9 @@
 # Developer Events in United Kingdom
 
-309 upcoming events. [Back to the full directory](../README.md)
+312 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Christmas Eve Party | 2026-12-24 | London, GB | [↗](https://lu.ma/iyqgvkhi) |
 | Accounting Rulers: The Rights and Obligations of the Ummah | 2026-12-26 | London, GB | [↗](https://lu.ma/e4etu6qh) |
 | Julio Ade Live at Prodigy Lounge - Boxing Day (Free Entry) | 2026-12-26 | London, GB | [↗](https://lu.ma/rqe7cjgq) |
 | Fever Meets 88 | 2026-12-26 | London, GB | [↗](https://lu.ma/ohnb0xzs) |
@@ -77,6 +76,7 @@
 | Yoga Ritual with Simon | 2027-01-09 | London, GB | [↗](https://lu.ma/h46sf6d3) |
 | Dippi Tasting Panel | 2027-01-09 | London, GB | [↗](https://lu.ma/rw2r3nb2) |
 | London Music Ensemble Drinks | 2027-01-09 | London, GB | [↗](https://lu.ma/76cbsy3i) |
+| Uncorking 2027: discover new wines, reflect & look forward to what's next | 2027-01-09 | London, GB | [↗](https://lu.ma/kgpwws7j) |
 | ONTHENEEDLE: Abaya workshop (North LONDON) | 2027-01-10 | London, GB | [↗](https://lu.ma/a194jilh) |
 | Ideas Exchange: Session 4 \| Why We Ask | 2027-01-10 | London, GB | [↗](https://lu.ma/2gzdc2v6) |
 | January Sunday Roast Club | 2027-01-10 | London, GB | [↗](https://lu.ma/tgwtan2d) |
@@ -112,6 +112,7 @@
 | New Media Dinner with Passionfroot | 2027-01-12 | London, GB | [↗](https://lu.ma/r750g3n3) |
 | Build Your 2027: resolutions, visas and your next app | 2027-01-12 | London, GB | [↗](https://lu.ma/sz8kvddt) |
 | Paint & Play Party \| Peckham | 2027-01-12 | London, GB | [↗](https://lu.ma/iy4p72nz) |
+| Gaza Documentary Screening | 2027-01-12 | London, GB | [↗](https://lu.ma/x9bzr151) |
 | The London Network Event , Startup Founders, Tech Entrepreneurs, Investors | 2027-01-13 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-london-network-event-startup-founders-tech-entrepreneurs-investors-tickets-2001549917684) |
 | Peer Exchange Group Training | 2027-01-13 | London, GB | [↗](https://lu.ma/p95tt2yt) |
 | Debt or Equity? Funding Growth with Creative UK and un:hurd | 2027-01-13 | London, GB | [↗](https://lu.ma/mtuk-k1na) |
@@ -153,6 +154,7 @@
 | Making New Year's Resolutions Stick | 2027-01-14 | London, GB | [↗](https://lu.ma/kr5bkbs5) |
 | Padel & Protein with The Gym Kitchen | 2027-01-14 | London, GB | [↗](https://lu.ma/8jqvogci) |
 | People's Emergency Briefing Private Screening | 2027-01-14 | London, GB | [↗](https://lu.ma/k0k74b9b) |
+| Book Club - January | 2027-01-14 | London, GB | [↗](https://lu.ma/ae3z7hck) |
 | Dev Grind | 2027-01-15 | London, GB | [↗](https://lu.ma/rare-3tm6) |
 | London Biotech Boulderers | 2027-01-15 | London, GB | [↗](https://lu.ma/zgz4xrwe) |
 | The Dental Interface · Session 1: The Patient Who Didn't Need Veneers | 2027-01-15 | London, GB | [↗](https://lu.ma/g11xo32f) |
@@ -161,6 +163,7 @@
 | AWS AgentCore Hands-on Workshop - Shall We Shift Agents? | 2027-01-15 | London, GB | [↗](https://lu.ma/y6u7avw9) |
 | Founder x Investor: Fundraising for Consumer Hardware | 2027-01-15 | London, GB | [↗](https://lu.ma/2927worq) |
 | Grant-ready over matcha: a breakfast workshop | 2027-01-15 | London, GB | [↗](https://lu.ma/9axu096e) |
+| Prop Tech Connect | 2027-01-15 | London, GB | [↗](https://lu.ma/jbnetgo2) |
 | House London! #4 \| Data Hackathon | 2027-01-16 | London, GB | [↗](https://lu.ma/47pikxpr) |
 | AI For AHPs Career Workshops | 2027-01-16 | London, GB | [↗](https://lu.ma/oi66dhba) |
 | Vision Board 2027 & Coffee | 2027-01-16 | London, GB | [↗](https://lu.ma/dwznwke2) |

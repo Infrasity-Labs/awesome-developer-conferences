@@ -1,11 +1,9 @@
 # Developer Events in Canada
 
-189 upcoming events. [Back to the full directory](../README.md)
+190 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Christmas Eve, Spent Differently. | 2026-12-24 | Toronto, CA | [↗](https://lu.ma/3s289ljn) |
-| Christmas Eve Cowork & Chill (Toronto) | 2026-12-24 | Toronto, CA | [↗](https://lu.ma/rwi6va6t) |
 | Thirsty Thursday No. 1 | 2026-12-25 | Toronto, CA | [↗](https://lu.ma/af9ioi51) |
 | holiday stroll through the PATH (Dec 25th) | 2026-12-25 | Toronto, CA | [↗](https://lu.ma/spwybko2) |
 | Holiday & NYE Partayy! 🎊 [collab w/ partner meetup] - introvert friendly 😊 | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/vabeysr9) |
@@ -28,6 +26,7 @@
 | The 2nd Night Walk for Night People! | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/08b6pvdi) |
 | Wintery Board Game Day | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/l5uh30xz) |
 | 2027 Strategic Planning Workshop | 2026-12-28 | Toronto, CA | [↗](https://lu.ma/kkkbpul9) |
+| Queer Men Create | 2026-12-28 | Toronto, CA | [↗](https://lu.ma/4fgyhf0f) |
 | Compassionate Thai Yoga Massage Practice | 2026-12-29 | Toronto, CA | [↗](https://lu.ma/ddwyv06a) |
 | Social Reading Night #41 | 2026-12-29 | Toronto, CA | [↗](https://lu.ma/g6qu8sxj) |
 | Crafts & Hobbies in Progress | 2026-12-30 | Toronto, CA | [↗](https://lu.ma/wqj2m62r) |
@@ -68,6 +67,7 @@
 | 444 Wellness Morning | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/l75i7de4) |
 | Salaam Spaces Brothers BEACH Volleyball 🏐 | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/xi8c0xs4) |
 | Vision Board Sunday: For You & Your Business | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/l8s8x0i5) |
+| Currently Reading | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/vmzgobl6) |
 | Together Toronto | 2027-01-11 | Toronto, CA | [↗](https://lu.ma/together-toronto-jan-11-2027) |
 | Senior Tech Meetup #16 - New Year, New Roadmap | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/ccz2v877) |
 | Finance Foundations: Careers in Capital Markets | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/kaw5bw1x) |
@@ -149,6 +149,7 @@
 | Together Toronto and YC Spring 2027 (P27) Application Session | 2027-02-01 | Toronto, CA | [↗](https://lu.ma/together-toronto-feb-1-2027) |
 | Casino Royale Networking Social/Mixer | 2027-02-03 | Toronto, CA | [↗](https://lu.ma/0jpist66) |
 | MTH x CFA: Early Interest Form | 2027-02-03 | Toronto, CA | [↗](https://lu.ma/6bto828m) |
+| Break It, Fix It: Securing AI Apps & Agents | 2027-02-04 | Surrey, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-surrey-presents-break-it-fix-it-securing-ai-apps-amp-agents/) |
 | Pilates & Movie Night: Galentines Edition ❤️ | 2027-02-06 | Toronto, CA | [↗](https://lu.ma/2zr832wi) |
 | The Hard Half with Peter Hwang - 5 to 9 Society | 2027-02-08 | Toronto, CA | [↗](https://lu.ma/li40wf48) |
 | Technically Speaking: Stop the slop! | 2027-02-10 | Toronto, CA | [↗](https://lu.ma/0i6w8ry0) |

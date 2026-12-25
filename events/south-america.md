@@ -6,18 +6,19 @@ Developer conferences and community events across South America. [Back to the di
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Informal Meetup - Virtual | 2026-12-24 | Sincelejo, Colombia | [↗](https://gdg.community.dev/events/details/google-gdg-sincelejo-presents-informal-meetup-virtual-2026-12-24/) |
 | Bate-Papo: O Futuro da IA | 2026-12-25 | Barueri, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-barueri-presents-bate-papo-o-futuro-da-ia/) |
 | DevFest Chimbote 2026 | 2026-12-26 | Chimbote, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-chimbote-presents-devfest-chimbote-2026/) |
 | TECH SUMMIT CAFÉ EM CODIGO 2027 | 2027-01-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/tech-summit-cafÉ-em-codigo-2027/4700031205397457) |
 | Devopsdays Vitoria | 2027-01-23 | Vitória, ES (Brazil) | [↗](https://devopsdays.org/events/2027-vitoria) |
 | HackerX - São Paulo (AI) - Employer Ticket - 1/28 | 2027-01-28 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/hackerx-são-paulo-ai-employer-ticket-1-28/100002004498693552) |
+| Informal Meetup - Virtual | 2027-01-28 | Sincelejo, Colombia | [↗](https://gdg.community.dev/events/details/google-gdg-sincelejo-presents-informal-meetup-virtual-2027-01-28/) |
 | ¡Postúlate a nuestra "Batalla de Pitch Global"! Startup Grind - Capítulo Mérida | 2027-02-25 | Merida, Venezuela | [↗](https://www.startupgrind.com/events/details/startup-grind-merida-presents-postulate-a-nuestra-batalla-de-pitch-global-startup-grind-capitulo-merida/) |
 | GITEX AI LATAM | 2027-03-16 | São Paulo, Brazil | [↗](https://www.gitexlatam.com) |
 | Nerdearla Chile 2027 | 2027-04-15 to 2027-04-17 | Santiago (Chile) | [↗](https://nerdearla.com/chile/) |
 | Devopsdays Belo Horizonte | 2027-05-15 | Belo Horizonte (Brazil) | [↗](https://devopsdays.org/events/2027-belo-horizonte) |
 | Devopsdays Curitiba | 2027-08-21 | Curitiba (Brazil) | [↗](https://devopsdays.org/events/2027-curitiba) |
 | Devopsdays Feira de Santana | 2027-09-04 | Feira de Santana (Brazil) | [↗](https://devopsdays.org/events/2027-feira-de-santana) |
+| Testear.la 2027 | 2027-09-09 | Buenos Aires (Argentina) | [↗](https://www.testear.la/) |
 | DevFest Belo Horizonte | 2027-11-27 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-devfest-belo-horizonte-3/) |
 | Thinking Days #2: De la pizarra al código | 2026-12-22 | Quito, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-quito-presents-thinking-days-2-de-la-pizarra-al-codigo/) |
 | DevFest Caracas 2026 \| Computación acelerada para IA: introducción a las TPUs | 2026-12-21 | Caracas, Venezuela | [↗](https://gdg.community.dev/events/details/google-gdg-caracas-presents-devfest-caracas-2026-computacion-acelerada-para-ia-introduccion-a-las-tpus/) |
@@ -25,9 +26,4 @@ Developer conferences and community events across South America. [Back to the di
 | DevFest Caracas 2026 \| Sesión especial virtual: Gemma 4 y TPUs | 2026-12-21 | Caracas, Venezuela | [↗](https://gdg.community.dev/events/details/google-gdg-caracas-presents-devfest-caracas-2026-sesion-especial-virtual-gemma-4-y-tpus/) |
 | DevFest Open Lima 2026 | 2026-12-19 | Lima, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-open-presents-devfest-open-lima-2026/) |
 | TsáchiTech Fest | 2026-12-19 | Santo Domingo, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-santo-domingo-de-los-tsachilas-presents-tsachitech-fest/) |
-| Papo sobre AGNO e o incidente OpenAI x Hugging Face | 2026-12-17 | Foz do Iguaçu, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-foz-do-iguacu-presents-papo-sobre-agno-e-o-incidente-openai-x-hugging-face/) |
-| Lo construí con IA | 2026-12-17 | Cochabamba, Bolivia | [↗](https://gdg.community.dev/events/details/google-gdg-cochabamba-presents-lo-construi-con-ia/) |
-| Cloud Lab BH #05 | 2026-12-17 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-05/) |
-| Minicurso: Criando Agentes de IA com Google ADK | 2026-12-17 | Petrolina, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-petrolina-presents-minicurso-criando-agentes-de-ia-com-google-adk/) |
-| Taller: Construyendo IA desde Cero | 2026-12-17 | La Paz, Bolivia | [↗](https://gdg.community.dev/events/details/google-gdg-la-paz-presents-taller-construyendo-ia-desde-cero/) |
 | Hackathon São Paulo - Hub de Inovação Climática | 2026-12-16 to 2026-12-18 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/hackathon-são-paulo-hub-de-inovação-climática/4700031116686000) |

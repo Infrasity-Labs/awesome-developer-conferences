@@ -1,6 +1,6 @@
 # Developer Events in France
 
-216 upcoming events. [Back to the full directory](../README.md)
+221 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -71,6 +71,7 @@
 | Gala Privé IMPORTANT® | 2027-01-14 | Paris, FR | [↗](https://lu.ma/c2xxok5b) |
 | Parenthèse hivernale ✨ | 2027-01-14 | Paris, FR | [↗](https://lu.ma/pncrgpf3) |
 | Vernissage Photo | 2027-01-14 | Paris, FR | [↗](https://lu.ma/uyhykuak) |
+| Atelier Epop& - Comment faire tomber un dictateur quand on est seul, tout petit, et sans armes ? Arpentage lecture | 2027-01-14 | Paris, FR | [↗](https://lu.ma/i76l4qr6) |
 | Duel... The most exciting event at Paper boy café, Paris | 2027-01-15 | Paris, FR | [↗](https://lu.ma/r1p3ade2) |
 | Cryptonic 5e édition | 2027-01-15 | Paris, FR | [↗](https://lu.ma/cryptonic5) |
 | Matinée découverte @Climate House | 2027-01-15 | Paris, FR | [↗](https://lu.ma/kvr87an5) |
@@ -109,6 +110,7 @@
 | ☕ Le café de janvier | 2027-01-22 | Paris, FR | [↗](https://lu.ma/bxgj3nif) |
 | Build your GTM engine w/ Claude & Grok | 2027-01-22 | Paris, FR | [↗](https://lu.ma/dngxgcmv) |
 | Cycle-conférence : l’écologie à l’épreuve de 2027 | 2027-01-22 | Paris, FR | [↗](https://lu.ma/nape8ncr) |
+| Book Club #3 | 2027-01-22 | Paris, FR | [↗](https://lu.ma/g9w39ncu) |
 | MeTime Winter Urban Day Retreat - RESTORE · IMAGINE · BEGIN | 2027-01-23 | Paris, FR | [↗](https://lu.ma/mav70bfj) |
 | Hubvisory Run Club - 10K Montmartre | 2027-01-24 | Paris, FR | [↗](https://lu.ma/gazlk18w) |
 | Longevity Café #10 🧠 Un cerveau en pleine forme pour démarrer l'année : agir sur vos neurotransmetteurs | 2027-01-24 | Paris, FR | [↗](https://lu.ma/8y7hn4sl) |
@@ -138,6 +140,7 @@
 | MY STARTUP SHOW | 2027-01-28 | Paris, FR | [↗](https://lu.ma/nuvyulhe) |
 | Afterwork Cleantech Open France | 2027-01-28 | Paris, FR | [↗](https://lu.ma/yv9cnnii) |
 | X-Space - petit déjeuner NewSpace - Spacefounders | 2027-01-28 | Paris, FR | [↗](https://lu.ma/0s1rbkc5) |
+| Atelier Epop& - L’histoire du Bonheur : Et si notre quête du bonheur nous rendait malheureux·ses ? | 2027-01-28 | Paris, FR | [↗](https://lu.ma/1wknc7zg) |
 | EWiT Paris Awards Gala 2026 🇫🇷🥂 | 2027-01-29 | Paris, FR | [↗](https://lu.ma/g1hkt0v9) |
 | 💛 Members Only \| New Year Quiz Night 🎉 \| Sapiens \| Paris 12e | 2027-01-29 | Paris, FR | [↗](https://lu.ma/the-ebiz) |
 | Put AI to Work: aivancity AI Hackathon | 2027-01-30 | Villejuif, France | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-aivancity-villejuif-france-presents-put-ai-to-work-aivancity-ai-hackathon/) |
@@ -157,6 +160,7 @@
 | The Network Effect - Edition 2027 | 2027-02-04 | Paris, FR | [↗](https://lu.ma/p20ff70h) |
 | Marketing Leaders Raclette Dinner, Paris - organised by dojo. | 2027-02-04 | Paris, FR | [↗](https://lu.ma/3rn8u8t4) |
 | LEARNING TRENDS | 2027-02-04 | Paris, FR | [↗](https://lu.ma/hjc0d4g1) |
+| Marketing Night #14 | 2027-02-04 | Paris, FR | [↗](https://lu.ma/dust-jmwz) |
 | Backyard Daumesnil | 2027-02-06 | Paris, FR | [↗](https://lu.ma/tpf11i24) |
 | Le Lunch de l’E-commerce · Février 2027 | 2027-02-09 | Paris, FR | [↗](https://lu.ma/vg5hdpsb) |
 | World AI Cannes Festival 2027 | 2027-02-10 to 2027-02-11 | Cannes, France | [↗](https://waicf.com/) |
@@ -168,6 +172,7 @@
 | Data AI Sovereignty Summit | 2027-02-25 | Paris | [↗](https://dev.events/conferences/data-ai-sovereignty-summit-fndhc22o) |
 | Créer son premier agent IA sans coder · Build Your First AI Agent Without Coding | 2027-02-25 | Paris, FR | [↗](https://lu.ma/3wftn8z5) |
 | Blockstories Horizon 2027: Paris Summit 🇫🇷 | 2027-02-25 | Paris, FR | [↗](https://lu.ma/horizon-paris) |
+| "Exploring Consciousness" - Séminaire Monroe (Paris) | 2027-02-27 | Paris, FR | [↗](https://lu.ma/hfyewymc) |
 | JEC World 2027 | 2027-03-02 to 2027-03-04 | Paris, France | [↗](https://www.jec-world.events) |
 | Le Lunch de l’E-commerce · Mars 2027 | 2027-03-02 | Paris, FR | [↗](https://lu.ma/7p6zpsw5) |
 | Dîner-conférence - Reprendre une entreprise : un moment clé pour la transformer ? | 2027-03-02 | Paris, FR | [↗](https://lu.ma/c2q11jc5) |

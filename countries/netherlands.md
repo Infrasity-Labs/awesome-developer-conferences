@@ -1,6 +1,6 @@
 # Developer Events in Netherlands
 
-41 upcoming events. [Back to the full directory](../README.md)
+44 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -17,14 +17,17 @@
 | Webdevcon 2027 | 2027-03-16 to 2027-03-19 | Amsterdam | [↗](https://dev.events/conferences/webdevcon-2027-y4njslio) |
 | Appdevcon 2027 | 2027-03-16 to 2027-03-18 | Amsterdam | [↗](https://dev.events/conferences/appdevcon-2027-sfwujnrs) |
 | Dawn Conferences 2027 | 2027-03-16 to 2027-03-19 | Amsterdam (Netherlands) | [↗](https://dawn.tech/en/conferences) |
+| TestMass 2027 | 2027-03-30 | Bunnik (Netherlands) | [↗](https://www.testmass.org/) |
 | Voxxed Days Amsterdam 2027 | 2027-03-31 to 2027-04-01 | Amsterdam | [↗](https://dev.events/conferences/voxxed-days-amsterdam-2027-z9c2zp5u) |
 | Laracon EU 2027 | 2027-04-05 to 2027-04-07 | Amsterdam | [↗](https://dev.events/conferences/laracon-eu-2027-xwuevfxz) |
 | TrustSecAI 2027 | 2027-04-13 to 2027-04-15 | Delft (Netherlands) | [↗](https://cs-conferences.acadiau.ca/ant-27/) |
 | MLcon Amsterdam 2027 | 2027-04-19 to 2027-04-23 | Amsterdam | [↗](https://dev.events/conferences/m-lcon-amsterdam-2027-gbx-mjag) |
 | DevOpsCon Amsterdam 2027 | 2027-04-19 to 2027-04-23 | Amsterdam | [↗](https://dev.events/conferences/dev-ops-con-amsterdam-2027-fmicck4r) |
 | DevOpsCon & MLCon/AI Engineering Summit 2027 | 2027-04-19 to 2027-04-23 | Amsterdam | N/A |
+| Digital Trust Forum 2027 | 2027-04-20 | The Hague (Netherlands) | [↗](https://digitaltrustforum.eu/) |
 | HR Tech Europe 2027 | 2027-04-21 to 2027-04-22 | Amsterdam, Netherlands | [↗](https://hrtechnologyeurope.com) |
 | Food Week Amsterdam 2027 | 2027-05-03 to 2027-05-04 | Amsterdam, Netherlands | [↗](https://foodweek.thepeopleevents.com/) |
+| Dutch Clojure Days 2027 | 2027-05-15 | Weesp (Netherlands) | [↗](https://clojuredays.org/) |
 | Dutch Blockchain Week 2027 | 2027-05-17 to 2027-05-23 | Amsterdam | [↗](https://dev.events/conferences/dutch-blockchain-week-2027-5ktwo30e) |
 | SmashingConf Amsterdam | 2027-05-18 to 2027-05-21 | Amsterdam | [↗](https://dev.events/conferences/smashing-conf-amsterdam-zvw1kefk) |
 | Leadership Ateliers | 2027-05-20 to 2027-05-21 | Amsterdam, Netherlands | [↗](https://ateliers.design/leadership) |

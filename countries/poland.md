@@ -1,6 +1,6 @@
 # Developer Events in Poland
 
-15 upcoming events. [Back to the full directory](../README.md)
+17 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -15,7 +15,9 @@
 | KotlinConf | 2027-04-21 to 2027-04-23 | Kraków (Poland) | [↗](https://kotlinconf.com/) |
 | P.I.W.O. Poznań Free Software Fest 2027 | 2027-05-15 to 2027-05-16 | Poznan (Poland) | [↗](https://piwo.sh/en) |
 | Infoshare | 2027-05-19 | Gdańsk, Poland | [↗](https://infoshare.pl/) |
+| CONFidence 2027 | 2027-05-24 to 2027-05-25 | Kraków (Poland) | [↗](https://confidence-conference.org/) |
 | Update Conference Krakow 2027 | 2027-06-02 to 2027-06-03 | Krakow | [↗](https://dev.events/conferences/update-conference-krakow-2027-kswvb12b) |
 | Perspektywy Women in Tech Summit 2027 | 2027-06-16 | Warsaw, Poland | [↗](https://womenintechsummit.pl/) |
 | PowerShell Conference Europe 2027 | 2027-06-21 to 2027-06-24 | Krakow | [↗](https://dev.events/conferences/power-shell-conference-europe-2027-bo9hsivk) |
 | BSides Kraków 2027 | 2027-09-18 | Krakow | [↗](https://dev.events/conferences/b-sides-krakow-2027-e8t51yvk) |
+| Oh My Hack 2027 | 2027-11-30 | Warsaw (Poland) | [↗](https://omhconf.pl/) |

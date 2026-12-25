@@ -6,7 +6,6 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Startup Grind Owerri: Coffee, Conversations & Closing Out 2026 | 2026-12-24 | Owerri, Nigeria | [↗](https://www.startupgrind.com/events/details/startup-grind-owerri-presents-startup-grind-owerri-coffee-conversations-amp-closing-out-2026/) |
 | DevFest Online Evening: Multimodal RAG with Gemini API | 2026-12-25 | Cairo, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/) |
 | 🚀 The DevOps Escape Room \| Six Missions, One Pipeline, Two Hours | 2026-12-25 | Casablanca, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ecole-marocaine-des-sciences-de-lingenieur-casablanca-morocco-presents-the-devops-escape-room-six-missions-one-pipeline-two-hours/) |
 | Alexandria DevFest 2026 | 2026-12-26 | Alexandria, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-alexandria-presents-alexandria-devfest-2026/) |
@@ -47,6 +46,7 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | DevOpsDays Cairo 2027 | 2027-09-01 | Cairo | [↗](https://devopsdays.org/events/2027-cairo) |
 | Escape 2027 | 2027-09-09 | Johannesburg | [↗](https://dev.events/conferences/escape-2027-qrigjafz) |
 | AGNTSummit Nairobi | 2027-11-17 | Nairobi (Kenya) | [↗](https://events.linuxfoundation.org/agntsummit-nairobi/) |
+| Startup Grind Owerri: Coffee, Conversations & Closing Out 2026 | 2026-12-24 | Owerri, Nigeria | [↗](https://www.startupgrind.com/events/details/startup-grind-owerri-presents-startup-grind-owerri-coffee-conversations-amp-closing-out-2026/) |
 | Retro Game AI: From Idea to Desktop Game | 2026-12-23 | Hurghada, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-hurghada-presents-retro-game-ai-from-idea-to-desktop-game/) |
 | GDGoC Info Session: What Changed, What Stayed, and What’s Next | 2026-12-23 | Uyo, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-uyo-uyo-nigeria-presents-gdgoc-info-session-what-changed-what-stayed-and-whats-next/) |
 | AI Innovators Webinar | 2026-12-22 | Abeokuta, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-agriculture-abeokuta-nigeria-presents-ai-innovators-webinar/) |
@@ -70,7 +70,3 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | A Beginner's Guide to Google Cloud Data & AI Services | 2026-12-18 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-a-beginners-guide-to-google-cloud-data-amp-ai-services-2026-12-18/) |
 | GDGoC Unilorin Meet & Greet: Beyond the Screens | 2026-12-18 | Ilorin, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-ilorin-ilorin-nigeria-presents-gdgoc-unilorin-meet-amp-greet-beyond-the-screens/) |
 | Roadmap to Google Certification, Badges & Career Growth | 2026-12-18 | Takoradi, Ghana | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-takoradi-technical-university-takoradi-ghana-presents-roadmap-to-google-certification-badges-amp-career-growth/) |
-| Beyond Modern Deployment: Introduction to DevOps. | 2026-12-17 | Nairobi, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-the-co-operative-university-of-kenya-nairobi-kenya-presents-beyond-modern-deployment-introduction-to-devops/) |
-| Builder Jam Series: From Zero to Live | 2026-12-17 | Ibadan, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-abiola-ajimobi-technical-university-ibadan-nigeria-presents-builder-jam-series-from-zero-to-live/) |
-| GDGOC FUTA BUILDER'S JAM CHALLENGE '26 | 2026-12-17 | Akure, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-technology-akure-nigeria-presents-gdgoc-futa-builders-jam-challenge-26/) |
-| Cloud Computing Kickoff: Demystifying the Cloud | 2026-12-17 | Abu Qir, Egypt, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-arab-academy-for-science-technology-and-maritime-transport-abu-qir-egypt-presents-cloud-computing-kickoff-demystifying-the-cloud/) |

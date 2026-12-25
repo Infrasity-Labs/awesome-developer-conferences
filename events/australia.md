@@ -75,8 +75,5 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | 12th International Conference on AI Driven Data Systems (AIDDS 2026) | 2026-12-19 | Sydney, NS, AU | [↗](https://allevents.in/sydney/12th-international-conference-on-ai-driven-data-systems-aidds-2026/80003711457105) |
 | AHOY DAYS SERVING SUMMER | 2026-12-19 | Sydney, AU | [↗](https://lu.ma/gcn4c1j9) |
 | Aloha Saturdays - International Social + Latin Party | 2026-12-19 | Sydney, AU | [↗](https://lu.ma/y9ngmyj0) |
-| Afternoon Breathwork Session | 2026-12-17 | Sydney, AU | [↗](https://lu.ma/48jo248u) |
-| AI Salon Sydney & AWS - End of year Gathering | 2026-12-17 | Sydney, AU | [↗](https://lu.ma/AI-Salon-Sydney-December-2026) |
-| Sydney \| Claude for Developers Meetup | 2026-12-17 | Sydney, AU | [↗](https://lu.ma/claude-2scy) |
 | KSUG.AI Australia #73 – Melbourne Meetup – 2 Dec 2026 | 2026-12-17 to 2026-12-18 | Melbourne | [↗](https://au.ksug.ai) |
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |
