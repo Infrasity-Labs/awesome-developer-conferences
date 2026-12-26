@@ -1,10 +1,9 @@
 # Developer Events in Egypt
 
-9 upcoming events. [Back to the full directory](../README.md)
+8 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| DevFest Online Evening: Multimodal RAG with Gemini API | 2026-12-25 | Cairo, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/) |
 | Alexandria DevFest 2026 | 2026-12-26 | Alexandria, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-alexandria-presents-alexandria-devfest-2026/) |
 | TechVentures | 2026-12-26 | Aswan, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-aswan-presents-techventures/) |
 | DevFest Kickoff: A Prelude to January 23rd | 2026-12-26 | Alexandria, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-alexandria-presents-devfest-kickoff-a-prelude-to-january-23rd/) |

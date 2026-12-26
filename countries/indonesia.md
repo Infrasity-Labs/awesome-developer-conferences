@@ -1,11 +1,12 @@
 # Developer Events in Indonesia
 
-11 upcoming events. [Back to the full directory](../README.md)
+12 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | DevFest Bali 2026 | 2026-12-26 | Denpasar, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-bali-presents-devfest-bali-2026/) |
 | Make Your First Project: Virtual Sensors & Local Automation | 2026-12-26 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-politeknik-elektronika-negeri-surabaya-surabaya-indonesia-presents-make-your-first-project-virtual-sensors-amp-local-automation/) |
+| Offline Onboarding Core Team GDGoC UIN Jakarta 2026/2027 [Only for Core Team] | 2026-12-26 | South Tangerang, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-uin-syarif-hidayatullah-jakarta-south-tangerang-indonesia-presents-offline-onboarding-core-team-gdgoc-uin-jakarta-20262027-only-for-core-team/) |
 | Hello Flutter! Learn Once, Build for Every Platform | 2026-12-27 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-politeknik-elektronika-negeri-surabaya-surabaya-indonesia-presents-hello-flutter-learn-once-build-for-every-platform/) |
 | Study Jam #1 — Product Management: Think Like a Product Manager | 2026-12-27 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-surabaya-surabaya-indonesia-presents-study-jam-1-product-management-think-like-a-product-manager/) |
 | Study Jam #1 — UI/UX Design: Start Your Design Journey | 2026-12-28 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-surabaya-surabaya-indonesia-presents-study-jam-1-uiux-design-start-your-design-journey/) |

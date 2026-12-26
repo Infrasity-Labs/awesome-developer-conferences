@@ -1,6 +1,6 @@
 # Developer Events in France
 
-221 upcoming events. [Back to the full directory](../README.md)
+224 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -20,6 +20,7 @@
 | Conférence-Experience (Paris) : CONSCIENCE : la nouvelle frontière de l'exploration humaine | 2027-01-06 | Paris, FR | [↗](https://lu.ma/wqkb28xg) |
 | Apéro Sloworker Paris | 2027-01-06 | Paris, FR | [↗](https://lu.ma/hm77zaxg) |
 | NEW YEAR Supper founders + startup ecosystem builders in Paris #9 | 2027-01-06 | Paris, FR | [↗](https://lu.ma/iop088ke) |
+| 💛 Members Only \| Special Party : Artsy New Year 🌟 \| Froufrou \| Paris 17e | 2027-01-06 | Paris, FR | [↗](https://lu.ma/the-p83a) |
 | Défilé Créateurs | 2027-01-07 | Paris, FR | [↗](https://lu.ma/675w1p8t) |
 | BloomParty | 2027-01-07 | Paris, FR | [↗](https://lu.ma/gspvbhi3) |
 | Friends of Screate Labs — Paris 🇫🇷 · Thursday walk | 2027-01-07 | Paris, FR | [↗](https://lu.ma/fq8xod9v) |
@@ -56,6 +57,7 @@
 | Back From CES 2027 - Focus Automobile et Mobilité | 2027-01-13 | Paris, FR | [↗](https://lu.ma/9qpf7bkd) |
 | La Nuit incalculable | 2027-01-13 | Paris, FR | [↗](https://lu.ma/argmhpqp) |
 | Paris Bitcoin Meetup - Le N'Importe Quoi | 2027-01-13 | Paris, FR | [↗](https://lu.ma/ey8rd97w) |
+| archistorm × Rimadesio \| Cocktail « The Good Living » | 2027-01-13 | Paris, FR | [↗](https://lu.ma/a0whivn1) |
 | SnowCamp 2027 | 2027-01-14 to 2027-01-16 | Grenoble (France) | [↗](https://snowcamp.io/) |
 | 🥐 De l'appel à projets au sourcing : comment les fondations réinventent leur sélection d'associations | 2027-01-14 | Paris, FR | [↗](https://lu.ma/1u4sfhdp) |
 | Invitation à : Nos Finances à l’heure de la Fintech | 2027-01-14 | Paris, FR | [↗](https://lu.ma/NosFinancesALheuredelaFintech) |
@@ -106,6 +108,7 @@
 | Build it. Trace it. Ship it. a Demo Night with Langfuse | 2027-01-21 | Paris, FR | [↗](https://lu.ma/clickh-1tj5) |
 | Les Apéros de l’IA #16 — Soirée & rencontres chez Avalon | 2027-01-21 | Paris, FR | [↗](https://lu.ma/jhupbmap) |
 | Paradoxes pour un monde habitable · Opération Habitabilité #1 | 2027-01-21 | Paris, FR | [↗](https://lu.ma/nled9ydc) |
+| Improbable Intelligence | 2027-01-21 | Paris, FR | [↗](https://lu.ma/gavavd9i) |
 | Café-débat : le goût du lien #3 · Du livre au terrain | 2027-01-22 | Paris, FR | [↗](https://lu.ma/rc5lydy4) |
 | ☕ Le café de janvier | 2027-01-22 | Paris, FR | [↗](https://lu.ma/bxgj3nif) |
 | Build your GTM engine w/ Claude & Grok | 2027-01-22 | Paris, FR | [↗](https://lu.ma/dngxgcmv) |

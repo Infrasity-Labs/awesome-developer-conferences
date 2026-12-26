@@ -6,13 +6,12 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| DevFest Online Evening: Multimodal RAG with Gemini API | 2026-12-25 | Cairo, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-online-evening-multimodal-rag-with-gemini-api/) |
-| 🚀 The DevOps Escape Room \| Six Missions, One Pipeline, Two Hours | 2026-12-25 | Casablanca, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ecole-marocaine-des-sciences-de-lingenieur-casablanca-morocco-presents-the-devops-escape-room-six-missions-one-pipeline-two-hours/) |
 | Alexandria DevFest 2026 | 2026-12-26 | Alexandria, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-alexandria-presents-alexandria-devfest-2026/) |
 | TechVentures | 2026-12-26 | Aswan, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-aswan-presents-techventures/) |
 | DevFest Kickoff: A Prelude to January 23rd | 2026-12-26 | Alexandria, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-alexandria-presents-devfest-kickoff-a-prelude-to-january-23rd/) |
 | Data Science-AI-Cloud Sundays | 2026-12-27 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-data-science-ai-cloud-sundays-2026-12-27/) |
 | DEVFEST EBOLOWA 2026 | 2026-12-27 | Ebolowa, Cameroon | [↗](https://gdg.community.dev/events/details/google-gdg-ebolowa-presents-devfest-ebolowa-2026/) |
+| ADK 101: From Chatbots to AI Agents and Tool-Using | 2026-12-27 | Manouba, Tunisia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-institut-superieur-des-arts-multimedia-manouba-tunisia-presents-adk-101-from-chatbots-to-ai-agents-and-tool-using/) |
 | Tech Roadmap Workshop: Navigating Your Future | 2026-12-28 | Ben Arous, Tunisia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-tech-roadmap-workshop-navigating-your-future/) |
 | Mentorship Session | 2026-12-30 | Abeokuta, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-agriculture-abeokuta-nigeria-presents-mentorship-session-2026-12-30/) |
 | AI-Ready | 2026-12-31 | Tripoli (Libya) | [↗](https://gdg.community.dev/events/details/google-gdg-tripoli-presents-ai-ready-from-campus-to-caree/) |
@@ -31,6 +30,7 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | Startup Grind Global Pitch Battle Royale: New Cairo | 2027-02-20 | New Cairo City, Egypt | [↗](https://www.startupgrind.com/events/details/startup-grind-new-cairo-presents-startup-grind-global-pitch-battle-royale-new-cairo/) |
 | Startup Grind Global Pitch Battle Royale: Kabarak | 2027-02-25 | Nairobi, Kenya | [↗](https://www.startupgrind.com/events/details/startup-grind-kabarak-presents-startup-grind-global-pitch-battle-royale-kabarak/) |
 | Startup Grind Global Pitch Battle Royale: Ife | 2027-02-25 | Ife, Nigeria | [↗](https://www.startupgrind.com/events/details/startup-grind-ife-presents-startup-grind-global-pitch-battle-royale-ife/) |
+| Startup Grind Abuja – Global Pitch Battle Royale 2027 | 2027-02-27 | Abuja, Nigeria | [↗](https://www.startupgrind.com/events/details/startup-grind-abuja-presents-startup-grind-abuja-global-pitch-battle-royale-2027/) |
 | Digital Transformation Summit South Africa 2027 | 2027-03-10 | Johannesburg | [↗](https://dev.events/conferences/digital-transformation-summit-south-africa-2027-xwtdlt4x) |
 | Cyber Security Summit South Africa 2027 | 2027-03-11 | Johannesburg | [↗](https://dev.events/conferences/cyber-security-summit-south-africa-2027-mhdpatwo) |
 | Tech Unite Africa 2027 | 2027-03-26 | Lagos | [↗](https://dev.events/conferences/tech-unite-africa-2027-ngojbjbp) |
@@ -46,6 +46,7 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | DevOpsDays Cairo 2027 | 2027-09-01 | Cairo | [↗](https://devopsdays.org/events/2027-cairo) |
 | Escape 2027 | 2027-09-09 | Johannesburg | [↗](https://dev.events/conferences/escape-2027-qrigjafz) |
 | AGNTSummit Nairobi | 2027-11-17 | Nairobi (Kenya) | [↗](https://events.linuxfoundation.org/agntsummit-nairobi/) |
+| 🚀 The DevOps Escape Room \| Six Missions, One Pipeline, Two Hours | 2026-12-25 | Casablanca, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ecole-marocaine-des-sciences-de-lingenieur-casablanca-morocco-presents-the-devops-escape-room-six-missions-one-pipeline-two-hours/) |
 | Startup Grind Owerri: Coffee, Conversations & Closing Out 2026 | 2026-12-24 | Owerri, Nigeria | [↗](https://www.startupgrind.com/events/details/startup-grind-owerri-presents-startup-grind-owerri-coffee-conversations-amp-closing-out-2026/) |
 | Retro Game AI: From Idea to Desktop Game | 2026-12-23 | Hurghada, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-hurghada-presents-retro-game-ai-from-idea-to-desktop-game/) |
 | GDGoC Info Session: What Changed, What Stayed, and What’s Next | 2026-12-23 | Uyo, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-uyo-uyo-nigeria-presents-gdgoc-info-session-what-changed-what-stayed-and-whats-next/) |
@@ -65,8 +66,3 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | Devfest 2026 | 2026-12-19 | Osogbo (Nigeria) | [↗](https://gdg.community.dev/events/details/google-gdg-osogbo-presents-devfest-2026-building-safe-secure-amp-scalable-solutions-with-ai-and-cloud-for-local-impact/) |
 | 404: Screen Not Found, Let's Touch Grass | 2026-12-19 | Ife, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-obafemi-awolowo-university-ife-nigeria-presents-404-screen-not-found-lets-touch-grass/) |
 | DevFest: TechVentures | 2026-12-19 | Aswan, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-aswan-presents-devfest-techventures/) |
-| DevFest Yenagoa 2026 | 2026-12-18 | Yenagoa, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-yenagoa-presents-devfest-yenagoa-2026/) |
-| 🚀 Build Before 2027: The AI Builder Jam | 2026-12-18 | Kigali, Rwanda | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-rwanda-kigali-rwanda-presents-build-before-2027-the-ai-builder-jam/) |
-| A Beginner's Guide to Google Cloud Data & AI Services | 2026-12-18 | Kaduna, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-kaduna-presents-a-beginners-guide-to-google-cloud-data-amp-ai-services-2026-12-18/) |
-| GDGoC Unilorin Meet & Greet: Beyond the Screens | 2026-12-18 | Ilorin, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-ilorin-ilorin-nigeria-presents-gdgoc-unilorin-meet-amp-greet-beyond-the-screens/) |
-| Roadmap to Google Certification, Badges & Career Growth | 2026-12-18 | Takoradi, Ghana | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-takoradi-technical-university-takoradi-ghana-presents-roadmap-to-google-certification-badges-amp-career-growth/) |

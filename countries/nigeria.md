@@ -1,6 +1,6 @@
 # Developer Events in Nigeria
 
-7 upcoming events. [Back to the full directory](../README.md)
+8 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -10,4 +10,5 @@
 | From Developer to AI Engineer: Biweekly Live Developer Series | 2027-01-30 | Port Harcourt, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-port-harcourt-presents-from-developer-to-ai-engineer-biweekly-live-developer-series-2027-01-30/) |
 | Global Power Platform and Agentic AI Summit 2027 | 2027-02-19 | Aba (Nigeria) | [↗](https://www.poweraisummit.com/) |
 | Startup Grind Global Pitch Battle Royale: Ife | 2027-02-25 | Ife, Nigeria | [↗](https://www.startupgrind.com/events/details/startup-grind-ife-presents-startup-grind-global-pitch-battle-royale-ife/) |
+| Startup Grind Abuja – Global Pitch Battle Royale 2027 | 2027-02-27 | Abuja, Nigeria | [↗](https://www.startupgrind.com/events/details/startup-grind-abuja-presents-startup-grind-abuja-global-pitch-battle-royale-2027/) |
 | Tech Unite Africa 2027 | 2027-03-26 | Lagos | [↗](https://dev.events/conferences/tech-unite-africa-2027-ngojbjbp) |
