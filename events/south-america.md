@@ -6,7 +6,6 @@ Developer conferences and community events across South America. [Back to the di
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| DevFest Chimbote 2026 | 2026-12-26 | Chimbote, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-chimbote-presents-devfest-chimbote-2026/) |
 | Bate-Papo: O Futuro da IA | 2027-01-03 | Barueri, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-barueri-presents-bate-papo-o-futuro-da-ia/) |
 | TECH SUMMIT CAFÉ EM CODIGO 2027 | 2027-01-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/tech-summit-cafÉ-em-codigo-2027/4700031205397457) |
 | Devopsdays Vitoria | 2027-01-23 | Vitória, ES (Brazil) | [↗](https://devopsdays.org/events/2027-vitoria) |
@@ -20,9 +19,8 @@ Developer conferences and community events across South America. [Back to the di
 | Devopsdays Feira de Santana | 2027-09-04 | Feira de Santana (Brazil) | [↗](https://devopsdays.org/events/2027-feira-de-santana) |
 | Testear.la 2027 | 2027-09-09 | Buenos Aires (Argentina) | [↗](https://www.testear.la/) |
 | DevFest Belo Horizonte | 2027-11-27 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-devfest-belo-horizonte-3/) |
+| DevFest Chimbote 2026 | 2026-12-26 | Chimbote, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-chimbote-presents-devfest-chimbote-2026/) |
 | Thinking Days #2: De la pizarra al código | 2026-12-22 | Quito, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-quito-presents-thinking-days-2-de-la-pizarra-al-codigo/) |
 | DevFest Caracas 2026 \| Computación acelerada para IA: introducción a las TPUs | 2026-12-21 | Caracas, Venezuela | [↗](https://gdg.community.dev/events/details/google-gdg-caracas-presents-devfest-caracas-2026-computacion-acelerada-para-ia-introduccion-a-las-tpus/) |
 | Do Zero ao Deploy: Desenvolvimento do App do DevFest com Gemini 4 Neon no Google AI Studio | 2026-12-21 | São José dos Campos, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-sao-jose-dos-campos-presents-do-zero-ao-deploy-desenvolvimento-do-app-do-devfest-com-gemini-4-neon-no-google-ai-studio/) |
 | DevFest Caracas 2026 \| Sesión especial virtual: Gemma 4 y TPUs | 2026-12-21 | Caracas, Venezuela | [↗](https://gdg.community.dev/events/details/google-gdg-caracas-presents-devfest-caracas-2026-sesion-especial-virtual-gemma-4-y-tpus/) |
-| DevFest Open Lima 2026 | 2026-12-19 | Lima, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-open-presents-devfest-open-lima-2026/) |
-| TsáchiTech Fest | 2026-12-19 | Santo Domingo, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-santo-domingo-de-los-tsachilas-presents-tsachitech-fest/) |

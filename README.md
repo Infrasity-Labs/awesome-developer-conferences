@@ -34,13 +34,13 @@ Every event sits in one list per region, soonest first. Events drop off a week a
 
 | Region | Upcoming | New | |
 |:--|--:|--:|:--|
-| [Africa](events/africa.md) | **40** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/africa-dark.svg">   <img alt="40 events" src="./.github/assets/bars/africa-light.svg"> </picture> |
-| [Asia](events/asia.md) | **492** | +15 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/asia-dark.svg">   <img alt="492 events" src="./.github/assets/bars/asia-light.svg"> </picture> |
-| [Australia](events/australia.md) | **61** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/australia-dark.svg">   <img alt="61 events" src="./.github/assets/bars/australia-light.svg"> </picture> |
-| [Europe](events/europe.md) | **1,162** | +19 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/europe-dark.svg">   <img alt="1162 events" src="./.github/assets/bars/europe-light.svg"> </picture> |
-| [North America](events/north-america.md) | **809** | +15 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/north-america-dark.svg">   <img alt="809 events" src="./.github/assets/bars/north-america-light.svg"> </picture> |
-| [South America](events/south-america.md) | **14** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/south-america-dark.svg">   <img alt="14 events" src="./.github/assets/bars/south-america-light.svg"> </picture> |
-| [Virtual/Online](events/virtual-online.md) | **1,060** | +24 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/virtual-online-dark.svg">   <img alt="1060 events" src="./.github/assets/bars/virtual-online-light.svg"> </picture> |
+| [Africa](events/africa.md) | **39** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/africa-dark.svg">   <img alt="39 events" src="./.github/assets/bars/africa-light.svg"> </picture> |
+| [Asia](events/asia.md) | **460** | +21 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/asia-dark.svg">   <img alt="460 events" src="./.github/assets/bars/asia-light.svg"> </picture> |
+| [Australia](events/australia.md) | **63** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/australia-dark.svg">   <img alt="63 events" src="./.github/assets/bars/australia-light.svg"> </picture> |
+| [Europe](events/europe.md) | **1,164** | +18 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/europe-dark.svg">   <img alt="1164 events" src="./.github/assets/bars/europe-light.svg"> </picture> |
+| [North America](events/north-america.md) | **819** | +21 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/north-america-dark.svg">   <img alt="819 events" src="./.github/assets/bars/north-america-light.svg"> </picture> |
+| [South America](events/south-america.md) | **13** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/south-america-dark.svg">   <img alt="13 events" src="./.github/assets/bars/south-america-light.svg"> </picture> |
+| [Virtual/Online](events/virtual-online.md) | **1,048** | +33 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/virtual-online-dark.svg">   <img alt="1048 events" src="./.github/assets/bars/virtual-online-light.svg"> </picture> |
 
 <sub>Bars share one scale. The darker part of each bar is events added in the last run.</sub>
 
@@ -49,13 +49,12 @@ Every event sits in one list per region, soonest first. Events drop off a week a
 All upcoming in-person conferences, grouped by start month. Each month links to a page with every event that month, community meetups and online events included, matching the chart below.
 
 <details>
-<summary><b>December 2026</b> (4 conferences, 433 events in all)</summary>
+<summary><b>December 2026</b> (3 conferences, 334 events in all)</summary>
 
-All 433 events in December 2026 (meetups and online included): [events/by-month/2026-12.md](events/by-month/2026-12.md)
+All 334 events in December 2026 (meetups and online included): [events/by-month/2026-12.md](events/by-month/2026-12.md)
 
 | Conference | Date | Location | |
 |:--|:--|:--|:-:|
-| **AWS Community Day Lahore 2026** | 2026-12-26 | Lahore (Pakistan) | [Register ↗](https://awscommunity.pk/lahore) |
 | **40C3 Chaos Communication Congress 2026** | 2026-12-27 to 2026-12-30 | Hamburg, Germany | [Register ↗](https://events.ccc.de/en/congress/) |
 | **Certified Generative AI Professional - Self Study** | 2026-12-31 | Singapore, SG | [Register ↗](https://www.eventbrite.sg/e/certified-generative-ai-professional-self-study-tickets-1992288958907) |
 | **FUN OCaml 2026** | 2026-12-31 | Bangalore (India) | [Register ↗](https://fun-ocaml.com/) |
@@ -63,9 +62,9 @@ All 433 events in December 2026 (meetups and online included): [events/by-month/
 </details>
 
 <details>
-<summary><b>January 2027</b> (49 conferences, 1,777 events in all)</summary>
+<summary><b>January 2027</b> (49 conferences, 1,840 events in all)</summary>
 
-All 1,777 events in January 2027 (meetups and online included): [events/by-month/2027-01.md](events/by-month/2027-01.md)
+All 1,840 events in January 2027 (meetups and online included): [events/by-month/2027-01.md](events/by-month/2027-01.md)
 
 | Conference | Date | Location | |
 |:--|:--|:--|:-:|
@@ -122,9 +121,9 @@ All 1,777 events in January 2027 (meetups and online included): [events/by-month
 </details>
 
 <details>
-<summary><b>February 2027</b> (98 conferences, 377 events in all)</summary>
+<summary><b>February 2027</b> (98 conferences, 381 events in all)</summary>
 
-All 377 events in February 2027 (meetups and online included): [events/by-month/2027-02.md](events/by-month/2027-02.md)
+All 381 events in February 2027 (meetups and online included): [events/by-month/2027-02.md](events/by-month/2027-02.md)
 
 | Conference | Date | Location | |
 |:--|:--|:--|:-:|
@@ -915,21 +914,21 @@ Jump straight to upcoming in-person events in a country. Each page is rebuilt ni
 
 | Country | Upcoming |
 |:--|--:|
-| [United States](countries/united-states.md) | 651 |
-| [United Kingdom](countries/united-kingdom.md) | 313 |
-| [Germany](countries/germany.md) | 310 |
-| [France](countries/france.md) | 224 |
-| [Singapore](countries/singapore.md) | 201 |
-| [Canada](countries/canada.md) | 189 |
-| [India](countries/india.md) | 176 |
-| [Australia](countries/australia.md) | 61 |
+| [United States](countries/united-states.md) | 658 |
+| [United Kingdom](countries/united-kingdom.md) | 314 |
+| [Germany](countries/germany.md) | 309 |
+| [France](countries/france.md) | 226 |
+| [Singapore](countries/singapore.md) | 199 |
+| [Canada](countries/canada.md) | 190 |
+| [India](countries/india.md) | 153 |
+| [Australia](countries/australia.md) | 63 |
 | [Spain](countries/spain.md) | 56 |
 | [Netherlands](countries/netherlands.md) | 44 |
 | [Italy](countries/italy.md) | 26 |
 | [Switzerland](countries/switzerland.md) | 19 |
 
 <details>
-<summary><b>Show 49 more countries</b></summary>
+<summary><b>Show 48 more countries</b></summary>
 
 | Country | Upcoming |
 |:--|--:|
@@ -941,10 +940,10 @@ Jump straight to upcoming in-person events in a country. Each page is rebuilt ni
 | [Japan](countries/japan.md) | 10 |
 | [Brazil](countries/brazil.md) | 9 |
 | [Kenya](countries/kenya.md) | 9 |
-| [Egypt](countries/egypt.md) | 8 |
 | [Nigeria](countries/nigeria.md) | 8 |
+| [South Korea](countries/south-korea.md) | 8 |
 | [South Africa](countries/south-africa.md) | 7 |
-| [South Korea](countries/south-korea.md) | 7 |
+| [Egypt](countries/egypt.md) | 6 |
 | [China](countries/china.md) | 5 |
 | [Mexico](countries/mexico.md) | 4 |
 | [Philippines](countries/philippines.md) | 4 |
@@ -955,18 +954,18 @@ Jump straight to upcoming in-person events in a country. Each page is rebuilt ni
 | [Türkiye](countries/t-rkiye.md) | 1 |
 | [Belgium](countries/belgium.md) | 16 |
 | [Czechia](countries/czechia.md) | 14 |
-| [Pakistan](countries/pakistan.md) | 10 |
 | [Austria](countries/austria.md) | 9 |
 | [Denmark](countries/denmark.md) | 9 |
 | [Finland](countries/finland.md) | 9 |
-| [Greece](countries/greece.md) | 8 |
+| [Greece](countries/greece.md) | 9 |
 | [Norway](countries/norway.md) | 8 |
 | [Hungary](countries/hungary.md) | 6 |
-| [Malaysia](countries/malaysia.md) | 6 |
+| [Pakistan](countries/pakistan.md) | 6 |
 | [Saudi Arabia](countries/saudi-arabia.md) | 6 |
 | [Thailand](countries/thailand.md) | 6 |
 | [Ireland](countries/ireland.md) | 5 |
 | [Latvia](countries/latvia.md) | 5 |
+| [Malaysia](countries/malaysia.md) | 5 |
 | [Estonia](countries/estonia.md) | 4 |
 | [Bulgaria](countries/bulgaria.md) | 3 |
 | [Jordan](countries/jordan.md) | 3 |
@@ -976,12 +975,11 @@ Jump straight to upcoming in-person events in a country. Each page is rebuilt ni
 | [Lithuania](countries/lithuania.md) | 2 |
 | [Sri Lanka](countries/sri-lanka.md) | 2 |
 | [Tunisia](countries/tunisia.md) | 2 |
-| [Vietnam](countries/vietnam.md) | 2 |
 | [Chile](countries/chile.md) | 1 |
 | [Croatia](countries/croatia.md) | 1 |
 | [Nepal](countries/nepal.md) | 1 |
-| [Peru](countries/peru.md) | 1 |
 | [Serbia](countries/serbia.md) | 1 |
+| [Vietnam](countries/vietnam.md) | 1 |
 
 </details>
 

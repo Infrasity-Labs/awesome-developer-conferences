@@ -1,14 +1,9 @@
 # Developer Events in Canada
 
-189 upcoming events. [Back to the full directory](../README.md)
+190 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Holiday & NYE Partayy! 🎊 [collab w/ partner meetup] - introvert friendly 😊 | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/vabeysr9) |
-| Contemporary Dance Co-Creation | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/7lont38s) |
-| Caregivers Community of Canada Holiday Party! | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/oza1uqnt) |
-| Can't Holidays: Far From Home | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/0jml1aqo) |
-| the mindful miles #130: WE'RE BACK IN THE PATH! | 2026-12-26 | Toronto, CA | [↗](https://lu.ma/gxti40gl) |
 | Sunday Reset: A Gentle Closing | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/kebd9d0e) |
 | Journey into SOMAdi II \| A SOMA Breath Journey | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/9d62sajy) |
 | Dinner With Her Network | 2026-12-27 | Toronto, CA | [↗](https://lu.ma/z9jw3bxx) |
@@ -27,8 +22,10 @@
 | Queer Men Create | 2026-12-28 | Toronto, CA | [↗](https://lu.ma/4fgyhf0f) |
 | Compassionate Thai Yoga Massage Practice | 2026-12-29 | Toronto, CA | [↗](https://lu.ma/ddwyv06a) |
 | Social Reading Night #41 | 2026-12-29 | Toronto, CA | [↗](https://lu.ma/g6qu8sxj) |
+| DREEMZ BASKETBALL RUNZ | 2026-12-29 | Toronto, CA | [↗](https://lu.ma/lxpg0alz) |
 | Crafts & Hobbies in Progress | 2026-12-30 | Toronto, CA | [↗](https://lu.ma/wqj2m62r) |
 | New Year, New You, New Worlds ~ New Year's Resolutions for Creative Leaders | 2026-12-30 | Toronto, CA | [↗](https://lu.ma/27newyounewworlds) |
+| Ask Me Why Lounge | 2026-12-30 | Toronto, CA | [↗](https://lu.ma/3pp4ojx0) |
 | Toronto’s Sober New Year’s Dance Party \| Conscious Dance at Holy Trinity | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/sober-nye-toronto) |
 | Grok Bot Hackathon Toronto - December | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/764wucsf) |
 | NYE 2027 @ THE DIRTY LAUNDRY - THE WASHENING! | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/woqvkcsg) |
@@ -38,6 +35,7 @@
 | NEW YEARS EVE 🪩✨ | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/f4tzfc8w) |
 | The PELORAA Premiere | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/vo46ejuq) |
 | blueprint: a founder sprint | 2027-01-02 | Toronto, CA | [↗](https://lu.ma/xgpi5lne) |
+| Founders Running Club :: Toronto | 2027-01-02 | Toronto, CA | [↗](https://lu.ma/founders-zaei) |
 | Between The Lines Book Club Meeting: Jan 3rd 1 PM Female Rage and Transgression | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/cen3xerw) |
 | Stillwater State \| Conscious Connected Breathwork | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/lywa4fq0) |
 | Soul Movement Recordings presents a LIVE Recording Lounge "Live At Poetry" w/ game.set.trap | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/vwocs5ez) |
@@ -52,6 +50,7 @@
 | Side Project Social | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/1rg-6m0d) |
 | The Woman I'm Becoming: 2027 Vision Board Social | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/bl2i4r67) |
 | Super Intelligence Creators Circle Toronto (Online) | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/vn21oqvk) |
+| Quiet Social Stitch #5 | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/el3ydsse) |
 | Startup Pitch & Networking in Toronto | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/fq89dxvw) |
 | Dragonfruit Warehouse: Launch Party | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/ufeildfw) |
 | 𓊍 Community Co-Work | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/community-cowork-16) |
@@ -66,7 +65,9 @@
 | Salaam Spaces Brothers BEACH Volleyball 🏐 | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/xi8c0xs4) |
 | Vision Board Sunday: For You & Your Business | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/l8s8x0i5) |
 | Currently Reading | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/vmzgobl6) |
+| Toronto Midtown (Yonge and Eglinton) - Song: Uppu kauvadu (Movie-Muthalvan) | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/75uv9iqs) |
 | Together Toronto | 2027-01-11 | Toronto, CA | [↗](https://lu.ma/together-toronto-jan-11-2027) |
+| Girl Dinner Sunday | 2027-01-11 | Toronto, CA | [↗](https://lu.ma/euzibd56) |
 | Senior Tech Meetup #16 - New Year, New Roadmap | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/ccz2v877) |
 | Finance Foundations: Careers in Capital Markets | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/kaw5bw1x) |
 | Social Reading Night #43 | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/1g52ju9g) |
@@ -82,7 +83,6 @@
 | Courage & Authentic Self-Expression ~ A Public Speaking Showcase | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/fullyus002showcase) |
 | Toronto Winter Weekend Wind Down | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/ju3w5xwo) |
 | Ecstatic Dance Toronto \| A Weekly Wellness Dance for Modern Life | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/ab89b9dr) |
-| Which AI job will you have in 2027? | 2027-01-16 | Surrey, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-surrey-presents-which-ai-job-will-you-have-in-2027/) |
 | Stake Summit Canada 🇨🇦 | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/1u4216mn) |
 | BFN Black Career Conference Pitch Competition 2027 | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/rapht2fz) |
 | Matt's Mixer: Office Warming | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/2o0v682k) |
@@ -122,6 +122,7 @@
 | Code Diversity: Pass The Mic! | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/code-diversity-jan-2027) |
 | Calligraphy & Coffee | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/hlnpp8zi) |
 | Itemized | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/jwv6kk24) |
+| Radiant Flow | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/bswke0pp) |
 | Urban Thinkers Book Club \| Jan 2027 | 2027-01-24 | Toronto, CA | [↗](https://lu.ma/po5uu4r1) |
 | ❦ Civic Space Sunday | 2027-01-24 | Toronto, CA | [↗](https://lu.ma/civic-space-january-2027) |
 | MODA Kung Fu Film World Premiere | 2027-01-24 | Toronto, CA | [↗](https://lu.ma/09lwgt79) |

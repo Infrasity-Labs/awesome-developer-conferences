@@ -6,6 +6,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
+| KSUG.AI Australia #73 – Melbourne Meetup – 2 Dec 2026 | 2026-12-30 to 2027-01-20 | Melbourne | [↗](https://au.ksug.ai) |
 | Startup Coffee Social #40 | 2027-01-07 | Sydney, AU | [↗](https://lu.ma/z0j7kmle) |
 | Founders Outside: Harbour Bridge Walk & Drinks | 2027-01-08 | Sydney, AU | [↗](https://lu.ma/xztblvmf) |
 | 🧩 Cowork Day with the Impact Fam (Sydney / Gadigal) | 2027-01-14 | Sydney, AU | [↗](https://lu.ma/8j94av7j) |
@@ -33,6 +34,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Women in Tech Fest 2027 | 2027-02-23 | Sydney, Australia | [↗](https://www.womenintechfest.com.au/) |
 | Sydney 2027 Venture Capital World Summit | 2027-02-23 | Sydney, AU | [↗](https://lu.ma/3ldyfsiz) |
 | Ellect Women Hybrid: February 2027 | 2027-02-23 | Sydney, AU | [↗](https://lu.ma/21vkbe2a) |
+| SIAH Founders Walk | 2027-02-26 | Sydney, AU | [↗](https://lu.ma/hlfycvxu) |
 | AWIE Sydney | 2027-03-03 | Sydney, AU | [↗](https://lu.ma/tkmqm1ck) |
 | ALOHA FESTIVAL: Ocean Minded Morning | 2027-03-05 | Sydney | [↗](https://lu.ma/qcfemeao) |
 | Climate Leadership Forum \| CAWSYD27 Opening Day | 2027-03-07 | Sydney, AU | [↗](https://lu.ma/cawsyd-27-leadership-forum) |
@@ -72,7 +74,4 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | HackerX - Sydney (AI) - Employer Ticket - 12/21 | 2026-12-21 | Sydney, NS, AU | [↗](https://allevents.in/sydney/hackerx-sydney-ai-employer-ticket-12-21/100001980430990404) |
 | Breakast at Vogue: Women in Business with Konnectile [5th Edition] | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/konnec-mhxe) |
 | AI Data Centres × Australia's Future Power Systems | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/0qg0mstw) |
-| 12th International Conference on AI Driven Data Systems (AIDDS 2026) | 2026-12-19 | Sydney, NS, AU | [↗](https://allevents.in/sydney/12th-international-conference-on-ai-driven-data-systems-aidds-2026/80003711457105) |
-| AHOY DAYS SERVING SUMMER | 2026-12-19 | Sydney, AU | [↗](https://lu.ma/gcn4c1j9) |
-| Aloha Saturdays - International Social + Latin Party | 2026-12-19 | Sydney, AU | [↗](https://lu.ma/y9ngmyj0) |
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |

@@ -1,10 +1,11 @@
 # Developer Events in Australia
 
-61 upcoming events. [Back to the full directory](../README.md)
+63 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |
+| KSUG.AI Australia #73 – Melbourne Meetup – 2 Dec 2026 | 2026-12-30 to 2027-01-20 | Melbourne | [↗](https://au.ksug.ai) |
 | Startup Coffee Social #40 | 2027-01-07 | Sydney, AU | [↗](https://lu.ma/z0j7kmle) |
 | Founders Outside: Harbour Bridge Walk & Drinks | 2027-01-08 | Sydney, AU | [↗](https://lu.ma/xztblvmf) |
 | 🧩 Cowork Day with the Impact Fam (Sydney / Gadigal) | 2027-01-14 | Sydney, AU | [↗](https://lu.ma/8j94av7j) |
@@ -32,6 +33,7 @@
 | Women in Tech Fest 2027 | 2027-02-23 | Sydney, Australia | [↗](https://www.womenintechfest.com.au/) |
 | Sydney 2027 Venture Capital World Summit | 2027-02-23 | Sydney, AU | [↗](https://lu.ma/3ldyfsiz) |
 | Ellect Women Hybrid: February 2027 | 2027-02-23 | Sydney, AU | [↗](https://lu.ma/21vkbe2a) |
+| SIAH Founders Walk | 2027-02-26 | Sydney, AU | [↗](https://lu.ma/hlfycvxu) |
 | AWIE Sydney | 2027-03-03 | Sydney, AU | [↗](https://lu.ma/tkmqm1ck) |
 | ALOHA FESTIVAL: Ocean Minded Morning | 2027-03-05 | Sydney | [↗](https://lu.ma/qcfemeao) |
 | Climate Leadership Forum \| CAWSYD27 Opening Day | 2027-03-07 | Sydney, AU | [↗](https://lu.ma/cawsyd-27-leadership-forum) |

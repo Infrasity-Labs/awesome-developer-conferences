@@ -1,18 +1,14 @@
 # Developer Events in United Kingdom
 
-313 upcoming events. [Back to the full directory](../README.md)
+314 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Accounting Rulers: The Rights and Obligations of the Ummah | 2026-12-26 | London, GB | [↗](https://lu.ma/e4etu6qh) |
-| Julio Ade Live at Prodigy Lounge - Boxing Day (Free Entry) | 2026-12-26 | London, GB | [↗](https://lu.ma/rqe7cjgq) |
-| Fever Meets 88 | 2026-12-26 | London, GB | [↗](https://lu.ma/ohnb0xzs) |
-| Boxing Day Park Walk for Southeast Asian Professionals & Friends of SEA | 2026-12-26 | London, GB | [↗](https://lu.ma/apdf6zsd) |
-| Antigravity Builder Club: Vibe Code Apps People Pay For | 2026-12-26 | Oxford, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-oxford-presents-antigravity-builder-club-vibe-code-apps-people-pay-for-2026-12-26/) |
 | 🥀Offline Women Discuss Loneliness | 2026-12-27 | London, GB | [↗](https://lu.ma/8nfd2nuu) |
 | Pick-Up London Movie Night | 2026-12-27 | London, GB | [↗](https://lu.ma/vrpoxdzq) |
 | Movie Meet up - KING | 2026-12-28 | London, GB | [↗](https://lu.ma/gocbiuym) |
 | NYAandFriends Go Dodgeball 🟢 | 2026-12-28 | London, GB | [↗](https://lu.ma/xvva4rw9) |
+| Dinasimages Photowalk | 2026-12-28 | London, GB | [↗](https://lu.ma/h8d9ccx4) |
 | Rendlesham | 2026-12-29 | London, GB | [↗](https://lu.ma/z4yq1ht1) |
 | Zoom to the Moon! KindHaus Day Time NYE Party | 2026-12-31 | London, GB | [↗](https://lu.ma/bh0yy5t4) |
 | NEW YEAR'S!!🥂🍾 | 2026-12-31 | London, GB | [↗](https://lu.ma/vjjlhp3c) |
@@ -27,6 +23,7 @@
 | The Grand Fajr Run | 2027-01-03 | London, GB | [↗](https://lu.ma/1or9vs47) |
 | Pilates at CrateSJS | 2027-01-04 | London, GB | [↗](https://lu.ma/du0t036d) |
 | 2027 Mayfair New Year Networking | 2027-01-04 | London, GB | [↗](https://lu.ma/6bw3h6c6) |
+| Live Coding Meetup | 2027-01-04 | London, GB | [↗](https://lu.ma/ngib26zg) |
 | Media, Entertainment & Tech Networking London \| Business Leaders & Founders | 2027-01-05 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/media-entertainment-tech-networking-london-business-leaders-founders-tickets-2005570242584) |
 | Curious Women in AI | 2027-01-05 | London, GB | [↗](https://lu.ma/2idageuy) |
 | London Creative Networking Event – Designers, Founders & Startups | 2027-01-05 | London, GB | [↗](https://lu.ma/ntl-4uzc) |
@@ -78,6 +75,7 @@
 | London Music Ensemble Drinks | 2027-01-09 | London, GB | [↗](https://lu.ma/76cbsy3i) |
 | Uncorking 2027: discover new wines, reflect & look forward to what's next | 2027-01-09 | London, GB | [↗](https://lu.ma/kgpwws7j) |
 | The Social Flow: Reformer Pilates With A Side Of Matcha | 2027-01-09 | London, GB | [↗](https://lu.ma/n7azzrvh) |
+| FUTURE FREQUENCIES: Astrological Visioning & Sound Journey with Lauren Raby | 2027-01-09 | London, GB | [↗](https://lu.ma/the-6mof) |
 | ONTHENEEDLE: Abaya workshop (North LONDON) | 2027-01-10 | London, GB | [↗](https://lu.ma/a194jilh) |
 | Ideas Exchange: Session 4 \| Why We Ask | 2027-01-10 | London, GB | [↗](https://lu.ma/2gzdc2v6) |
 | January Sunday Roast Club | 2027-01-10 | London, GB | [↗](https://lu.ma/tgwtan2d) |
@@ -134,6 +132,7 @@
 | Lunch & Learn: Specialists and Entrepreneurs in Residence - Panel Discussion | 2027-01-13 | London, GB | [↗](https://lu.ma/tsqf2let) |
 | London Nix User Group | 2027-01-13 | London, GB | [↗](https://lu.ma/r87xh7bf) |
 | Red Roast: The Coffee Compass Tour - East | 2027-01-13 | London, GB | [↗](https://lu.ma/gmwwahxc) |
+| Mindful Calligraphy Workshop \| January, Chiswick | 2027-01-13 | London, GB | [↗](https://lu.ma/q315agry) |
 | AI, Automation & The Future of Finance & HR | 2027-01-14 | London, GB | [↗](https://lu.ma/uw41lbk1) |
 | GTN // Offline | 2027-01-14 | London, GB | [↗](https://lu.ma/gcitmsbg) |
 | Save The Date - Curating Our Next Conversation: Humanising the AI-Native World | 2027-01-14 | London, GB | [↗](https://lu.ma/04ez9gzw) |
@@ -177,6 +176,7 @@
 | COMMONING ACROSS OTHERWISE: a collective letter-writing workshop 🌍💌 PART 2 | 2027-01-16 | London, GB | [↗](https://lu.ma/s8llb807) |
 | Off The Rail | 2027-01-16 | London, GB | [↗](https://lu.ma/fgwvlizm) |
 | Good Fingers v1 | 2027-01-16 | London, GB | [↗](https://lu.ma/szgry230) |
+| Jigsaw & Gist Puzzle Social | 2027-01-16 | London, GB | [↗](https://lu.ma/62dqof1j) |
 | 3k Walk & 5k Run \| SARC \| Bae HQ | 2027-01-17 | London, GB | [↗](https://lu.ma/baesarc5) |
 | AI Safety Walk #2: Kensington Gardens | 2027-01-17 | London, GB | [↗](https://lu.ma/59m902bq) |
 | Make Your Mark: An Introspective 3D Design Workshop ✨ | 2027-01-17 | London, GB | [↗](https://lu.ma/86dqsuh0) |
@@ -248,6 +248,7 @@
 | DevOps Dreamin’ London 2027 | 2027-01-28 | London | [↗](https://dev.events/conferences/dev-ops-dreamin-london-2027-rfja0u-o) |
 | Agentic AI with Google Cloud - Part 1 | 2027-01-28 | Manchester, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-manchester-presents-agentic-ai-with-google-cloud-part-1/) |
 | DevFest Birmingham 2027 | 2027-01-30 | Birmingham (UK) | [↗](https://app.advocu.com/events/6adb23252cc193a61d3372f3) |
+| Antigravity Builder Club: Vibe Code Apps People Pay For | 2027-01-30 | Oxford, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-oxford-presents-antigravity-builder-club-vibe-code-apps-people-pay-for-2027-01-30/) |
 | Southern Manufacturing & Electronics 2027 | 2027-02-02 to 2027-02-04 | Farnborough, United Kingdom | [↗](https://register.visitcloud.com/survey/2y3s6tjt5qxzf) |
 | TechEx Global 2027 | 2027-02-03 to 2027-02-04 | London | [↗](https://dev.events/conferences/tech-ex-global-2027-vtxklttj) |
 | AI & Big Data Expo Global 2027 | 2027-02-03 to 2027-02-04 | London, United Kingdom | [↗](https://www.ai-expo.net/global/) |
