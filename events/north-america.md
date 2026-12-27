@@ -478,7 +478,6 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | Ecstatic Dance Toronto \| A Weekly Wellness Dance for Modern Life | 2027-01-15 | Toronto, CA | [↗](https://lu.ma/ab89b9dr) |
 | Red Hat & GDG Newport Beach | 2027-01-16 | Newport Beach, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-newport-beach-presents-red-hat-amp-gdg-newport-beach/) |
 | DataHacks 2027 | 2027-01-16 | San Diego, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-at-university-of-california-san-diego-united-states-presents-datahacks-2027/) |
-| Which AI job will you have in 2027? | 2027-01-16 | Surrey, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-surrey-presents-which-ai-job-will-you-have-in-2027/) |
 | Python Meeting | 2027-01-16 | Phoenix, us | [↗](https://www.meetup.com/pyphoenix-meetup-group/events/317531164/) |
 | Stake Summit Canada 🇨🇦 | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/1u4216mn) |
 | BFN Black Career Conference Pitch Competition 2027 | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/rapht2fz) |
@@ -558,7 +557,6 @@ Developer conferences, summits and meetups across the United States, Canada and 
 | DSI Talent Showcase 2027 | 2027-01-27 | Toronto, CA | [↗](https://lu.ma/80kng33e) |
 | Startup Huddle Toronto | 2027-01-27 | Toronto, CA | [↗](https://lu.ma/5sprkcwy) |
 | Ernest C. Mercier Seminar featuring Tyler Handley and Dr. Christopher Caputo | 2027-01-27 | Toronto, CA | [↗](https://lu.ma/dzyr0g5y) |
-| International Conference on Recent Innovations in Engineering and Tech | 2027-01-28 to 2027-01-29 | Toronto, ON, CA | [↗](https://www.eventbrite.com/e/international-conference-on-recent-innovations-in-engineering-and-tech-tickets-2003497390628) |
 | Climate Coffee Toronto | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/jgvue913) |
 | Open Data - Creator Office Hours | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/nn9mpszp) |
 | Tech Happy Hour.  Let's connect in the New Year! | 2027-01-28 | Miami, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-miami-presents-tech-happy-hour-lets-connect-in-the-new-year/) |
