@@ -1,23 +1,24 @@
 # Developer Events in United Kingdom
 
-314 upcoming events. [Back to the full directory](../README.md)
+317 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| 🥀Offline Women Discuss Loneliness | 2026-12-27 | London, GB | [↗](https://lu.ma/8nfd2nuu) |
-| Pick-Up London Movie Night | 2026-12-27 | London, GB | [↗](https://lu.ma/vrpoxdzq) |
 | Movie Meet up - KING | 2026-12-28 | London, GB | [↗](https://lu.ma/gocbiuym) |
 | NYAandFriends Go Dodgeball 🟢 | 2026-12-28 | London, GB | [↗](https://lu.ma/xvva4rw9) |
 | Dinasimages Photowalk | 2026-12-28 | London, GB | [↗](https://lu.ma/h8d9ccx4) |
+| The Unfamiliar Table — London №11 | 2026-12-28 | London, GB | [↗](https://lu.ma/9h7la1ek) |
 | Rendlesham | 2026-12-29 | London, GB | [↗](https://lu.ma/z4yq1ht1) |
 | Zoom to the Moon! KindHaus Day Time NYE Party | 2026-12-31 | London, GB | [↗](https://lu.ma/bh0yy5t4) |
 | NEW YEAR'S!!🥂🍾 | 2026-12-31 | London, GB | [↗](https://lu.ma/vjjlhp3c) |
 | The NYE Countdown | 2026-12-31 | London, GB | [↗](https://lu.ma/n45x8785) |
+| AI & Business Growth - Business Networking Event in London | 2026-12-31 | London, EN, GB | [↗](https://allevents.in/london/ai-and-business-growth-business-networking-event-in-london/100002000256826012) |
 | DATE TBC - Build Night London - Collabor8 x Base44 | 2027-01-01 | London, GB | [↗](https://lu.ma/g9781sxr) |
 | THE LINK UP | 2027-01-01 | London, GB | [↗](https://lu.ma/ue2sp48f) |
 | 🥞Offline Women Brunch (Food & Coffee) | 2027-01-02 | London, GB | [↗](https://lu.ma/dy396k9t) |
 | ZOUK LOVE NEW YEAR EDITION ✨🥂 | 2027-01-02 | London, GB | [↗](https://lu.ma/zouklovenewyear2027) |
 | Urban Rise 2027 Workshop Money reset | 2027-01-02 | London, GB | [↗](https://lu.ma/3w28ux26) |
+| Founders Running Club :: London | 2027-01-02 | London, GB | [↗](https://lu.ma/founders-wvbp) |
 | Purrlates - Kitten & Pilates | 2027-01-03 | London, GB | [↗](https://lu.ma/bskiiytc) |
 | Resident Lifting Session · Lifters Coalition | 2027-01-03 | London, GB | [↗](https://lu.ma/ssougod0) |
 | The Grand Fajr Run | 2027-01-03 | London, GB | [↗](https://lu.ma/1or9vs47) |
@@ -185,6 +186,8 @@
 | The Sunday Lunch Club #01 — Around the World 🌍 | 2027-01-17 | London, GB | [↗](https://lu.ma/mkatwcfe) |
 | LEARN AND PLAY JAPANESE MAHJONG | 2027-01-17 | London, GB | [↗](https://lu.ma/julfgog3) |
 | Lana Citron : A Creative Writing Workshop | 2027-01-17 | London, GB | [↗](https://lu.ma/kya0akc7) |
+| Run, Connect & Coffee: femella x Sunday’s Pace | 2027-01-17 | London, GB | [↗](https://lu.ma/e7oh6ppt) |
+| Writer’s Panel & Workshop - Read And Reflect Club x Reading Salon For Ruminators | 2027-01-17 | London, GB | [↗](https://lu.ma/pt39ugp0) |
 | Split the G - Happy Hour | 2027-01-18 | London, GB | [↗](https://lu.ma/byhzne6p) |
 | BB @ WeWork | 2027-01-18 | London, GB | [↗](https://lu.ma/yk5fchx5) |
 | Livery Wine Tasting | 2027-01-18 | London, GB | [↗](https://lu.ma/qse3enw3) |

@@ -6,13 +6,6 @@
 |------------|------|----------|----------|
 | Let's Save Each Other: Community and Solidarity Through Art & Tech | 2026-11-09 to 2027-01-31 | Berlin, Berlin, DE | [↗](https://www.eventbrite.de/e/lets-save-each-other-community-and-solidarity-through-art-tech-tickets-2004219726153) |
 | 40C3 Chaos Communication Congress 2026 | 2026-12-27 to 2026-12-30 | Hamburg, Germany | [↗](https://events.ccc.de/en/congress/) |
-| Architecture Sketching 🖌️☕ For All Levels | 2026-12-27 | Berlin, DE | [↗](https://lu.ma/qgzuoxwd) |
-| Microrrelatos ✦ Futuras Ficciones | 2026-12-27 | Berlin, DE | [↗](https://lu.ma/igv76aem) |
-| Ending on a Jazzy Note. Music Night | 2026-12-27 | Berlin, DE | [↗](https://lu.ma/37p0dysa) |
-| Dramaless Reading Group in Friedrichshain | 2026-12-27 | Berlin, DE | [↗](https://lu.ma/gfudg1lw) |
-| Silent Tea Ceremony | 2026-12-27 | Berlin, DE | [↗](https://lu.ma/yekvbg15) |
-| ❄️ SUPER SUNDAYS ❄️ | 2026-12-27 | Berlin, DE | [↗](https://lu.ma/3q2mtd8l) |
-| HYROX COMMUNITY WORKOUT \| NOEX BERLIN | 2026-12-27 | Berlin, DE | [↗](https://lu.ma/ku6udagl) |
 | Slow Poke Run Club: Monday Run | 2026-12-28 | Berlin, DE | [↗](https://lu.ma/8n4xnglz) |
 | The Year-End Burn 🔥 Designer Coworking in Berlin | 2026-12-29 | Berlin, DE | [↗](https://lu.ma/rrq8lrrn) |
 | Pink - A Pub Quiz By André Augustus | 2026-12-29 | Berlin, DE | [↗](https://lu.ma/c2mhojym) |
@@ -47,8 +40,10 @@
 | Run & Dip #2 | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/ltgqvqgp) |
 | First Event: 5k Run | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/o7ak5f6o) |
 | Comunity HEY.YOLA Running Club Event | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/ansabdbk) |
+| Dramaless Reading Group in Friedrichshain | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/n7eqzbwa) |
 | Berlin Non-Alc Industry Night @ Schwips Bar | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/9u3tatwe) |
 | FLINTAs in Tech Hangout | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/gf2xrw89) |
+| Mental Health - MindRoutineClub Willkommen | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/enmkvl6h) |
 | Real-Time VFX Berlin | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/0jyyca2n) |
 | Saddle Up XXIII | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/71vydfj7) |
 | Vision Board Workshop | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/qgvmi6y0) |
@@ -83,6 +78,7 @@
 | Piano Sound Healing & The Science of Sound – An Immersive Evening with Dr. Marcin Bela | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/1chwqfg6) |
 | Building Your Personal Brand As A Founder | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/xki7l2ka) |
 | GlobalDots New Year's Reception 2027 | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/lclnwgnc) |
+| Founders Co-working Day | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/founderscowork) |
 | *Dad´s can do hair / Flechtende Väter* hosted by Family Skills Club | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/9r9kttan) |
 | Latitude Book Club | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/xhe6p1m5) |
 | Launch Day: Marketing Engineering Berlin | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/0tz2rjpm) |
@@ -138,6 +134,7 @@
 | CITY Lead Event - Berlin | 2027-01-21 | Berlin, DE | [↗](https://lu.ma/fu0pfcwt) |
 | Executive Dialogue with Jean-Christophe Tellier | 2027-01-21 | Berlin, DE | [↗](https://lu.ma/go0iar0k) |
 | AI-Meet-Up in Berlin | 2027-01-21 | Berlin, DE | [↗](https://lu.ma/kmnj5cyh) |
+| THE BEAR \| Show #112: BFFs. Best Friends Forever? | 2027-01-21 | Berlin, DE | [↗](https://lu.ma/91mcryly) |
 | Berlin MIR Meetup | 2027-01-22 | Berlin, DE | [↗](https://lu.ma/9id8jr85) |
 | Build with AI: TPU Learning Club \| Week 6: Intro to JAX on TPUs | 2027-01-23 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-6-intro-to-jax-on-tpus/) |
 | FLINTA* Game Dev Meetup #3 | 2027-01-23 | Berlin, DE | [↗](https://lu.ma/5mlqk26g) |
@@ -153,6 +150,7 @@
 | Architecture Sketching 🖌️☕ For All Levels January Edition | 2027-01-24 | Berlin, DE | [↗](https://lu.ma/ngukhw5g) |
 | Literally Gay - Book Club | 2027-01-24 | Berlin, DE | [↗](https://lu.ma/jfg2bzvm) |
 | MASSAY Community-Event | 2027-01-24 | Berlin, DE | [↗](https://lu.ma/4ugx41jb) |
+| 🔥 SUPER SUNDAYS • RUN SAUNA RAVE 🔥 | 2027-01-24 | Berlin, DE | [↗](https://lu.ma/tjc19pfl) |
 | CryptoMondays Berlin — Edition #3 | 2027-01-25 | Berlin, DE | [↗](https://lu.ma/mwuqefu7) |
 | VVB - Mit Pfiff und Psyche - Themenfeld 2 (1/3) | 2027-01-25 | Berlin, DE | [↗](https://lu.ma/yxyraroh) |
 | Saddle Up XXIV | 2027-01-25 | Berlin, DE | [↗](https://lu.ma/18wrie3o) |
@@ -181,6 +179,7 @@
 | Candis Praxistag Berlin: Die 20 besten Tipps für deine Arbeit | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/ycjm7zar) |
 | Clay Devis in Berlin: Getting started in GTM with Clay | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/6elwln9h) |
 | HUMAN / MACHINE 2027 | 2027-01-28 | Munich (Germany) | [↗](https://www.human-machine.tech/) |
+| Berlin Founders & Aspiring Founders: Drinks, Honest Feedback & Partnerships | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/rw7hwwf9) |
 | THE SHIFT - Ideas that changes what comes next | 2027-01-29 | Berlin, DE | [↗](https://lu.ma/9rm3tf9t) |
 | Kitchentalks (community food industry) | 2027-01-29 | Berlin, DE | [↗](https://lu.ma/qd0xur40) |
 | Call of New Orleans | 2027-01-29 | Berlin, DE | [↗](https://lu.ma/2wvz35fn) |
@@ -302,6 +301,7 @@
 | IFA Berlin 2027 | 2027-09-03 to 2027-09-07 | Berlin | [↗](https://dev.events/conferences/ifa-berlin-2027-trmnkyc0) |
 | QS Barcamp 2027 | 2027-09-03 to 2027-09-04 | Hamburg (Germany) | [↗](https://www.qs-barcamp.de/) |
 | FrOSCon 2027 | 2027-09-04 to 2027-09-05 | Sankt Augustin (Germany) | [↗](https://froscon.org/) |
+| MCTTP Munich Cyber Tactics, Techniques & Procedures 2027 | 2027-09-16 to 2027-09-17 | Munich (Germany) | [↗](https://www.mcttp.de) |
 | AgeTechX 2027 | 2027-09-20 | Berlin, DE | [↗](https://lu.ma/atx-2027) |
 | BASTA! Fall 2027 | 2027-09-28 to 2027-10-01 | Mainz | [↗](https://dev.events/conferences/basta-fall-2027-i4q5xbf3) |
 | t3 CTO Summit Berlin 2027 | 2027-10-01 | Berlin (Germany) | [↗](https://www.t3-summit.com/) |

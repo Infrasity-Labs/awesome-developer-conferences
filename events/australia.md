@@ -42,6 +42,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Future Minds Launch: Thriving, Not Just Surviving, in a Changing Climate | 2027-03-08 | Sydney, AU | [↗](https://lu.ma/21kv80f5) |
 | Litigating for Impact: From Courtrooms to Climate Action | 2027-03-09 | Sydney, AU | [↗](https://lu.ma/njgl5ed5) |
 | Protecting the Ocean’s Living Skin | 2027-03-09 | Sydney, AU | [↗](https://lu.ma/no2d6fvl) |
+| Aiming to win! How climate activists can become enormously more influential | 2027-03-09 | Sydney, AU | [↗](https://lu.ma/b8r2glt0) |
 | Breaking Barriers 2027: An IWD Summit for Women in Digital Marketing & Tech | 2027-03-10 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/breaking-barriers-2027-an-iwd-summit-for-women-in-digital-marketing-tech-tickets-2005734626260) |
 | Beyond the numbers: Is climate reporting delivering? | 2027-03-10 | Sydney, AU | [↗](https://lu.ma/zpwn1id9) |
 | Closing Australia’s Nature Finance Gap: What the Latest Spend Data Tells Us | 2027-03-10 | Sydney, AU | [↗](https://lu.ma/tp26wpix) |
@@ -72,6 +73,4 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Sydney Founders Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/dglcd16x) |
 | Weekly Wednesday She Run Fun | 2026-12-22 | Sydney | [↗](https://lu.ma/ooc8u789) |
 | HackerX - Sydney (AI) - Employer Ticket - 12/21 | 2026-12-21 | Sydney, NS, AU | [↗](https://allevents.in/sydney/hackerx-sydney-ai-employer-ticket-12-21/100001980430990404) |
-| Breakast at Vogue: Women in Business with Konnectile [5th Edition] | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/konnec-mhxe) |
-| AI Data Centres × Australia's Future Power Systems | 2026-12-20 | Sydney, AU | [↗](https://lu.ma/0qg0mstw) |
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |

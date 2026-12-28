@@ -1,6 +1,6 @@
 # Developer Events in Australia
 
-63 upcoming events. [Back to the full directory](../README.md)
+64 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -41,6 +41,7 @@
 | Future Minds Launch: Thriving, Not Just Surviving, in a Changing Climate | 2027-03-08 | Sydney, AU | [↗](https://lu.ma/21kv80f5) |
 | Litigating for Impact: From Courtrooms to Climate Action | 2027-03-09 | Sydney, AU | [↗](https://lu.ma/njgl5ed5) |
 | Protecting the Ocean’s Living Skin | 2027-03-09 | Sydney, AU | [↗](https://lu.ma/no2d6fvl) |
+| Aiming to win! How climate activists can become enormously more influential | 2027-03-09 | Sydney, AU | [↗](https://lu.ma/b8r2glt0) |
 | Breaking Barriers 2027: An IWD Summit for Women in Digital Marketing & Tech | 2027-03-10 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/breaking-barriers-2027-an-iwd-summit-for-women-in-digital-marketing-tech-tickets-2005734626260) |
 | Beyond the numbers: Is climate reporting delivering? | 2027-03-10 | Sydney, AU | [↗](https://lu.ma/zpwn1id9) |
 | Closing Australia’s Nature Finance Gap: What the Latest Spend Data Tells Us | 2027-03-10 | Sydney, AU | [↗](https://lu.ma/tp26wpix) |
