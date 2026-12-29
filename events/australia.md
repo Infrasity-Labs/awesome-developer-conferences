@@ -17,6 +17,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | HAPPY STARTUP™ – Connecting Startups, Investors & Universities \| Sydney | 2027-01-22 to 2027-01-24 | Sydney, NS, AU | [↗](https://allevents.in/sydney/happy-startup-connecting-startups-investors-and-universities-sydney/100001994916896138) |
 | Omarchy Sydney | 2027-01-27 | Sydney, AU | [↗](https://lu.ma/rd7k3of1) |
 | AI × Robotics: Hands-On Discovery Workshop with a University Expert | 2027-01-27 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-×-robotics-hands-on-discovery-workshop-with-a-university-expert/100002006811072941) |
+| AI × Robotics: Hands-On Workshop with a University Expert | 2027-01-27 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-×-robotics-hands-on-workshop-with-a-university-expert/100002006811072941) |
 | Death by a Thousand Cups \| Art Exhibition | 2027-01-28 | Sydney, AU | [↗](https://lu.ma/deathbyathousandcups) |
 | Save the date as we kick off 2027 | 2027-02-03 | Sydney, AU | [↗](https://lu.ma/9y4hg4ae) |
 | I Have No Idea and I Must Code | 2027-02-04 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-ai-for-science-australia-presents-i-have-no-idea-and-i-must-code/) |
@@ -72,5 +73,4 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | Sydney Tech Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/9rky9wzo) |
 | Sydney Founders Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/dglcd16x) |
 | Weekly Wednesday She Run Fun | 2026-12-22 | Sydney | [↗](https://lu.ma/ooc8u789) |
-| HackerX - Sydney (AI) - Employer Ticket - 12/21 | 2026-12-21 | Sydney, NS, AU | [↗](https://allevents.in/sydney/hackerx-sydney-ai-employer-ticket-12-21/100001980430990404) |
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |

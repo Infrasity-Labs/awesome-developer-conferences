@@ -6,10 +6,14 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Tech Roadmap Workshop: Navigating Your Future | 2026-12-28 | Ben Arous, Tunisia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-tech-roadmap-workshop-navigating-your-future/) |
 | Kick-off: Ultimate Firebase Series | 2026-12-29 | Flic en Flac, Mauritius | [↗](https://gdg.community.dev/events/details/google-gdg-mauritius-presents-kick-off-ultimate-firebase-series/) |
+| Distributed Systems & the Illusion of Time | 2026-12-29 | Mohammedia, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-enset-ecole-normale-superieure-de-lenseignement-technique-de-mohammedia-mohammedia-morocco-presents-distributed-systems-amp-the-illusion-of-time/) |
+| Beyond learning: Exploring opportunities | 2026-12-29 | Ado Ekiti, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ekiti-state-university-ado-ekiti-nigeria-presents-beyond-learning-exploring-opportunities/) |
+| Intro to Figma: Designing Your First UI/UX | 2026-12-29 | Ben Arous, Tunisia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-intro-to-figma-designing-your-first-uiux/) |
 | Mentorship Session | 2026-12-30 | Abeokuta, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-agriculture-abeokuta-nigeria-presents-mentorship-session-2026-12-30/) |
 | AI-Ready | 2026-12-31 | Tripoli (Libya) | [↗](https://gdg.community.dev/events/details/google-gdg-tripoli-presents-ai-ready-from-campus-to-caree/) |
+| The Dark Arts of the JVM | 2026-12-31 | Mohammedia, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-enset-ecole-normale-superieure-de-lenseignement-technique-de-mohammedia-mohammedia-morocco-presents-the-dark-arts-of-the-jvm/) |
+| Beyond SQL vs. NoSQL: Choose Your Ideal DBMS | 2027-01-02 | Agadir, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universiapolis-agadir-morocco-presents-beyond-sql-vs-nosql-choose-your-ideal-dbms/) |
 | Cloud & AI Kickstart: From Zero to Your First Automated App | 2027-01-03 | Hurghada, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-hurghada-presents-cloud-amp-ai-kickstart-from-zero-to-your-first-automated-app/) |
 | Web Dev Session 02: Initial Steps into Web Development Frameworks | 2027-01-06 | Fes, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-national-school-of-applied-sciences-of-fes-fes-morocco-presents-web-dev-session-02-initial-steps-into-web-development-frameworks/) |
 | Tech talk - What's new in AI | 2027-01-08 | Agadir, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-agadir-presents-tech-talk-whats-new-in-ai/) |
@@ -27,6 +31,8 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | Startup Grind Global Pitch Battle Royale: Kabarak | 2027-02-25 | Nairobi, Kenya | [↗](https://www.startupgrind.com/events/details/startup-grind-kabarak-presents-startup-grind-global-pitch-battle-royale-kabarak/) |
 | Startup Grind Global Pitch Battle Royale: Ife | 2027-02-25 | Ife, Nigeria | [↗](https://www.startupgrind.com/events/details/startup-grind-ife-presents-startup-grind-global-pitch-battle-royale-ife/) |
 | Startup Grind Abuja – Global Pitch Battle Royale 2027 | 2027-02-27 | Abuja, Nigeria | [↗](https://www.startupgrind.com/events/details/startup-grind-abuja-presents-startup-grind-abuja-global-pitch-battle-royale-2027/) |
+| Startup Grind Global Pitch Battle Royale: Accra | 2027-02-27 | Accra, Ghana | [↗](https://www.startupgrind.com/events/details/startup-grind-accra-presents-startup-grind-global-pitch-battle-royale-accra/) |
+| Startup Grind Global Pitch Battle Royale: Tunis | 2027-02-27 | Tunis, Tunisia | [↗](https://www.startupgrind.com/events/details/startup-grind-tunis-presents-startup-grind-global-pitch-battle-royale-tunis/) |
 | Digital Transformation Summit South Africa 2027 | 2027-03-10 | Johannesburg | [↗](https://dev.events/conferences/digital-transformation-summit-south-africa-2027-xwtdlt4x) |
 | Cyber Security Summit South Africa 2027 | 2027-03-11 | Johannesburg | [↗](https://dev.events/conferences/cyber-security-summit-south-africa-2027-mhdpatwo) |
 | Tech Unite Africa 2027 | 2027-03-26 | Lagos | [↗](https://dev.events/conferences/tech-unite-africa-2027-ngojbjbp) |
@@ -52,5 +58,3 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | GDGoC Info Session: What Changed, What Stayed, and What’s Next | 2026-12-23 | Uyo, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-uyo-uyo-nigeria-presents-gdgoc-info-session-what-changed-what-stayed-and-whats-next/) |
 | AI Innovators Webinar | 2026-12-22 | Abeokuta, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-agriculture-abeokuta-nigeria-presents-ai-innovators-webinar/) |
 | Building Software Systems with AI | 2026-12-22 | Benghazi, Libya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-libyan-international-medical-university-benghazi-libya-presents-building-software-systems-with-ai/) |
-| Social Media to Income: Unlock Your Potential | 2026-12-21 | Malete, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-kwara-state-university-malete-nigeria-presents-social-media-to-income-unlock-your-potential/) |
-| Frontend Convo: Beyond UI - Building Frontend That Actually Works | 2026-12-21 | Ogbomosho, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ladoke-akintola-university-of-technology-ogbomosho-nigeria-presents-frontend-convo-beyond-ui-building-frontend-that-actually-works/) |

@@ -1,6 +1,6 @@
 # Developer Events in France
 
-228 upcoming events. [Back to the full directory](../README.md)
+236 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -31,6 +31,8 @@
 | How to Make Content People Want, with Adil Mania & Simon Lorenzo | 2027-01-08 | Paris, FR | [↗](https://lu.ma/qqb77cu4) |
 | Generathon #5 · New Year, New You | 2027-01-09 | Paris, FR | [↗](https://lu.ma/rixify8p) |
 | 🎄 SPARK RUN & RECOVER : 2027 #1 | 2027-01-09 | Paris, FR | [↗](https://lu.ma/gexzynrs) |
+| Immersive breathwork by OYA · SILVR Reset House | 2027-01-09 | Paris, FR | [↗](https://lu.ma/k9e92r0e) |
+| Dey Mâh – Un an après (projection documentaire) | 2027-01-09 | Paris, FR | [↗](https://lu.ma/cf3h2on0) |
 | La Magicienne D'Ose est de retour @La Climate House Silent Disco expérience | 2027-01-10 | Paris, FR | [↗](https://lu.ma/arnmpk3x) |
 | Conférence Sans Frontière avec Camille Etienne | 2027-01-11 | Paris, FR | [↗](https://lu.ma/fpa0dnh3) |
 | FlexUp Startup Networking Workshop #53, Station F (Boardroom Open AI), Paris • Monday 11th January 2027, 6pm (CET) | 2027-01-11 | Paris, FR | [↗](https://lu.ma/esrmncfl) |
@@ -56,6 +58,8 @@
 | Paris Bitcoin Meetup - Le N'Importe Quoi | 2027-01-13 | Paris, FR | [↗](https://lu.ma/ey8rd97w) |
 | archistorm × Rimadesio \| Cocktail « The Good Living » | 2027-01-13 | Paris, FR | [↗](https://lu.ma/a0whivn1) |
 | CHERY LIVE #5 | 2027-01-13 | Paris, FR | [↗](https://lu.ma/k0imram3) |
+| Aircall’s Olivier Pailhès on building a unicorn, then rebuilding it for AI - Storytime by Hexa | 2027-01-13 | Paris, FR | [↗](https://lu.ma/hexa-skph) |
+| Soirée trimestrielle à Paris | 2027-01-13 | Paris, FR | [↗](https://lu.ma/cfc48mz3) |
 | SnowCamp 2027 | 2027-01-14 to 2027-01-16 | Grenoble (France) | [↗](https://snowcamp.io/) |
 | 🥐 De l'appel à projets au sourcing : comment les fondations réinventent leur sélection d'associations | 2027-01-14 | Paris, FR | [↗](https://lu.ma/1u4sfhdp) |
 | Invitation à : Nos Finances à l’heure de la Fintech | 2027-01-14 | Paris, FR | [↗](https://lu.ma/NosFinancesALheuredelaFintech) |
@@ -72,6 +76,7 @@
 | Parenthèse hivernale ✨ | 2027-01-14 | Paris, FR | [↗](https://lu.ma/pncrgpf3) |
 | Vernissage Photo | 2027-01-14 | Paris, FR | [↗](https://lu.ma/uyhykuak) |
 | Atelier Epop& - Comment faire tomber un dictateur quand on est seul, tout petit, et sans armes ? Arpentage lecture | 2027-01-14 | Paris, FR | [↗](https://lu.ma/i76l4qr6) |
+| Google CTO Breakfast: Next-Gen Agentic Coding with Antigravity & Gemini 4 | 2027-01-14 | Paris, FR | [↗](https://lu.ma/64svnva7) |
 | Duel... The most exciting event at Paper boy café, Paris | 2027-01-15 | Paris, FR | [↗](https://lu.ma/r1p3ade2) |
 | Cryptonic 5e édition | 2027-01-15 | Paris, FR | [↗](https://lu.ma/cryptonic5) |
 | Matinée découverte @Climate House | 2027-01-15 | Paris, FR | [↗](https://lu.ma/kvr87an5) |
@@ -82,6 +87,7 @@
 | Pilates & Dentelles - Nouvelle édition | 2027-01-16 | Paris, FR | [↗](https://lu.ma/5sg2t0bl) |
 | Pilates Reformer | 2027-01-16 | Paris, FR | [↗](https://lu.ma/86g6zx1q) |
 | ✍️ Offline Writing Party \| Le Kawaa du Lucernaire \| Paris 6th | 2027-01-16 | Paris, FR | [↗](https://lu.ma/the-832l) |
+| #1 Book Club Rive Gauche | 2027-01-16 | Paris, FR | [↗](https://lu.ma/5n5dk14j) |
 | P*TAIN DE COLIBRI ! - Lancement du livre d'Emilie Proyart | 2027-01-18 | Paris, FR | [↗](https://lu.ma/3h6ny0vk) |
 | LES RENCONTRES DES MAISONS HÔTELIÈRES | 2027-01-18 | Paris, FR | [↗](https://lu.ma/w420f0nk) |
 | Test Forward 2027 - Software Quality in the Age of AI | 2027-01-19 | Paris, FR | [↗](https://lu.ma/p7en2ff5) |
@@ -131,6 +137,7 @@
 | An Evening in Paris with Angelini Ventures | 2027-01-26 | Paris, FR | [↗](https://lu.ma/n196fa4m) |
 | La grande soirée Stairling 2027 | 2027-01-26 | Paris, FR | [↗](https://lu.ma/d3hcdyy3) |
 | Daytona AI Builders - Paris, January 2027 | 2027-01-26 | Paris, FR | [↗](https://lu.ma/ai-builders-paris-jan) |
+| JAB OPEN HOUSE #2 - Founders & Sales | 2027-01-26 | Paris, FR | [↗](https://lu.ma/q55xzt38) |
 | Pharmapack Europe 2027 | 2027-01-27 to 2027-01-28 | Paris, France | [↗](https://www.pharmapackeurope.com) |
 | Quel avenir pour l'éducation à l'ère de l'IA ? | 2027-01-27 | Paris, FR | [↗](https://lu.ma/bdzv5oqf) |
 | Pioneers Investor Meetup - 2027 Kick-off | 2027-01-27 | Paris, FR | [↗](https://lu.ma/0g9myavl) |
@@ -146,6 +153,7 @@
 | Afterwork Cleantech Open France | 2027-01-28 | Paris, FR | [↗](https://lu.ma/yv9cnnii) |
 | X-Space - petit déjeuner NewSpace - Spacefounders | 2027-01-28 | Paris, FR | [↗](https://lu.ma/0s1rbkc5) |
 | Atelier Epop& - L’histoire du Bonheur : Et si notre quête du bonheur nous rendait malheureux·ses ? | 2027-01-28 | Paris, FR | [↗](https://lu.ma/1wknc7zg) |
+| Paris AfricaTech Afterwork #1 | 2027-01-28 | Paris, FR | [↗](https://lu.ma/zhxz6cpc) |
 | EWiT Paris Awards Gala 2026 🇫🇷🥂 | 2027-01-29 | Paris, FR | [↗](https://lu.ma/g1hkt0v9) |
 | 💛 Members Only \| New Year Quiz Night 🎉 \| Sapiens \| Paris 12e | 2027-01-29 | Paris, FR | [↗](https://lu.ma/the-ebiz) |
 | Put AI to Work: aivancity AI Hackathon | 2027-01-30 | Villejuif, France | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-aivancity-villejuif-france-presents-put-ai-to-work-aivancity-ai-hackathon/) |

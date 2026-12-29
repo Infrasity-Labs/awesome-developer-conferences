@@ -1,11 +1,9 @@
 # Developer Events in Indonesia
 
-12 upcoming events. [Back to the full directory](../README.md)
+10 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Study Jam #1 — UI/UX Design: Start Your Design Journey | 2026-12-28 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-surabaya-surabaya-indonesia-presents-study-jam-1-uiux-design-start-your-design-journey/) |
-| One Workspace, a Thousand Pages: Taming Course Readings with NotebookLM | 2026-12-28 | Makassar, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-ciputra-makassar-indonesia-presents-one-workspace-a-thousand-pages-taming-course-readings-with-notebooklm/) |
 | Designing Digital Interface with AI | 2026-12-29 | Semarang, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-dian-nuswantoro-semarang-indonesia-presents-designing-digital-interface-with-ai/) |
 | Study Jam #1 — Web Development: Your First Step into Web Development | 2026-12-29 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-surabaya-surabaya-indonesia-presents-study-jam-1-web-development-your-first-step-into-web-development/) |
 | Study Jam #1 — Artificial Intelligence: Your First Step into AI | 2026-12-30 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-surabaya-surabaya-indonesia-presents-study-jam-1-artificial-intelligence-your-first-step-into-ai/) |

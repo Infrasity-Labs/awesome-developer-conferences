@@ -1,12 +1,11 @@
 # Developer Events in Germany
 
-309 upcoming events. [Back to the full directory](../README.md)
+317 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | Let's Save Each Other: Community and Solidarity Through Art & Tech | 2026-11-09 to 2027-01-31 | Berlin, Berlin, DE | [↗](https://www.eventbrite.de/e/lets-save-each-other-community-and-solidarity-through-art-tech-tickets-2004219726153) |
 | 40C3 Chaos Communication Congress 2026 | 2026-12-27 to 2026-12-30 | Hamburg, Germany | [↗](https://events.ccc.de/en/congress/) |
-| Slow Poke Run Club: Monday Run | 2026-12-28 | Berlin, DE | [↗](https://lu.ma/8n4xnglz) |
 | The Year-End Burn 🔥 Designer Coworking in Berlin | 2026-12-29 | Berlin, DE | [↗](https://lu.ma/rrq8lrrn) |
 | Pink - A Pub Quiz By André Augustus | 2026-12-29 | Berlin, DE | [↗](https://lu.ma/c2mhojym) |
 | Vision Board Night | 2026-12-29 | Berlin, DE | [↗](https://lu.ma/hwhn9005) |
@@ -41,12 +40,17 @@
 | First Event: 5k Run | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/o7ak5f6o) |
 | Comunity HEY.YOLA Running Club Event | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/ansabdbk) |
 | Dramaless Reading Group in Friedrichshain | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/n7eqzbwa) |
+| SUNDAY LONGRUN at CIC | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/runrave-y4kb) |
+| CRY SESSION - Forest Walk (Men Only) | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/9qqwzhwh) |
+| Crystalline Light Body Activation, Sound Bath & Voice Temple | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/zx4habpo) |
+| Slow Poke Run Club: Monday Run | 2027-01-04 | Berlin, DE | [↗](https://lu.ma/w41vp91x) |
 | Berlin Non-Alc Industry Night @ Schwips Bar | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/9u3tatwe) |
 | FLINTAs in Tech Hangout | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/gf2xrw89) |
 | Mental Health - MindRoutineClub Willkommen | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/enmkvl6h) |
 | Real-Time VFX Berlin | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/0jyyca2n) |
 | Saddle Up XXIII | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/71vydfj7) |
 | Vision Board Workshop | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/qgvmi6y0) |
+| Build x Agents: AI Content & Media Workflows — Seedance, Claude, Kling, + | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/gqj886x4) |
 | exist Women New Year's Reception: Networking & Peer Learning | 2027-01-07 | Berlin, DE | [↗](https://lu.ma/idpvh8wg) |
 | XDub:Restart – eXtended Listening | 2027-01-07 | Berlin, DE | [↗](https://lu.ma/cvydp3ui) |
 | ART/PLATTE x ARTCLUB: Lilian Mühlenkamp | 2027-01-07 | Berlin, DE | [↗](https://lu.ma/vp0itztw) |
@@ -59,6 +63,7 @@
 | B-Movie Night: BLACK TANKTOP/DINOS MARATHON (2027) | 2027-01-08 | Berlin, DE | [↗](https://lu.ma/21jdv1oz) |
 | Elsewhere | 2027-01-08 | Berlin, DE | [↗](https://lu.ma/xzlnqdj3) |
 | *Less Digital Club* · Weniger Zeit am Handy (Expert Panel & Community Challenge) | 2027-01-08 | Berlin, DE | [↗](https://lu.ma/i2o0rkdm) |
+| Martini Date | 2027-01-08 | Berlin, DE | [↗](https://lu.ma/tuk8mkhk) |
 | Build with AI: TPU Learning Club \| Week 4: AI Frameworks & OpenXLA on Cloud TPU | 2027-01-09 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-4-ai-frameworks-amp-openxla-on-cloud-tpu/) |
 | AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps \| Week 4 | 2027-01-09 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/) |
 | Women's Book Club: The Colony by Audrey Magee | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/ww7n7zoc) |
@@ -121,6 +126,7 @@
 | All Jokes A Slide 2 | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/g9jam95p) |
 | AI Builders Berlin Meetup - Jan 19 | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/ber-jan19) |
 | Need for Speed(Networking) | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/ataashe0) |
+| Robotics & hardware roundtable: What broke when you started shipping? | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/smxbrakr) |
 | Your (un)typical Working Lunch 🪩 | 2027-01-20 | Berlin, DE | [↗](https://lu.ma/a04ophe6) |
 | Catalyser Series Berlin: Health Technology Assessment (HTA) Workshop hosted by BIH-CLIC | 2027-01-20 | Berlin, DE | [↗](https://lu.ma/0eeajujh) |
 | 2027 Talent Acquisition Predictions: The Grand Debate in Berlin - Talent Crunch x Ashby | 2027-01-20 | Berlin, DE | [↗](https://lu.ma/2027-ta-predictions-berlin) |
@@ -167,6 +173,7 @@
 | How to Build Strength and Muscle for a Long, Healthy Life: A Time-Efficient Approach to Strength Training | 2027-01-27 | Berlin, DE | [↗](https://lu.ma/8mzf0lk5) |
 | Let's take it offline: product & engineering night at Superhuman | 2027-01-27 | Berlin, DE | [↗](https://lu.ma/lets-take-it-offline-product-teams) |
 | From Research to GTM — Needle x Coup x Factory Berlin | 2027-01-27 | Berlin, DE | [↗](https://lu.ma/qtd7fp4s) |
+| VC & Startup Junior Drinks \| What’s Next? | 2027-01-27 | Berlin, DE | [↗](https://lu.ma/keczqwwe) |
 | Hüttig & Rompf Jahresauftaktevent 2027 | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/30vt073c) |
 | APP VISION 27 | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/5yxdov7p) |
 | CTO Craft Mixers: Berlin | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/p9u7o2yr) |
@@ -192,6 +199,7 @@
 | BLISS AI Speaker Series: Understanding Reasoning from Pretraining to Post-Training - Pavel Izmailov | 2027-02-02 | Berlin, DE | [↗](https://lu.ma/xg3pn866) |
 | desirelines book club: episode 8 | 2027-02-02 | Berlin, DE | [↗](https://lu.ma/74rox7yl) |
 | Cake & Commit sponsored by Lovable (for women) | 2027-02-04 | Berlin, DE | [↗](https://lu.ma/3kisfxsl) |
+| One Sip - Tea Tasting with curated Bites + Chinese New Year's Eve Tea Hangout | 2027-02-05 | Berlin, DE | [↗](https://lu.ma/p8zke9ku) |
 | Build with AI: TPU Learning Club \| Week 1: Why TPU? (CPU vs. GPU vs. TPU) | 2027-02-06 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-1-why-tpu-cpu-vs-gpu-vs-tpu/) |
 | Women's Book Club: Near to the Wild Heart by Clarice Lispector | 2027-02-06 | Berlin, DE | [↗](https://lu.ma/99zyo7gz) |
 | Wearables Hackathon | 2027-02-06 | Berlin, DE | [↗](https://lu.ma/egrsmmq0) |
