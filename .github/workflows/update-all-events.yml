@@ -46,6 +46,7 @@ jobs:
           - tribe_generic
           - ics_generic
           - cards_generic
+          - marketing_summits
 
     steps:
       - name: Checkout repository

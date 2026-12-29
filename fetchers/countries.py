@@ -53,7 +53,7 @@ COUNTRIES = {
     'Indonesia': ('ID', [], ['jakarta', 'bali', 'bandung', 'surabaya', 'yogyakarta']),
     'Malaysia': ('MY', [], ['kuala lumpur', 'penang']),
     'Vietnam': ('VN', ['viet nam'], ['hanoi', 'ho chi minh', 'ho chi minh city', 'da nang']),
-    'Thailand': ('TH', [], ['bangkok', 'chiang mai']),
+    'Thailand': ('TH', [], ['bangkok', 'chiang mai', 'phuket', 'pattaya']),
     'Philippines': ('PH', [], ['manila', 'cebu', 'quezon city']),
     'Pakistan': ('PK', [], ['karachi', 'lahore', 'islamabad']),
     'Bangladesh': ('BD', [], ['dhaka']),
@@ -146,4 +146,34 @@ def determine_country(location):
     for seg in segments:
         if seg in _CITY_LOOKUP:
             return _CITY_LOOKUP[seg]
+    return ''
+
+
+def find_place(text):
+    """Find the first known city (or, failing that, country) named in free text.
+
+    Returns (city, country): city is '' when only a country is named, both are
+    '' when nothing is recognised. Used to read a venue out of an organiser's
+    prose ("... Karon Beach, Phuket ...") when the page has no structured address.
+    """
+    low = (text or '').lower()
+    best = None  # (position, city, country)
+    for city, country in _CITY_LOOKUP.items():
+        m = re.search(rf'(?<![a-z]){re.escape(city)}(?![a-z])', low)
+        if m and (best is None or m.start() < best[0]):
+            best = (m.start(), city, country)
+    if best:
+        return best[1].title(), best[2]
+    for key, country in _LOOKUP.items():
+        if len(key) >= 4 and re.search(rf'(?<![a-z]){re.escape(key)}(?![a-z])', low):
+            return '', country
+    return '', ''
+
+
+def country_from_iso(code):
+    """'IN' -> 'India'. Needed because a trailing 'IN' reads as Indiana elsewhere."""
+    code = (code or '').strip().upper()
+    for name, (iso, _aliases, _cities) in COUNTRIES.items():
+        if iso == code:
+            return name
     return ''
