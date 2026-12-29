@@ -40,6 +40,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | SkillUp Jams 2026 \| Session 05: Mastering AI Agents ft. Gaurish Baliga | 2026-12-30 | Delhi, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-skillup-jams-2026-session-05-mastering-ai-agents-ft-gaurish-baliga/) |
 | GDGoC KNU Year-End Celebration & Handover Meeting | 2026-12-30 | Chuncheon-si, South Korea | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-kangwon-university-chuncheon-south-korea-presents-gdgoc-knu-year-end-celebration-amp-handover-meeting/) |
 | GDG on Campus JIT Borawan Official Chapter Inauguration & Technical Launch 🚀 | 2026-12-30 | Borawan, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jawaharlal-institute-of-technology-borawan-india-presents-gdg-on-campus-jit-borawan-official-chapter-inauguration-amp-technical-launch/) |
+| Cyber Security with AI – Free Demo \| Ethical Hacking & Security Training | 2026-12-30 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/cyber-security-with-ai-free-demo-ethical-hacking-and-security-training/100002008029453149) |
 | Founders Co-working Monday - Call For Interest | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/2vkmpimw) |
 | Creative Building with Meng To Waitlist | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/3iu15nnf) |
 | Waitlist: Get Better Results from AI Agents in One Day (For Non-Technical Professionals) | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/cmm5fg7j) |
@@ -79,6 +80,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Writers and Autors of Bengaluru #17 | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/inkn0kpe) |
 | Bengaluru Startup Meetup : Zero to Founder | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/5m02q316) |
 | How Founders Use AI : Bengaluru HSR edition | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/7gcdn5z2) |
+| Book Talks - A Book Club Meet | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/o8fg8bhx) |
 | DevFest Sri Lanka 2026 - Main Conference | 2027-01-03 | Colombo, Sri Lanka | [↗](https://gdg.community.dev/events/details/google-gdg-sri-lanka-presents-devfest-sri-lanka-2026-main-conference/) |
 | HACK THE SKY | 2027-01-03 | Kanpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-kanpur-presents-hack-the-sky/) |
 | The Curator: Software #1 | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/11kwhmu8) |
@@ -91,6 +93,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | eChai's Startup Open House in Bengaluru | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/ufu83t3m) |
 | Ship Night at Hackyard House: Ship It or Sell It Before Midnight | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/s396wnq7) |
 | Cloud & Data Engineering Bootcamp 2027 Kickoff | 2027-01-04 | Erode, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-nandha-college-of-technology-erode-india-presents-cloud-amp-data-engineering-bootcamp-2027-kickoff/) |
+| Solopreneurs Monday Run @ The Kallang | 2027-01-04 | Singapore, SG | [↗](https://lu.ma/cw9v6yw7) |
 | Ai.GNITE India's First STUDENT CONFERENCE - HYDERABAD | 2027-01-05 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/aignite-indias-first-student-conference-hyderabad/200031159592101) |
 | HFPG '27 Learning Journey: SGH (Radiography x Dementia Care x Acupuncture) | 2027-01-05 | Singapore, SG | [↗](https://lu.ma/ljpol1tc) |
 | BRAVE Community Night | 2027-01-05 | Singapore, SG | [↗](https://lu.ma/m2732r7y) |
@@ -178,6 +181,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | TMT Warehouse x CNY launch <3 | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/6i3ado8i) |
 | Unleashing AI with Google Gemini and Antigravity | 2027-01-09 | Bengaluru, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-nitte-meenakshi-institute-of-technology-bengaluru-india-presents-unleashing-ai-with-google-gemini-and-antigravity/) |
 | Meditation for Wellbeing | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/6jgn8m81) |
+| Happy New Agentic Year! | 2027-01-09 | Bengaluru, KA, IN | [↗](https://allevents.in/bengaluru/happy-new-agentic-year/4700031380056714) |
 | Bangalore Local Hub \| Stop the Grind. RENEW the Mind – A hands-on workshop on organisational longevity | 2027-01-10 | Bengaluru, IN | [↗](https://lu.ma/beyeum8r) |
 | Run For Green Rajajinagara | 2027-01-10 | Bengaluru, IN | [↗](https://lu.ma/jdp4txoy) |
 | The New Rules of AI Discovery: AEO & ChatGPT Ads (for Product Owners and Marketers) | 2027-01-11 | Singapore, SG | [↗](https://lu.ma/u7hq2iaj) |
@@ -250,9 +254,11 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Book Launch - Kaustubha | 2027-01-16 | Bengaluru, IN | [↗](https://lu.ma/fkynreqq) |
 | Bookish Saturdays \| A Reading Date 📚 | 2027-01-16 | Singapore, SG | [↗](https://lu.ma/7mc5khpx) |
 | OPENING RECEPTION World Stress Test \| 《世界压力测试》开幕酒会 | 2027-01-16 | Singapore, SG | [↗](https://lu.ma/ofz2siks) |
+| Tech Founders Walk | 2027-01-16 | Bengaluru, IN | [↗](https://lu.ma/cfetg8wj) |
 | Daytona HackSprint Singapore - New Year Hack | 2027-01-17 | Singapore, SG | [↗](https://lu.ma/daytona0117) |
 | BYOA: Bring Your Own Agent 🚀 | 2027-01-17 | Bhopal, India | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-bhopal-presents-byoa-bring-your-own-agent/) |
 | Kick-Off Tech Talks: Season 1 | 2027-01-17 | Gorakhpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-deen-dayal-upadhyaya-gorakhpur-university-gorakhpur-india-presents-kick-off-tech-talks-season-1-2027-01-17/) |
+| The Professional Codex AI Innovation Challenge | 2027-01-17 | Bengaluru, KA, IN | [↗](https://allevents.in/bengaluru/the-professional-codex-ai-innovation-challenge/4700031397665030) |
 | Meetup - Open Weight AI Models by Practitioners for Real Business Tasks (Kimi, GLM, DeepSeek, MiniMax, etc) + Timelocks for AI Cybersecurity | 2027-01-19 | Singapore, SG | [↗](https://lu.ma/oldmvewn) |
 | Builder Show & Tell with Langfuse | 2027-01-19 | Singapore, SG | [↗](https://lu.ma/skl64qf9) |
 | Team1 Singapore Launch & AI Builders Meetup | 2027-01-19 | Singapore, SG | [↗](https://lu.ma/ph65yjl7) |
@@ -295,6 +301,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Hawkathon 2.0: Innovate for Impact | 2027-01-22 | Kushiwali, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universal-ai-university-kushiwali-india-presents-hawkathon-20-innovate-for-impact/) |
 | Hawkathon 2.0: Reimagine Bharat | 2027-01-22 | Kushiwali, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universal-ai-university-kushiwali-india-presents-hawkathon-20-reimagine-bharat/) |
 | HIGHTABLE 2027 BLAST MIXER | 2027-01-22 | Bengaluru, IN | [↗](https://lu.ma/fhd46qhy) |
+| APAC Marketing Summit 2027 | 2027-01-22 to 2027-01-23 | Bengaluru, India | [↗](https://adsummits.org/APACMarketingSummit) |
 | Ginza RubyKaigi 02 | 2027-01-23 | Tokyo | [↗](https://dev.events/conferences/ginza-ruby-kaigi-02-cywsut5) |
 | Bangalore Product Mixer #5 \| Product Reactor | 2027-01-23 | Bengaluru, IN | [↗](https://lu.ma/4w6tmg2y) |
 | field:work \| Artist Talk & Tour | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/060c5aof) |
@@ -325,6 +332,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | The Planet of the Microbes \| A Lecture on Microbiomes, over Drinks | 2027-01-27 | Singapore, SG | [↗](https://lu.ma/kv1mubwh) |
 | 如见你 PART 3 | 2027-01-27 | Singapore, SG | [↗](https://lu.ma/rfugfp58) |
 | Agentic Marketers Meetup - Second Edition | 2027-01-27 | Singapore, SG | [↗](https://lu.ma/5aqtmh2z) |
+| Staying Visible in the Age of AI | 2027-01-27 | Hong Kong, Hong Kong | [↗](https://www.startupgrind.com/events/details/startup-grind-hong-kong-presents-staying-visible-in-the-age-of-ai/) |
 | Terra Goddesses \| Love, Written Down: Estate Planning as an Act of Care | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/flkgbdj6) |
 | Claude Impact Lab Singapore: Build Agentic AI for Greener Public Buildings | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/83a2sbfn) |
 | Nerd Out №03 · Physical AI, In Orbit | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/etnnvc1a) |
@@ -409,8 +417,10 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | MORIARTY 2K27 — The Case of Innovation | 2027-03-16 | Berhampore, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-textile-technology-berhampore-india-presents-moriarty-2k27-the-case-of-innovation/) |
 | Enterprise Private AI UAE | 2027-03-17 to 2027-03-18 | Dubai, United Arab Emirates | [↗](https://airswipe-global.com) |
 | "Beyond Lubrication: Why rFGF-2 for the Ocular Surface? Evidence and Clinical Experience from Dry Eye to Neuropathic Corneal Pain" | 2027-03-18 | Singapore, SG | [↗](https://lu.ma/dnw7qr4z) |
+| Digital Experience Asia: Malaysia 2027 | 2027-03-18 | Courtyard By Marriott Kuala Lumpur South, Malaysia | [↗](https://marketech-apac.com/conference/digital-experience-asia-malaysia-2027/) |
 | DDX Dubai 2027 | 2027-03-19 to 2027-03-21 | Dubai | [↗](https://dev.events/conferences/ddx-dubai-2027-aqkdo9db) |
 | KCD Beijing | 2027-03-20 | Beijing (China) | [↗](https://community2.cncf.io/kcd-beijing/) |
+| Agents Remastered 2027 | 2027-03-20 | Bangkok, Thailand | [↗](https://adsummits.org/AgentsRemastered) |
 | Elastic{ON} | 2027-03-23 | Singapore (Singapore) | [↗](https://www.elastic.co/events/elasticon) |
 | Data Center India Expo | 2027-03-23 to 2027-03-25 | New Delhi, DL, India | [↗](https://allevents.in/new-delhi/data-center-india-expo-tickets/80002578832964) |
 | Singapore 2027 Venture Capital World Summit | 2027-03-23 | Singapore, SG | [↗](https://lu.ma/dx3259wj) |
@@ -425,6 +435,7 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | TEAMZ SUMMIT 2027 | 2027-04-05 to 2027-04-07 | Tokyo | [↗](https://dev.events/conferences/teamz-summit-2027-2xbozdvy) |
 | Women in Tech Singapore - OutGeekWomen | 2027-04-08 | Singapore, SG | [↗](https://www.eventbrite.com/e/women-in-tech-singapore-outgeekwomen-tickets-2003085946989) |
 | Women in Tech 2027 - Singapore Team Ticket | 2027-04-08 | Singapore, SG | [↗](https://www.eventbrite.com/e/women-in-tech-2027-singapore-team-ticket-tickets-1716816988829) |
+| What’s NEXT in Marketing: Hong Kong 2027 | 2027-04-08 | Cordis Hotel Hong Kong, Hong Kong | [↗](https://marketech-apac.com/conference/whats-next-in-marketing-hong-kong-2026/) |
 | Agents & APIs Hackathon Singapore - Postman x Claude | 2027-04-10 | Singapore | [↗](https://luma.com/anthropic-postman-SG-hack) |
 | LEAP 2027 | 2027-04-12 to 2027-04-15 | Riyadh, Saudi Arabia | [↗](https://onegiantleap.com/) |
 | Singapore Big Business, Tech & Entrepreneur Professional Networking Soiree | 2027-04-12 | Singapore, Singapore, SG | [↗](https://www.eventbrite.com/e/singapore-big-business-tech-entrepreneur-professional-networking-soiree-tickets-1970098356217) |
@@ -439,14 +450,18 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | KCD Hyderabad 2027 | 2027-04-17 | Hyderabad (India) | [↗](https://kcdhyd.in/) |
 | TOKEN2049 Dubai | 2027-04-21 to 2027-04-22 | Dubai | [↗](https://dev.events/conferences/token-2049-dubai-zjdfcnml) |
 | EngiTech 2027 \| 16th International Conference on Recent Challenges in Engineering and Technology (16th ICRCET) | 2027-04-22 | Bengaluru, IN | [↗](https://lu.ma/2xvx2ifs) |
+| Phuket AI Marketing Summit 2027 | 2027-04-22 to 2027-04-24 | Phuket, Thailand | [↗](https://adsummits.org/PhuketSummit) |
 | Great International Developer Summit (GIDS) | 2027-04-27 to 2027-04-30 | Bengaluru (India) | [↗](https://developersummit.com/) |
 | Money20/20 Asia 2027 | 2027-04-27 to 2027-04-29 | Bangkok | [↗](https://dev.events/conferences/money20-20-asia-2027-vvbc5jpd) |
+| What’s NEXT in Marketing: Philippines 2027 | 2027-04-28 | Philippines | [↗](https://marketech-apac.com/conference/whats-next-in-marketing-philippines-2027/) |
 | 🏆 CXO AWARDS 2026–27 \| BENGALURU \| Thursday, 29 April 2027 | 2027-04-29 | Bengaluru, IN | [↗](https://lu.ma/39csr28a) |
 | Building a GTM Strategy in 2027 | 2027-05-01 | Bengaluru, IN | [↗](https://lu.ma/grm11mo8) |
 | DCCI Malaysia Expo | 2027-05-04 to 2027-05-05 | Kuala Lumpur | [↗](https://dev.events/conferences/dcci-malaysia-expo-wpsjvpb8) |
+| What’s NEXT in Marketing: Singapore 2027 | 2027-05-05 | One Farrer Hotel, Singapore | [↗](https://marketech-apac.com/conference/whats-next-in-marketing-singapore-2027/) |
 | AGL All Member Meeting Japan | 2027-05-11 to 2027-05-12 | Tokyo | [↗](https://dev.events/conferences/agl-all-member-meeting-japan-zeuv73uh) |
 | Singapore AI & Robotics Demo Night (May 2027) | 2027-05-11 | Singapore, SG | [↗](https://lu.ma/d16gyxad) |
 | Open Nexus China Featuring: AGNTSummit + KubeCon + CloudNativeCon + PyTorch Conference | 2027-05-12 | Shanghai (China) | [↗](https://www.lfopensource.cn/open-nexus-china/) |
+| What’s NEXT in Marketing: Thailand 2027 | 2027-05-27 | Amari Bangkok Hotel, Thailand | [↗](https://marketech-apac.com/conference/whats-next-in-marketing-thailand-2027/) |
 | GITEX AI INDIA | 2027-06-02 to 2027-06-04 | Bengaluru | [↗](https://dev.events/conferences/gitex-ai-india-zlwt-i5l) |
 | GITEX AI INDIA \| 2-4 June 2027 \| BIEC \| Bengaluru | 2027-06-02 | Bengaluru, Karnataka, IN | [↗](https://www.eventbrite.com/e/gitex-ai-india-2-4-june-2027-biec-bengaluru-tickets-2002714030577) |
 | Women in Tech Bengaluru - OutGeekWomen | 2027-06-03 | Bengaluru, KA, IN | [↗](https://www.eventbrite.com/e/women-in-tech-bengaluru-outgeekwomen-tickets-1330268963279) |
@@ -456,15 +471,20 @@ Developer conferences, summits and community events across Asia. [Back to the di
 | Cybersecurity, AI & Future Digital Infrastructure | 2027-06-09 to 2027-06-11 | Singapore (Singapore) | [↗](https://cyberfuture2027.com) |
 | International Conference on Robotics, Artificial Intelligence and Autonomous Systems | 2027-06-09 to 2027-06-11 | Singapore, Singapore | [↗](https://icraias2027.com) |
 | MWC Shanghai | 2027-06-23 to 2027-06-25 | Shanghai | [↗](https://dev.events/conferences/mwc-shanghai-b9x7jxqi) |
+| What’s NEXT in Marketing: Indonesia 2027 | 2027-06-24 | Pullman Jakarta Central Park, Indonesia | [↗](https://marketech-apac.com/conference/whats-next-in-marketing-indonesia-2027/) |
 | Singapore AI & Robotics Demo Night (Jul 2027) | 2027-07-13 | Singapore, SG | [↗](https://lu.ma/g996bsed) |
 | Cyber Security Summit Vietnam 2027 | 2027-07-22 | Ho Chi Minh | [↗](https://dev.events/conferences/cyber-security-summit-vietnam-2027-cpl2oup7) |
+| Digital Experience Asia: Philippines 2027 | 2027-08-18 | Philippines | [↗](https://marketech-apac.com/conference/digital-experience-asia-philippines-2027/) |
 | QonfX Singapore 2027 | 2027-08-26 | Singapore | [↗](https://dev.events/conferences/qonf-x-singapore-2027-lbo4qaxl) |
 | Global AI Summit (GAIN) 2027 | 2027-09-07 to 2027-09-09 | Riyadh, SA | [↗](https://globalaisummit.org/) |
 | SOFTECAsia 2027 | 2027-09-07 to 2027-09-08 | Kuala Lumpur (Malaysia) | [↗](https://mstb.org/softecasia-2027/) |
 | ISSTA 2027 | 2027-09-07 to 2027-09-10 | Singapore (Singapore) | [↗](https://conf.researchr.org/home/issta-2027) |
+| What’s NEXT in Marketing: Malaysia 2027 | 2027-09-08 | Courtyard By Marriott Kuala Lumpur South, Malaysia | [↗](https://marketech-apac.com/conference/whats-next-in-marketing-malaysia-2027/) |
 | Open Nexus India Featuring: AGNTSummit + KubeCon + CloudNativeCon + Open Source Summit + PyTorch Conference | 2027-09-09 | Bengaluru (India) | [↗](https://events.linuxfoundation.org/open-nexus-india/) |
 | Singapore AI & Robotics Demo Night (Sep 2027) | 2027-09-14 | Singapore, SG | [↗](https://lu.ma/n76bbhpe) |
 | Cyber Security Summit Malaysia 2027 | 2027-09-22 | Kuala Lumpur | [↗](https://dev.events/conferences/cyber-security-summit-malaysia-2027-j-rdjrwo) |
+| Digital Experience Asia: Indonesia 2027 | 2027-10-01 | Pullman Jakarta Central Park, Indonesia | [↗](https://marketech-apac.com/conference/digital-experience-asia-indonesia-2027/) |
+| Future of Agencies Summit 2027 | 2027-10-02 | Cebu, Philippines | [↗](https://adsummits.org/CebuSummit) |
 | Quantara X Summit | 2027-10-10 | Singapore, SG | [↗](https://lu.ma/lqs79vvr) |
 | Open Source Summit Korea | 2027-10-14 to 2027-10-15 | Seoul | [↗](https://dev.events/conferences/open-source-summit-korea-zrlwvkyt) |
 | AFG NextGen Leaders Program (2027 Cohort) AFG 新生代领导者计划（2027届） | 2027-11-05 | Singapore, SG | [↗](https://lu.ma/27nextgen) |

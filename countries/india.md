@@ -1,6 +1,6 @@
 # Developer Events in India
 
-157 upcoming events. [Back to the full directory](../README.md)
+160 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -33,6 +33,7 @@
 | Writers and Autors of Bengaluru #17 | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/inkn0kpe) |
 | Bengaluru Startup Meetup : Zero to Founder | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/5m02q316) |
 | How Founders Use AI : Bengaluru HSR edition | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/7gcdn5z2) |
+| Book Talks - A Book Club Meet | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/o8fg8bhx) |
 | HACK THE SKY | 2027-01-03 | Kanpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-kanpur-presents-hack-the-sky/) |
 | The Curator: Software #1 | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/11kwhmu8) |
 | Life at Google: An Insight into the Work Culture and Career Journey at Google | 2027-01-03 | Palakkad, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-government-engineering-college-palakkad-india-presents-life-at-google-an-insight-into-the-work-culture-and-career-journey-at-google-1/) |
@@ -105,6 +106,7 @@
 | Algo Arena 3.0 : Online Coding and Debugging Contest | 2027-01-16 | Bhubaneswar, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-c-v-raman-global-university-bhubaneswar-india-presents-algo-arena-30-online-coding-and-debugging-contest/) |
 | Open Terminal Bengaluru: Pre-Hackathon Workshop \| Quad AI x ELECCIO | 2027-01-16 | Bengaluru, IN | [↗](https://lu.ma/g95x09fh) |
 | Book Launch - Kaustubha | 2027-01-16 | Bengaluru, IN | [↗](https://lu.ma/fkynreqq) |
+| Tech Founders Walk | 2027-01-16 | Bengaluru, IN | [↗](https://lu.ma/cfetg8wj) |
 | BYOA: Bring Your Own Agent 🚀 | 2027-01-17 | Bhopal, India | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-bhopal-presents-byoa-bring-your-own-agent/) |
 | Kick-Off Tech Talks: Season 1 | 2027-01-17 | Gorakhpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-deen-dayal-upadhyaya-gorakhpur-university-gorakhpur-india-presents-kick-off-tech-talks-season-1-2027-01-17/) |
 | Nasscom Mobility Confluence 2027 | 2027-01-19 | Bengaluru, IN | [↗](https://lu.ma/nasscom-zbop) |
@@ -118,6 +120,7 @@
 | Hawkathon 2.0: Innovate for Impact | 2027-01-22 | Kushiwali, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universal-ai-university-kushiwali-india-presents-hawkathon-20-innovate-for-impact/) |
 | Hawkathon 2.0: Reimagine Bharat | 2027-01-22 | Kushiwali, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universal-ai-university-kushiwali-india-presents-hawkathon-20-reimagine-bharat/) |
 | HIGHTABLE 2027 BLAST MIXER | 2027-01-22 | Bengaluru, IN | [↗](https://lu.ma/fhd46qhy) |
+| APAC Marketing Summit 2027 | 2027-01-22 to 2027-01-23 | Bengaluru, India | [↗](https://adsummits.org/APACMarketingSummit) |
 | Bangalore Product Mixer #5 \| Product Reactor | 2027-01-23 | Bengaluru, IN | [↗](https://lu.ma/4w6tmg2y) |
 | Bengaluru - AI Build & Connect with Elastic: Search, Observability, and Security | 2027-01-23 | Bengaluru, IN | [↗](https://lu.ma/kvrtd0ha) |
 | Endurance Community Meetup : Goals, Races & Collaboration 🏃‍♀️🚴‍♂️🏔️ | 2027-01-23 | Bengaluru, IN | [↗](https://lu.ma/endurance-meetup01) |

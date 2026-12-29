@@ -8,7 +8,10 @@ Developer conferences and community events across South America. [Back to the di
 |------------|------|----------|----------|
 | Bate-Papo: O Futuro da IA | 2027-01-03 | Barueri, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-barueri-presents-bate-papo-o-futuro-da-ia/) |
 | TECH SUMMIT CAFÉ EM CODIGO 2027 | 2027-01-09 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/tech-summit-cafÉ-em-codigo-2027/4700031205397457) |
+| [Sao Paulo] Enterprise AI Meetup (January) | 2027-01-12 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/sao-paulo-enterprise-ai-meetup-january/4700031397904506) |
+| O̴u̴t̴l̴i̴e̴r̴s̴ - a ciência de quem sistematizou Growth, com Gleyce Oliveira, Chief Marketing Officer na Smart Fit | 2027-01-21 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/o̴u̴t̴l̴i̴e̴r̴s̴-a-ciência-de-quem-sistematizou-growth-com-gleyce-oliveira-chief-marketing-officer-n/4700031251115941) |
 | Devopsdays Vitoria | 2027-01-23 | Vitória, ES (Brazil) | [↗](https://devopsdays.org/events/2027-vitoria) |
+| Monking Mode Pocket - IA no Marketing #1 | 2027-01-26 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/monking-mode-pocket-ia-no-marketing-1/4700031097083824) |
 | HackerX - São Paulo (AI) - Employer Ticket - 1/28 | 2027-01-28 | São Paulo, SP, BR | [↗](https://allevents.in/s%C3%A3o-paulo/hackerx-são-paulo-ai-employer-ticket-1-28/100002004498693552) |
 | Informal Meetup - Virtual | 2027-01-28 | Sincelejo, Colombia | [↗](https://gdg.community.dev/events/details/google-gdg-sincelejo-presents-informal-meetup-virtual-2027-01-28/) |
 | ¡Postúlate a nuestra "Batalla de Pitch Global"! Startup Grind - Capítulo Mérida | 2027-02-25 | Merida, Venezuela | [↗](https://www.startupgrind.com/events/details/startup-grind-merida-presents-postulate-a-nuestra-batalla-de-pitch-global-startup-grind-capitulo-merida/) |

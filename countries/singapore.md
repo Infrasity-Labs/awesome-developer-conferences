@@ -1,6 +1,6 @@
 # Developer Events in Singapore
 
-211 upcoming events. [Back to the full directory](../README.md)
+213 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -30,6 +30,7 @@
 | Base Jam | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/6zyh79vi) |
 | Acrylic Vase Workshop | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/coahk9j0) |
 | Chapters turns 2! | 2027-01-03 | Singapore, SG | [↗](https://lu.ma/z4y44qbo) |
+| Solopreneurs Monday Run @ The Kallang | 2027-01-04 | Singapore, SG | [↗](https://lu.ma/cw9v6yw7) |
 | HFPG '27 Learning Journey: SGH (Radiography x Dementia Care x Acupuncture) | 2027-01-05 | Singapore, SG | [↗](https://lu.ma/ljpol1tc) |
 | BRAVE Community Night | 2027-01-05 | Singapore, SG | [↗](https://lu.ma/m2732r7y) |
 | HSBC Innovation Banking Quarterly Padel Social | 2027-01-06 | Singapore | [↗](https://lu.ma/jhwwfdzs) |
@@ -201,6 +202,7 @@
 | GENAIX 2027: Global Generative & Agentic AI Summit | 2027-04-15 to 2027-04-16 | Singapore | [↗](https://dev.events/conferences/genaix-2027-global-generative-and-agentic-ai-summit-c-m-oz7y) |
 | React Summit Asia | 2027-04-15 to 2027-04-19 | Singapore | [↗](https://dev.events/conferences/react-summit-asia-kbvikigm) |
 | AI Coding Summit Asia | 2027-04-15 to 2027-04-19 | Singapore, Singapore | [↗](https://aicodingsummit.com/asia) |
+| What’s NEXT in Marketing: Singapore 2027 | 2027-05-05 | One Farrer Hotel, Singapore | [↗](https://marketech-apac.com/conference/whats-next-in-marketing-singapore-2027/) |
 | Singapore AI & Robotics Demo Night (May 2027) | 2027-05-11 | Singapore, SG | [↗](https://lu.ma/d16gyxad) |
 | 2027 Enterprise AI Deployment Awards | 2027-06-08 | Singapore, SG | [↗](https://lu.ma/r3ukjmfn) |
 | Singapore AI & Robotics Demo Night (Jun 2027) | 2027-06-08 | Singapore, SG | [↗](https://lu.ma/6llqsvqv) |

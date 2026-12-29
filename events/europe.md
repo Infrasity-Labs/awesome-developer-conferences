@@ -769,6 +769,7 @@ Developer conferences, summits and community events across Europe. [Back to the 
 | Marketing Leaders Dinner on the Reichstag Roof, Berlin - organised by dojo. | 2027-02-25 | Berlin, DE | [↗](https://lu.ma/0hekz75w) |
 | Startup Grind Global Pitch Battle Royale: London | 2027-02-25 | London, United Kingdom | [↗](https://www.startupgrind.com/events/details/startup-grind-london-presents-startup-grind-global-pitch-battle-royale-london/) |
 | Startup Grind Global Pitch Battle Royale: Veneto | 2027-02-25 | Veneto, Italy | [↗](https://www.startupgrind.com/events/details/startup-grind-veneto-presents-startup-grind-global-pitch-battle-royale-veneto/) |
+| The MarTech Summit Berlin 2027 | 2027-02-25 | Berlin, BE, DE | [↗](https://allevents.in/berlin/the-martech-summit-berlin-2027-tickets/80003184076839) |
 | BOB 2027 | 2027-02-26 | Berlin | [↗](https://dev.events/conferences/bob-2027-9dteqcki) |
 | BOBCONF 2027 | 2027-02-26 | Berlin | [↗](https://dev.events/conferences/bobconf-2027-drvjnf7k) |
 | Jazz4Five | 2027-02-26 | Berlin, DE | [↗](https://lu.ma/r9nalhiy) |

@@ -1,6 +1,6 @@
 # Developer Events in Indonesia
 
-10 upcoming events. [Back to the full directory](../README.md)
+12 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -14,3 +14,5 @@
 | Cloud Engineering 101: Build & Ship your First Web app to the World | 2027-01-03 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-politeknik-elektronika-negeri-surabaya-surabaya-indonesia-presents-cloud-engineering-101-build-amp-ship-your-first-web-app-to-the-world/) |
 | Antigravity Hackathon with Gemini | 2027-02-20 | Denpasar Selatan, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-primakara-university-denpasar-indonesia-presents-antigravity-hackathon-with-gemini/) |
 | Startup Grind Bali Pitch Battle Royale 2027 ⚡ | 2027-02-27 | Bali, Indonesia | [↗](https://www.startupgrind.com/events/details/startup-grind-bali-presents-startup-grind-bali-pitch-battle-royale-2027/) |
+| What’s NEXT in Marketing: Indonesia 2027 | 2027-06-24 | Pullman Jakarta Central Park, Indonesia | [↗](https://marketech-apac.com/conference/whats-next-in-marketing-indonesia-2027/) |
+| Digital Experience Asia: Indonesia 2027 | 2027-10-01 | Pullman Jakarta Central Park, Indonesia | [↗](https://marketech-apac.com/conference/digital-experience-asia-indonesia-2027/) |
