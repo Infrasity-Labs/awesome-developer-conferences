@@ -109,7 +109,11 @@ def is_event_relevant(event_text):
     #     return False
         
     # Broad Macro Filters (To prevent fetching cultural/unrelated events)
-    macro_keywords = ['tech', 'ai', 'software', 'developer', 'engineering', 'programming', 'startup', 'data', 'cloud', 'cybersecurity', 'hackathon', 'founder', 'machine learning']
+    macro_keywords = ['tech', 'ai', 'software', 'developer', 'engineering', 'programming', 'startup', 'data', 'cloud', 'cybersecurity', 'hackathon', 'founder', 'machine learning',
+                      # Marketing / ad-tech summits that developer-tool teams sponsor and speak at
+                      # (AdSummits, MARKETECH APAC, SMX...). Kept to terms that name the field
+                      # itself, not generic business words like "growth" or "sales".
+                      'marketing', 'martech', 'adtech', 'advertising', 'seo', 'agentic', 'agency', 'agencies', 'ecommerce']
     import re
     if not any(re.search(rf'\b{re.escape(kw)}\b', event_text) for kw in macro_keywords):
         return False
@@ -180,7 +184,7 @@ def determine_region(location, name='', link=''):
         return 'North America'
         
     # Asia
-    asia_countries = ['india', 'china', 'japan', 'korea', 'vietnam', 'singapore', 'indonesia', 'malaysia', 'thailand', 'philippines', 'taiwan', 'qatar', 'uae', 'united arab emirates', 'israel', 'saudi arabia', 'pakistan', 'bangladesh', 'sri lanka', 'nepal', 'oman', 'bahrain', 'kuwait', 'jordan', 'lebanon']
+    asia_countries = ['india', 'china', 'japan', 'korea', 'vietnam', 'singapore', 'indonesia', 'malaysia', 'thailand', 'philippines', 'taiwan', 'qatar', 'uae', 'united arab emirates', 'israel', 'saudi arabia', 'pakistan', 'bangladesh', 'sri lanka', 'nepal', 'oman', 'bahrain', 'kuwait', 'jordan', 'lebanon', 'hong kong', 'macau']
     asia_cities = ['tokyo', 'seoul', 'shanghai', 'beijing', 'mumbai', 'bengaluru', 'bangalore', 'delhi', 'new delhi', 'gurugram', 'noida', 'pune', 'chennai', 'hyderabad', 'hanoi', 'ho chi minh', 'jakarta', 'kuala lumpur', 'bangkok', 'manila', 'taipei', 'dubai', 'doha', 'tel aviv', 'riyadh', 'ahmedabad', 'bennett']
     if has_word(asia_countries + asia_cities):
         return 'Asia'
