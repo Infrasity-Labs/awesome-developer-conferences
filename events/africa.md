@@ -6,11 +6,8 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Kick-off: Ultimate Firebase Series | 2026-12-29 | Flic en Flac, Mauritius | [↗](https://gdg.community.dev/events/details/google-gdg-mauritius-presents-kick-off-ultimate-firebase-series/) |
-| Distributed Systems & the Illusion of Time | 2026-12-29 | Mohammedia, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-enset-ecole-normale-superieure-de-lenseignement-technique-de-mohammedia-mohammedia-morocco-presents-distributed-systems-amp-the-illusion-of-time/) |
-| Beyond learning: Exploring opportunities | 2026-12-29 | Ado Ekiti, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ekiti-state-university-ado-ekiti-nigeria-presents-beyond-learning-exploring-opportunities/) |
-| Intro to Figma: Designing Your First UI/UX | 2026-12-29 | Ben Arous, Tunisia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-intro-to-figma-designing-your-first-uiux/) |
 | Mentorship Session | 2026-12-30 | Abeokuta, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-agriculture-abeokuta-nigeria-presents-mentorship-session-2026-12-30/) |
+| Cybersecurity Kickoff: Protecting the Digital World | 2026-12-30 | Ben Arous, Tunisia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-cybersecurity-kickoff-protecting-the-digital-world/) |
 | AI-Ready | 2026-12-31 | Tripoli (Libya) | [↗](https://gdg.community.dev/events/details/google-gdg-tripoli-presents-ai-ready-from-campus-to-caree/) |
 | The Dark Arts of the JVM | 2026-12-31 | Mohammedia, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-enset-ecole-normale-superieure-de-lenseignement-technique-de-mohammedia-mohammedia-morocco-presents-the-dark-arts-of-the-jvm/) |
 | Beyond SQL vs. NoSQL: Choose Your Ideal DBMS | 2027-01-02 | Agadir, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universiapolis-agadir-morocco-presents-beyond-sql-vs-nosql-choose-your-ideal-dbms/) |
@@ -38,6 +35,7 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | Tech Unite Africa 2027 | 2027-03-26 | Lagos | [↗](https://dev.events/conferences/tech-unite-africa-2027-ngojbjbp) |
 | Software Quality Summit Johannesburg 2027 | 2027-04-15 | Johannesburg (South Africa) | [↗](https://www.testingmind.com/event/software-quality-summit-johannesburg/) |
 | KCD Cairo 2027 | 2027-04-16 | Cairo (Egypt) | [↗](https://www.kcdcairo.com/) |
+| Python in Practice 2027 | 2027-06-18 | Ruiru, Kenya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-zetech-university-ruiru-kenya-presents-python-in-practice-2027/) |
 | Africa Payments & RegTech Forum | 2027-06-24 | Johannesburg | [↗](https://dev.events/conferences/africa-payments-and-reg-tech-forum-s2a81lvd) |
 | STARTUP GRIND NAIROBI TECH WEEK - DAY 1: "DEV(SEC)OPS & INFRASTRUCTURE" | 2027-06-28 | Nairobi, Kenya | [↗](https://www.startupgrind.com/events/details/startup-grind-nairobi-presents-startup-grind-nairobi-tech-week-day-1-devsecops-amp-infrastructure/) |
 | STARTUP GRIND NAIROBI WEEK - DEEP TECH FRONTIER | 2027-06-28 | Nairobi, Kenya | [↗](https://www.startupgrind.com/events/details/startup-grind-nairobi-presents-startup-grind-nairobi-week-deep-tech-frontier/) |
@@ -48,6 +46,10 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | DevOpsDays Cairo 2027 | 2027-09-01 | Cairo | [↗](https://devopsdays.org/events/2027-cairo) |
 | Escape 2027 | 2027-09-09 | Johannesburg | [↗](https://dev.events/conferences/escape-2027-qrigjafz) |
 | AGNTSummit Nairobi | 2027-11-17 | Nairobi (Kenya) | [↗](https://events.linuxfoundation.org/agntsummit-nairobi/) |
+| Kick-off: Ultimate Firebase Series | 2026-12-29 | Flic en Flac, Mauritius | [↗](https://gdg.community.dev/events/details/google-gdg-mauritius-presents-kick-off-ultimate-firebase-series/) |
+| Distributed Systems & the Illusion of Time | 2026-12-29 | Mohammedia, Morocco | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-enset-ecole-normale-superieure-de-lenseignement-technique-de-mohammedia-mohammedia-morocco-presents-distributed-systems-amp-the-illusion-of-time/) |
+| Beyond learning: Exploring opportunities | 2026-12-29 | Ado Ekiti, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ekiti-state-university-ado-ekiti-nigeria-presents-beyond-learning-exploring-opportunities/) |
+| Intro to Figma: Designing Your First UI/UX | 2026-12-29 | Ben Arous, Tunisia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-higher-institute-of-technological-studies-of-rades-ben-arous-tunisia-presents-intro-to-figma-designing-your-first-uiux/) |
 | DEVFEST EBOLOWA 2026 | 2026-12-27 | Ebolowa, Cameroon | [↗](https://gdg.community.dev/events/details/google-gdg-ebolowa-presents-devfest-ebolowa-2026/) |
 | ADK 101: From Chatbots to AI Agents and Tool-Using | 2026-12-27 | Manouba, Tunisia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-institut-superieur-des-arts-multimedia-manouba-tunisia-presents-adk-101-from-chatbots-to-ai-agents-and-tool-using/) |
 | TechVentures | 2026-12-26 | Aswan, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-aswan-presents-techventures/) |
@@ -56,5 +58,3 @@ Developer conferences, DevFests and community summits across Africa. [Back to th
 | Startup Grind Owerri: Coffee, Conversations & Closing Out 2026 | 2026-12-24 | Owerri, Nigeria | [↗](https://www.startupgrind.com/events/details/startup-grind-owerri-presents-startup-grind-owerri-coffee-conversations-amp-closing-out-2026/) |
 | Retro Game AI: From Idea to Desktop Game | 2026-12-23 | Hurghada, Egypt | [↗](https://gdg.community.dev/events/details/google-gdg-hurghada-presents-retro-game-ai-from-idea-to-desktop-game/) |
 | GDGoC Info Session: What Changed, What Stayed, and What’s Next | 2026-12-23 | Uyo, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-uyo-uyo-nigeria-presents-gdgoc-info-session-what-changed-what-stayed-and-whats-next/) |
-| AI Innovators Webinar | 2026-12-22 | Abeokuta, Nigeria | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-federal-university-of-agriculture-abeokuta-nigeria-presents-ai-innovators-webinar/) |
-| Building Software Systems with AI | 2026-12-22 | Benghazi, Libya | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-libyan-international-medical-university-benghazi-libya-presents-building-software-systems-with-ai/) |

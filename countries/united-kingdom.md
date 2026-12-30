@@ -1,10 +1,9 @@
 # Developer Events in United Kingdom
 
-320 upcoming events. [Back to the full directory](../README.md)
+338 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Rendlesham | 2026-12-29 | London, GB | [↗](https://lu.ma/z4yq1ht1) |
 | Zoom to the Moon! KindHaus Day Time NYE Party | 2026-12-31 | London, GB | [↗](https://lu.ma/bh0yy5t4) |
 | NEW YEAR'S!!🥂🍾 | 2026-12-31 | London, GB | [↗](https://lu.ma/vjjlhp3c) |
 | The NYE Countdown | 2026-12-31 | London, GB | [↗](https://lu.ma/n45x8785) |
@@ -40,6 +39,7 @@
 | Run Rate #001: the launch run \| The founders' run club | 2027-01-06 | London, GB | [↗](https://lu.ma/fau0l7cc) |
 | London Founders & Investors Networking: Coffee and Co-work | 2027-01-06 | London, GB | [↗](https://lu.ma/ykwot7sj) |
 | HEARD: Dance Class | 2027-01-06 | London, GB | [↗](https://lu.ma/asto6rdk) |
+| Welcoming 2027: French Tech London Networking Evening | 2027-01-06 | London, GB | [↗](https://lu.ma/wmwd8kbb) |
 | The New Normal (TNN): The Future of...TIKTOK w/ Herculano Rodrigues | 2027-01-07 | London, GB | [↗](https://lu.ma/07086sbo) |
 | PEF London - Monthly Breakfast/Coffee catch-up | 2027-01-07 | London, GB | [↗](https://lu.ma/c3gky1un) |
 | Female Founders Raise 2027 | 2027-01-07 | London, GB | [↗](https://lu.ma/4cbb4p8s) |
@@ -62,6 +62,7 @@
 | Maraoke: A party! With karaoke! And video game jokes??? | 2027-01-08 | London, GB | [↗](https://lu.ma/cnmwmyfl) |
 | London Tech Mixer and Social (Tech / AI / Data / IT) ✨ | 2027-01-08 | London, EN, GB | [↗](https://allevents.in/london/london-tech-mixer-and-social-tech-ai-data-it/100001986013737551) |
 | Workshop: Finding Your Voice with Emily Ash Powell | 2027-01-08 | London, GB | [↗](https://lu.ma/nci6wmvk) |
+| 8 Jan · New Year’s Reset · Immersive Art × Ballerina Stretching | 2027-01-08 | London, GB | [↗](https://lu.ma/dvkxj221) |
 | ONTHENEEDLE: Upcycling Workshops (North LONDON) | 2027-01-09 | London, GB | [↗](https://lu.ma/vgt33y50) |
 | Palm Reading @ Corgi Cafe | 2027-01-09 | London, GB | [↗](https://lu.ma/mtk7076a) |
 | Rooted & Aligned | 2027-01-09 | London, GB | [↗](https://lu.ma/6gyceoa2) |
@@ -79,6 +80,8 @@
 | Uncorking 2027: discover new wines, reflect & look forward to what's next | 2027-01-09 | London, GB | [↗](https://lu.ma/kgpwws7j) |
 | The Social Flow: Reformer Pilates With A Side Of Matcha | 2027-01-09 | London, GB | [↗](https://lu.ma/n7azzrvh) |
 | FUTURE FREQUENCIES: Astrological Visioning & Sound Journey with Lauren Raby | 2027-01-09 | London, GB | [↗](https://lu.ma/the-6mof) |
+| Side Project Saturday | 2027-01-09 | London, GB | [↗](https://lu.ma/mnqg7pb4) |
+| Make Your 2027 Bingo Card: A New Year's Resolution Workshop | 2027-01-09 | London, GB | [↗](https://lu.ma/dbdr3q9z) |
 | ONTHENEEDLE: Abaya workshop (North LONDON) | 2027-01-10 | London, GB | [↗](https://lu.ma/a194jilh) |
 | Ideas Exchange: Session 4 \| Why We Ask | 2027-01-10 | London, GB | [↗](https://lu.ma/2gzdc2v6) |
 | January Sunday Roast Club | 2027-01-10 | London, GB | [↗](https://lu.ma/tgwtan2d) |
@@ -87,6 +90,7 @@
 | Let’s Play presents COLOUR + DOODLE | 2027-01-10 | London, GB | [↗](https://lu.ma/zunqpeaa) |
 | HackWimbledon January #1 | 2027-01-10 | London, GB | [↗](https://lu.ma/1cslct90) |
 | Sunday Soundbaths with Sammie | 2027-01-10 | London, GB | [↗](https://lu.ma/yx5q4fe2) |
+| Павлова "Двойная Жизнь" | 2027-01-10 | London, GB | [↗](https://lu.ma/9tszvm4u) |
 | The Price of Quill & Ink | 2027-01-11 | London, GB | [↗](https://lu.ma/25d74k13) |
 | Reset & Recharge: Lunchtime practices for calm, energy and resilience with Nina Deerfield | 2027-01-11 | London, GB | [↗](https://lu.ma/qcvr9c8p) |
 | Campaign Lab Winter Hack Night! | 2027-01-11 | London, GB | [↗](https://lu.ma/0fthrg75) |
@@ -115,6 +119,8 @@
 | Build Your 2027: resolutions, visas and your next app | 2027-01-12 | London, GB | [↗](https://lu.ma/sz8kvddt) |
 | Paint & Play Party \| Peckham | 2027-01-12 | London, GB | [↗](https://lu.ma/iy4p72nz) |
 | Gaza Documentary Screening | 2027-01-12 | London, GB | [↗](https://lu.ma/x9bzr151) |
+| The 2027 Chelsea Longevity and Wellness Showcase | 2027-01-12 | London, GB | [↗](https://lu.ma/7le8n3vf) |
+| TAO socials celebrates bittensor turning 6, and Federation is coming to the UK. Join us in Soho to celebrate both. | 2027-01-12 | London, GB | [↗](https://lu.ma/gkihmnb7) |
 | The London Network Event , Startup Founders, Tech Entrepreneurs, Investors | 2027-01-13 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-london-network-event-startup-founders-tech-entrepreneurs-investors-tickets-2001549917684) |
 | Peer Exchange Group Training | 2027-01-13 | London, GB | [↗](https://lu.ma/p95tt2yt) |
 | Debt or Equity? Funding Growth with Creative UK and un:hurd | 2027-01-13 | London, GB | [↗](https://lu.ma/mtuk-k1na) |
@@ -136,6 +142,10 @@
 | London Nix User Group | 2027-01-13 | London, GB | [↗](https://lu.ma/r87xh7bf) |
 | Red Roast: The Coffee Compass Tour - East | 2027-01-13 | London, GB | [↗](https://lu.ma/gmwwahxc) |
 | Mindful Calligraphy Workshop \| January, Chiswick | 2027-01-13 | London, GB | [↗](https://lu.ma/q315agry) |
+| NEER : CHALK \| Comedy Workshop | 2027-01-13 | London, GB | [↗](https://lu.ma/jxuleuu2) |
+| FREE Co-Founder Matching Event London \| Find Your Future Co-Founder | 2027-01-13 | London, GB | [↗](https://lu.ma/y3gueh7n) |
+| Phulkari Upcycling Workshop | 2027-01-13 | London, GB | [↗](https://lu.ma/po1zrub1) |
+| Run Rate #002 \| The founders' run club | 2027-01-13 | London, GB | [↗](https://lu.ma/rso6sjp1) |
 | AI, Automation & The Future of Finance & HR | 2027-01-14 | London, GB | [↗](https://lu.ma/uw41lbk1) |
 | GTN // Offline | 2027-01-14 | London, GB | [↗](https://lu.ma/gcitmsbg) |
 | Save The Date - Curating Our Next Conversation: Humanising the AI-Native World | 2027-01-14 | London, GB | [↗](https://lu.ma/04ez9gzw) |
@@ -158,6 +168,7 @@
 | Padel & Protein with The Gym Kitchen | 2027-01-14 | London, GB | [↗](https://lu.ma/8jqvogci) |
 | People's Emergency Briefing Private Screening | 2027-01-14 | London, GB | [↗](https://lu.ma/k0k74b9b) |
 | Book Club - January | 2027-01-14 | London, GB | [↗](https://lu.ma/ae3z7hck) |
+| The Founders’ Table \| London Edition | 2027-01-14 | London, GB | [↗](https://lu.ma/2c07hgr6) |
 | Dev Grind | 2027-01-15 | London, GB | [↗](https://lu.ma/rare-3tm6) |
 | London Biotech Boulderers | 2027-01-15 | London, GB | [↗](https://lu.ma/zgz4xrwe) |
 | The Dental Interface · Session 1: The Patient Who Didn't Need Veneers | 2027-01-15 | London, GB | [↗](https://lu.ma/g11xo32f) |
@@ -168,6 +179,8 @@
 | Grant-ready over matcha: a breakfast workshop | 2027-01-15 | London, GB | [↗](https://lu.ma/9axu096e) |
 | Prop Tech Connect | 2027-01-15 | London, GB | [↗](https://lu.ma/jbnetgo2) |
 | FoundHers Reformer Session | 2027-01-15 | London, GB | [↗](https://lu.ma/u5xqfc33) |
+| Workshop: Writing as Medicine with Annie May Rice | 2027-01-15 | London, GB | [↗](https://lu.ma/oofvzy4e) |
+| GORILLAZ x WE ARE REWIND RELEASE PARTY | 2027-01-15 | London, GB | [↗](https://lu.ma/mgrha7pb) |
 | House London! #4 \| Data Hackathon | 2027-01-16 | London, GB | [↗](https://lu.ma/47pikxpr) |
 | AI For AHPs Career Workshops | 2027-01-16 | London, GB | [↗](https://lu.ma/oi66dhba) |
 | Vision Board 2027 & Coffee | 2027-01-16 | London, GB | [↗](https://lu.ma/dwznwke2) |
@@ -181,6 +194,8 @@
 | Off The Rail | 2027-01-16 | London, GB | [↗](https://lu.ma/fgwvlizm) |
 | Good Fingers v1 | 2027-01-16 | London, GB | [↗](https://lu.ma/szgry230) |
 | Jigsaw & Gist Puzzle Social | 2027-01-16 | London, GB | [↗](https://lu.ma/62dqof1j) |
+| ALO RUNNERS CLUB: ALO REGENT STREET | 2027-01-16 | London, GB | [↗](https://lu.ma/kio2yz4k) |
+| ALO RUNNERS CLUB: ALO WESTBOURNE GROVE | 2027-01-16 | London, GB | [↗](https://lu.ma/oyb4lnym) |
 | 3k Walk & 5k Run \| SARC \| Bae HQ | 2027-01-17 | London, GB | [↗](https://lu.ma/baesarc5) |
 | AI Safety Walk #2: Kensington Gardens | 2027-01-17 | London, GB | [↗](https://lu.ma/59m902bq) |
 | Make Your Mark: An Introspective 3D Design Workshop ✨ | 2027-01-17 | London, GB | [↗](https://lu.ma/86dqsuh0) |
@@ -191,6 +206,8 @@
 | Lana Citron : A Creative Writing Workshop | 2027-01-17 | London, GB | [↗](https://lu.ma/kya0akc7) |
 | Run, Connect & Coffee: femella x Sunday’s Pace | 2027-01-17 | London, GB | [↗](https://lu.ma/e7oh6ppt) |
 | Writer’s Panel & Workshop - Read And Reflect Club x Reading Salon For Ruminators | 2027-01-17 | London, GB | [↗](https://lu.ma/pt39ugp0) |
+| Mindful Calligraphy Workshop \| January, Shepherds Bush | 2027-01-17 | London, GB | [↗](https://lu.ma/lt6myc94) |
+| 17 Jan · New Year’s Reset · Immersive Art × Sculpt Ballet | 2027-01-17 | London, GB | [↗](https://lu.ma/zfb5984g) |
 | Split the G - Happy Hour | 2027-01-18 | London, GB | [↗](https://lu.ma/byhzne6p) |
 | BB @ WeWork | 2027-01-18 | London, GB | [↗](https://lu.ma/yk5fchx5) |
 | Livery Wine Tasting | 2027-01-18 | London, GB | [↗](https://lu.ma/qse3enw3) |
@@ -285,6 +302,7 @@
 | NextGen Data 2027 | 2027-03-17 to 2027-03-18 | London | [↗](https://dev.events/conferences/next-gen-data-2027-qkt-wfry) |
 | European Chatbot and Conversational AI Summit 2027 | 2027-03-17 to 2027-03-18 | Edinburgh, United Kingdom | [↗](https://theeuropeanchatbot.com/) |
 | SREday London 2027 Q1 | 2027-03-18 | London (UK) | [↗](https://sreday.com/2027-london-q1/) |
+| Advertising Week Europe 2027 | 2027-03-22 to 2027-03-24 | London, United Kingdom | [↗](https://advertisingweek.com/aweurope-2027/pick-your-access/) |
 | Ai Vision World Forum London 2027 | 2027-03-26 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/ai-vision-world-forum-london-2027-tickets-1992246170927) |
 | Underwater Innovations: Elementz × GDG on Campus Aberdeen Hackathon \| £1,000 in Prizes | 2027-04-10 | Aberdeen, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-aberdeen-aberdeen-scotland-presents-underwater-innovations-elementz-x-gdg-on-campus-aberdeen-hackathon-ps1000-in-prizes/) |
 | QCon London 2027 | 2027-04-13 to 2027-04-16 | London | [↗](https://dev.events/conferences/q-con-london-2027-n0biwqkj) |

@@ -71,7 +71,4 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | The Enterprise Tech, Cloud & AI Expo | 2027-11-09 to 2027-11-10 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/the-enterprise-tech-cloud-ai-expo-tickets-2002390864980) |
 | Sydney Tech Expo | 2027-11-09 to 2027-11-10 | Sydney, NS, AU | [↗](https://allevents.in/sydney/sydney-tech-expo/80002110594497) |
 | GopherConAU 2027 | 2027-11-10 to 2027-11-12 | Sydney (Australia) | [↗](https://gophercon.com.au/) |
-| Sydney Tech Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/9rky9wzo) |
-| Sydney Founders Pickleball | 2026-12-22 | Sydney, AU | [↗](https://lu.ma/dglcd16x) |
-| Weekly Wednesday She Run Fun | 2026-12-22 | Sydney | [↗](https://lu.ma/ooc8u789) |
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |

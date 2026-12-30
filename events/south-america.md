@@ -23,4 +23,3 @@ Developer conferences and community events across South America. [Back to the di
 | Testear.la 2027 | 2027-09-09 | Buenos Aires (Argentina) | [↗](https://www.testear.la/) |
 | DevFest Belo Horizonte | 2027-11-27 | Belo Horizonte, Brazil | [↗](https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-devfest-belo-horizonte-3/) |
 | DevFest Chimbote 2026 | 2026-12-26 | Chimbote, Peru | [↗](https://gdg.community.dev/events/details/google-gdg-chimbote-presents-devfest-chimbote-2026/) |
-| Thinking Days #2: De la pizarra al código | 2026-12-22 | Quito, Ecuador | [↗](https://gdg.community.dev/events/details/google-gdg-quito-presents-thinking-days-2-de-la-pizarra-al-codigo/) |

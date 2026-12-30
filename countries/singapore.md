@@ -1,10 +1,9 @@
 # Developer Events in Singapore
 
-213 upcoming events. [Back to the full directory](../README.md)
+216 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| dinner together, 10% Off 🍜 \| ikas.sg x La Saigon Cafe | 2026-12-29 | Singapore, SG | [↗](https://lu.ma/h6tu2nvc) |
 | FinanceLah AI Sharing | 2026-12-30 | Singapore, SG | [↗](https://lu.ma/84242v85) |
 | Grok Bot Live Demo: Delegate Your Admin to AI Teammates | 2026-12-30 | Singapore, SG | [↗](https://lu.ma/grokbot-demo-30dec) |
 | Glow Up | 2026-12-30 | Singapore, SG | [↗](https://lu.ma/dyvg1yfx) |
@@ -66,6 +65,7 @@
 | Meditation for Wellbeing | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/6jgn8m81) |
 | The New Rules of AI Discovery: AEO & ChatGPT Ads (for Product Owners and Marketers) | 2027-01-11 | Singapore, SG | [↗](https://lu.ma/u7hq2iaj) |
 | n8n Asia Tour: Meet the n8n Team & Singapore Community Event | 2027-01-11 | Singapore, SG | [↗](https://lu.ma/n8n-chj4) |
+| Use cases in practice: find the automation in your own work \| Singapore | 2027-01-11 | Singapore, SG | [↗](https://lu.ma/n8n-1gl0) |
 | Qoder Beyond Coding AI Hackathon | 2027-01-12 | Singapore, SG | [↗](https://lu.ma/Qoderhack) |
 | Singapore AI & Robotics Demo Night (Jan 2027) | 2027-01-12 | Singapore, SG | [↗](https://lu.ma/jgu55wen) |
 | [The Bridge Series 4] The Art Of Spotting Trends Before Everyone Else | 2027-01-12 | Singapore, SG | [↗](https://lu.ma/klrz1uzt) |
@@ -97,6 +97,7 @@
 | RW Hour \| Reflect, Reconnect & Look Ahead | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/usshzeej) |
 | The 3Cs: "Compassion, Connection & Community" Peer-led conversations on ADHD, Autism & AuDHD | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/ov2t3etp) |
 | The Future of Business Finance: Scaling with AI | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/5v367l1q) |
+| Mindful Run Club | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/2magk7dv) |
 | SMU FinLit Carnival 2027 Pre-Registration | 2027-01-15 | Singapore, SG | [↗](https://lu.ma/t4na63fw) |
 | Singapore-Japan Fast Track Pitch 2026 | 2027-01-15 | Singapore, SG | [↗](https://lu.ma/xr5y2h9c) |
 | Right Talent, Right Reskilling (FREE PILOT WORKSHOP) | 2027-01-15 | Singapore, SG | [↗](https://lu.ma/c3b6hqjb) |
@@ -124,6 +125,7 @@
 | 如见你 PART 2 | 2027-01-20 | Singapore, SG | [↗](https://lu.ma/p7telmm0) |
 | Hermes AI Agent Night - OpenBuilder & Google Deepmind | 2027-01-20 | Singapore, SG | [↗](https://lu.ma/zimn1vd3) |
 | The Way Forward for Digital Assets - Hong Kong & Singapore, Risk and Resilience & Networking with Snacks | 2027-01-20 | Singapore, SG | [↗](https://lu.ma/4ux7xxfa) |
+| 如见你 Afternoon Pt 2 Open Lvl | 2027-01-20 | Singapore, SG | [↗](https://lu.ma/pnb6f47n) |
 | AI X GPU Pre Summit : AI leaders Connect Singapore | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/ifhrbtn4) |
 | Founders Table Tech x Startup Meet | 2027-01-21 | Singapore, SG | [↗](https://www.eventbrite.com/e/founders-table-tech-x-startup-meet-tickets-2003568366920) |
 | Tech Career Roundtable x Startup Networking | 2027-01-21 | Singapore, SG | [↗](https://www.eventbrite.com/e/tech-career-roundtable-x-startup-networking-tickets-2004547112374) |
@@ -155,6 +157,7 @@
 | The Planet of the Microbes \| A Lecture on Microbiomes, over Drinks | 2027-01-27 | Singapore, SG | [↗](https://lu.ma/kv1mubwh) |
 | 如见你 PART 3 | 2027-01-27 | Singapore, SG | [↗](https://lu.ma/rfugfp58) |
 | Agentic Marketers Meetup - Second Edition | 2027-01-27 | Singapore, SG | [↗](https://lu.ma/5aqtmh2z) |
+| 如见你 Afternoon Pt 3 Open Lvl | 2027-01-27 | Singapore, SG | [↗](https://lu.ma/d4rlbp1b) |
 | Terra Goddesses \| Love, Written Down: Estate Planning as an Act of Care | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/flkgbdj6) |
 | Claude Impact Lab Singapore: Build Agentic AI for Greener Public Buildings | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/83a2sbfn) |
 | Nerd Out №03 · Physical AI, In Orbit | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/etnnvc1a) |

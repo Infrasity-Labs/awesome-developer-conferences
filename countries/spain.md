@@ -4,15 +4,15 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Taller de Liquid Galaxy y robótica con Gemini | 2026-12-29 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-taller-de-liquid-galaxy-y-robotica-con-gemini/) |
-| Liquid Galaxy Agentic AI  skill contest | 2026-12-29 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-liquid-galaxy-agentic-ai-skill-contest/) |
 | Video edition: Devfest Lleida 2026, Intel.ligència Artesanal, 13a edición, by GDG Lleida Creators Studio | 2026-12-30 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-video-edition-devfest-lleida-2026-intelligencia-artesanal-13a-edicion-by-gdg-lleida-creators-studio/) |
+| Taller de Liquid Galaxy y robótica con Gemini | 2027-01-04 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-taller-de-liquid-galaxy-y-robotica-con-gemini/) |
 | ICE Barcelona 2027 | 2027-01-18 to 2027-01-20 | Barcelona | [↗](https://dev.events/conferences/ice-barcelona-2027-unbobjmz) |
 | Liquid Galaxy GSoC 2027 project ideas presentation | 2027-01-20 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-liquid-galaxy-gsoc-2027-project-ideas-presentation/) |
 | Bases de datos sin miedo y robots que razonan con Gemini | 2027-01-20 | Madrid, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-madrid-presents-bases-de-datos-sin-miedo-y-robots-que-razonan-con-gemini/) |
 | ADK workshop for the Liquid Galaxy community, by Google Developer Expert Victor Sanchez | 2027-01-21 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-adk-workshop-for-the-liquid-galaxy-community-by-google-developer-expert-victor-sanchez/) |
 | Devopsdays Vitoria | 2027-01-23 | Vitoria (Spain) | [↗](https://devopsdays.org/events/2027-vitoria) |
 | Integrated Systems Europe (ISE) 2027 | 2027-02-02 to 2027-02-05 | Barcelona, Spain | [↗](https://www.iseurope.org) |
+| Know How S01 - Hackathons | 2027-02-04 | Ourense, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-ourense-presents-know-how-s01-hackathons/) |
 | Ask US Anything about Liquid Galaxy and GSoC, session 2 | 2027-02-06 | Lleida, Spain | [↗](https://gdg.community.dev/events/details/google-gdg-lleida-presents-ask-us-anything-about-liquid-galaxy-and-gsoc-session-2/) |
 | Global Power Platform Bootcamp Barcelona 2027 | 2027-02-19 to 2027-02-20 | Barcelona (Spain) | [↗](https://powerplatformbcn.cat) |
 | Global AI Bootcamp 2027 | 2027-02-20 | Castelló de la Plana (Spain) | [↗](https://www.globalaicastellon.es/) |

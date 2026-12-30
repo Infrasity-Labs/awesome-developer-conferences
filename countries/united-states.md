@@ -1,6 +1,6 @@
 # Developer Events in United States
 
-694 upcoming events. [Back to the full directory](../README.md)
+721 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -8,18 +8,7 @@
 | Enterprise AI Agents with MCP, Tools and Human Approval | 2026-11-28 to 2027-08-28 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/enterprise-ai-agents-with-mcp-tools-and-human-approval/100002003559115248) |
 | Model-Based Systems Engineering with SysML | 2026-11-28 to 2027-08-28 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/model-based-systems-engineering-with-sysml/100002003559666898) |
 | OSINT for Cybersecurity and Threat Intelligence | 2026-11-28 to 2027-08-28 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/osint-for-cybersecurity-and-threat-intelligence/100002003559731090) |
-| Morning Grind: Founder Coffee Drop-In | 2026-12-29 | Grand Rapids, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-grand-rapids-presents-morning-grind-founder-coffee-drop-in-2026-12-29/) |
-| Toronto AI, Startups, Tech & Finance Networking Event | 2026-12-29 | Toronto, ON, CA | [↗](https://allevents.in/toronto/toronto-ai-startups-tech-and-finance-networking-event/100002005923795069) |
 | International Conference on AI-Driven Digital Health in Humanitarian Crisis | 2026-12-29 to 2026-12-30 | Toronto, ON, CA | [↗](https://allevents.in/toronto/international-conference-on-ai-driven-digital-health-in-humanitarian-crisis/200031175013702) |
-| FEYZA ALTUN in New York \| Book Talk & Signing | 2026-12-29 | New York, US | [↗](https://lu.ma/ae6q8k6b) |
-| Reading Rhythms Harlem: December 29th | 2026-12-29 | New York, US | [↗](https://lu.ma/reading-kiuv) |
-| WIP SF End of year picnic | 2026-12-29 | San Francisco, US | [↗](https://lu.ma/15voljry) |
-| Guided Meditation | 2026-12-29 | New York, US | [↗](https://lu.ma/6ilsgsue) |
-| THE OTHER PLANS: Queer Movie Night - The Debut in 35mm | 2026-12-29 | New York, US | [↗](https://lu.ma/7azed6mn) |
-| GDG San Jose Year-End Virtual Roundtable | 2026-12-29 | San Jose, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-san-jose-presents-gdg-san-jose-year-end-virtual-roundtable/) |
-| Chinese / HK Mahjong on the Upper West Side! | 2026-12-29 | New York, US | [↗](https://lu.ma/gsuchapa) |
-| Cake Decorating Workshop 🍰 | 2026-12-29 | New York, US | [↗](https://lu.ma/maayans-uacf) |
-| Mosaic Pottery Workshop | 2026-12-29 | New York, US | [↗](https://lu.ma/maayans-78n9) |
 | Cyber Security with AI – Free Demo \| Ethical Hacking & Security Training | 2026-12-30 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/cyber-security-with-ai-free-demo-ethical-hacking-and-security-training/100002008029453149) |
 | Ghana Tech Summit - 2026 Ai Edition | 2026-12-30 | New York, NY, US | [↗](https://allevents.in/new-york/ghana-tech-summit-2026-ai-edition/100001362903052719) |
 | Tech and Business Networking \| Elevating Your Potential - Toronto | 2026-12-30 | Toronto, ON, CA | [↗](https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-toronto-tickets-2002471404877) |
@@ -36,6 +25,8 @@
 | Run into 2027 | 2026-12-30 | New York, US | [↗](https://lu.ma/o9su0ydv) |
 | Evening Meditation | 2026-12-30 | New York, US | [↗](https://lu.ma/95s0i2ti) |
 | Milo’s AI Coffee Club \| San Francisco | 2026-12-30 | San Francisco, us | [↗](https://www.meetup.com/milos-ai-meetups/events/317871521/) |
+| Free Morning Coworking | 2026-12-30 | San Francisco, US | [↗](https://lu.ma/usecorgi-eonk) |
+| Communi-tea & Open Day @ Apollo Innovation Commons | 2026-12-30 | San Francisco, US | [↗](https://lu.ma/f5vuzp2o) |
 | Small Business AI Clinic: Prompting & Automation Lab (Virtual) | 2026-12-31 | Baltimore, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-baltimore-presents-small-business-ai-clinic-prompting-amp-automation-lab-virtual-2026-12-31/) |
 | Romanian Tech in SF - Last One Of 2026 Drinks & Chat | 2026-12-31 | San Francisco, US | [↗](https://lu.ma/45ylkaih) |
 | SASS DANCE CLASS | 2026-12-31 | San Francisco, US | [↗](https://lu.ma/mbv0mggp) |
@@ -47,6 +38,7 @@
 | 2027 Moodboarding + Tarot | 2026-12-31 | San Francisco, US | [↗](https://lu.ma/qeik3575) |
 | Cocoa & Cards at Corgi Cafe, Church Street 💌✍️ | 2026-12-31 | San Francisco, US | [↗](https://lu.ma/usecorgi-0wle) |
 | How to create a Zoo management web app | 2026-12-31 | San Francisco, us | [↗](https://www.meetup.com/live-premium-project/events/317793930/) |
+| 🏒Sea Lions vs Fleet!✨ | 2026-12-31 | San Francisco, US | [↗](https://lu.ma/28230t4i) |
 | Build with Gemma: 305 HackFiesta Miami Hackathon Edition January 2027 (Session A In-Person @ FIU - Date & Room TBD / Session B - Jan 1-31, 2027 - Virtual Asynchronous) \| Build W AI | 2027-01-01 | Miami, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-florida-international-university-presents-build-with-gemma-305-hackfiesta-miami-hackathon-edition-january-2027-session-a-in-person-fiu-date-amp-room-tbd-session-b-jan-1-31-2027-virtual-asynchronous-build-w-ai/) |
 | Google Developers Group - Virginia Beach Social @ Smartmouth Every 1st Fri | 2027-01-01 | Virginia Beach, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-virginia-beach-presents-google-developers-group-virginia-beach-social-smartmouth-every-1st-fri-2027-01-01/) |
 | Sober New Year's Eve Party 2027 | 2027-01-01 | San Francisco, US | [↗](https://lu.ma/wlalspjj) |
@@ -69,6 +61,9 @@
 | New Year's Eve Meditation & Ceremony | 2027-01-01 | New York, US | [↗](https://lu.ma/three-2rw6) |
 | Creating an Instagram Service in Django | 2027-01-01 | San Francisco, us | [↗](https://www.meetup.com/live-premium-project/events/317796584/) |
 | How to create a city builder game | 2027-01-01 | San Francisco, us | [↗](https://www.meetup.com/live-premium-project/events/317795293/) |
+| A LAS DOCE \| New Year’s Eve at GUAYARA | 2027-01-01 | New York, US | [↗](https://lu.ma/f4mf8wta) |
+| New Year's @ the New Museum | 2027-01-01 | New York, US | [↗](https://lu.ma/r1hnf1ht) |
+| DT AFTER HOURS NEW YORK | 2027-01-01 | New York, US | [↗](https://lu.ma/gtk8by6b) |
 | Gen AI & Agentic AI Course with Python | 2027-01-02 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/gen-ai-and-agentic-ai-course-with-python/80002803717870) |
 | Bouquet Making Workshop | 2027-01-02 | New York, US | [↗](https://lu.ma/4ui8quar) |
 | 2026 in Review: What Google Shipped in AI, and What We Built with It | 2027-01-02 | Providence, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-providence-presents-2026-in-review-what-google-shipped-in-ai-and-what-we-built-with-it/) |
@@ -83,6 +78,7 @@
 | 7k Dim Sum - Jan. 2 | 2027-01-02 | New York, US | [↗](https://lu.ma/bo9eduld) |
 | Pilattes New Year Class - Launch Party: Pilates, Lattes and Networking | 2027-01-02 | New York, US | [↗](https://lu.ma/43xeoltg) |
 | New Years Vision Board 🪩 | 2027-01-02 | New York, US | [↗](https://lu.ma/kw8k8ber) |
+| Bonjour Girls in NYC - 2027新年 Life Coach 人生教练小聚 ☕️ | 2027-01-02 | New York, US | [↗](https://lu.ma/bonjour-lwfr) |
 | PLAYWRIGHT WITH AI AUTOMATIO TESTING COURSE - FREE DEMO | 2027-01-03 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/playwright-with-ai-automatio-testing-course-free-demo-tickets/80003192062519) |
 | First Sundays January | 2027-01-03 | San Francisco, US | [↗](https://lu.ma/alchemy-0mre) |
 | Manifesting Motherlode: A Sims Vision Board Party – Sponsored by The Sims (Day 2) | 2027-01-03 | New York, US | [↗](https://lu.ma/dt7he041) |
@@ -96,6 +92,7 @@
 | Kirtan with Anthony | 2027-01-03 | San Francisco, US | [↗](https://lu.ma/iahycb4q) |
 | Stoicism, Epictetus Discourses: The Power That No One Can Take Away From You | 2027-01-03 | New York, US | [↗](https://lu.ma/ocnv5tfg) |
 | Weekly Walk | 2027-01-03 | New York, US | [↗](https://lu.ma/bn8uwemg) |
+| Gen AI Testing Training – Learn to Test Generative AI Applications | 2027-01-04 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/gen-ai-testing-training-learn-to-test-generative-ai-applications-tickets/80002548168606) |
 | YC W27 Welcome Party | 2027-01-04 | San Francisco, US | [↗](https://lu.ma/3p1ez3sw) |
 | NYC Backgammon Tournament - read details | 2027-01-04 | New York, US | [↗](https://lu.ma/xhb8qcay) |
 | Craft Night - Garden of Memory | 2027-01-04 | New York, US | [↗](https://lu.ma/8h85atg4) |
@@ -105,6 +102,9 @@
 | A Vision Board & Future Self Workshop ✨ | 2027-01-04 | New York, US | [↗](https://lu.ma/girlswho-vkkm) |
 | media theory reading circle | 2027-01-04 | San Francisco, US | [↗](https://lu.ma/coapydam) |
 | Micro Monday's Coworking | 2027-01-04 | New York, US | [↗](https://lu.ma/5i07vi91) |
+| NYC Vision Board Night - Soundtrack Your 2027 | 2027-01-04 | New York, US | [↗](https://lu.ma/2v6ohmfy) |
+| 3D Printing 101 | 2027-01-04 | New York, US | [↗](https://lu.ma/c4r93alz) |
+| Cake Decorating Workshop 🍰 | 2027-01-04 | New York, US | [↗](https://lu.ma/maayans-wyc9) |
 | Ai.GNITE India's First STUDENT CONFERENCE - HYDERABAD | 2027-01-05 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/aignite-indias-first-student-conference-hyderabad/200031159592101) |
 | FC SF • Founders Run & Coffee! | 2027-01-05 | San Francisco, US | [↗](https://lu.ma/2opylbqn) |
 | Invest in Your Future, Invest in Suwon \| San Francisco | 2027-01-05 | San Francisco, US | [↗](https://lu.ma/z92mzkqm) |
@@ -154,6 +154,8 @@
 | The Future Of Compilers And Programming Languages (Session 5) | 2027-01-06 | San Francisco, US | [↗](https://lu.ma/qxsey4fi) |
 | The Breakfast: Founders and Business Owners Discuss What They Are Changing About Sales in 2027 | 2027-01-06 | New York, US | [↗](https://lu.ma/pmai2gi9) |
 | letters for later: a new year's letter to future you | 2027-01-06 | New York, US | [↗](https://lu.ma/6gzusrzo) |
+| That Math Show - Grandmaster Art Benjamin | 2027-01-06 | New York, US | [↗](https://lu.ma/nyc-so8o) |
+| The Fishbowl: NYC Health Tech Think Tank | 2027-01-06 | New York, US | [↗](https://lu.ma/yw9mwf4t) |
 | Utah Flutter Meetup | 2027-01-07 | Lindon, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-lindon-presents-utah-flutter-meetup-2027-01-07/) |
 | Tech Networking Event by Startup Valley in Toronto | 2027-01-07 | Toronto, ON, CA | [↗](https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-in-toronto-tickets-2002610057591) |
 | AI & Tech Networking Event in Toronto by Startup Valley | 2027-01-07 | Toronto, ON, CA | [↗](https://www.eventbrite.com/e/ai-tech-networking-event-in-toronto-by-startup-valley-tickets-2003703264402) |
@@ -186,6 +188,11 @@
 | Open House at Fat Cat Fab Lab | 2027-01-07 | New York, US | [↗](https://lu.ma/789u9j2j) |
 | Building an AI-native startup | 2027-01-07 | New York, US | [↗](https://lu.ma/pqsxo6fy) |
 | [SOLD OUT] Imagine Space #4: Free Office Day at ImagineArt SF | 2027-01-07 | San Francisco, US | [↗](https://lu.ma/77aoqu4r) |
+| Beyond CSI: What Bones Reveal About Life and Death | 2027-01-07 | San Francisco, US | [↗](https://lu.ma/ck9zmnwg) |
+| The New York Philosophy Club: Columbus Circle with Rebecca Goldstein | 2027-01-07 | New York, US | [↗](https://lu.ma/d5e79214) |
+| Super Intelligence Creators Circle New York (Online) | 2027-01-07 | New York, US | [↗](https://lu.ma/da6nfl45) |
+| Mosaic Pottery Workshop | 2027-01-07 | New York, US | [↗](https://lu.ma/cb3jfbhq) |
+| YOU ARE THE ART & Тайный Санта в EVA CLUB NY | 2027-01-07 | New York, US | [↗](https://lu.ma/lonhm5d3) |
 | Secure Your Code with AI: Automating Security Testing with Pytest, Semgrep & Google Antigravity | 2027-01-08 | Bethesda, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-bethesda-presents-secure-your-code-with-ai-automating-security-testing-with-pytest-semgrep-amp-google-antigravity/) |
 | The AI Briefing by Startup Grind: Measing Enterprise AI ROI | 2027-01-08 | New York City, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-new-york-city-presents-the-ai-briefing-by-startup-grind-measing-enterprise-ai-roi/) |
 | Cooking with Workato | 2027-01-08 | San Francisco, US | [↗](https://lu.ma/tb8rxyv9) |
@@ -225,8 +232,13 @@
 | Critical Tech Founder Co-Working Day at Rho | 2027-01-08 | New York, US | [↗](https://lu.ma/c2fm-udl2) |
 | Mama Meetup | 2027-01-08 | New York, US | [↗](https://lu.ma/vwjx9xvl) |
 | Chief Vibes Officers: After Hours | 2027-01-08 | San Francisco, US | [↗](https://lu.ma/hkecrnf5) |
+| Attune NXT Flow Cytometer Training | 2027-01-08 | San Francisco, US | [↗](https://lu.ma/vgxi8kin) |
+| NYC Podcasters Happy Hour | 2027-01-08 | New York, US | [↗](https://lu.ma/3djn8hqv) |
+| Coworking Fridays | 2027-01-08 | New York, US | [↗](https://lu.ma/157euvjp) |
+| Monk Fridays: Tea, Chat & Meditation | 2027-01-08 | New York, US | [↗](https://lu.ma/p01lklse) |
 | AI Marketing Circle: 4th Edition | 2027-01-09 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/ai-marketing-circle-4th-edition-tickets/80002612052019) |
 | Happy New Agentic Year! | 2027-01-09 | Bengaluru, KA, IN | [↗](https://allevents.in/bengaluru/happy-new-agentic-year/4700031380056714) |
+| Global Startups Club \| Startup Networking Hyderabad \| 9 January 2027 | 2027-01-09 | Hyderabad, TS, IN | [↗](https://allevents.in/hyderabad/global-startups-club-startup-networking-hyderabad-9-january-2027/80004620288176) |
 | In the Mix | 2027-01-09 | San Francisco, US | [↗](https://lu.ma/INTHEMIX) |
 | Byteport Poker Night: Founders & Engineers | 2027-01-09 | San Francisco, US | [↗](https://lu.ma/byteport-e1m6) |
 | "Humanity Broke Its Superpower; There’ll Be Hell To Pay" with Robin Hanson | 2027-01-09 | San Francisco, US | [↗](https://lu.ma/the-2q1q) |
@@ -267,6 +279,12 @@
 | Meet up Drinks Date - Ladies in their 20s | 2027-01-09 | New York, US | [↗](https://lu.ma/gwq4ie0p) |
 | Singles Someday Bowling Night | 2027-01-09 | New York, US | [↗](https://lu.ma/someday-pxsc) |
 | Prenatal Meetup ☕ | 2027-01-09 | New York, US | [↗](https://lu.ma/u8eqdpyf) |
+| Richmond Neighborhood Clean Up | 2027-01-09 | San Francisco, US | [↗](https://lu.ma/qp74grb4) |
+| BAD Collective Game Devs Gathering | 2027-01-09 | San Francisco, US | [↗](https://lu.ma/mqa0sis1) |
+| The Astrology Vision Board Workshop | 2027-01-09 | San Francisco, US | [↗](https://lu.ma/w2oyk1ju) |
+| Rocky Runners: 5K to kick off the New Year! | 2027-01-09 | New York, US | [↗](https://lu.ma/ch9aaqtt) |
+| Mimosas & Mahjong Club: Hong Kong Style | 2027-01-09 | New York, US | [↗](https://lu.ma/thirsty-6gw9) |
+| ARC Robot Fight: NYC Championship Grand Final \| The NinjaTrader Cup | 2027-01-09 | New York, US | [↗](https://lu.ma/arc-final-nyc) |
 | Women in Product Tri-Valley: Growth Circle Kickoff | 2027-01-10 | Dublin, US | [↗](https://lu.ma/t8yndt5k) |
 | Singularity Sundays: AI Happy Hour | 2027-01-10 | Lansing, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-lansing-presents-singularity-sundays-ai-happy-hour-2/) |
 | Innovation X Health: The Last Mile of AI Transformation | 2027-01-10 | San Francisco, CA, US | [↗](https://allevents.in/san-francisco/innovation-x-health-the-last-mile-of-ai-transformation/4700031302687546) |
@@ -350,6 +368,8 @@
 | Boston Common at JPM: Work & Meeting Space | 2027-01-11 | San Francisco, US | [↗](https://lu.ma/yrhgrzoq) |
 | Investors meet Lifesciences CVC's/VC's/Angels/Family Offices @ JPM | 2027-01-11 | San Francisco, US | [↗](https://lu.ma/q8mgz0lo) |
 | Ecommerce Executive Dinner During NRF - Soho, New York | 2027-01-11 | New York, NY, US | [↗](https://allevents.in/new-york/ecommerce-executive-dinner-during-nrf-soho-new-york/4700031302437732) |
+| Consumer Dawn Patrol | 2027-01-11 | San Francisco, US | [↗](https://lu.ma/fqalwxyy) |
+| Healthcare & Accessibility Accelerator Demo Day by MVMT Ventures & FoundersBoost (JPM) | 2027-01-11 | San Francisco, US | [↗](https://lu.ma/hcademoday) |
 | Gemini Audio Sprint: Startup Edition | 2027-01-12 | Bengaluru, KA, IN | [↗](https://allevents.in/bengaluru/gemini-audio-sprint-startup-edition/4700031360439422) |
 | 4th Net-Zero Data Centre Summit Europe | 2027-01-12 to 2027-01-13 | Berlin, BE, DE | [↗](https://allevents.in/berlin/4th-net-zero-data-centre-summit-europe/200031000345831) |
 | Berlin AI: Agents in Action | 2027-01-12 | Berlin, BE, DE | [↗](https://allevents.in/berlin/berlin-ai-agents-in-action/4700031368612254) |
@@ -396,6 +416,8 @@
 | Breakfast Club: Scaling AI Safely in Healthcare (JPM Week Edition) | 2027-01-12 | San Francisco, CA, US | [↗](https://allevents.in/san-francisco/breakfast-club-scaling-ai-safely-in-healthcare-jpm-week-edition/4700031368912707) |
 | Pharma in silica Private Investor Briefing - San Francisco | 2027-01-12 | San Francisco, US | [↗](https://lu.ma/PharmainsilicaCA) |
 | FOUNDER BREAKFAST - Rise & Raise by Seed2Table | 2027-01-12 | San Francisco, US | [↗](https://lu.ma/2hbfvva6) |
+| JPM Week 2026: Superintelligence in the Lab: What Evals and Data Are We Still Missing? | 2027-01-12 | San Francisco, US | [↗](https://lu.ma/h3a0dqi8) |
+| Healthcare Abundance Happy Hour | 2027-01-12 | San Francisco, US | [↗](https://lu.ma/6f1b8n39) |
 | Tech and Business Networking \| Elevating Your Potential - Berlin | 2027-01-13 | Berlin, BE, DE | [↗](https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-berlin-tickets-1999293856745) |
 | Engineering and Business Networking \| Elevating Your Potential - Berlin | 2027-01-13 | Berlin, BE, DE | [↗](https://www.eventbrite.com/e/engineering-and-business-networking-elevating-your-potential-berlin-tickets-1999293867778) |
 | JDIX x Q2BI \| JPM 2027 Clinical AI & Data Forum | 2027-01-13 | San Francisco, CA, US | [↗](https://allevents.in/san-francisco/jdix-x-q2bi-jpm-2027-clinical-ai-and-data-forum/4700031282150818) |
@@ -466,6 +488,7 @@
 | WE3 Canada AI Summit 2027 | 2027-01-18 | Toronto, ON, CA | [↗](https://www.eventbrite.com/e/we3-canada-ai-summit-2027-tickets-1993918474833) |
 | AI Builders Berlin - Jan 19 | 2027-01-19 | Berlin, BE, DE | [↗](https://allevents.in/berlin/ai-builders-berlin-jan-19/100002006499926293) |
 | GDG Monthly Build Night! | 2027-01-19 | Ocala, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-ocala-presents-gdg-monthly-build-night-2027-01-19/) |
+| Tech & Startup Networking Mixer in Toronto: Founders & Engineers | 2027-01-19 | Toronto, ON, CA | [↗](https://allevents.in/toronto/tech-and-startup-networking-mixer-in-toronto-founders-and-engineers/100002004810954533) |
 | New York AI, Tech & Finance Networking Event | 2027-01-20 | New York, NY, US | [↗](https://allevents.in/new-york/new-york-ai-tech-and-finance-networking-event/100002004586028774) |
 | Toronto AI, Tech & Finance Networking Event | 2027-01-20 | Toronto, ON, CA | [↗](https://allevents.in/toronto/toronto-ai-tech-and-finance-networking-event/100002004586043819) |
 | Operator to Builder: Practical AI for Ontario Business Leaders | 2027-01-20 | Toronto, ON, CA | [↗](https://www.eventbrite.com/e/operator-to-builder-practical-ai-for-ontario-business-leaders-tickets-2005654379239) |
@@ -495,6 +518,7 @@
 | Startup Grind Boston Fireside: Building Human-Centered Digital Security, Gabrielle Brown on Colorantí | 2027-01-26 | Boston, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-boston-presents-startup-grind-boston-fireside-building-human-centered-digital-security-gabrielle-brown-on-coloranti/) |
 | Tech Happy Hour.  Let's connect in the New Year! | 2027-01-28 | Miami, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-miami-presents-tech-happy-hour-lets-connect-in-the-new-year/) |
 | Lunch and Learn - Android Development | 2027-01-28 | Columbia, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-columbia-presents-lunch-and-learn-android-development-2027-01-28/) |
+| Morning Grind: Founder Coffee Drop-In | 2027-01-28 | Grand Rapids, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-grand-rapids-presents-morning-grind-founder-coffee-drop-in-2027-01-28/) |
 | Agents & APIs Hackathon - Postman x Anthropic | 2027-01-29 | San Francisco, CA | [↗](https://luma.com/anthropic-postman-SF-hackathon) |
 | PNSQC 2027 Free QA Workshop Day | 2027-01-29 | Portland, us | [↗](https://www.meetup.com/pnw-software-quality-professionals-pnsqc/events/317758558/) |
 | Tech Happy Hour by Startup Grind | 2027-01-29 | New York City, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-new-york-city-presents-tech-happy-hour-by-startup-grind-9/) |
@@ -533,6 +557,7 @@
 | PlatformCon Live Day San Francisco | 2027-02-24 to 2027-02-25 | San Francisco | [↗](https://dev.events/conferences/platform-con-live-day-san-francisco-cysazoz) |
 | Apres-Cyber Slopes Summit 2027 | 2027-02-24 to 2027-02-26 | Park City, UT (USA) | [↗](http://aprescyber.com) |
 | Startup Grind Global Pitch Battle Royale: Sacramento | 2027-02-24 | Sacramento, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-sacramento-presents-startup-grind-global-pitch-battle-royale-sacramento/) |
+| Startup Grind Global Pitch Battle Royale: San Jose | 2027-02-24 | San Jose, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-san-jose-presents-startup-grind-global-pitch-battle-royale-san-jose/) |
 | The MarTech Summit Berlin 2027 | 2027-02-25 | Berlin, BE, DE | [↗](https://allevents.in/berlin/the-martech-summit-berlin-2027-tickets/80003184076839) |
 | PLATFORMday NYC 2027 Q1 | 2027-02-25 | New York, NY (USA) | [↗](https://platformday.com/2027-nyc-q1/) |
 | Startup Grind Frisco Presents Pitch Battle Royale 2027 (Virtual) | 2027-02-25 | Frisco, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-frisco-presents-startup-grind-frisco-presents-pitch-battle-royale-2027-virtual/) |
@@ -578,6 +603,7 @@
 | SmartStay Innovations Expo: Revolutionizing Hotel Rooms with Eco-Smart Tech | 2027-03-20 | Toronto, ON, CA | [↗](https://www.eventbrite.com/e/smartstay-innovations-expo-revolutionizing-hotel-rooms-with-eco-smart-tech-tickets-1985612913676) |
 | Berlin Big Business Tech & Entrepreneur Professional Networking Soiree | 2027-03-22 | Berlin, BE, DE | [↗](https://www.eventbrite.com/e/berlin-big-business-tech-entrepreneur-professional-networking-soiree-tickets-944033508637) |
 | DrupalCon Orlando | 2027-03-22 to 2027-03-25 | Orlando | [↗](https://dev.events/conferences/drupal-con-orlando-feob7xp) |
+| Shoptalk Spring 2027 | 2027-03-22 to 2027-03-24 | Las Vegas, United States | [↗](https://spring.shoptalk.com/) |
 | JavaOne 2027 | 2027-03-23 to 2027-03-25 | Redwood City, CA (USA) | [↗](http://javaone.com) |
 | Product Operations Summit \| New York | 2027-03-24 to 2027-03-25 | New York | [↗](https://dev.events/conferences/product-operations-summit-new-york-shnvc1ul) |
 | Startup Mania III: The Ultimate Startup Pitch Tournament | 2027-03-24 | Chicago, United States of America | [↗](https://www.startupgrind.com/events/details/startup-grind-startup-mania-presents-startup-mania-iii-the-ultimate-startup-pitch-tournament/) |
@@ -648,6 +674,7 @@
 | Ekoparty Security Conference 2027 | 2027-05-14 to 2027-05-15 | Fort Lauderdale, FL (USA) | [↗](https://www.ekoparty.org/miami) |
 | BSidesDayton 2027 | 2027-05-15 | Dayton, OH (USA) | [↗](https://bsidesdayton.com/) |
 | DynamicsCon 2027 | 2027-05-17 to 2027-05-20 | Las Vegas | [↗](https://dev.events/conferences/dynamics-con-2027-f0jui7e5) |
+| AdExchanger Connect 2027 | 2027-05-18 to 2027-05-19 | Las Vegas, United States | [↗](https://accessintel.swoogo.com/adexchangerconnect27) |
 | 4th International Conference on Machine Learning, Artificial Intelligence & | 2027-05-24 to 2027-05-25 | Berlin, BE, DE | [↗](https://www.eventbrite.com/e/4th-international-conference-on-machine-learning-artificial-intelligence-tickets-1992276464536) |
 | The Data Science Conference® Chicago 2027 | 2027-05-27 to 2027-05-28 | Chicago | [↗](https://dev.events/conferences/the-data-science-conference-chicago-2027-5xaw6ocs) |
 | Build with Gemma: 305 HackShells Hackathon Edition June 2027 (Session A In-Person @ FIU - Date & Room TBD / Session B - Jun 1-30, 2027 - Virtual Asynchronous) \| Build W AI | 2027-06-01 | Miami, United States of America | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-florida-international-university-presents-build-with-gemma-305-hackshells-hackathon-edition-june-2027-session-a-in-person-fiu-date-amp-room-tbd-session-b-jun-1-30-2027-virtual-asynchronous-build-w-ai/) |

@@ -1,11 +1,9 @@
 # Developer Events in Indonesia
 
-12 upcoming events. [Back to the full directory](../README.md)
+10 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Designing Digital Interface with AI | 2026-12-29 | Semarang, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-dian-nuswantoro-semarang-indonesia-presents-designing-digital-interface-with-ai/) |
-| Study Jam #1 — Web Development: Your First Step into Web Development | 2026-12-29 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-surabaya-surabaya-indonesia-presents-study-jam-1-web-development-your-first-step-into-web-development/) |
 | Study Jam #1 — Artificial Intelligence: Your First Step into AI | 2026-12-30 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-surabaya-surabaya-indonesia-presents-study-jam-1-artificial-intelligence-your-first-step-into-ai/) |
 | Study Jam #1 — Artificial Intelligence: Discover the World of Artificial Intelligence | 2026-12-30 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-universitas-negeri-surabaya-surabaya-indonesia-presents-study-jam-1-artificial-intelligence-discover-the-world-of-artificial-intelligence/) |
 | 🧠🚀 Machine Learning Workshop is Around the Corner! | 2027-01-01 | Jawa Barat, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-binus-university-bandung-bandung-indonesia-presents-machine-learning-workshop-is-around-the-corner/) |

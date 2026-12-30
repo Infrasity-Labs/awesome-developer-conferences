@@ -1,14 +1,9 @@
 # Developer Events in India
 
-160 upcoming events. [Back to the full directory](../README.md)
+173 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Skill Boost Jams 2026: Virtual Masterclass 04 - Sense\|Connect\|Build (IoT Workshop) | 2026-12-29 | Chandigarh, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-chandigarh-university-chandigarh-india-presents-skill-boost-jams-2026-virtual-masterclass-04-senseconnectbuild-iot-workshop/) |
-| Firefly Board Game Night | 2026-12-29 | Bengaluru, IN | [↗](https://lu.ma/hjhbivef) |
-| SkillUp Jams 2026 \| Session 03: Building Multi-Agent Systems ft. Kanishk Tyagi | 2026-12-29 | Delhi, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-skillup-jams-2026-session-03-building-multi-agent-systems-ft-kanishk-tyagi/) |
-| ML 101: Before You Import Anything | 2026-12-29 | Kolkata, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-heritage-institute-of-technology-kolkata-india-presents-ml-101-before-you-import-anything/) |
-| SkillUp Jams 2026 \| Session 04: Building Multi-Agent Systems ft. Kanishk Tyagi | 2026-12-29 | Delhi, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-skillup-jams-2026-session-04-building-multi-agent-systems-ft-kanishk-tyagi/) |
 | Crack with Us- MIND YOUR BUSINESS | 2026-12-30 | Bengaluru, IN | [↗](https://lu.ma/ct15a5eg) |
 | HR Leaders Mixer - HSR, Bengaluru | 2026-12-30 | Bengaluru, IN | [↗](https://lu.ma/gty7zh7o) |
 | UI/UX Class 3: Basic Design Principles II | 2026-12-30 | Delhi, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-uiux-class-3-basic-design-principles-ii-1/) |
@@ -18,10 +13,14 @@
 | Beginner’s Guide to Open Source (#GSoC 2027) | 2026-12-30 | Noida, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-amity-university-noida-india-presents-beginners-guide-to-open-source-gsoc-2027/) |
 | SkillUp Jams 2026 \| Session 05: Mastering AI Agents ft. Gaurish Baliga | 2026-12-30 | Delhi, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-skillup-jams-2026-session-05-mastering-ai-agents-ft-gaurish-baliga/) |
 | GDG on Campus JIT Borawan Official Chapter Inauguration & Technical Launch 🚀 | 2026-12-30 | Borawan, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-jawaharlal-institute-of-technology-borawan-india-presents-gdg-on-campus-jit-borawan-official-chapter-inauguration-amp-technical-launch/) |
+| 2027 Leads & Co-Leads Kickoff Meetup | 2026-12-30 | Bhopal, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-vellore-institute-of-technology-bhopal-india-presents-2027-leads-amp-co-leads-kickoff-meetup/) |
+| Beyond Coding: Build Your Personal AI Assistant with Google Antigravity | 2026-12-30 | Jaipur, India | [↗](https://gdg.community.dev/events/details/google-gdg-jaipur-presents-beyond-coding-build-your-personal-ai-assistant-with-google-antigravity/) |
 | FUN OCaml 2026 | 2026-12-31 | Bangalore (India) | [↗](https://fun-ocaml.com/) |
 | New year Party | 2026-12-31 | Bengaluru, IN | [↗](https://lu.ma/ksnltu03) |
 | Last Commit 2026 · New Year's Eve at Hackyard House | 2026-12-31 | Bengaluru, IN | [↗](https://lu.ma/pzbw2836) |
 | THE LAST SUNSET — Reimagine the World. 54 People. 3 Hours. One Civilization to Rebuild. | 2026-12-31 | Bengaluru, IN | [↗](https://lu.ma/1i68c8z7) |
+| new yeaarr party !!!! | 2026-12-31 | Bengaluru, IN | [↗](https://lu.ma/85j8jcqp) |
+| SkyHackerHouse NYE Party | 2026-12-31 | Bengaluru, IN | [↗](https://lu.ma/5tcr5xy1) |
 | Ready for the Run @ Bengaluru | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/rjvg6uk4) |
 | Reality Check: Pitch Your Idea to 10 Real People | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/d48b5i34) |
 | Discover Yourself Workshop, Book Launch & Grand Felicitation | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/447sbowx) |
@@ -34,6 +33,8 @@
 | Bengaluru Startup Meetup : Zero to Founder | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/5m02q316) |
 | How Founders Use AI : Bengaluru HSR edition | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/7gcdn5z2) |
 | Book Talks - A Book Club Meet | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/o8fg8bhx) |
+| 🚀 EVERY GREAT CODEBASE HAS A HISTORY. LEARN HOW TO WRITE YOURS. | 2027-01-02 | Vizianagaram, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-maharaj-vijayaram-gajapathi-raj-college-of-engineering-vizianagaram-india-presents-every-great-codebase-has-a-history-learn-how-to-write-yours/) |
+| 2027 PM Kickoff: Closed-Door Roundtable (AI PM, Trends & Career Bets) | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/ybpqklid) |
 | HACK THE SKY | 2027-01-03 | Kanpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-kanpur-presents-hack-the-sky/) |
 | The Curator: Software #1 | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/11kwhmu8) |
 | Life at Google: An Insight into the Work Culture and Career Journey at Google | 2027-01-03 | Palakkad, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-government-engineering-college-palakkad-india-presents-life-at-google-an-insight-into-the-work-culture-and-career-journey-at-google-1/) |
@@ -41,6 +42,7 @@
 | Future of Mobility: A Speculative Design Workshop | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/l2mtrsg5) |
 | eChai's Startup Open House in Bengaluru | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/ufu83t3m) |
 | Ship Night at Hackyard House: Ship It or Sell It Before Midnight | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/s396wnq7) |
+| Sandbox #13: Nights & Weekends | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/z8pjieah) |
 | Cloud & Data Engineering Bootcamp 2027 Kickoff | 2027-01-04 | Erode, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-nandha-college-of-technology-erode-india-presents-cloud-amp-data-engineering-bootcamp-2027-kickoff/) |
 | Startup Pitches by CEDAT | 2027-01-05 | Bengaluru, IN | [↗](https://lu.ma/6t9mz0gh) |
 | The Technology Landscape Roundtable: From the Practitioners and Founders | 2027-01-05 | Bengaluru, IN | [↗](https://lu.ma/bhive-lrft) |
@@ -57,6 +59,7 @@
 | Super Intelligence Creators Circle Bangalore (Online) | 2027-01-07 | Bengaluru, IN | [↗](https://lu.ma/bdn3jcq7) |
 | Collinear Bangalore: The Road to AGI | 2027-01-07 | Bengaluru, IN | [↗](https://lu.ma/g5bu7n6l) |
 | The Robotic Colloquium | 2027-01-07 | Bengaluru, IN | [↗](https://lu.ma/uiox0kbr) |
+| SPIDER RACE: Robo Racing Challenge | 2027-01-07 | Ujjain, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-avantika-university-ujjain-india-presents-spider-race-robo-racing-challenge/) |
 | Side Quest: Bengaluru's Top Founders & Builders — Reverse Network Meet | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/staaake-8hw0) |
 | AI Builder Summit - BLR | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/r0fvd5xq) |
 | IDTA Space Tech Frontiers India 2027 | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/sii8xnij) |
@@ -67,6 +70,10 @@
 | Studio Hour #03 — Build Beyond Limits | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/3mqdvqib) |
 | The Art of Not Getting Hacked - A Cybersecurity Workshop | 2027-01-08 | Aziznagar, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-vidya-jyothi-institute-of-technology-aziznagar-india-presents-the-art-of-not-getting-hacked-a-cybersecurity-workshop/) |
 | Deep Tech Ideas in 2027 | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/1yqpv7sp) |
+| RAGNATHON - The Ultimate Hackathon | 2027-01-08 | Ujjain, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-avantika-university-ujjain-india-presents-ragnathon-the-ultimate-hackathon/) |
+| STARKK EXPO – Startup Pitch Competition | 2027-01-08 | Ujjain, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-avantika-university-ujjain-india-presents-starkk-expo-startup-pitch-competition/) |
+| AI, SaaS & Deeptech Founders Meetup | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/efhedfcv) |
+| Beesz New Year House Party | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/fpkfmjgg) |
 | Answer Engine Optimization (AEO) for Founders & CXOs | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/q2f3234d) |
 | PLG Breakdown: Duolingo | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/rtc0ja1k) |
 | Reality Check: Pitch Your Idea to 10 Real People [D2C Edition] | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/h69gqmg7) |
@@ -86,6 +93,9 @@
 | The Next Beat: Music in the Age of AI [A Futures Thinking workshop] | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/swbxwwr3) |
 | THE POETRY ROOM-OPEN MIC | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/qacpat0j) |
 | Unleashing AI with Google Gemini and Antigravity | 2027-01-09 | Bengaluru, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-nitte-meenakshi-institute-of-technology-bengaluru-india-presents-unleashing-ai-with-google-gemini-and-antigravity/) |
+| INFINITY GLITCH – Worst UI Design Challenge | 2027-01-09 | Ujjain, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-avantika-university-ujjain-india-presents-infinity-glitch-worst-ui-design-challenge/) |
+| DeepTech Builders of Bangalore: Aerospace & Defense | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/9qb27ei6) |
+| White Elephant Book Exchange | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/shq5uoyr) |
 | Bangalore Local Hub \| Stop the Grind. RENEW the Mind – A hands-on workshop on organisational longevity | 2027-01-10 | Bengaluru, IN | [↗](https://lu.ma/beyeum8r) |
 | Run For Green Rajajinagara | 2027-01-10 | Bengaluru, IN | [↗](https://lu.ma/jdp4txoy) |
 | [Postponed] ByteBound \| AI & the Mystery Coding Challenge | 2027-01-11 | Bengaluru, IN | [↗](https://lu.ma/gcawftnm) |
@@ -107,8 +117,10 @@
 | Open Terminal Bengaluru: Pre-Hackathon Workshop \| Quad AI x ELECCIO | 2027-01-16 | Bengaluru, IN | [↗](https://lu.ma/g95x09fh) |
 | Book Launch - Kaustubha | 2027-01-16 | Bengaluru, IN | [↗](https://lu.ma/fkynreqq) |
 | Tech Founders Walk | 2027-01-16 | Bengaluru, IN | [↗](https://lu.ma/cfetg8wj) |
+| Build Your Own AI Content Engine | 2027-01-16 | Bengaluru, IN | [↗](https://lu.ma/content-engine) |
 | BYOA: Bring Your Own Agent 🚀 | 2027-01-17 | Bhopal, India | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-bhopal-presents-byoa-bring-your-own-agent/) |
 | Kick-Off Tech Talks: Season 1 | 2027-01-17 | Gorakhpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-deen-dayal-upadhyaya-gorakhpur-university-gorakhpur-india-presents-kick-off-tech-talks-season-1-2027-01-17/) |
+| Dev-o-lution 2027 \| GDG on Campus DAU x GDG Cloud Gandhinagar | 2027-01-17 | Gandhinagar, India | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-gandhinagar-presents-dev-o-lution-2027-gdg-on-campus-dau-x-gdg-cloud-gandhinagar/) |
 | Nasscom Mobility Confluence 2027 | 2027-01-19 | Bengaluru, IN | [↗](https://lu.ma/nasscom-zbop) |
 | Airwallex AI Exchange: SF × BLR | 2027-01-19 | Bengaluru, IN | [↗](https://lu.ma/zq35sbf2) |
 | AIBoomi Demo Room \| BLR | 2027-01-20 | Bengaluru, IN | [↗](https://lu.ma/demoroomjan2027) |
@@ -127,6 +139,7 @@
 | Bangalore Compute & Energy Meetup | 2027-01-23 | Bengaluru, IN | [↗](https://lu.ma/6kuc9a9w) |
 | Search & Agents Meetup | 2027-01-23 | Bengaluru, IN | [↗](https://lu.ma/search-blr) |
 | Pathless Walk | 2027-01-23 | Bengaluru, IN | [↗](https://lu.ma/angscv2x) |
+| Hackyard House Demo Day · Cohort 01 | 2027-01-23 | Bengaluru, IN | [↗](https://lu.ma/1w7gycla) |
 | FUN OCaml 2027 | 2027-01-25 to 2027-01-26 | Bangalore | [↗](https://dev.events/conferences/fun-o-caml-2027-ik8lbmq7) |
 | CISC 2027 | 2027-01-28 to 2027-01-30 | Angamaly (India) | [↗](https://cisc2027.vercel.app/) |
 | VibeX 2.0 – Vibe Coding Hackathon | 2027-01-29 | Namakkal, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-paavai-engineering-college-namakkal-india-presents-vibex-20-vibe-coding-hackathon/) |
@@ -153,6 +166,7 @@
 | AIBoomi ONE '27 · Early-Stage Bootcamp | 2027-03-02 | Bengaluru, IN | [↗](https://lu.ma/one27-early-stage-bootcamp) |
 | Agents & APIs Hackathon Bangalore - Postman x Claude | 2027-03-13 | Bengaluru, India | [↗](https://luma.com/anthropic-postman-BLR-hack) |
 | Consumer Behaviour in the AI Era for PMs | 2027-03-13 | Bengaluru, IN | [↗](https://lu.ma/5gpfz78w) |
+| Building a GTM Strategy in 2027 | 2027-03-13 | Bengaluru, IN | [↗](https://lu.ma/grm11mo8) |
 | MORIARTY 2K27 — The Case of Innovation | 2027-03-16 | Berhampore, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-textile-technology-berhampore-india-presents-moriarty-2k27-the-case-of-innovation/) |
 | Data Center India Expo | 2027-03-23 to 2027-03-25 | New Delhi, DL, India | [↗](https://allevents.in/new-delhi/data-center-india-expo-tickets/80002578832964) |
 | QonfX Bangalore 2027 | 2027-04-01 | Bangalore | [↗](https://dev.events/conferences/qonf-x-bangalore-2027-zbkus05y) |
@@ -161,6 +175,5 @@
 | EngiTech 2027 \| 16th International Conference on Recent Challenges in Engineering and Technology (16th ICRCET) | 2027-04-22 | Bengaluru, IN | [↗](https://lu.ma/2xvx2ifs) |
 | Great International Developer Summit (GIDS) | 2027-04-27 to 2027-04-30 | Bengaluru (India) | [↗](https://developersummit.com/) |
 | 🏆 CXO AWARDS 2026–27 \| BENGALURU \| Thursday, 29 April 2027 | 2027-04-29 | Bengaluru, IN | [↗](https://lu.ma/39csr28a) |
-| Building a GTM Strategy in 2027 | 2027-05-01 | Bengaluru, IN | [↗](https://lu.ma/grm11mo8) |
 | GITEX AI INDIA | 2027-06-02 to 2027-06-04 | Bengaluru | [↗](https://dev.events/conferences/gitex-ai-india-zlwt-i5l) |
 | Open Nexus India Featuring: AGNTSummit + KubeCon + CloudNativeCon + Open Source Summit + PyTorch Conference | 2027-09-09 | Bengaluru (India) | [↗](https://events.linuxfoundation.org/open-nexus-india/) |

@@ -1,13 +1,13 @@
 # Developer Events in France
 
-236 upcoming events. [Back to the full directory](../README.md)
+241 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| World Models Europe: Paris Night | 2026-12-29 | Paris, FR | [↗](https://lu.ma/hckpmckj) |
-| Défilé chez Castel | 2026-12-29 | Paris, FR | [↗](https://lu.ma/ut27oexn) |
 | 🌺 THE LAST NETWORKING – La dernière de l'année ! | 2026-12-30 | Paris, FR | [↗](https://lu.ma/569u5uch) |
+| Vision Board 2027 | 2026-12-30 | Paris, FR | [↗](https://lu.ma/1kv0axnd) |
 | Soirée #JSPCY - Édition spéciale nouvelles résolutions ! | 2027-01-02 | Paris, FR | [↗](https://lu.ma/rmdtin98) |
+| Creative exchange - First link up 2027 | 2027-01-02 | Paris, FR | [↗](https://lu.ma/rzr8rhfk) |
 | 24H WITH Marvin Ndiaye \| Grand Rex | 2027-01-03 | Paris, FR | [↗](https://lu.ma/grandrexmarvin) |
 | Book club meeting | 2027-01-03 | Paris, FR | [↗](https://lu.ma/wxxplz3w) |
 | LET'S RUN INTO 2027 ! 💌 | 2027-01-03 | Paris, FR | [↗](https://lu.ma/mf6y7c1y) |
@@ -60,6 +60,7 @@
 | CHERY LIVE #5 | 2027-01-13 | Paris, FR | [↗](https://lu.ma/k0imram3) |
 | Aircall’s Olivier Pailhès on building a unicorn, then rebuilding it for AI - Storytime by Hexa | 2027-01-13 | Paris, FR | [↗](https://lu.ma/hexa-skph) |
 | Soirée trimestrielle à Paris | 2027-01-13 | Paris, FR | [↗](https://lu.ma/cfc48mz3) |
+| NEVER LONELY CLUB SOCIAL EVENT ⭐️ | 2027-01-13 | Paris, FR | [↗](https://lu.ma/ksprmr0w) |
 | SnowCamp 2027 | 2027-01-14 to 2027-01-16 | Grenoble (France) | [↗](https://snowcamp.io/) |
 | 🥐 De l'appel à projets au sourcing : comment les fondations réinventent leur sélection d'associations | 2027-01-14 | Paris, FR | [↗](https://lu.ma/1u4sfhdp) |
 | Invitation à : Nos Finances à l’heure de la Fintech | 2027-01-14 | Paris, FR | [↗](https://lu.ma/NosFinancesALheuredelaFintech) |
@@ -77,6 +78,7 @@
 | Vernissage Photo | 2027-01-14 | Paris, FR | [↗](https://lu.ma/uyhykuak) |
 | Atelier Epop& - Comment faire tomber un dictateur quand on est seul, tout petit, et sans armes ? Arpentage lecture | 2027-01-14 | Paris, FR | [↗](https://lu.ma/i76l4qr6) |
 | Google CTO Breakfast: Next-Gen Agentic Coding with Antigravity & Gemini 4 | 2027-01-14 | Paris, FR | [↗](https://lu.ma/64svnva7) |
+| Iran, Plaidoyer pour la justice | 2027-01-14 | Paris, FR | [↗](https://lu.ma/df1dyv7i) |
 | Duel... The most exciting event at Paper boy café, Paris | 2027-01-15 | Paris, FR | [↗](https://lu.ma/r1p3ade2) |
 | Cryptonic 5e édition | 2027-01-15 | Paris, FR | [↗](https://lu.ma/cryptonic5) |
 | Matinée découverte @Climate House | 2027-01-15 | Paris, FR | [↗](https://lu.ma/kvr87an5) |
@@ -116,6 +118,9 @@
 | Les Apéros de l’IA #16 — Soirée & rencontres chez Avalon | 2027-01-21 | Paris, FR | [↗](https://lu.ma/jhupbmap) |
 | Paradoxes pour un monde habitable · Opération Habitabilité #1 | 2027-01-21 | Paris, FR | [↗](https://lu.ma/nled9ydc) |
 | Improbable Intelligence | 2027-01-21 | Paris, FR | [↗](https://lu.ma/gavavd9i) |
+| Les swarms d’agents en entreprise. Comment Démultiplier Vos Équipes ! | 2027-01-21 | Paris, FR | [↗](https://lu.ma/ekj8q3vk) |
+| Hivy - Meet up de la Ruche | 2027-01-21 | Paris, FR | [↗](https://lu.ma/2mn75lv7) |
+| La Table de Kore · Members' Table January 🍽️ | 2027-01-21 | Paris, FR | [↗](https://lu.ma/kore-1z6p) |
 | Café-débat : le goût du lien #3 · Du livre au terrain | 2027-01-22 | Paris, FR | [↗](https://lu.ma/rc5lydy4) |
 | ☕ Le café de janvier | 2027-01-22 | Paris, FR | [↗](https://lu.ma/bxgj3nif) |
 | Build your GTM engine w/ Claude & Grok | 2027-01-22 | Paris, FR | [↗](https://lu.ma/dngxgcmv) |
