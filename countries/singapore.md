@@ -4,10 +4,6 @@
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| FinanceLah AI Sharing | 2026-12-30 | Singapore, SG | [↗](https://lu.ma/84242v85) |
-| Grok Bot Live Demo: Delegate Your Admin to AI Teammates | 2026-12-30 | Singapore, SG | [↗](https://lu.ma/grokbot-demo-30dec) |
-| Glow Up | 2026-12-30 | Singapore, SG | [↗](https://lu.ma/dyvg1yfx) |
-| Early-Stage Tech Pitch Hour by 3 Marina | 2026-12-30 | Singapore, SG | [↗](https://lu.ma/kirm0adq) |
 | Founders Co-working Monday - Call For Interest | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/2vkmpimw) |
 | Creative Building with Meng To Waitlist | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/3iu15nnf) |
 | Waitlist: Get Better Results from AI Agents in One Day (For Non-Technical Professionals) | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/cmm5fg7j) |
@@ -39,6 +35,7 @@
 | #Active4Youth New Year Run with SCS | 2027-01-06 | Singapore, SG | [↗](https://lu.ma/6kzgh009) |
 | LAI LUNCH! | 2027-01-06 | Singapore, SG | [↗](https://lu.ma/ifbmw4ea) |
 | Hand Your Weekly Admin to an AI Teammate: 3-Hour Hands-On Evening | 2027-01-06 | Singapore, SG | [↗](https://lu.ma/grokbot-demo-06jan) |
+| Intro to Using MatLAB for AI | 2027-01-06 | Singapore, SG | [↗](https://www.eventbrite.sg/e/intro-to-using-matlab-for-ai-tickets-2008032614605) |
 | Roast My TechStack #12 | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/x2fog0xw) |
 | Establishing Singapore as a Leading Embodied AI Hub | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/qa7ifazz) |
 | THE NEXT ERA OF ENGINEERING: Meet the AI Agent Transforming 3D CAD and CAM Workflows | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/u2lz5w7d) |
@@ -98,6 +95,7 @@
 | The 3Cs: "Compassion, Connection & Community" Peer-led conversations on ADHD, Autism & AuDHD | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/ov2t3etp) |
 | The Future of Business Finance: Scaling with AI | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/5v367l1q) |
 | Mindful Run Club | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/2magk7dv) |
+| Marketing AI Talk x Networking (Free Online) Singapore | 2027-01-14 | Singapore, Singapore, SG | [↗](https://www.eventbrite.com/e/marketing-ai-talk-x-networking-free-online-singapore-tickets-2004732431669) |
 | SMU FinLit Carnival 2027 Pre-Registration | 2027-01-15 | Singapore, SG | [↗](https://lu.ma/t4na63fw) |
 | Singapore-Japan Fast Track Pitch 2026 | 2027-01-15 | Singapore, SG | [↗](https://lu.ma/xr5y2h9c) |
 | Right Talent, Right Reskilling (FREE PILOT WORKSHOP) | 2027-01-15 | Singapore, SG | [↗](https://lu.ma/c3b6hqjb) |
@@ -111,6 +109,7 @@
 | 双面燕询 part 1 *CNY SPECIAL* open level | 2027-01-16 | Singapore, SG | [↗](https://lu.ma/yh2fi7l1) |
 | Bookish Saturdays \| A Reading Date 📚 | 2027-01-16 | Singapore, SG | [↗](https://lu.ma/7mc5khpx) |
 | OPENING RECEPTION World Stress Test \| 《世界压力测试》开幕酒会 | 2027-01-16 | Singapore, SG | [↗](https://lu.ma/ofz2siks) |
+| Meet the New You in 2027✨ New Year Creative Workshop (Singapore) | 2027-01-16 | Singapore, SG | [↗](https://lu.ma/xl13lzy4) |
 | Daytona HackSprint Singapore - New Year Hack | 2027-01-17 | Singapore, SG | [↗](https://lu.ma/daytona0117) |
 | Meetup - Open Weight AI Models by Practitioners for Real Business Tasks (Kimi, GLM, DeepSeek, MiniMax, etc) + Timelocks for AI Cybersecurity | 2027-01-19 | Singapore, SG | [↗](https://lu.ma/oldmvewn) |
 | Builder Show & Tell with Langfuse | 2027-01-19 | Singapore, SG | [↗](https://lu.ma/skl64qf9) |
@@ -158,6 +157,7 @@
 | 如见你 PART 3 | 2027-01-27 | Singapore, SG | [↗](https://lu.ma/rfugfp58) |
 | Agentic Marketers Meetup - Second Edition | 2027-01-27 | Singapore, SG | [↗](https://lu.ma/5aqtmh2z) |
 | 如见你 Afternoon Pt 3 Open Lvl | 2027-01-27 | Singapore, SG | [↗](https://lu.ma/d4rlbp1b) |
+| Huat (What) Can Generative AI Write for You? Festive Greetings Made Personal | 2027-01-27 | Singapore, SG | [↗](https://lu.ma/5xbe6hjt) |
 | Terra Goddesses \| Love, Written Down: Estate Planning as an Act of Care | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/flkgbdj6) |
 | Claude Impact Lab Singapore: Build Agentic AI for Greener Public Buildings | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/83a2sbfn) |
 | Nerd Out №03 · Physical AI, In Orbit | 2027-01-28 | Singapore, SG | [↗](https://lu.ma/etnnvc1a) |

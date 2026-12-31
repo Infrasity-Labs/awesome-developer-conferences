@@ -1,13 +1,9 @@
 # Developer Events in Canada
 
-212 upcoming events. [Back to the full directory](../README.md)
+228 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Crafts & Hobbies in Progress | 2026-12-30 | Toronto, CA | [↗](https://lu.ma/wqj2m62r) |
-| New Year, New You, New Worlds ~ New Year's Resolutions for Creative Leaders | 2026-12-30 | Toronto, CA | [↗](https://lu.ma/27newyounewworlds) |
-| Ask Me Why Lounge | 2026-12-30 | Toronto, CA | [↗](https://lu.ma/3pp4ojx0) |
-| Bay Street PE & M&A Networking Lunch | 2026-12-30 | Toronto, CA | [↗](https://lu.ma/yaz48oy7) |
 | Toronto’s Sober New Year’s Dance Party \| Conscious Dance at Holy Trinity | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/sober-nye-toronto) |
 | Grok Bot Hackathon Toronto - December | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/764wucsf) |
 | NYE 2027 @ THE DIRTY LAUNDRY - THE WASHENING! | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/woqvkcsg) |
@@ -19,12 +15,15 @@
 | New Year Explode!!! | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/0z60x928) |
 | NYE27 \| Golden Radiance | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/ff5dmnbq) |
 | New Year's Eve at Hashi 🎆 North York Dance Party | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/ewi3ygkz) |
+| Salaam Spaces watches NYE Fireworks 🎆 | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/rkleo1m7) |
+| Shocking Start To 2027 (literally) | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/r00s5m2c) |
 | blueprint: a founder sprint | 2027-01-02 | Toronto, CA | [↗](https://lu.ma/xgpi5lne) |
 | Founders Running Club :: Toronto | 2027-01-02 | Toronto, CA | [↗](https://lu.ma/founders-zaei) |
 | R3 Embodied — Group Bodywork | 2027-01-02 | Toronto, CA | [↗](https://lu.ma/71ulsuum) |
 | 🧗 Founder Rock Climbing Social \| Climb and talk shop with other owners | 2027-01-02 | Toronto, CA | [↗](https://lu.ma/jdx8mig2) |
 | the mindful miles #131: back In The PATH! | 2027-01-02 | Toronto, CA | [↗](https://lu.ma/r6j28toy) |
 | Saturday Run + Coffee #4 - Only the Braves | 2027-01-02 | Toronto, CA | [↗](https://lu.ma/1gljrtmn) |
+| The Grand Finale - Toronto Public Library Tour – Part 5: Last Stop, North York! | 2027-01-02 | Toronto, CA | [↗](https://lu.ma/gjdozh4d) |
 | Between The Lines Book Club Meeting: Jan 3rd 1 PM Female Rage and Transgression | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/cen3xerw) |
 | Stillwater State \| Conscious Connected Breathwork | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/lywa4fq0) |
 | Soul Movement Recordings presents a LIVE Recording Lounge "Live At Poetry" w/ game.set.trap | 2027-01-03 | Toronto, CA | [↗](https://lu.ma/vwocs5ez) |
@@ -33,6 +32,7 @@
 | WHIMSY ✦ EXCHANGE : Stickers Club | 2027-01-04 | Toronto, CA | [↗](https://lu.ma/8okctjlc) |
 | Tech Basketball Run 54 | 2027-01-04 | Toronto, CA | [↗](https://lu.ma/c9td112w) |
 | Social Reading Night #42 | 2027-01-05 | Toronto, CA | [↗](https://lu.ma/v1uz8xrs) |
+| Annex Community Fridge Trivia Night + Food Drive | 2027-01-05 | Toronto, CA | [↗](https://lu.ma/ugyzztdy) |
 | Book Club: Reading Gathering Moss: A Natural and Cultural History of Mosses by Robin Wall Kimmerer | 2027-01-06 | Toronto, CA | [↗](https://lu.ma/046qw61n) |
 | Toronto Coworking Day | 2027-01-06 | Toronto, CA | [↗](https://lu.ma/yq0guw7k) |
 | Startup Pitch Events Toronto: 5 Founders on Stage | 2027-01-06 | Toronto, CA | [↗](https://lu.ma/5tyyvbkh) |
@@ -47,10 +47,13 @@
 | Startup Pitch & Networking in Toronto | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/fq89dxvw) |
 | Dragonfruit Warehouse: Launch Party | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/ufeildfw) |
 | 𓊍 Community Co-Work | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/community-cowork-16) |
+| Work-Play-Party! New Year: New Momentum | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/t3sfc4c7) |
+| ✨ Big Vision Energy: 2027 | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/b93mh35f) |
 | Myelin Hub Launch Event: Project Showcase | 2027-01-09 | Toronto, CA | [↗](https://lu.ma/jfz4f94q) |
 | Toronto Midtown (Yonge and Eglinton) - Dance with Selva | 2027-01-09 | Toronto, CA | [↗](https://lu.ma/983l8tbq) |
 | Beyond Pixels Digital Product Designers Meetup | 2027-01-09 | Toronto, CA | [↗](https://lu.ma/2s3s94cn) |
 | Snakecharmer XI: Threshold | 2027-01-09 | Toronto, CA | [↗](https://lu.ma/kd9b42eq) |
+| 好久不见 HelloAgain｜2027 New Year Vision Board Workshop - BYOB (Build Your Own Board) | 2027-01-09 | Toronto, CA | [↗](https://lu.ma/kt52xkbo) |
 | The BGT Club: Manifest Vision Board Social | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/f5t6vbev) |
 | Sunday Creatives: Journal Declutter | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/0j83jdd7) |
 | Bonjour Girls in Toronto - 女性个人与家庭安全防卫讲座 | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/61d0kzds) |
@@ -66,6 +69,7 @@
 | Shamanic Drumming & Vocal Activation | 2027-01-10 | Toronto, CA | [↗](https://lu.ma/lthrqwhc) |
 | Together Toronto | 2027-01-11 | Toronto, CA | [↗](https://lu.ma/together-toronto-jan-11-2027) |
 | Girl Dinner Sunday | 2027-01-11 | Toronto, CA | [↗](https://lu.ma/euzibd56) |
+| UofT Canadian Marketing League Insider: The $20K Playbook | 2027-01-11 | Toronto, CA | [↗](https://lu.ma/984qlk6l) |
 | Senior Tech Meetup #16 - New Year, New Roadmap | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/ccz2v877) |
 | Finance Foundations: Careers in Capital Markets | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/kaw5bw1x) |
 | Social Reading Night #43 | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/1g52ju9g) |
@@ -96,8 +100,11 @@
 | Strength and Sculpt: Trap Edition (Women Only) | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/2m9fu2hb) |
 | Ramadan Night Market | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/oxm2v21i) |
 | ALO RUNNERS CLUB: ALO BLOOR STREET | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/76022o03) |
+| The Traders of Tomorrow 2027 | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/3bdu4iuq) |
+| Asian Butler Cafe! feat. Toronto Host Club | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/oyppk54q) |
 | Balm | 2027-01-17 | Toronto, CA | [↗](https://lu.ma/hzjq7ezx) |
 | SABW Turns 4 : Vision Board and Lattes | 2027-01-17 | Toronto, CA | [↗](https://lu.ma/hzzra31l) |
+| Ableton Live Pod @ Pluto — Week 2: Harmony Without Theory | 2027-01-17 | Toronto, CA | [↗](https://lu.ma/q0qzk8h3) |
 | CTO Craft Mixers: Toronto | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/1psau8sc) |
 | Sustainability Book Club | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/3arkijmf) |
 | COIE Connect: Info & Networking Session (in-person) | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/c3rkwgx1) |
@@ -107,6 +114,7 @@
 | RevOps Meetup | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/hcgjstn2) |
 | The Global State of Affairs: Canada's Role on the World Stage w/ MP Robert Oliphant | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/iflto-6c4x) |
 | Social Reading Night #44 | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/gia8wrvs) |
+| Save the Date - Calendar Making Night | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/zagd4xvs) |
 | Feminist Documentary Night - Part 1 of a 2 part series | 2027-01-20 | Toronto, CA | [↗](https://lu.ma/bhckq6wx) |
 | Overheard in Finance: 2026 Edition | 2027-01-20 | Toronto, CA | [↗](https://lu.ma/8lka3yn4) |
 | Employer in the Hall: Your Inside Look at Geotab | 2027-01-20 | Toronto, CA | [↗](https://lu.ma/s6c4zvvu) |
@@ -134,9 +142,12 @@
 | Itemized | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/jwv6kk24) |
 | Radiant Flow | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/bswke0pp) |
 | 🧧 Mahjong & Board Games x Tùm Lum | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/ci2zle65) |
+| Asian Book Club: American Hagwon | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/yk8c9pqj) |
+| Cornell Cares 2027 | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/1gv76b6y) |
 | Urban Thinkers Book Club \| Jan 2027 | 2027-01-24 | Toronto, CA | [↗](https://lu.ma/po5uu4r1) |
 | ❦ Civic Space Sunday | 2027-01-24 | Toronto, CA | [↗](https://lu.ma/civic-space-january-2027) |
 | MODA Kung Fu Film World Premiere | 2027-01-24 | Toronto, CA | [↗](https://lu.ma/09lwgt79) |
+| You Need to Nerd Out! w/ Nat (@turnaboutcafe) | 2027-01-24 | Toronto, CA | [↗](https://lu.ma/vw0mzowr) |
 | Machine Learning Toronto - MLTO Q1 2027 | 2027-01-25 | Toronto, CA | [↗](https://lu.ma/machine-learning-toronto-january-2026) |
 | Creative & Entertainment Tech Demo Night \| MLVC × Ideogram | 2027-01-25 | Toronto, CA | [↗](https://lu.ma/MLVCGRAM) |
 | Elevate Private Dinner with Guest of Honour Adrian Rocca | 2027-01-26 | Toronto, CA | [↗](https://lu.ma/kikdn7rk) |
@@ -149,6 +160,7 @@
 | Ernest C. Mercier Seminar featuring Tyler Handley and Dr. Christopher Caputo | 2027-01-27 | Toronto, CA | [↗](https://lu.ma/dzyr0g5y) |
 | Health2Tech Toronto, January 27, 2027 | 2027-01-27 | Toronto, CA | [↗](https://lu.ma/2ivh7vqy) |
 | Dragonfruit Ventures: Pitch Night | 2027-01-27 | Toronto, CA | [↗](https://lu.ma/si21wg54) |
+| Crafts & Hobbies in Progress | 2027-01-27 | Toronto, CA | [↗](https://lu.ma/slqmtqr3) |
 | Climate Coffee Toronto | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/jgvue913) |
 | Open Data - Creator Office Hours | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/nn9mpszp) |
 | First Time Buyer Trivia Night | 2027-01-28 | Toronto, CA | [↗](https://lu.ma/fs9zk988) |
@@ -163,15 +175,18 @@
 | Toronto Physical AI Hackathon | 2027-01-30 | Toronto, CA | [↗](https://lu.ma/9evwpvio) |
 | Monthly Book Club Meetup | 2027-01-30 | Toronto, CA | [↗](https://lu.ma/wmfqjkx9) |
 | AISN Launchpad Event | 2027-01-30 | Toronto, CA | [↗](https://lu.ma/6siidsug) |
+| Art + Nature Tour: The Perennial Form | 2027-01-30 | Toronto, CA | [↗](https://lu.ma/dhcu20kn) |
 | Together Toronto and YC Spring 2027 (P27) Application Session | 2027-02-01 | Toronto, CA | [↗](https://lu.ma/together-toronto-feb-1-2027) |
 | Reading Rhythms x Osler Records Reading Party (with Live DJ) | 2027-02-02 | Toronto, CA | [↗](https://lu.ma/reading-kn4y) |
 | Casino Royale Networking Social/Mixer | 2027-02-03 | Toronto, CA | [↗](https://lu.ma/0jpist66) |
 | MTH x CFA: Early Interest Form | 2027-02-03 | Toronto, CA | [↗](https://lu.ma/6bto828m) |
 | Break It, Fix It: Securing AI Apps & Agents | 2027-02-04 | Surrey, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-surrey-presents-break-it-fix-it-securing-ai-apps-amp-agents/) |
 | Pilates & Movie Night: Galentines Edition ❤️ | 2027-02-06 | Toronto, CA | [↗](https://lu.ma/2zr832wi) |
+| Builder Hackathon | 2027-02-06 | Greater Sudbury, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-laurentian-university-sudbury-canada-presents-builder-hackathon/) |
 | NMF.social \| Fall In Love With Friendship | 2027-02-07 | Toronto, CA | [↗](https://lu.ma/lzbj59cj) |
 | The Hard Half with Peter Hwang - 5 to 9 Society | 2027-02-08 | Toronto, CA | [↗](https://lu.ma/li40wf48) |
 | Technically Speaking: Stop the slop! | 2027-02-10 | Toronto, CA | [↗](https://lu.ma/0i6w8ry0) |
+| The Next Wave: Building in Neurotech | 2027-02-10 | Toronto, CA | [↗](https://lu.ma/8pyw5gxt) |
 | Business & Tech Leaders Evening \| AI That Delivers @ EY \| Toronto | 2027-02-11 | Toronto, CA | [↗](https://lu.ma/q5b9sec0) |
 | Build Canada presents Unfair Advantage with Shane Parrish | 2027-02-11 | Toronto, CA | [↗](https://lu.ma/build-x6r5) |
 | Alumni Gala: Winter Wonderland with WISE! | 2027-02-12 | Toronto, CA | [↗](https://lu.ma/0rcjx71b) |
@@ -190,6 +205,7 @@
 | ConFoo Montreal | 2027-02-24 to 2027-02-26 | Montreal, Canada | [↗](https://confoo.ca/en/2027) |
 | Startup Grind Global Pitch Battle Royale: Vancouver | 2027-02-25 | Vancouver, Canada | [↗](https://www.startupgrind.com/events/details/startup-grind-vancouver-presents-startup-grind-global-pitch-battle-royale-vancouver/) |
 | Startup Grind Global Pitch Battle Royale: Toronto | 2027-02-25 | Toronto, Canada | [↗](https://www.startupgrind.com/events/details/startup-grind-toronto-presents-startup-grind-global-pitch-battle-royale-toronto/) |
+| 2027 Startup Grind Global Pitch Battle Royale: University Canada West | 2027-02-26 | Vancouver, Canada | [↗](https://www.startupgrind.com/events/details/startup-grind-university-canada-west-presents-2027-startup-grind-global-pitch-battle-royale-university-canada-west/) |
 | Global Goals Jam Canada Winter 2027 | 2027-03-01 | Toronto, CA | [↗](https://lu.ma/7vd94o7u) |
 | MoonshotHacks: Build a Startup | 2027-03-06 | Toronto, CA | [↗](https://lu.ma/ih58h5vo) |
 | Canadian Power Platform Summit 2027 | 2027-03-12 to 2027-03-13 | Vancouver | [↗](https://dev.events/conferences/canadian-power-platform-summit-2027-d7jn3a-a) |

@@ -6,7 +6,8 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| KSUG.AI Australia #73 – Melbourne Meetup – 2 Dec 2026 | 2026-12-30 to 2027-01-20 | Melbourne | [↗](https://au.ksug.ai) |
+| Sydney Tech Pickleball | 2027-01-05 | Sydney, AU | [↗](https://lu.ma/84sk9vrq) |
+| Cyber × Small Business: Navigating 2027 | 2027-01-05 | Sydney, AU | [↗](https://lu.ma/87zbi1e1) |
 | Odoo eCommerce & Website Academy - San Francisco, CA | 2027-01-06 | Brisbane, us | [↗](https://www.meetup.com/odooapps/events/317828608/) |
 | Startup Coffee Social #40 | 2027-01-07 | Sydney, AU | [↗](https://lu.ma/z0j7kmle) |
 | Founders Outside: Harbour Bridge Walk & Drinks | 2027-01-08 | Sydney, AU | [↗](https://lu.ma/xztblvmf) |
@@ -71,4 +72,5 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 | The Enterprise Tech, Cloud & AI Expo | 2027-11-09 to 2027-11-10 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/the-enterprise-tech-cloud-ai-expo-tickets-2002390864980) |
 | Sydney Tech Expo | 2027-11-09 to 2027-11-10 | Sydney, NS, AU | [↗](https://allevents.in/sydney/sydney-tech-expo/80002110594497) |
 | GopherConAU 2027 | 2027-11-10 to 2027-11-12 | Sydney (Australia) | [↗](https://gophercon.com.au/) |
+| KSUG.AI Australia #73 – Melbourne Meetup – 2 Dec 2026 | 2026-12-30 to 2027-01-20 | Melbourne | [↗](https://au.ksug.ai) |
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |

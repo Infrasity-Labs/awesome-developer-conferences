@@ -1,6 +1,6 @@
 # Developer Events in United Kingdom
 
-338 upcoming events. [Back to the full directory](../README.md)
+348 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -63,6 +63,7 @@
 | London Tech Mixer and Social (Tech / AI / Data / IT) ✨ | 2027-01-08 | London, EN, GB | [↗](https://allevents.in/london/london-tech-mixer-and-social-tech-ai-data-it/100001986013737551) |
 | Workshop: Finding Your Voice with Emily Ash Powell | 2027-01-08 | London, GB | [↗](https://lu.ma/nci6wmvk) |
 | 8 Jan · New Year’s Reset · Immersive Art × Ballerina Stretching | 2027-01-08 | London, GB | [↗](https://lu.ma/dvkxj221) |
+| London AI Networking Event \| Fintech, Digital & Tech Innovation Meetup | 2027-01-08 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-ai-networking-event-fintech-digital-tech-innovation-meetup-tickets-2005566918642) |
 | ONTHENEEDLE: Upcycling Workshops (North LONDON) | 2027-01-09 | London, GB | [↗](https://lu.ma/vgt33y50) |
 | Palm Reading @ Corgi Cafe | 2027-01-09 | London, GB | [↗](https://lu.ma/mtk7076a) |
 | Rooted & Aligned | 2027-01-09 | London, GB | [↗](https://lu.ma/6gyceoa2) |
@@ -91,6 +92,7 @@
 | HackWimbledon January #1 | 2027-01-10 | London, GB | [↗](https://lu.ma/1cslct90) |
 | Sunday Soundbaths with Sammie | 2027-01-10 | London, GB | [↗](https://lu.ma/yx5q4fe2) |
 | Павлова "Двойная Жизнь" | 2027-01-10 | London, GB | [↗](https://lu.ma/9tszvm4u) |
+| Hot sculpt | 2027-01-10 | London, GB | [↗](https://lu.ma/ufz1msrd) |
 | The Price of Quill & Ink | 2027-01-11 | London, GB | [↗](https://lu.ma/25d74k13) |
 | Reset & Recharge: Lunchtime practices for calm, energy and resilience with Nina Deerfield | 2027-01-11 | London, GB | [↗](https://lu.ma/qcvr9c8p) |
 | Campaign Lab Winter Hack Night! | 2027-01-11 | London, GB | [↗](https://lu.ma/0fthrg75) |
@@ -146,6 +148,8 @@
 | FREE Co-Founder Matching Event London \| Find Your Future Co-Founder | 2027-01-13 | London, GB | [↗](https://lu.ma/y3gueh7n) |
 | Phulkari Upcycling Workshop | 2027-01-13 | London, GB | [↗](https://lu.ma/po1zrub1) |
 | Run Rate #002 \| The founders' run club | 2027-01-13 | London, GB | [↗](https://lu.ma/rso6sjp1) |
+| Harriet Breakfast Series \| People Leaders | 2027-01-13 | London, GB | [↗](https://lu.ma/tkh1x3yc) |
+| Open Studio \| LSI Architects | 2027-01-13 | London, GB | [↗](https://lu.ma/czb9bn4u) |
 | AI, Automation & The Future of Finance & HR | 2027-01-14 | London, GB | [↗](https://lu.ma/uw41lbk1) |
 | GTN // Offline | 2027-01-14 | London, GB | [↗](https://lu.ma/gcitmsbg) |
 | Save The Date - Curating Our Next Conversation: Humanising the AI-Native World | 2027-01-14 | London, GB | [↗](https://lu.ma/04ez9gzw) |
@@ -196,6 +200,7 @@
 | Jigsaw & Gist Puzzle Social | 2027-01-16 | London, GB | [↗](https://lu.ma/62dqof1j) |
 | ALO RUNNERS CLUB: ALO REGENT STREET | 2027-01-16 | London, GB | [↗](https://lu.ma/kio2yz4k) |
 | ALO RUNNERS CLUB: ALO WESTBOURNE GROVE | 2027-01-16 | London, GB | [↗](https://lu.ma/oyb4lnym) |
+| Morning Masterclass: Beyond Who We Have Been - Looking Ahead for 2027 with Fiona Arrigo | 2027-01-16 | London, GB | [↗](https://lu.ma/9tf3p53r) |
 | 3k Walk & 5k Run \| SARC \| Bae HQ | 2027-01-17 | London, GB | [↗](https://lu.ma/baesarc5) |
 | AI Safety Walk #2: Kensington Gardens | 2027-01-17 | London, GB | [↗](https://lu.ma/59m902bq) |
 | Make Your Mark: An Introspective 3D Design Workshop ✨ | 2027-01-17 | London, GB | [↗](https://lu.ma/86dqsuh0) |
@@ -208,6 +213,7 @@
 | Writer’s Panel & Workshop - Read And Reflect Club x Reading Salon For Ruminators | 2027-01-17 | London, GB | [↗](https://lu.ma/pt39ugp0) |
 | Mindful Calligraphy Workshop \| January, Shepherds Bush | 2027-01-17 | London, GB | [↗](https://lu.ma/lt6myc94) |
 | 17 Jan · New Year’s Reset · Immersive Art × Sculpt Ballet | 2027-01-17 | London, GB | [↗](https://lu.ma/zfb5984g) |
+| Lana Citron : A Literary Salon | 2027-01-17 | London, GB | [↗](https://lu.ma/m1mxlsau) |
 | Split the G - Happy Hour | 2027-01-18 | London, GB | [↗](https://lu.ma/byhzne6p) |
 | BB @ WeWork | 2027-01-18 | London, GB | [↗](https://lu.ma/yk5fchx5) |
 | Livery Wine Tasting | 2027-01-18 | London, GB | [↗](https://lu.ma/qse3enw3) |
@@ -246,6 +252,7 @@
 | Lights Out, London with Neon \| F1 Arcade Night at PGC London 2027 | 2027-01-19 | London, GB | [↗](https://lu.ma/r6y95rmx) |
 | Game of Tones III: A Storm of Songs | 2027-01-19 | London, GB | [↗](https://lu.ma/ze4b153i) |
 | What Makes Customers Connect With Your Brand | 2027-01-19 | London, GB | [↗](https://lu.ma/drzdtrw8) |
+| Speed Business Networking \| Tech Industry Startups, Founders & Investors | 2027-01-19 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/speed-business-networking-tech-industry-startups-founders-investors-tickets-2005567050035) |
 | Bett Show UK 2027 | 2027-01-20 to 2027-01-22 | London | [↗](https://dev.events/conferences/bett-show-uk-2027-m4hosu6m) |
 | Tech and Business Networking \| Elevating Your Potential - London | 2027-01-20 | London, England, GB | [↗](https://www.eventbrite.com/e/tech-and-business-networking-elevating-your-potential-london-tickets-2004901925630) |
 | AI Assets Workshop at Tide HQ | 2027-01-20 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/ai-assets-workshop-at-tide-hq-tickets-2003764400261) |
@@ -259,8 +266,10 @@
 | AI safety in practice (from the frontier lab to the enterprise edge) | 2027-01-20 | London, GB | [↗](https://lu.ma/bmju4nb8) |
 | Beyond the Hype: The Real Impact of AI on User Research | 2027-01-20 | London, GB | [↗](https://lu.ma/5z52yenn) |
 | AI Builders London - Jan 20 | 2027-01-20 | London, EN, GB | [↗](https://allevents.in/london/ai-builders-london-jan-20/100002004954463773) |
+| Tech Founders, Angels & VCs Networking Evening | 2027-01-20 | London, Greater London, GB | [↗](https://www.eventbrite.co.uk/e/tech-founders-angels-vcs-networking-evening-tickets-2007869180770) |
 | Founders & AI: How to Build an AI Startup That Big Tech Can’t K*ll | 2027-01-21 | London, EN, GB | [↗](https://allevents.in/london/founders-and-ai-how-to-build-an-ai-startup-that-big-tech-cant-kll/100002004722810893) |
 | AI and Tech Professionals Networking Event | 2027-01-21 | London, EN, GB | [↗](https://allevents.in/london/ai-and-tech-professionals-networking-event/100002004472146148) |
+| London FinTechs Network January "Tech Toast" Make FinTech Connections | 2027-01-21 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-fintechs-network-january-tech-toast-make-fintech-connections-tickets-1999775767152) |
 | DevFest London 2026 | 2027-01-23 | London | [↗](https://dev.events/conferences/dev-fest-london-2026-zqmywqov) |
 | NDC London | 2027-01-25 | London, United Kingdom | [↗](https://ndclondon.com/) |
 | Career Connections: Coaching, Recruitment and Opportunity in Tech | 2027-01-25 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/career-connections-coaching-recruitment-and-opportunity-in-tech-tickets-2003769212655) |
@@ -270,6 +279,7 @@
 | London Venture Capital January Tech Sector The City Networking Lunch | 2027-01-27 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-venture-capital-january-tech-sector-the-city-networking-lunch-tickets-2000010706863) |
 | DevOps Dreamin’ London 2027 | 2027-01-28 | London | [↗](https://dev.events/conferences/dev-ops-dreamin-london-2027-rfja0u-o) |
 | Agentic AI with Google Cloud - Part 1 | 2027-01-28 | Manchester, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-cloud-manchester-presents-agentic-ai-with-google-cloud-part-1/) |
+| The Voice of Tech - London Java User Group meetup | 2027-01-28 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-voice-of-tech-london-java-user-group-meetup-tickets-2007562979915) |
 | DevFest Birmingham 2027 | 2027-01-30 | Birmingham (UK) | [↗](https://app.advocu.com/events/6adb23252cc193a61d3372f3) |
 | Antigravity Builder Club: Vibe Code Apps People Pay For | 2027-01-30 | Oxford, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-oxford-presents-antigravity-builder-club-vibe-code-apps-people-pay-for-2027-01-30/) |
 | Southern Manufacturing & Electronics 2027 | 2027-02-02 to 2027-02-04 | Farnborough, United Kingdom | [↗](https://register.visitcloud.com/survey/2y3s6tjt5qxzf) |

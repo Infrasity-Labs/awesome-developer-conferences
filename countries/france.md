@@ -1,11 +1,9 @@
 # Developer Events in France
 
-241 upcoming events. [Back to the full directory](../README.md)
+245 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| 🌺 THE LAST NETWORKING – La dernière de l'année ! | 2026-12-30 | Paris, FR | [↗](https://lu.ma/569u5uch) |
-| Vision Board 2027 | 2026-12-30 | Paris, FR | [↗](https://lu.ma/1kv0axnd) |
 | Soirée #JSPCY - Édition spéciale nouvelles résolutions ! | 2027-01-02 | Paris, FR | [↗](https://lu.ma/rmdtin98) |
 | Creative exchange - First link up 2027 | 2027-01-02 | Paris, FR | [↗](https://lu.ma/rzr8rhfk) |
 | 24H WITH Marvin Ndiaye \| Grand Rex | 2027-01-03 | Paris, FR | [↗](https://lu.ma/grandrexmarvin) |
@@ -34,6 +32,8 @@
 | Immersive breathwork by OYA · SILVR Reset House | 2027-01-09 | Paris, FR | [↗](https://lu.ma/k9e92r0e) |
 | Dey Mâh – Un an après (projection documentaire) | 2027-01-09 | Paris, FR | [↗](https://lu.ma/cf3h2on0) |
 | La Magicienne D'Ose est de retour @La Climate House Silent Disco expérience | 2027-01-10 | Paris, FR | [↗](https://lu.ma/arnmpk3x) |
+| Sketch Club - January | 2027-01-10 | Paris, FR | [↗](https://lu.ma/39ilad29) |
+| Backgammon Social x Minuit Express | 2027-01-10 | Paris, FR | [↗](https://lu.ma/backga-tngk) |
 | Conférence Sans Frontière avec Camille Etienne | 2027-01-11 | Paris, FR | [↗](https://lu.ma/fpa0dnh3) |
 | FlexUp Startup Networking Workshop #53, Station F (Boardroom Open AI), Paris • Monday 11th January 2027, 6pm (CET) | 2027-01-11 | Paris, FR | [↗](https://lu.ma/esrmncfl) |
 | The Wind Galette Club — 27' Edition 🥧 | 2027-01-11 | Paris, FR | [↗](https://lu.ma/cursfk73) |
@@ -90,6 +90,7 @@
 | Pilates Reformer | 2027-01-16 | Paris, FR | [↗](https://lu.ma/86g6zx1q) |
 | ✍️ Offline Writing Party \| Le Kawaa du Lucernaire \| Paris 6th | 2027-01-16 | Paris, FR | [↗](https://lu.ma/the-832l) |
 | #1 Book Club Rive Gauche | 2027-01-16 | Paris, FR | [↗](https://lu.ma/5n5dk14j) |
+| Kore After Hours · Galette & Board Games 👑 | 2027-01-16 | Paris, FR | [↗](https://lu.ma/kore-9cib) |
 | P*TAIN DE COLIBRI ! - Lancement du livre d'Emilie Proyart | 2027-01-18 | Paris, FR | [↗](https://lu.ma/3h6ny0vk) |
 | LES RENCONTRES DES MAISONS HÔTELIÈRES | 2027-01-18 | Paris, FR | [↗](https://lu.ma/w420f0nk) |
 | Test Forward 2027 - Software Quality in the Age of AI | 2027-01-19 | Paris, FR | [↗](https://lu.ma/p7en2ff5) |
@@ -147,6 +148,7 @@
 | Quel avenir pour l'éducation à l'ère de l'IA ? | 2027-01-27 | Paris, FR | [↗](https://lu.ma/bdzv5oqf) |
 | Pioneers Investor Meetup - 2027 Kick-off | 2027-01-27 | Paris, FR | [↗](https://lu.ma/0g9myavl) |
 | Café IA #2 : L’impact environnemental de l’IA | 2027-01-27 | Paris, FR | [↗](https://lu.ma/qxttd8qy) |
+| AWIC France \| New Year's Web3 Ecosystem Mixer | 2027-01-27 | Paris, FR | [↗](https://lu.ma/1lwswui5) |
 | Quelle place pour les juniors dans les entreprises de demain ? | 2027-01-28 | Paris, FR | [↗](https://lu.ma/15kfvhjm) |
 | Startup Pitch Events Paris: 5 Founders on Stage | 2027-01-28 | Paris, FR | [↗](https://lu.ma/d1w9xnv1) |
 | AI+CX Club Paris 2027: soirée leaders e-commerce & CX | 2027-01-28 | Paris, FR | [↗](https://lu.ma/qcwo7z3m) |
@@ -161,6 +163,7 @@
 | Paris AfricaTech Afterwork #1 | 2027-01-28 | Paris, FR | [↗](https://lu.ma/zhxz6cpc) |
 | EWiT Paris Awards Gala 2026 🇫🇷🥂 | 2027-01-29 | Paris, FR | [↗](https://lu.ma/g1hkt0v9) |
 | 💛 Members Only \| New Year Quiz Night 🎉 \| Sapiens \| Paris 12e | 2027-01-29 | Paris, FR | [↗](https://lu.ma/the-ebiz) |
+| Chingu Night Paris · Speed Friending #2 🇫🇷🇰🇷 | 2027-01-29 | Paris, FR | [↗](https://lu.ma/kore-dc6j) |
 | Put AI to Work: aivancity AI Hackathon | 2027-01-30 | Villejuif, France | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-aivancity-villejuif-france-presents-put-ai-to-work-aivancity-ai-hackathon/) |
 | THE BREAKFAST — Brunch & Vision to Action | 2027-01-31 | Paris, FR | [↗](https://lu.ma/guix7g37) |
 | 📚 Offline Reading Party \| My Little Paris \| Paris 9e arr. | 2027-01-31 | Paris, FR | [↗](https://lu.ma/the-ptqh) |
@@ -189,6 +192,7 @@
 | À table avec Augustin Paluel-Marmont : Premier Dîner des membres ! | 2027-02-22 | Paris, FR | [↗](https://lu.ma/diner-membres-2027) |
 | Workshop Club DRH - Déployer une culture de la performance | 2027-02-22 | Paris, FR | [↗](https://lu.ma/izipudyr) |
 | Dîner-conférence - Faire gagner la RSE dans les COMEX | 2027-02-23 | Paris, FR | [↗](https://lu.ma/evenem-amsr) |
+| European Design Portfolio Night X Paris | 2027-02-24 | Paris, FR | [↗](https://lu.ma/5jqkrgsw) |
 | Data AI Sovereignty Summit | 2027-02-25 | Paris | [↗](https://dev.events/conferences/data-ai-sovereignty-summit-fndhc22o) |
 | Créer son premier agent IA sans coder · Build Your First AI Agent Without Coding | 2027-02-25 | Paris, FR | [↗](https://lu.ma/3wftn8z5) |
 | Blockstories Horizon 2027: Paris Summit 🇫🇷 | 2027-02-25 | Paris, FR | [↗](https://lu.ma/horizon-paris) |

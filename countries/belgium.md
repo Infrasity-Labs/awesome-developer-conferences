@@ -1,6 +1,6 @@
 # Developer Events in Belgium
 
-16 upcoming events. [Back to the full directory](../README.md)
+17 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -14,6 +14,7 @@
 | Startup Grind Monthly Pitch & Feedback Session (Online) | 2027-01-28 | Brussels, Belgium | [↗](https://www.startupgrind.com/events/details/startup-grind-brussels-presents-startup-grind-monthly-pitch-amp-feedback-session-online-2027-01-28/) |
 | FOSSapalooza | 2027-01-29 | Brussels | [↗](https://dev.events/conferences/fos-sapalooza-ceyxnhw3) |
 | FOSDEM 2027 | 2027-01-30 to 2027-01-31 | Brussels (Belgium) | [↗](https://fosdem.org/2027/) |
+| FOSDEM '27 Apéro & Lightning Talks | 2027-01-30 | Mons, Belgium | [↗](https://gdg.community.dev/events/details/google-gdg-mons-presents-fosdem-27-apero-amp-lightning-talks/) |
 | OSOD 2027 - Open Source Observability Day | 2027-02-03 | Ghent (Belgium) | [↗](https://osoday.com) |
 | Open Community Experience | 2027-04-13 to 2027-04-15 | Brussels | [↗](https://dev.events/conferences/open-community-experience-8epmj-ck) |
 | Cybersec Europe 2027 | 2027-05-26 to 2027-05-27 | Brussels, Belgium | [↗](https://www.cyberseceurope.com/) |
