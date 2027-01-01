@@ -1,20 +1,9 @@
 # Developer Events in Singapore
 
-216 upcoming events. [Back to the full directory](../README.md)
+206 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Founders Co-working Monday - Call For Interest | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/2vkmpimw) |
-| Creative Building with Meng To Waitlist | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/3iu15nnf) |
-| Waitlist: Get Better Results from AI Agents in One Day (For Non-Technical Professionals) | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/cmm5fg7j) |
-| NEW YEAR LATIN PARTY • DECEMBER 31 • EL CHIDO • SINGAPORE | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/0c9tlobx) |
-| SQ micro-duck farm | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/ai-nfa5) |
-| Singapore AI Builders New Year Count Down Party | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/aibuilders2027) |
-| NYE with the 3 Delinquents crew | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/1qfhg79n) |
-| Certified Generative AI Professional - Self Study | 2026-12-31 | Singapore, SG | [↗](https://www.eventbrite.sg/e/certified-generative-ai-professional-self-study-tickets-1992288958907) |
-| Offline Reading Party ✶ The Fight for Cognitive Sovereignty ✶ | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/0xm51woa) |
-| one last RALLY | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/7dy9da4x) |
-| Maitreya New Year Countdown Party | 2026-12-31 | Singapore, SG | [↗](https://lu.ma/rt9zek55) |
 | Hatch & Hike 🌱 \| Dojojojo New Year’s Adventure | 2027-01-01 | Singapore, SG | [↗](https://lu.ma/a5jxarth) |
 | Pickle, Paddle More in 2027... Palm Plays SG | 2027-01-01 | Singapore, SG | [↗](https://lu.ma/46dig8tn) |
 | FRGMNTD Sessions | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/lj1cbgzx) |
@@ -186,6 +175,7 @@
 | Builders & Brews: Hack Edition Singapore | 2027-02-20 | Singapore, SG | [↗](https://lu.ma/builders-pg9l) |
 | Community Intertidal Walk (21 Feb 2027) | 2027-02-21 | Singapore, SG | [↗](https://lu.ma/8797anms) |
 | AI Revolution Summit - Singapore | 2027-02-23 | Singapore, SG | [↗](https://www.eventbrite.com/e/ai-revolution-summit-singapore-tickets-2006236969783) |
+| AI Build & Connect Singapore: From Web Data to GenAI with Elastic & Apify | 2027-02-23 | Singapore, SG | [↗](https://lu.ma/h0drg9hd) |
 | International Space Challenge 20th Anniversary: Awards & Showcase | 2027-02-26 | Singapore, SG | [↗](https://lu.ma/wdvjhtqp) |
 | Climate Career Forum | 2027-02-27 | Singapore, SG | [↗](https://lu.ma/d2e9kgzm) |
 | AI Assisted Facilitation Design | 2027-02-27 | Singapore, SG | [↗](https://www.eventbrite.sg/e/ai-assisted-facilitation-design-tickets-2006914622661) |

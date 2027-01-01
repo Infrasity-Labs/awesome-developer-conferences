@@ -1,6 +1,6 @@
 # Developer Events in Australia
 
-67 upcoming events. [Back to the full directory](../README.md)
+69 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -8,10 +8,12 @@
 | KSUG.AI Australia #73 – Melbourne Meetup – 2 Dec 2026 | 2026-12-30 to 2027-01-20 | Melbourne | [↗](https://au.ksug.ai) |
 | Sydney Tech Pickleball | 2027-01-05 | Sydney, AU | [↗](https://lu.ma/84sk9vrq) |
 | Cyber × Small Business: Navigating 2027 | 2027-01-05 | Sydney, AU | [↗](https://lu.ma/87zbi1e1) |
+| Weekly Wednesday She Run Fun | 2027-01-05 | Sydney | [↗](https://lu.ma/edw1z0tg) |
 | Startup Coffee Social #40 | 2027-01-07 | Sydney, AU | [↗](https://lu.ma/z0j7kmle) |
 | Founders Outside: Harbour Bridge Walk & Drinks | 2027-01-08 | Sydney, AU | [↗](https://lu.ma/xztblvmf) |
 | 🧩 Cowork Day with the Impact Fam (Sydney / Gadigal) | 2027-01-14 | Sydney, AU | [↗](https://lu.ma/8j94av7j) |
 | Learn to Create AI 3D Animation (Free Online) Sydney | 2027-01-14 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/learn-to-create-ai-3d-animation-free-online-sydney-tickets-2005553643937) |
+| Earn Income with AI (Free Online) Sydney | 2027-01-14 | Sydney, NSW, AU | [↗](https://www.eventbrite.com/e/earn-income-with-ai-free-online-sydney-tickets-2005553646946) |
 | Everything Open 2027 | 2027-01-20 to 2027-01-22 | Brisbane | [↗](https://dev.events/conferences/everything-open-2027-fqdbc0md) |
 | Sydney AI meetup - Emerging Technologies and Market Trends | 2027-01-21 | Sydney, NSW, AU | [↗](https://www.eventbrite.com.au/e/sydney-ai-meetup-emerging-technologies-and-market-trends-tickets-2004870644066) |
 | Vibe Coding Builders Night | 2027-01-21 | Sydney, Australia | [↗](https://gdg.community.dev/events/details/google-gdg-sydney-presents-vibe-coding-builders-night/) |

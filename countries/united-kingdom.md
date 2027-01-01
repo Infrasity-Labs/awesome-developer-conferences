@@ -1,16 +1,9 @@
 # Developer Events in United Kingdom
 
-348 upcoming events. [Back to the full directory](../README.md)
+354 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Zoom to the Moon! KindHaus Day Time NYE Party | 2026-12-31 | London, GB | [↗](https://lu.ma/bh0yy5t4) |
-| NEW YEAR'S!!🥂🍾 | 2026-12-31 | London, GB | [↗](https://lu.ma/vjjlhp3c) |
-| The NYE Countdown | 2026-12-31 | London, GB | [↗](https://lu.ma/n45x8785) |
-| AI & Business Growth - Business Networking Event in London | 2026-12-31 | London, EN, GB | [↗](https://allevents.in/london/ai-and-business-growth-business-networking-event-in-london/100002000256826012) |
-| NYE House Party | 2026-12-31 | London, GB | [↗](https://lu.ma/1thshrld) |
-| New Years Eve | 2026-12-31 | London, GB | [↗](https://lu.ma/nj6ivxbs) |
-| New Year's Eve at Il Bistrotto - 90's Karaoke Edition | 2026-12-31 | London, GB | [↗](https://lu.ma/dj78bym8) |
 | DATE TBC - Build Night London - Collabor8 x Base44 | 2027-01-01 | London, GB | [↗](https://lu.ma/g9781sxr) |
 | THE LINK UP | 2027-01-01 | London, GB | [↗](https://lu.ma/ue2sp48f) |
 | 🥞Offline Women Brunch (Food & Coffee) | 2027-01-02 | London, GB | [↗](https://lu.ma/dy396k9t) |
@@ -31,6 +24,7 @@
 | Marketing, E-commerce & AI Networking London | 2027-01-05 | London, GB | [↗](https://lu.ma/ntl-ff5b) |
 | TRD: London Startups Operator RunClub & Social | 2027-01-05 | London, GB | [↗](https://lu.ma/hht189z4) |
 | AI Breakfast Club: Can AI Help Cure Cancer? | 2027-01-05 | London, GB | [↗](https://lu.ma/bn96kso6) |
+| gambit: free social chess night in shoreditch | 2027-01-05 | London, GB | [↗](https://lu.ma/1zubx6ma) |
 | Tech Networking Event by Startup Valley in London | 2027-01-06 | London, England, GB | [↗](https://www.eventbrite.com/e/tech-networking-event-by-startup-valley-in-london-tickets-2002609207047) |
 | Tech & Business Networking in London | 2027-01-06 | London, England, GB | [↗](https://www.eventbrite.com/e/tech-business-networking-in-london-tickets-2002609194008) |
 | Alma Breakfast Club ☕🥐 London | 2027-01-06 | London, GB | [↗](https://lu.ma/w2aiinhp) |
@@ -40,6 +34,8 @@
 | London Founders & Investors Networking: Coffee and Co-work | 2027-01-06 | London, GB | [↗](https://lu.ma/ykwot7sj) |
 | HEARD: Dance Class | 2027-01-06 | London, GB | [↗](https://lu.ma/asto6rdk) |
 | Welcoming 2027: French Tech London Networking Evening | 2027-01-06 | London, GB | [↗](https://lu.ma/wmwd8kbb) |
+| Hardware after the prototype: lunch edition | 2027-01-06 | London, GB | [↗](https://lu.ma/1i2u54o6) |
+| Tech Startups in the Pub, Oxford Street - Relaxed Networking | 2027-01-06 | London, GB | [↗](https://lu.ma/bmsm97jh) |
 | The New Normal (TNN): The Future of...TIKTOK w/ Herculano Rodrigues | 2027-01-07 | London, GB | [↗](https://lu.ma/07086sbo) |
 | PEF London - Monthly Breakfast/Coffee catch-up | 2027-01-07 | London, GB | [↗](https://lu.ma/c3gky1un) |
 | Female Founders Raise 2027 | 2027-01-07 | London, GB | [↗](https://lu.ma/4cbb4p8s) |
@@ -83,6 +79,7 @@
 | FUTURE FREQUENCIES: Astrological Visioning & Sound Journey with Lauren Raby | 2027-01-09 | London, GB | [↗](https://lu.ma/the-6mof) |
 | Side Project Saturday | 2027-01-09 | London, GB | [↗](https://lu.ma/mnqg7pb4) |
 | Make Your 2027 Bingo Card: A New Year's Resolution Workshop | 2027-01-09 | London, GB | [↗](https://lu.ma/dbdr3q9z) |
+| 9 Jan · New Year’s Reset · Immersive Art × Ballerina Stretching | 2027-01-09 | London, GB | [↗](https://lu.ma/zan6s7k4) |
 | ONTHENEEDLE: Abaya workshop (North LONDON) | 2027-01-10 | London, GB | [↗](https://lu.ma/a194jilh) |
 | Ideas Exchange: Session 4 \| Why We Ask | 2027-01-10 | London, GB | [↗](https://lu.ma/2gzdc2v6) |
 | January Sunday Roast Club | 2027-01-10 | London, GB | [↗](https://lu.ma/tgwtan2d) |
@@ -93,12 +90,14 @@
 | Sunday Soundbaths with Sammie | 2027-01-10 | London, GB | [↗](https://lu.ma/yx5q4fe2) |
 | Павлова "Двойная Жизнь" | 2027-01-10 | London, GB | [↗](https://lu.ma/9tszvm4u) |
 | Hot sculpt | 2027-01-10 | London, GB | [↗](https://lu.ma/ufz1msrd) |
+| 10 Jan · New Year’s Reset · Immersive Art × Sculpt Ballet | 2027-01-10 | London, GB | [↗](https://lu.ma/gjej4b4b) |
 | The Price of Quill & Ink | 2027-01-11 | London, GB | [↗](https://lu.ma/25d74k13) |
 | Reset & Recharge: Lunchtime practices for calm, energy and resilience with Nina Deerfield | 2027-01-11 | London, GB | [↗](https://lu.ma/qcvr9c8p) |
 | Campaign Lab Winter Hack Night! | 2027-01-11 | London, GB | [↗](https://lu.ma/0fthrg75) |
 | Christmas Mayfair Business NETWORKING | 2027-01-11 | London, GB | [↗](https://lu.ma/57y68z4e) |
 | Mayfair Business and Funding - Mayfair Mercato. MEETUP Sponsored by www.thefundingcaptain.com | 2027-01-11 | London, GB | [↗](https://lu.ma/ouun1mjm) |
 | Tech for Good Meetup | 2027-01-11 | London, GB | [↗](https://lu.ma/ri6ztszx) |
+| The Folly City Networking, powered by Ballantines LLP | 2027-01-11 | London, GB | [↗](https://lu.ma/ylgv5wqi) |
 | Rooftop Business Networking London \| Founders, Finance & Tech Professionals | 2027-01-12 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/rooftop-business-networking-london-founders-finance-tech-professionals-tickets-2005497527090) |
 | Venture Capital + Tech January Business Networking At The Burlington Arms | 2027-01-12 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/venture-capital-tech-january-business-networking-at-the-burlington-arms-tickets-1999675489218) |
 | Birth Prep Class for C-section | 2027-01-12 | London, GB | [↗](https://lu.ma/42012qji) |
@@ -123,6 +122,7 @@
 | Gaza Documentary Screening | 2027-01-12 | London, GB | [↗](https://lu.ma/x9bzr151) |
 | The 2027 Chelsea Longevity and Wellness Showcase | 2027-01-12 | London, GB | [↗](https://lu.ma/7le8n3vf) |
 | TAO socials celebrates bittensor turning 6, and Federation is coming to the UK. Join us in Soho to celebrate both. | 2027-01-12 | London, GB | [↗](https://lu.ma/gkihmnb7) |
+| London Startup Network January 2027 Networking-Make Connections In Mayfair | 2027-01-12 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-startup-network-january-2027-networking-make-connections-in-mayfair-tickets-1999675501254) |
 | The London Network Event , Startup Founders, Tech Entrepreneurs, Investors | 2027-01-13 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-london-network-event-startup-founders-tech-entrepreneurs-investors-tickets-2001549917684) |
 | Peer Exchange Group Training | 2027-01-13 | London, GB | [↗](https://lu.ma/p95tt2yt) |
 | Debt or Equity? Funding Growth with Creative UK and un:hurd | 2027-01-13 | London, GB | [↗](https://lu.ma/mtuk-k1na) |
@@ -150,6 +150,8 @@
 | Run Rate #002 \| The founders' run club | 2027-01-13 | London, GB | [↗](https://lu.ma/rso6sjp1) |
 | Harriet Breakfast Series \| People Leaders | 2027-01-13 | London, GB | [↗](https://lu.ma/tkh1x3yc) |
 | Open Studio \| LSI Architects | 2027-01-13 | London, GB | [↗](https://lu.ma/czb9bn4u) |
+| The Art of Intention: Vision Boarding for 2027 | 2027-01-13 | London, GB | [↗](https://lu.ma/cw2ekoie) |
+| Opening the AI Stack: Interoperability from Chips to AI Agents | 2027-01-13 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/opening-the-ai-stack-interoperability-from-chips-to-ai-agents-tickets-2006129588603) |
 | AI, Automation & The Future of Finance & HR | 2027-01-14 | London, GB | [↗](https://lu.ma/uw41lbk1) |
 | GTN // Offline | 2027-01-14 | London, GB | [↗](https://lu.ma/gcitmsbg) |
 | Save The Date - Curating Our Next Conversation: Humanising the AI-Native World | 2027-01-14 | London, GB | [↗](https://lu.ma/04ez9gzw) |
@@ -173,6 +175,7 @@
 | People's Emergency Briefing Private Screening | 2027-01-14 | London, GB | [↗](https://lu.ma/k0k74b9b) |
 | Book Club - January | 2027-01-14 | London, GB | [↗](https://lu.ma/ae3z7hck) |
 | The Founders’ Table \| London Edition | 2027-01-14 | London, GB | [↗](https://lu.ma/2c07hgr6) |
+| Resolutions That Run Themselves: Building with Notion and Claude | 2027-01-14 | London, GB | [↗](https://lu.ma/aiafter5-acct) |
 | Dev Grind | 2027-01-15 | London, GB | [↗](https://lu.ma/rare-3tm6) |
 | London Biotech Boulderers | 2027-01-15 | London, GB | [↗](https://lu.ma/zgz4xrwe) |
 | The Dental Interface · Session 1: The Patient Who Didn't Need Veneers | 2027-01-15 | London, GB | [↗](https://lu.ma/g11xo32f) |
@@ -270,9 +273,11 @@
 | Founders & AI: How to Build an AI Startup That Big Tech Can’t K*ll | 2027-01-21 | London, EN, GB | [↗](https://allevents.in/london/founders-and-ai-how-to-build-an-ai-startup-that-big-tech-cant-kll/100002004722810893) |
 | AI and Tech Professionals Networking Event | 2027-01-21 | London, EN, GB | [↗](https://allevents.in/london/ai-and-tech-professionals-networking-event/100002004472146148) |
 | London FinTechs Network January "Tech Toast" Make FinTech Connections | 2027-01-21 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/london-fintechs-network-january-tech-toast-make-fintech-connections-tickets-1999775767152) |
+| Founders & AI: How to Build an AI Startup That Big Tech Can’t Kill | 2027-01-21 | London, England, GB | [↗](https://www.eventbrite.com/e/founders-ai-how-to-build-an-ai-startup-that-big-tech-cant-kill-tickets-2004722810893) |
 | DevFest London 2026 | 2027-01-23 | London | [↗](https://dev.events/conferences/dev-fest-london-2026-zqmywqov) |
 | NDC London | 2027-01-25 | London, United Kingdom | [↗](https://ndclondon.com/) |
 | Career Connections: Coaching, Recruitment and Opportunity in Tech | 2027-01-25 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/career-connections-coaching-recruitment-and-opportunity-in-tech-tickets-2003769212655) |
+| Reply and Google Cloud Techie Meetup (Q1 2027) | 2027-01-26 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/reply-and-google-cloud-techie-meetup-q1-2027-tickets-2002714083736) |
 | Trends in Defence Tech | 2027-01-27 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/trends-in-defence-tech-tickets-2005087200793) |
 | The City Tech & Startup Networking Lunch - January 2027 | 2027-01-27 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-city-tech-startup-networking-lunch-january-2027-tickets-2000849036329) |
 | #SheMeets - A Network for Women in Tech | 2027-01-27 | London, England, GB | [↗](https://www.eventbrite.com/e/shemeets-a-network-for-women-in-tech-tickets-1270500815139) |
@@ -298,6 +303,7 @@
 | The Tech Sovereignty Monthly Mixer | 2027-02-16 | London, England, GB | [↗](https://www.eventbrite.co.uk/e/the-tech-sovereignty-monthly-mixer-tickets-2005390169982) |
 | Geoffrey Hinton & Yuval Noah Harari: AI and Humanity’s Future | 2027-02-17 | London, EN, GB | [↗](https://allevents.in/london/geoffrey-hinton-and-yuval-noah-harari-ai-and-humanitys-future/100002004900633766) |
 | Rust Nation UK 2027 | 2027-02-18 | London | [↗](https://dev.events/conferences/rust-nation-uk-2027-ceyu5biz) |
+| AI Builders London - AI Software Factory Edition - Feb 18 | 2027-02-18 | England, GB | [↗](https://www.eventbrite.nl/e/ai-builders-london-ai-software-factory-edition-feb-18-tickets-2004954687442) |
 | TPU Learning Club: High-Performance AI — Build, Optimize & Scale | 2027-02-20 | Romford, United Kingdom | [↗](https://gdg.community.dev/events/details/google-gdg-essex-presents-tpu-learning-club-high-performance-ai-build-optimize-amp-scale/) |
 | CDAO UK 2027 | 2027-02-23 to 2027-02-24 | London, United Kingdom | [↗](https://cdao-uk.coriniumintelligence.com/) |
 | Norfolk Developers Conference 2027 | 2027-02-24 to 2027-02-26 | Norwich (UK) | [↗](https://nordevcon.com/) |

@@ -1,14 +1,9 @@
 # Developer Events in Canada
 
-228 upcoming events. [Back to the full directory](../README.md)
+233 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Toronto’s Sober New Year’s Dance Party \| Conscious Dance at Holy Trinity | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/sober-nye-toronto) |
-| Grok Bot Hackathon Toronto - December | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/764wucsf) |
-| NYE 2027 @ THE DIRTY LAUNDRY - THE WASHENING! | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/woqvkcsg) |
-| New Years Eve at The French Kitchen | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/NYEfrenchkitchen) |
-| Bonjour Girls in Toronto - RESET 2027｜跨年能量重启计划 | 2026-12-31 | Toronto, CA | [↗](https://lu.ma/ffx7pwqm) |
 | The Sound Garden Experience: Into 2027 | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/pluto-k96d) |
 | NEW YEARS EVE 🪩✨ | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/f4tzfc8w) |
 | The PELORAA Premiere | 2027-01-01 | Toronto, CA | [↗](https://lu.ma/vo46ejuq) |
@@ -38,17 +33,20 @@
 | Startup Pitch Events Toronto: 5 Founders on Stage | 2027-01-06 | Toronto, CA | [↗](https://lu.ma/5tyyvbkh) |
 | Toronto Hoop Club | 2027-01-06 | Toronto, CA | [↗](https://lu.ma/wz4qovoy) |
 | YAO - 001 - chew | 2027-01-06 | Toronto, CA | [↗](https://lu.ma/9x43idph) |
+| Aaron Hosts Hosts: Book Club 1 (bi-weekly) | 2027-01-06 | Toronto, CA | [↗](https://lu.ma/nrpyggf2) |
 | Reading Rhythms Toronto: New Year Reading Party | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/reading-1efa) |
 | Side Project Social | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/1rg-6m0d) |
 | The Woman I'm Becoming: 2027 Vision Board Social | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/bl2i4r67) |
 | Super Intelligence Creators Circle Toronto (Online) | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/vn21oqvk) |
 | Quiet Social Stitch #5 | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/el3ydsse) |
 | LIFT: Women's Small Group Strength Training - Jan 6th, 2027 | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/sh9iea2o) |
+| Doodle Club ✨ | 2027-01-07 | Toronto, CA | [↗](https://lu.ma/2fd052a9) |
 | Startup Pitch & Networking in Toronto | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/fq89dxvw) |
 | Dragonfruit Warehouse: Launch Party | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/ufeildfw) |
 | 𓊍 Community Co-Work | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/community-cowork-16) |
 | Work-Play-Party! New Year: New Momentum | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/t3sfc4c7) |
 | ✨ Big Vision Energy: 2027 | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/b93mh35f) |
+| YMCA Spin Class | 2027-01-08 | Toronto, CA | [↗](https://lu.ma/rbo7ucyw) |
 | Myelin Hub Launch Event: Project Showcase | 2027-01-09 | Toronto, CA | [↗](https://lu.ma/jfz4f94q) |
 | Toronto Midtown (Yonge and Eglinton) - Dance with Selva | 2027-01-09 | Toronto, CA | [↗](https://lu.ma/983l8tbq) |
 | Beyond Pixels Digital Product Designers Meetup | 2027-01-09 | Toronto, CA | [↗](https://lu.ma/2s3s94cn) |
@@ -70,6 +68,7 @@
 | Together Toronto | 2027-01-11 | Toronto, CA | [↗](https://lu.ma/together-toronto-jan-11-2027) |
 | Girl Dinner Sunday | 2027-01-11 | Toronto, CA | [↗](https://lu.ma/euzibd56) |
 | UofT Canadian Marketing League Insider: The $20K Playbook | 2027-01-11 | Toronto, CA | [↗](https://lu.ma/984qlk6l) |
+| Orbit · Music Production for Intuitive Artists (6 Weeks) | 2027-01-11 | Toronto, CA | [↗](https://lu.ma/s26scrx4) |
 | Senior Tech Meetup #16 - New Year, New Roadmap | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/ccz2v877) |
 | Finance Foundations: Careers in Capital Markets | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/kaw5bw1x) |
 | Social Reading Night #43 | 2027-01-12 | Toronto, CA | [↗](https://lu.ma/1g52ju9g) |
@@ -102,9 +101,11 @@
 | ALO RUNNERS CLUB: ALO BLOOR STREET | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/76022o03) |
 | The Traders of Tomorrow 2027 | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/3bdu4iuq) |
 | Asian Butler Cafe! feat. Toronto Host Club | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/oyppk54q) |
+| Lactation and Infant Feeding 101 \| Free Prenatal Class in Toronto | 2027-01-16 | Toronto, CA | [↗](https://lu.ma/sgv61iem) |
 | Balm | 2027-01-17 | Toronto, CA | [↗](https://lu.ma/hzjq7ezx) |
 | SABW Turns 4 : Vision Board and Lattes | 2027-01-17 | Toronto, CA | [↗](https://lu.ma/hzzra31l) |
 | Ableton Live Pod @ Pluto — Week 2: Harmony Without Theory | 2027-01-17 | Toronto, CA | [↗](https://lu.ma/q0qzk8h3) |
+| Open Studio w/ Div & Jaycie | 2027-01-17 | Toronto, CA | [↗](https://lu.ma/ixfkiyyt) |
 | CTO Craft Mixers: Toronto | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/1psau8sc) |
 | Sustainability Book Club | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/3arkijmf) |
 | COIE Connect: Info & Networking Session (in-person) | 2027-01-19 | Toronto, CA | [↗](https://lu.ma/c3rkwgx1) |
@@ -135,6 +136,7 @@
 | The Musly Table \| Welcoming the New Year \| Toronto \| January 21st | 2027-01-22 | Toronto, CA | [↗](https://lu.ma/f8nf3lim) |
 | Touch Point launch exhibition | 2027-01-22 | Toronto, CA | [↗](https://lu.ma/docosb29) |
 | New Release Club: Fetal Position by Carolyn Huynh | 2027-01-22 | Toronto, CA | [↗](https://lu.ma/ieki4pk6) |
+| Tattoo 101 w/ 222 Studio | 2027-01-22 | Toronto, CA | [↗](https://lu.ma/g2h87sot) |
 | Get Into Gear: Hackville 2027 - Ontario's First Product Hackathon | 2027-01-23 | Oakville, Canada | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-sheridan-college-trafalgar-road-campus-oakville-canada-presents-get-into-gear-hackville-2027-ontarios-first-product-hackathon/) |
 | Black Career Conference 2027 | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/ki694mlh) |
 | Code Diversity: Pass The Mic! | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/code-diversity-jan-2027) |
@@ -144,10 +146,12 @@
 | 🧧 Mahjong & Board Games x Tùm Lum | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/ci2zle65) |
 | Asian Book Club: American Hagwon | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/yk8c9pqj) |
 | Cornell Cares 2027 | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/1gv76b6y) |
+| Vision Board Workshop: Manifesting 2027 (Founders Edition - Toronto) | 2027-01-23 | Toronto, CA | [↗](https://lu.ma/pi35a3en) |
 | Urban Thinkers Book Club \| Jan 2027 | 2027-01-24 | Toronto, CA | [↗](https://lu.ma/po5uu4r1) |
 | ❦ Civic Space Sunday | 2027-01-24 | Toronto, CA | [↗](https://lu.ma/civic-space-january-2027) |
 | MODA Kung Fu Film World Premiere | 2027-01-24 | Toronto, CA | [↗](https://lu.ma/09lwgt79) |
 | You Need to Nerd Out! w/ Nat (@turnaboutcafe) | 2027-01-24 | Toronto, CA | [↗](https://lu.ma/vw0mzowr) |
+| Breath & Song: An Evening of Breathwork and Live Music with Gio Bartolomeo & Shane Reimer | 2027-01-24 | Toronto, CA | [↗](https://lu.ma/pluto-0cha) |
 | Machine Learning Toronto - MLTO Q1 2027 | 2027-01-25 | Toronto, CA | [↗](https://lu.ma/machine-learning-toronto-january-2026) |
 | Creative & Entertainment Tech Demo Night \| MLVC × Ideogram | 2027-01-25 | Toronto, CA | [↗](https://lu.ma/MLVCGRAM) |
 | Elevate Private Dinner with Guest of Honour Adrian Rocca | 2027-01-26 | Toronto, CA | [↗](https://lu.ma/kikdn7rk) |
@@ -176,6 +180,7 @@
 | Monthly Book Club Meetup | 2027-01-30 | Toronto, CA | [↗](https://lu.ma/wmfqjkx9) |
 | AISN Launchpad Event | 2027-01-30 | Toronto, CA | [↗](https://lu.ma/6siidsug) |
 | Art + Nature Tour: The Perennial Form | 2027-01-30 | Toronto, CA | [↗](https://lu.ma/dhcu20kn) |
+| Planning for Postpartum \| Free Prenatal Class in Toronto | 2027-01-30 | Toronto, CA | [↗](https://lu.ma/2u49v28b) |
 | Together Toronto and YC Spring 2027 (P27) Application Session | 2027-02-01 | Toronto, CA | [↗](https://lu.ma/together-toronto-feb-1-2027) |
 | Reading Rhythms x Osler Records Reading Party (with Live DJ) | 2027-02-02 | Toronto, CA | [↗](https://lu.ma/reading-kn4y) |
 | Casino Royale Networking Social/Mixer | 2027-02-03 | Toronto, CA | [↗](https://lu.ma/0jpist66) |

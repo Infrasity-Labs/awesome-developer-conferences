@@ -1,20 +1,10 @@
 # Developer Events in Germany
 
-324 upcoming events. [Back to the full directory](../README.md)
+317 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | Let's Save Each Other: Community and Solidarity Through Art & Tech | 2026-11-09 to 2027-01-31 | Berlin, Berlin, DE | [↗](https://www.eventbrite.de/e/lets-save-each-other-community-and-solidarity-through-art-tech-tickets-2004219726153) |
-| 31.12. Ostriche & Champagne | 2026-12-31 | Berlin, DE | [↗](https://lu.ma/n1jx7ees) |
-| New Year's Eve · Night Hike · 11–15 km | 2026-12-31 | Berlin, DE | [↗](https://lu.ma/960d9ogt) |
-| NYE with friends and friends of friends | 2026-12-31 | Berlin, DE | [↗](https://lu.ma/sykcitk8) |
-| New Year New Me: House Party Edition | 2026-12-31 | Berlin, DE | [↗](https://lu.ma/p5leo8jo) |
-| 🥂 Welcome 2027 – 🦋 Social Butterfly Club New Year's Eve Party | 2026-12-31 | Berlin, DE | [↗](https://lu.ma/odw1soz7) |
-| LEGACY-THE SYLVESTER FESTIVAL | 2026-12-31 | Berlin, DE | [↗](https://lu.ma/cosmop-malf) |
-| FREE RAVE "BERLINESQUE SILVESTER" SECRET LOCATION | 2026-12-31 | Berlin, DE | [↗](https://lu.ma/mqgq1hwq) |
-| RUN-N-RAVE at CIC | 2026-12-31 | Berlin, DE | [↗](https://lu.ma/runrave-q0c7) |
-| The Function Berlin – NYE 26/27 | 2026-12-31 | Berlin, DE | [↗](https://lu.ma/h86pmdip) |
-| Ice Dip Krumme Lanke/Schlachtensee — New Year's Eve | 2026-12-31 | Berlin | [↗](https://lu.ma/f4kp3zy1) |
 | Ice Dip Plötzensee — New Year's Day | 2027-01-01 | Berlin | [↗](https://lu.ma/wqt7tf01) |
 | Build with AI: TPU Learning Club \| Week 3: Train Your First LLM on a Free TPU | 2027-01-02 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-3-train-your-first-llm-on-a-free-tpu/) |
 | AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps \| Week 3 | 2027-01-02 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/) |
@@ -33,6 +23,7 @@
 | CRY SESSION - Forest Walk (Men Only) | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/9qqwzhwh) |
 | Crystalline Light Body Activation, Sound Bath & Voice Temple | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/zx4habpo) |
 | HAVEN x JR Community Run w/SuperCoff - fueled by XXL Nutrition | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/xon4iik9) |
+| OPEN MAT | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/sqbeha96) |
 | Slow Poke Run Club: Monday Run | 2027-01-04 | Berlin, DE | [↗](https://lu.ma/w41vp91x) |
 | Board Game Mondays // Brettspiele am Montag | 2027-01-04 | Berlin, DE | [↗](https://lu.ma/6d67b5a3) |
 | Berlin Non-Alc Industry Night @ Schwips Bar | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/9u3tatwe) |
@@ -72,6 +63,7 @@
 | New Year Day Retreat: Rebirth Yourself | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/gml5kazx) |
 | Beat 81 X Meraki Sports | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/zbfb85n7) |
 | Reset: New Years Workshop – Part of Reflection \| Direction | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/axy3pdfm) |
+| Silicon Valley AI Night | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/jez80bkc) |
 | Queer Volleyball Club | 2027-01-10 | Berlin, DE | [↗](https://lu.ma/5he7k6ia) |
 | Embracing Analog Time: Boredom, flow, and the lost art of doing nothing in the age of AI | 2027-01-10 | Berlin, DE | [↗](https://lu.ma/b8iw0kpo) |
 | Catalyst Co-Creation Community Circle #2 | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/u59r2zfh) |
@@ -83,6 +75,7 @@
 | Building Your Personal Brand As A Founder | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/xki7l2ka) |
 | GlobalDots New Year's Reception 2027 | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/lclnwgnc) |
 | Founders Co-working Day | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/founderscowork) |
+| Masterclass: Validate Your Business Idea with Meta Ads | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/e8gt4fmi) |
 | *Dad´s can do hair / Flechtende Väter* hosted by Family Skills Club | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/9r9kttan) |
 | Latitude Book Club | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/xhe6p1m5) |
 | Launch Day: Marketing Engineering Berlin | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/0tz2rjpm) |

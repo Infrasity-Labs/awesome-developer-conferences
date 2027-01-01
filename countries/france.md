@@ -1,6 +1,6 @@
 # Developer Events in France
 
-245 upcoming events. [Back to the full directory](../README.md)
+249 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -22,6 +22,7 @@
 | Super Intelligence Creators Circle Paris (Online) | 2027-01-07 | Paris, FR | [↗](https://lu.ma/kbpve01f) |
 | Paris Minuit | 2027-01-07 | Paris, FR | [↗](https://lu.ma/kapbzwwp) |
 | Marketing Night #13 | 2027-01-07 | Paris, FR | [↗](https://lu.ma/dust-dk17) |
+| Pause Café: la nocturne du 7 janvier 2027 | 2027-01-07 | Paris, FR | [↗](https://lu.ma/nt9cumku) |
 | Kore New Year Party 2027 : jeux, speed friending & fête 🥂 2027 신년 파티 : 게임 & 스피드 프렌딩 🥂 | 2027-01-08 | Paris, FR | [↗](https://lu.ma/kore-j7hk) |
 | La Danse des faibles : soirée de lancement | 2027-01-08 | Paris, FR | [↗](https://lu.ma/5bc7ekol) |
 | ☕️🌎 Open Café des Gaïas (Femmes et Climat) | 2027-01-08 | Paris, FR | [↗](https://lu.ma/badzyh2o) |
@@ -86,6 +87,8 @@
 | ShiTang x Epicérie HK 852 | 2027-01-15 | Paris, FR | [↗](https://lu.ma/7njqu78h) |
 | Matière en tension, quand le métal devient surface | 2027-01-15 | Paris, FR | [↗](https://lu.ma/4tidtmbg) |
 | 💛 Members Only \| 📖 Silent Reading Party 🤫 \| Sapiens \| Paris 12e | 2027-01-15 | Paris, FR | [↗](https://lu.ma/the-wmql) |
+| SEY Presents: In Good Company Hosted By Motors | 2027-01-15 | Paris, FR | [↗](https://lu.ma/bd7mip6r) |
+| 📍Paris (75) - afterwork + délibération : Nous réconcilier avec notre système de santé ! 🏥 | 2027-01-15 | Paris, FR | [↗](https://lu.ma/aikn9ans) |
 | Pilates & Dentelles - Nouvelle édition | 2027-01-16 | Paris, FR | [↗](https://lu.ma/5sg2t0bl) |
 | Pilates Reformer | 2027-01-16 | Paris, FR | [↗](https://lu.ma/86g6zx1q) |
 | ✍️ Offline Writing Party \| Le Kawaa du Lucernaire \| Paris 6th | 2027-01-16 | Paris, FR | [↗](https://lu.ma/the-832l) |
@@ -165,6 +168,7 @@
 | 💛 Members Only \| New Year Quiz Night 🎉 \| Sapiens \| Paris 12e | 2027-01-29 | Paris, FR | [↗](https://lu.ma/the-ebiz) |
 | Chingu Night Paris · Speed Friending #2 🇫🇷🇰🇷 | 2027-01-29 | Paris, FR | [↗](https://lu.ma/kore-dc6j) |
 | Put AI to Work: aivancity AI Hackathon | 2027-01-30 | Villejuif, France | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-aivancity-villejuif-france-presents-put-ai-to-work-aivancity-ai-hackathon/) |
+| 💄🫖 MAKE-UP TEA TIME ☕ : Redécouvre les trésors de ta trousse beauté 🪞 | 2027-01-30 | Paris, FR | [↗](https://lu.ma/57a48b4f) |
 | THE BREAKFAST — Brunch & Vision to Action | 2027-01-31 | Paris, FR | [↗](https://lu.ma/guix7g37) |
 | 📚 Offline Reading Party \| My Little Paris \| Paris 9e arr. | 2027-01-31 | Paris, FR | [↗](https://lu.ma/the-ptqh) |
 | Indigné.e.s et heureu.x.ses | 2027-02-01 | Paris, FR | [↗](https://lu.ma/showference-01-02-27) |
