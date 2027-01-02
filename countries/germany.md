@@ -1,11 +1,10 @@
 # Developer Events in Germany
 
-317 upcoming events. [Back to the full directory](../README.md)
+327 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | Let's Save Each Other: Community and Solidarity Through Art & Tech | 2026-11-09 to 2027-01-31 | Berlin, Berlin, DE | [↗](https://www.eventbrite.de/e/lets-save-each-other-community-and-solidarity-through-art-tech-tickets-2004219726153) |
-| Ice Dip Plötzensee — New Year's Day | 2027-01-01 | Berlin | [↗](https://lu.ma/wqt7tf01) |
 | Build with AI: TPU Learning Club \| Week 3: Train Your First LLM on a Free TPU | 2027-01-02 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-3-train-your-first-llm-on-a-free-tpu/) |
 | AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps \| Week 3 | 2027-01-02 | Ahlen, Germany | [↗](https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/) |
 | Flamenco&Tapas | 2027-01-02 | Berlin, DE | [↗](https://lu.ma/kodaabht) |
@@ -14,6 +13,7 @@
 | Dopamine Opening Day | 2027-01-02 | Berlin, DE | [↗](https://lu.ma/pk2tnx9p) |
 | Silent Reading / Creating Club at W66 | 2027-01-02 | Berlin, DE | [↗](https://lu.ma/ie28v0ju) |
 | Founders Running Club :: Berlin 🏃‍♀️🏃‍♂️ | 2027-01-02 | Berlin, DE | [↗](https://lu.ma/founders-6wvr) |
+| HAVEN WORKOUT w/ XXL Nutrition & Red Bull @EVOPE | 2027-01-02 | Berlin, DE | [↗](https://lu.ma/58ub8ek9) |
 | How To Dissolve Procrastination: Microdosing Journey | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/fsalci7q) |
 | Run & Dip #2 | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/ltgqvqgp) |
 | First Event: 5k Run | 2027-01-03 | Berlin, DE | [↗](https://lu.ma/o7ak5f6o) |
@@ -30,12 +30,14 @@
 | FLINTAs in Tech Hangout | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/gf2xrw89) |
 | Mental Health - MindRoutineClub Willkommen | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/enmkvl6h) |
 | INTO WARMTH \| Femme Lounge for the New Year 🌹✨ | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/kv3ndt2a) |
+| Matcha & Sketchbook ♡ Special Edition: Manifest Your True Desires in 2027 | 2027-01-05 | Berlin, DE | [↗](https://lu.ma/0tfmciq3) |
 | Real-Time VFX Berlin | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/0jyyca2n) |
 | Saddle Up XXIII | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/71vydfj7) |
 | Vision Board Workshop | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/qgvmi6y0) |
 | Build x Agents: AI Content & Media Workflows — Seedance, Claude, Kling, + | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/gqj886x4) |
 | The Build Room • Reschedule 2026 reflections | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/4meodg4s) |
 | Portrait Drawing | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/x4xireg9) |
+| The Fertile Soil of Grief | 2027-01-06 | Berlin, DE | [↗](https://lu.ma/63t2wasn) |
 | exist Women New Year's Reception: Networking & Peer Learning | 2027-01-07 | Berlin, DE | [↗](https://lu.ma/idpvh8wg) |
 | XDub:Restart – eXtended Listening | 2027-01-07 | Berlin, DE | [↗](https://lu.ma/cvydp3ui) |
 | ART/PLATTE x ARTCLUB: Lilian Mühlenkamp | 2027-01-07 | Berlin, DE | [↗](https://lu.ma/vp0itztw) |
@@ -64,6 +66,7 @@
 | Beat 81 X Meraki Sports | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/zbfb85n7) |
 | Reset: New Years Workshop – Part of Reflection \| Direction | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/axy3pdfm) |
 | Silicon Valley AI Night | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/jez80bkc) |
+| Incubator Kickoff × Chapter Event Berlin: Wir starten ins neue Jahr | 2027-01-09 | Berlin, DE | [↗](https://lu.ma/zev09eqr) |
 | Queer Volleyball Club | 2027-01-10 | Berlin, DE | [↗](https://lu.ma/5he7k6ia) |
 | Embracing Analog Time: Boredom, flow, and the lost art of doing nothing in the age of AI | 2027-01-10 | Berlin, DE | [↗](https://lu.ma/b8iw0kpo) |
 | Catalyst Co-Creation Community Circle #2 | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/u59r2zfh) |
@@ -76,6 +79,7 @@
 | GlobalDots New Year's Reception 2027 | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/lclnwgnc) |
 | Founders Co-working Day | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/founderscowork) |
 | Masterclass: Validate Your Business Idea with Meta Ads | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/e8gt4fmi) |
+| #22 JUNGER SALON im Renaissance-Theater – SIE SAGT. ER SAGT. | 2027-01-12 | Berlin, DE | [↗](https://lu.ma/26nj7mr6) |
 | *Dad´s can do hair / Flechtende Väter* hosted by Family Skills Club | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/9r9kttan) |
 | Latitude Book Club | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/xhe6p1m5) |
 | Launch Day: Marketing Engineering Berlin | 2027-01-13 | Berlin, DE | [↗](https://lu.ma/0tz2rjpm) |
@@ -91,6 +95,7 @@
 | Roast & Ship Volume I | 2027-01-14 | Berlin, DE | [↗](https://lu.ma/2wstx68k) |
 | Elixir & AI 2027#1 | 2027-01-14 | Berlin, DE | [↗](https://lu.ma/mx1nk7c1) |
 | AI Safety Researcher Check-In | 2027-01-14 | Berlin, DE | [↗](https://lu.ma/w0y5sc1l) |
+| Pre-Workshop Practice Session · About Me Video | 2027-01-14 | Berlin, DE | [↗](https://lu.ma/8iwo8d2b) |
 | BUNTE AUGEN | 2027-01-15 | Berlin, DE | [↗](https://lu.ma/uswu6b0i) |
 | Female Business Dinner: Founders Court x Berlin Capital Club; powered by Michelle Calios | 2027-01-15 | Berlin, DE | [↗](https://lu.ma/founders-zs65) |
 | commIT Berlin Big Edition | 2027-01-15 | Berlin, DE | [↗](https://lu.ma/ipkg0j2y) |
@@ -121,6 +126,7 @@
 | AI Builders Berlin Meetup - Jan 19 | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/ber-jan19) |
 | Need for Speed(Networking) | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/ataashe0) |
 | Robotics & hardware roundtable: What broke when you started shipping? | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/smxbrakr) |
+| Offline Writing Party ✍️ \| Pomeranze | 2027-01-19 | Berlin, DE | [↗](https://lu.ma/zrbd6xbn) |
 | Your (un)typical Working Lunch 🪩 | 2027-01-20 | Berlin, DE | [↗](https://lu.ma/a04ophe6) |
 | Catalyser Series Berlin: Health Technology Assessment (HTA) Workshop hosted by BIH-CLIC | 2027-01-20 | Berlin, DE | [↗](https://lu.ma/0eeajujh) |
 | 2027 Talent Acquisition Predictions: The Grand Debate in Berlin - Talent Crunch x Ashby | 2027-01-20 | Berlin, DE | [↗](https://lu.ma/2027-ta-predictions-berlin) |
@@ -145,6 +151,8 @@
 | Mein Strauß – Workshop | 2027-01-23 | Berlin | [↗](https://lu.ma/45u5cgaf) |
 | Artist talk and listening session | 2027-01-23 | Berlin, DE | [↗](https://lu.ma/i22l2axt) |
 | Stylo - GOYA EP Release | 2027-01-23 | Berlin, DE | [↗](https://lu.ma/iu5nzglf) |
+| Female Founders Breakfast: Berlin | 2027-01-23 | Berlin, DE | [↗](https://lu.ma/7pw4fput) |
+| Close the Laptop: Coffee + Gym for Techies v2 | 2027-01-23 | Berlin, DE | [↗](https://lu.ma/3y9t6y87) |
 | Fitness First Run Club x Hybrid Athletes Club x Clay | 2027-01-24 | Berlin, DE | [↗](https://lu.ma/5zp50a7o) |
 | KINDER RAVE: D IS FOR DOPAMINE | 2027-01-24 | Berlin, DE | [↗](https://lu.ma/l1xsahif) |
 | The World of Yesterday - a Musical Reading | 2027-01-24 | Berlin, DE | [↗](https://lu.ma/puixxfqn) |
@@ -161,6 +169,7 @@
 | Audit World Tour - BER | 2027-01-26 | Berlin, DE | [↗](https://lu.ma/ext82220) |
 | Everyday AI Club for marketers: increase your AI search visibility | 2027-01-26 | Berlin, DE | [↗](https://lu.ma/everyday-ai-club-marketers) |
 | Social Club Auftakt 2027 🥳 | 2027-01-26 | Berlin, DE | [↗](https://lu.ma/r3wlvxqa) |
+| Beyond Cause Areas: Navigate your career transition and discover your unique contribution, with Ramona Fricke | 2027-01-26 | Berlin, DE | [↗](https://lu.ma/m4k4iskb) |
 | Student EXPO Berlin 2027 – EXPO Day | 2027-01-27 | Berlin, DE | [↗](https://lu.ma/1zwbbson) |
 | Berlin Marketing Leaders Dinner powered by Optimeleon AI | 2027-01-27 | Berlin, DE | [↗](https://lu.ma/xtkyxa4b) |
 | How to Finally Sleep Well \| The Longevity Practice | 2027-01-27 | Berlin, DE | [↗](https://lu.ma/e36psmxw) |
@@ -169,6 +178,7 @@
 | Let's take it offline: product & engineering night at Superhuman | 2027-01-27 | Berlin, DE | [↗](https://lu.ma/lets-take-it-offline-product-teams) |
 | From Research to GTM — Needle x Coup x Factory Berlin | 2027-01-27 | Berlin, DE | [↗](https://lu.ma/qtd7fp4s) |
 | VC & Startup Junior Drinks \| What’s Next? | 2027-01-27 | Berlin, DE | [↗](https://lu.ma/keczqwwe) |
+| Beyond Networking: Creating Opportunities Together | 2027-01-27 | Berlin, DE | [↗](https://lu.ma/2p7wtpzh) |
 | Hüttig & Rompf Jahresauftaktevent 2027 | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/30vt073c) |
 | APP VISION 27 | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/5yxdov7p) |
 | CTO Craft Mixers: Berlin | 2027-01-28 | Berlin, DE | [↗](https://lu.ma/p9u7o2yr) |

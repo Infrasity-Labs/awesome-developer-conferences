@@ -1,6 +1,6 @@
 # Developer Events in France
 
-249 upcoming events. [Back to the full directory](../README.md)
+255 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
@@ -15,6 +15,7 @@
 | Apéro Sloworker Paris | 2027-01-06 | Paris, FR | [↗](https://lu.ma/hm77zaxg) |
 | NEW YEAR Supper founders + startup ecosystem builders in Paris #9 | 2027-01-06 | Paris, FR | [↗](https://lu.ma/iop088ke) |
 | 💛 Members Only \| Special Party : Artsy New Year 🌟 \| Froufrou \| Paris 17e | 2027-01-06 | Paris, FR | [↗](https://lu.ma/the-p83a) |
+| Run & Talk //0006 - Pitch in Motion x Kafé Martel | 2027-01-06 | Paris, FR | [↗](https://lu.ma/7cpuv1jp) |
 | Défilé Créateurs | 2027-01-07 | Paris, FR | [↗](https://lu.ma/675w1p8t) |
 | BloomParty | 2027-01-07 | Paris, FR | [↗](https://lu.ma/gspvbhi3) |
 | Friends of Screate Labs — Paris 🇫🇷 · Thursday walk | 2027-01-07 | Paris, FR | [↗](https://lu.ma/fq8xod9v) |
@@ -28,10 +29,13 @@
 | ☕️🌎 Open Café des Gaïas (Femmes et Climat) | 2027-01-08 | Paris, FR | [↗](https://lu.ma/badzyh2o) |
 | Creator Night Paris - Compound x Swanbase | 2027-01-08 | Paris, FR | [↗](https://lu.ma/o9ynfr9u) |
 | How to Make Content People Want, with Adil Mania & Simon Lorenzo | 2027-01-08 | Paris, FR | [↗](https://lu.ma/qqb77cu4) |
+| Le pouvoir des bonnes bactéries, avec Sandra Gasmi. DEMAIN BEAUTY | 2027-01-08 | Paris, FR | [↗](https://lu.ma/rjsvhf3t) |
+| 💛 Members Only \| Special Party : 🎬 Screening « Your Attention Please » \| Sapiens \| Paris 12e | 2027-01-08 | Paris, FR | [↗](https://lu.ma/toc-yap-screening) |
 | Generathon #5 · New Year, New You | 2027-01-09 | Paris, FR | [↗](https://lu.ma/rixify8p) |
 | 🎄 SPARK RUN & RECOVER : 2027 #1 | 2027-01-09 | Paris, FR | [↗](https://lu.ma/gexzynrs) |
 | Immersive breathwork by OYA · SILVR Reset House | 2027-01-09 | Paris, FR | [↗](https://lu.ma/k9e92r0e) |
 | Dey Mâh – Un an après (projection documentaire) | 2027-01-09 | Paris, FR | [↗](https://lu.ma/cf3h2on0) |
+| HER January Book Club | 2027-01-09 | Paris, FR | [↗](https://lu.ma/soahx54q) |
 | La Magicienne D'Ose est de retour @La Climate House Silent Disco expérience | 2027-01-10 | Paris, FR | [↗](https://lu.ma/arnmpk3x) |
 | Sketch Club - January | 2027-01-10 | Paris, FR | [↗](https://lu.ma/39ilad29) |
 | Backgammon Social x Minuit Express | 2027-01-10 | Paris, FR | [↗](https://lu.ma/backga-tngk) |
@@ -94,6 +98,7 @@
 | ✍️ Offline Writing Party \| Le Kawaa du Lucernaire \| Paris 6th | 2027-01-16 | Paris, FR | [↗](https://lu.ma/the-832l) |
 | #1 Book Club Rive Gauche | 2027-01-16 | Paris, FR | [↗](https://lu.ma/5n5dk14j) |
 | Kore After Hours · Galette & Board Games 👑 | 2027-01-16 | Paris, FR | [↗](https://lu.ma/kore-9cib) |
+| OBI BOXE & TALK | 2027-01-16 | Paris, FR | [↗](https://lu.ma/a0dn2jap) |
 | P*TAIN DE COLIBRI ! - Lancement du livre d'Emilie Proyart | 2027-01-18 | Paris, FR | [↗](https://lu.ma/3h6ny0vk) |
 | LES RENCONTRES DES MAISONS HÔTELIÈRES | 2027-01-18 | Paris, FR | [↗](https://lu.ma/w420f0nk) |
 | Test Forward 2027 - Software Quality in the Age of AI | 2027-01-19 | Paris, FR | [↗](https://lu.ma/p7en2ff5) |
@@ -131,6 +136,7 @@
 | Cycle-conférence : l’écologie à l’épreuve de 2027 | 2027-01-22 | Paris, FR | [↗](https://lu.ma/nape8ncr) |
 | Book Club #3 | 2027-01-22 | Paris, FR | [↗](https://lu.ma/g9w39ncu) |
 | MeTime Winter Urban Day Retreat - RESTORE · IMAGINE · BEGIN | 2027-01-23 | Paris, FR | [↗](https://lu.ma/mav70bfj) |
+| Aloha networking Party 90's 2000's | 2027-01-23 | Paris, FR | [↗](https://lu.ma/am8mzfc5) |
 | Hubvisory Run Club - 10K Montmartre | 2027-01-24 | Paris, FR | [↗](https://lu.ma/gazlk18w) |
 | Longevity Café #10 🧠 Un cerveau en pleine forme pour démarrer l'année : agir sur vos neurotransmetteurs | 2027-01-24 | Paris, FR | [↗](https://lu.ma/8y7hn4sl) |
 | Yoga janvier | 2027-01-24 | Paris, FR | [↗](https://lu.ma/giaczz4t) |

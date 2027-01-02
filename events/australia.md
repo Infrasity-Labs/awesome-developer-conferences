@@ -6,6 +6,7 @@ Developer conferences and meetups across Australia and Oceania. [Back to the dir
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
+| Aloha Saturdays - International Social + Latin Party | 2027-01-02 | Sydney, AU | [↗](https://lu.ma/vkgm4ina) |
 | Sydney Tech Pickleball | 2027-01-05 | Sydney, AU | [↗](https://lu.ma/84sk9vrq) |
 | Cyber × Small Business: Navigating 2027 | 2027-01-05 | Sydney, AU | [↗](https://lu.ma/87zbi1e1) |
 | Weekly Wednesday She Run Fun | 2027-01-05 | Sydney | [↗](https://lu.ma/edw1z0tg) |

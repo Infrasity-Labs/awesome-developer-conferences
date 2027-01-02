@@ -1,11 +1,12 @@
 # Developer Events in Australia
 
-69 upcoming events. [Back to the full directory](../README.md)
+70 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
 | AI Entrepreneurship Bootcamp & Hackathon: Build Your Successful AI Startup | 2026-11-10 to 2027-10-28 | Sydney, NS, AU | [↗](https://allevents.in/sydney/ai-entrepreneurship-bootcamp-and-hackathon-build-your-successful-ai-startup/100002004514419589) |
 | KSUG.AI Australia #73 – Melbourne Meetup – 2 Dec 2026 | 2026-12-30 to 2027-01-20 | Melbourne | [↗](https://au.ksug.ai) |
+| Aloha Saturdays - International Social + Latin Party | 2027-01-02 | Sydney, AU | [↗](https://lu.ma/vkgm4ina) |
 | Sydney Tech Pickleball | 2027-01-05 | Sydney, AU | [↗](https://lu.ma/84sk9vrq) |
 | Cyber × Small Business: Navigating 2027 | 2027-01-05 | Sydney, AU | [↗](https://lu.ma/87zbi1e1) |
 | Weekly Wednesday She Run Fun | 2027-01-05 | Sydney | [↗](https://lu.ma/edw1z0tg) |

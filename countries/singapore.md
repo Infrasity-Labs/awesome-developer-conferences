@@ -1,11 +1,9 @@
 # Developer Events in Singapore
 
-206 upcoming events. [Back to the full directory](../README.md)
+212 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Hatch & Hike 🌱 \| Dojojojo New Year’s Adventure | 2027-01-01 | Singapore, SG | [↗](https://lu.ma/a5jxarth) |
-| Pickle, Paddle More in 2027... Palm Plays SG | 2027-01-01 | Singapore, SG | [↗](https://lu.ma/46dig8tn) |
 | FRGMNTD Sessions | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/lj1cbgzx) |
 | BAD BOY | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/f109yhjk) |
 | 若是月亮还没来 Foundation | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/p4ns9xk4) |
@@ -14,6 +12,7 @@
 | Base Jam | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/6zyh79vi) |
 | Acrylic Vase Workshop | 2027-01-02 | Singapore, SG | [↗](https://lu.ma/coahk9j0) |
 | Chapters turns 2! | 2027-01-03 | Singapore, SG | [↗](https://lu.ma/z4y44qbo) |
+| [Karaoke Social Mixer] Meet, Sing & Connect! Freeflow Drinks! | 2027-01-03 | Singapore, SG | [↗](https://lu.ma/qn460eam) |
 | Solopreneurs Monday Run @ The Kallang | 2027-01-04 | Singapore, SG | [↗](https://lu.ma/cw9v6yw7) |
 | HFPG '27 Learning Journey: SGH (Radiography x Dementia Care x Acupuncture) | 2027-01-05 | Singapore, SG | [↗](https://lu.ma/ljpol1tc) |
 | BRAVE Community Night | 2027-01-05 | Singapore, SG | [↗](https://lu.ma/m2732r7y) |
@@ -25,6 +24,7 @@
 | LAI LUNCH! | 2027-01-06 | Singapore, SG | [↗](https://lu.ma/ifbmw4ea) |
 | Hand Your Weekly Admin to an AI Teammate: 3-Hour Hands-On Evening | 2027-01-06 | Singapore, SG | [↗](https://lu.ma/grokbot-demo-06jan) |
 | Intro to Using MatLAB for AI | 2027-01-06 | Singapore, SG | [↗](https://www.eventbrite.sg/e/intro-to-using-matlab-for-ai-tickets-2008032614605) |
+| US Stocks and Options: Market Opportunities Explained | 2027-01-06 | Singapore, SG | [↗](https://lu.ma/03l2bcc8) |
 | Roast My TechStack #12 | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/x2fog0xw) |
 | Establishing Singapore as a Leading Embodied AI Hub | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/qa7ifazz) |
 | THE NEXT ERA OF ENGINEERING: Meet the AI Agent Transforming 3D CAD and CAM Workflows | 2027-01-07 | Singapore, SG | [↗](https://lu.ma/u2lz5w7d) |
@@ -49,6 +49,8 @@
 | Roll Into 2027: A Popiah Breakfast | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/gm495nuz) |
 | TMT Warehouse x CNY launch <3 | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/6i3ado8i) |
 | Meditation for Wellbeing | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/6jgn8m81) |
+| Aumkar Meditation | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/nsy796qs) |
+| LeetCode Practice Session | 2027-01-09 | Singapore, SG | [↗](https://lu.ma/junior-5zy0) |
 | The New Rules of AI Discovery: AEO & ChatGPT Ads (for Product Owners and Marketers) | 2027-01-11 | Singapore, SG | [↗](https://lu.ma/u7hq2iaj) |
 | n8n Asia Tour: Meet the n8n Team & Singapore Community Event | 2027-01-11 | Singapore, SG | [↗](https://lu.ma/n8n-chj4) |
 | Use cases in practice: find the automation in your own work \| Singapore | 2027-01-11 | Singapore, SG | [↗](https://lu.ma/n8n-1gl0) |
@@ -85,6 +87,7 @@
 | The Future of Business Finance: Scaling with AI | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/5v367l1q) |
 | Mindful Run Club | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/2magk7dv) |
 | Marketing AI Talk x Networking (Free Online) Singapore | 2027-01-14 | Singapore, Singapore, SG | [↗](https://www.eventbrite.com/e/marketing-ai-talk-x-networking-free-online-singapore-tickets-2004732431669) |
+| The Art of Mindful Thinking | 2027-01-14 | Singapore, SG | [↗](https://lu.ma/757uiczr) |
 | SMU FinLit Carnival 2027 Pre-Registration | 2027-01-15 | Singapore, SG | [↗](https://lu.ma/t4na63fw) |
 | Singapore-Japan Fast Track Pitch 2026 | 2027-01-15 | Singapore, SG | [↗](https://lu.ma/xr5y2h9c) |
 | Right Talent, Right Reskilling (FREE PILOT WORKSHOP) | 2027-01-15 | Singapore, SG | [↗](https://lu.ma/c3b6hqjb) |
@@ -99,6 +102,7 @@
 | Bookish Saturdays \| A Reading Date 📚 | 2027-01-16 | Singapore, SG | [↗](https://lu.ma/7mc5khpx) |
 | OPENING RECEPTION World Stress Test \| 《世界压力测试》开幕酒会 | 2027-01-16 | Singapore, SG | [↗](https://lu.ma/ofz2siks) |
 | Meet the New You in 2027✨ New Year Creative Workshop (Singapore) | 2027-01-16 | Singapore, SG | [↗](https://lu.ma/xl13lzy4) |
+| AI & Family Office Investors: Economic Outlook with EB-5 Visa Investment Fund Industry Leader - Golden Gate Global Senior Director | 2027-01-16 | Singapore, SG | [↗](https://lu.ma/uv60rdj0) |
 | Daytona HackSprint Singapore - New Year Hack | 2027-01-17 | Singapore, SG | [↗](https://lu.ma/daytona0117) |
 | Meetup - Open Weight AI Models by Practitioners for Real Business Tasks (Kimi, GLM, DeepSeek, MiniMax, etc) + Timelocks for AI Cybersecurity | 2027-01-19 | Singapore, SG | [↗](https://lu.ma/oldmvewn) |
 | Builder Show & Tell with Langfuse | 2027-01-19 | Singapore, SG | [↗](https://lu.ma/skl64qf9) |
@@ -114,6 +118,7 @@
 | Hermes AI Agent Night - OpenBuilder & Google Deepmind | 2027-01-20 | Singapore, SG | [↗](https://lu.ma/zimn1vd3) |
 | The Way Forward for Digital Assets - Hong Kong & Singapore, Risk and Resilience & Networking with Snacks | 2027-01-20 | Singapore, SG | [↗](https://lu.ma/4ux7xxfa) |
 | 如见你 Afternoon Pt 2 Open Lvl | 2027-01-20 | Singapore, SG | [↗](https://lu.ma/pnb6f47n) |
+| Chief of Staff Singapore Meetup | 2027-01-20 | Singapore, SG | [↗](https://lu.ma/chiefof-jl1p) |
 | AI X GPU Pre Summit : AI leaders Connect Singapore | 2027-01-21 | Singapore, SG | [↗](https://lu.ma/ifhrbtn4) |
 | Founders Table Tech x Startup Meet | 2027-01-21 | Singapore, SG | [↗](https://www.eventbrite.com/e/founders-table-tech-x-startup-meet-tickets-2003568366920) |
 | Tech Career Roundtable x Startup Networking | 2027-01-21 | Singapore, SG | [↗](https://www.eventbrite.com/e/tech-career-roundtable-x-startup-networking-tickets-2004547112374) |
@@ -138,6 +143,7 @@
 | Ghazal aur Guftagu | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/4bj7l3ol) |
 | Creating the Life You Want | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/1pmnb4sj) |
 | I Who Have Never Known Men by Jaqueline Harpman - Lucky Cat Readers Club | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/4giz9k8g) |
+| NATURE WALK: Southern Ridges | 2027-01-23 | Singapore, SG | [↗](https://lu.ma/l4snnfvt) |
 | Your 2027, Your Way: Creating Goals Worth Following Through | 2027-01-24 | Singapore, SG | [↗](https://lu.ma/uvrqmtdv) |
 | Mindstone Singapore January AI Meetup | 2027-01-26 | Singapore, SG | [↗](https://lu.ma/hasrwc13) |
 | Ecom North \| D2C Bootcamp | 2027-01-26 | Singapore, SG | [↗](https://lu.ma/is32kc45) |

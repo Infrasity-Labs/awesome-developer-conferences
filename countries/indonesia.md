@@ -1,10 +1,9 @@
 # Developer Events in Indonesia
 
-8 upcoming events. [Back to the full directory](../README.md)
+7 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| 🧠🚀 Machine Learning Workshop is Around the Corner! | 2027-01-01 | Jawa Barat, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-binus-university-bandung-bandung-indonesia-presents-machine-learning-workshop-is-around-the-corner/) |
 | GDGoC IPB Study Jam #5: UX Detective - Mengungkap Masalah di Balik Layar | 2027-01-02 | Bogor, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-ipb-university-bogor-indonesia-presents-gdgoc-ipb-study-jam-5-ux-detective-mengungkap-masalah-di-balik-layar/) |
 | Know Your User: UX Fundamentals & UX Research | 2027-01-02 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-politeknik-elektronika-negeri-surabaya-surabaya-indonesia-presents-know-your-user-ux-fundamentals-amp-ux-research/) |
 | Cloud Engineering 101: Build & Ship your First Web app to the World | 2027-01-03 | Surabaya, Indonesia | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-politeknik-elektronika-negeri-surabaya-surabaya-indonesia-presents-cloud-engineering-101-build-amp-ship-your-first-web-app-to-the-world/) |

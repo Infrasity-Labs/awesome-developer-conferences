@@ -4,10 +4,10 @@
 <text x="28" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1">Upcoming events by start month, next 12 months</text>
 <text x="28" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f0f6fc">Jan 2027</text>
 <rect x="190" y="97" width="360" height="16" rx="4" fill="#8b7dff"/>
-<text x="558" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1" font-weight="600" style="font-variant-numeric:tabular-nums">2,456</text>
+<text x="558" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1" font-weight="600" style="font-variant-numeric:tabular-nums">2,480</text>
 <text x="28" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f0f6fc">Feb 2027</text>
 <rect x="190" y="131" width="62" height="16" rx="4" fill="#8b7dff"/>
-<text x="260" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1" font-weight="600" style="font-variant-numeric:tabular-nums">425</text>
+<text x="260" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1" font-weight="600" style="font-variant-numeric:tabular-nums">428</text>
 <text x="28" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f0f6fc">Mar 2027</text>
 <rect x="190" y="165" width="48" height="16" rx="4" fill="#8b7dff"/>
 <text x="246" y="178" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1" font-weight="600" style="font-variant-numeric:tabular-nums">329</text>
@@ -18,8 +18,8 @@
 <rect x="190" y="233" width="27" height="16" rx="4" fill="#8b7dff"/>
 <text x="225" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1" font-weight="600" style="font-variant-numeric:tabular-nums">184</text>
 <text x="28" y="279" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f0f6fc">Jun 2027</text>
-<rect x="190" y="267" width="21" height="16" rx="4" fill="#8b7dff"/>
-<text x="219" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1" font-weight="600" style="font-variant-numeric:tabular-nums">141</text>
+<rect x="190" y="267" width="20" height="16" rx="4" fill="#8b7dff"/>
+<text x="218" y="280" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1" font-weight="600" style="font-variant-numeric:tabular-nums">141</text>
 <text x="28" y="313" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#f0f6fc">Jul 2027</text>
 <rect x="190" y="301" width="6" height="16" rx="4" fill="#8b7dff"/>
 <text x="204" y="314" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9198a1" font-weight="600" style="font-variant-numeric:tabular-nums">29</text>

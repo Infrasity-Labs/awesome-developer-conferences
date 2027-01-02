@@ -1,12 +1,9 @@
 # Developer Events in India
 
-177 upcoming events. [Back to the full directory](../README.md)
+187 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| Inauguration of GDG on Campus VCET Puttur & Tech Talk | 2027-01-01 | Puttur, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-vivekananda-college-of-engineering-technology-puttur-india-presents-inauguration-of-gdg-on-campus-vcet-puttur-amp-tech-talk/) |
-| How Computers See: From Pixels to AI \| International Lecture Series | 2027-01-01 | Sonbhadra, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-rajkiya-engineering-college-sonbhadra-india-presents-how-computers-see-from-pixels-to-ai-international-lecture-series/) |
-| GDG DSA (Java) Class 7: Recursion and Backtracking | 2027-01-01 | Delhi, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-indira-gandhi-delhi-technical-university-for-women-delhi-india-presents-gdg-dsa-java-class-7-recursion-and-backtracking/) |
 | Ready for the Run @ Bengaluru | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/rjvg6uk4) |
 | Reality Check: Pitch Your Idea to 10 Real People | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/d48b5i34) |
 | Discover Yourself Workshop, Book Launch & Grand Felicitation | 2027-01-02 | Bengaluru, IN | [↗](https://lu.ma/447sbowx) |
@@ -35,12 +32,18 @@
 | Inauguration Run - Masala Dosa Run Club | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/2jysnnhm) |
 | KARNATAKA IN MOVEMENT | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/6gj975u0) |
 | Tech Careers in Sweden: Practical Pathways and Preparation - Webinar Series Part 1 | 2027-01-03 | Jodhpur, India | [↗](https://gdg.community.dev/events/details/google-gdg-jodhpur-presents-tech-careers-in-sweden-practical-pathways-and-preparation-webinar-series-part-1/) |
+| Book Club by Third Space Readers | 2027-01-03 | Bengaluru, IN | [↗](https://lu.ma/kekw82cw) |
+| Introduction to AI & ML | 2027-01-03 | Kolkata, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-government-college-of-engineering-and-ceramic-technology-kolkata-india-presents-introduction-to-ai-amp-ml/) |
 | Cloud & Data Engineering Bootcamp 2027 Kickoff | 2027-01-04 | Erode, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-nandha-college-of-technology-erode-india-presents-cloud-amp-data-engineering-bootcamp-2027-kickoff/) |
+| Studio Hour #02 — From Ideas to Action | 2027-01-04 | Bengaluru, IN | [↗](https://lu.ma/hlsvvr4s) |
 | Startup Pitches by CEDAT | 2027-01-05 | Bengaluru, IN | [↗](https://lu.ma/6t9mz0gh) |
 | The Technology Landscape Roundtable: From the Practitioners and Founders | 2027-01-05 | Bengaluru, IN | [↗](https://lu.ma/bhive-lrft) |
+| Data Analytics Workshop | 2027-01-05 | Bhimavaram, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-shri-vishnu-engineering-college-for-women-bhimavaram-india-presents-data-analytics-workshop/) |
 | Modal Bangalore AI Engineering Night | 2027-01-06 | Bengaluru, IN | [↗](https://lu.ma/modal-bhbu) |
 | Agentic AI for LLM Software Development | 2027-01-06 | Kumarbagh, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-government-engineering-college-west-champaran-india-presents-agentic-ai-for-llm-software-development/) |
 | Startup Stories by Bengaluru Founders | 2027-01-06 | Bengaluru, IN | [↗](https://lu.ma/wotak8yr) |
+| Evening with StartupFounders in HSR - Edition 04 | 2027-01-06 | Bengaluru, IN | [↗](https://lu.ma/ev3r95iy) |
+| Agentic Finance: How AI Agents Go From Signal to Sign (Online) | 2027-01-06 | Bengaluru, IN | [↗](https://lu.ma/xpqaybct) |
 | Tech Talks & Drinks with Monty & Anna Widenius \| Bengaluru | 2027-01-07 | Bengaluru, IN | [↗](https://lu.ma/gi3bqj24) |
 | Friends of Screate Labs — Bengaluru 🇮🇳 · Thursday walk | 2027-01-07 | Bengaluru, IN | [↗](https://lu.ma/5i4vln8n) |
 | The Enterprise AI Roundtable : Bengaluru | 2027-01-07 | Bengaluru, IN | [↗](https://lu.ma/0no5fqod) |
@@ -67,6 +70,8 @@
 | AI, SaaS & Deeptech Founders Meetup | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/efhedfcv) |
 | Beesz New Year House Party | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/fpkfmjgg) |
 | HR Leaders Mixer - HSR, Bengaluru | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/gty7zh7o) |
+| Game Jam 2027 January Edition (Bengaluru) | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/85xxqbjq) |
+| Compression and Pretraining Compute Multipliers | 2027-01-08 | Bengaluru, IN | [↗](https://lu.ma/t7auklw0) |
 | Answer Engine Optimization (AEO) for Founders & CXOs | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/q2f3234d) |
 | PLG Breakdown: Duolingo | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/rtc0ja1k) |
 | Reality Check: Pitch Your Idea to 10 Real People [D2C Edition] | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/h69gqmg7) |
@@ -92,8 +97,13 @@
 | AI Without API Keys: Building Local Web Tools with Chrome Built-in AI | 2027-01-09 | Burla, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-veer-surendra-sai-university-of-technology-burla-india-presents-ai-without-api-keys-building-local-web-tools-with-chrome-built-in-ai/) |
 | Lenny’s Newsletter Morning Meetup in Bangalore (with free drinks courtesy of Higgsfield) | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/e49gp7li) |
 | SkyHackerHouse 2027 Kickoff | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/5tcr5xy1) |
+| GTM Kick-off: Your First $100K in US Revenue | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/gtm-kickoff) |
+| AI Tools, Tips & Tricks | 2027-01-09 | Bengaluru, IN | [↗](https://lu.ma/ncwav4f7) |
+| Hands-On AI & Web Dev Workshop | 2027-01-09 | Shillong, India, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-north-eastern-hill-university-shillong-india-presents-hands-on-ai-amp-web-dev-workshop/) |
+| Hands-on Workshop - Agentic AI | 2027-01-09 | Chennai, India, India | [↗](https://gdg.community.dev/events/details/google-gdg-on-campus-madras-institute-of-technology-chennai-india-presents-hands-on-workshop-agentic-ai/) |
 | Bangalore Local Hub \| Stop the Grind. RENEW the Mind – A hands-on workshop on organisational longevity | 2027-01-10 | Bengaluru, IN | [↗](https://lu.ma/beyeum8r) |
 | Run For Green Rajajinagara | 2027-01-10 | Bengaluru, IN | [↗](https://lu.ma/jdp4txoy) |
+| Aretaxia Bookclub #20 \| The First Chapter of 2027 | 2027-01-10 | Bengaluru, IN | [↗](https://lu.ma/e3xvtvxa) |
 | [Postponed] ByteBound \| AI & the Mystery Coding Challenge | 2027-01-11 | Bengaluru, IN | [↗](https://lu.ma/gcawftnm) |
 | AWS Bengaluru Frontier Circle - A Deeptech VC-Startup Mixer | 2027-01-11 | Bengaluru, IN | [↗](https://lu.ma/k48qt98p) |
 | The Brand Table Dinner in Bangalore | 2027-01-12 | Bengaluru, IN | [↗](https://lu.ma/5a2y989g) |

@@ -1,11 +1,9 @@
 # Developer Events in United Kingdom
 
-354 upcoming events. [Back to the full directory](../README.md)
+357 upcoming events. [Back to the full directory](../README.md)
 
 | Event Name | Date | Location | Register |
 |------------|------|----------|----------|
-| DATE TBC - Build Night London - Collabor8 x Base44 | 2027-01-01 | London, GB | [↗](https://lu.ma/g9781sxr) |
-| THE LINK UP | 2027-01-01 | London, GB | [↗](https://lu.ma/ue2sp48f) |
 | 🥞Offline Women Brunch (Food & Coffee) | 2027-01-02 | London, GB | [↗](https://lu.ma/dy396k9t) |
 | ZOUK LOVE NEW YEAR EDITION ✨🥂 | 2027-01-02 | London, GB | [↗](https://lu.ma/zouklovenewyear2027) |
 | Urban Rise 2027 Workshop Money reset | 2027-01-02 | London, GB | [↗](https://lu.ma/3w28ux26) |
@@ -36,6 +34,8 @@
 | Welcoming 2027: French Tech London Networking Evening | 2027-01-06 | London, GB | [↗](https://lu.ma/wmwd8kbb) |
 | Hardware after the prototype: lunch edition | 2027-01-06 | London, GB | [↗](https://lu.ma/1i2u54o6) |
 | Tech Startups in the Pub, Oxford Street - Relaxed Networking | 2027-01-06 | London, GB | [↗](https://lu.ma/bmsm97jh) |
+| Agentic Finance: How AI Agents Go From Signal to Sign (Online) | 2027-01-06 | London, GB | [↗](https://lu.ma/rzkwjrdh) |
+| The Journaling Social: Next Chapter | 2027-01-06 | London, GB | [↗](https://lu.ma/cax4y7m7) |
 | The New Normal (TNN): The Future of...TIKTOK w/ Herculano Rodrigues | 2027-01-07 | London, GB | [↗](https://lu.ma/07086sbo) |
 | PEF London - Monthly Breakfast/Coffee catch-up | 2027-01-07 | London, GB | [↗](https://lu.ma/c3gky1un) |
 | Female Founders Raise 2027 | 2027-01-07 | London, GB | [↗](https://lu.ma/4cbb4p8s) |
@@ -188,6 +188,7 @@
 | FoundHers Reformer Session | 2027-01-15 | London, GB | [↗](https://lu.ma/u5xqfc33) |
 | Workshop: Writing as Medicine with Annie May Rice | 2027-01-15 | London, GB | [↗](https://lu.ma/oofvzy4e) |
 | GORILLAZ x WE ARE REWIND RELEASE PARTY | 2027-01-15 | London, GB | [↗](https://lu.ma/mgrha7pb) |
+| Fireside Chat with Amjad Masad, CEO of Replit \| London | 2027-01-15 | London, GB | [↗](https://lu.ma/y1kwdqoj) |
 | House London! #4 \| Data Hackathon | 2027-01-16 | London, GB | [↗](https://lu.ma/47pikxpr) |
 | AI For AHPs Career Workshops | 2027-01-16 | London, GB | [↗](https://lu.ma/oi66dhba) |
 | Vision Board 2027 & Coffee | 2027-01-16 | London, GB | [↗](https://lu.ma/dwznwke2) |
@@ -204,6 +205,8 @@
 | ALO RUNNERS CLUB: ALO REGENT STREET | 2027-01-16 | London, GB | [↗](https://lu.ma/kio2yz4k) |
 | ALO RUNNERS CLUB: ALO WESTBOURNE GROVE | 2027-01-16 | London, GB | [↗](https://lu.ma/oyb4lnym) |
 | Morning Masterclass: Beyond Who We Have Been - Looking Ahead for 2027 with Fiona Arrigo | 2027-01-16 | London, GB | [↗](https://lu.ma/9tf3p53r) |
+| january storytellhers meet up: sunrise edition | 2027-01-16 | London, GB | [↗](https://lu.ma/1juf5vc7) |
+| Run With Grief Club \| January Community Run | 2027-01-16 | London, GB | [↗](https://lu.ma/kdf4db71) |
 | 3k Walk & 5k Run \| SARC \| Bae HQ | 2027-01-17 | London, GB | [↗](https://lu.ma/baesarc5) |
 | AI Safety Walk #2: Kensington Gardens | 2027-01-17 | London, GB | [↗](https://lu.ma/59m902bq) |
 | Make Your Mark: An Introspective 3D Design Workshop ✨ | 2027-01-17 | London, GB | [↗](https://lu.ma/86dqsuh0) |
